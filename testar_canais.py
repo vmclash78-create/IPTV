@@ -178,10 +178,10 @@ def sondar_codec_ffprobe(
     # terminada em CRLF. Só adiciona -headers quando a fonte exige cabeçalhos.
     if referer or agente:
         cabecalhos = (
-            f"User-Agent: {agente or DEFAULT_USER_AGENT}\\r\\n"
+            f"User-Agent: {agente or DEFAULT_USER_AGENT}\r\n"
         )
         if referer:
-            cabecalhos += f"Referer: {referer}\\r\\n"
+            cabecalhos += f"Referer: {referer}\r\n"
         comando.extend(["-headers", cabecalhos])
 
     comando.append(url)
