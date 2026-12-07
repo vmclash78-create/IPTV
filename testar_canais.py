@@ -159,16 +159,32 @@ def carregar_dominios_desativados() -> set[str]:
     return set()
 
 
-def sondar_codec_ffprobe(url: str, timeout: int = 4) -> str:
-    """Identifica o codec real do primeiro stream de vídeo, inclusive HLS media playlists."""
+def sondar_codec_ffprobe(
+    url: str,
+    referer: Optional[str] = None,
+    agente: Optional[str] = None,
+    timeout: int = 4,
+) -> str:
+    """Identifica o codec do vídeo, enviando os cabeçalhos HTTP exigidos pela fonte."""
     comando = [
         "ffprobe",
         "-v", "error",
         "-select_streams", "v:0",
         "-show_entries", "stream=codec_name",
         "-of", "default=noprint_wrappers=1:nokey=1",
-        url,
     ]
+
+    # O ffprobe espera os cabeçalhos HTTP em uma única string, cada linha
+    # terminada em CRLF. Só adiciona -headers quando a fonte exige cabeçalhos.
+    if referer or agente:
+        cabecalhos = (
+            f"User-Agent: {agente or DEFAULT_USER_AGENT}\\r\\n"
+        )
+        if referer:
+            cabecalhos += f"Referer: {referer}\\r\\n"
+        comando.extend(["-headers", cabecalhos])
+
+    comando.append(url)
     try:
         proc = subprocess.run(
             comando,
@@ -313,7 +329,12 @@ def testar_fonte(info: FonteInfo, timeout: int = DEFAULT_TIMEOUT) -> FonteInfo:
                     conteudo = resp.read(8192).decode("utf-8", errors="replace")
                     # O manifesto pode ser uma media playlist .ts sem metadados de codec.
                     # A identificação é feita nos segmentos pelo ffprobe (timeout de 4 s).
-                    info.codec_video = sondar_codec_ffprobe(info.url, timeout=4)
+                    info.codec_video = sondar_codec_ffprobe(
+                        info.url,
+                        referer=info.referer,
+                        agente=info.agente,
+                        timeout=4,
+                    )
 
                     # Não presumir compatibilidade quando o codec não foi identificado.
                     if info.codec_video == "hevc":
