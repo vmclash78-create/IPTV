@@ -38,7 +38,6 @@ if not CATALOGO_FILE.exists():
     CATALOGO_FILE = CANAIS_DIR / "canais.txt"
 MANUAIS_FILE = CANAIS_DIR / "manuais.txt"
 FONTES_DESATIVADAS_FILE = CANAIS_DIR / "fontes-desativadas.json"
-FONTES_AUTORIZADAS_FILE = CANAIS_DIR / "fontes-autorizadas.json"
 LISTA_GERAL_FILE = CANAIS_DIR / "lista.m3u"
 LISTA_WEB_FILE = CANAIS_DIR / "lista-web.m3u"
 
@@ -58,6 +57,7 @@ class FonteInfo:
     canal: str
     categoria: str
     url: str
+    logo: str = ""
     referer: Optional[str] = None
     agente: Optional[str] = None
     is_https: bool = False
@@ -81,6 +81,7 @@ def extrair_fontes_catalogo(caminho: Path) -> list[FonteInfo]:
     categoria_atual = "Geral"
     referer_atual: Optional[str] = None
     agente_atual: Optional[str] = None
+    logo_atual = ""
 
     for linha in linhas:
         linha = linha.strip()
@@ -91,7 +92,10 @@ def extrair_fontes_catalogo(caminho: Path) -> list[FonteInfo]:
             categoria_atual = "Geral"
             referer_atual = None
             agente_atual = None
-        elif linha.startswith("categoria:"):
+            logo_atual = ""
+        elif linha.startswith("logo:"):
+            logo_atual = linha[5:].strip()
+        elif linha.startswith("categoria:")
             categoria_atual = linha[10:].strip()
         elif linha.startswith("referer:"):
             referer_atual = linha[8:].strip()
@@ -105,6 +109,7 @@ def extrair_fontes_catalogo(caminho: Path) -> list[FonteInfo]:
                         canal=canal_atual,
                         categoria=categoria_atual,
                         url=url,
+                        logo=logo_atual,
                         referer=referer_atual,
                         agente=agente_atual,
                         is_https=url.startswith("https://"),
@@ -125,13 +130,19 @@ def extrair_fontes_manuais(caminho: Path) -> list[FonteInfo]:
             continue
         partes = linha.split("|")
         if len(partes) >= 4:
-            nome, _, cat, url = partes[0].strip(), partes[1].strip(), partes[2].strip(), partes[3].strip()
+            nome, logo, cat, url = (
+                partes[0].strip(),
+                partes[1].strip(),
+                partes[2].strip(),
+                partes[3].strip(),
+            )
             if url.startswith("http"):
                 fontes.append(
                     FonteInfo(
                         canal=nome,
                         categoria=cat,
                         url=url,
+                        logo=logo,
                         is_https=url.startswith("https://"),
                     )
                 )
@@ -176,51 +187,49 @@ def sondar_codec_ffprobe(url: str, timeout: int = 4) -> str:
     return codec if codec in ("h264", "hevc") else "desconhecido"
 
 
-def gerar_playlists(resumo: dict) -> dict:
-    """Gera playlists apenas com fontes explicitamente autorizadas e ONLINE."""
-    if not FONTES_AUTORIZADAS_FILE.exists():
-        raise FileNotFoundError(
-            f"Arquivo de allowlist não encontrado: {FONTES_AUTORIZADAS_FILE}"
-        )
-
-    autorizadas = json.loads(FONTES_AUTORIZADAS_FILE.read_text(encoding="utf-8"))
-    fontes_permitidas = autorizadas.get("fontes", [])
+def gerar_playlists(resumo: dict, todas_fontes: list[FonteInfo]) -> dict:
+    """Gera playlists a partir de todas as fontes auditadas, preservando failover por canal."""
     online_por_url = {
         fonte.get("url"): fonte
         for fonte in resumo.get("fontes_online", [])
         if fonte.get("url")
     }
 
-    geral = []
-    web = []
-    vistos = set()
+    # Mantém a ordem do catálogo: primeiro canal e primeira fonte online.
+    # A lista geral aceita H.264 e HEVC; a web exige H.264 confirmado.
+    canais_geral: dict[str, dict] = {}
+    canais_web: dict[str, dict] = {}
 
-    for fonte in fontes_permitidas:
-        url = str(fonte.get("url", "")).strip()
-        nome = str(fonte.get("nome", "")).strip()
-        if not url or not nome or url in vistos:
+    for fonte in todas_fontes:
+        chave_canal = fonte.canal.strip().casefold()
+        if not chave_canal or not fonte.url:
             continue
-        vistos.add(url)
 
-        resultado = online_por_url.get(url)
+        resultado = online_por_url.get(fonte.url)
         if not resultado or resultado.get("status") != "ONLINE":
             continue
 
+        codec = resultado.get("codec_video", "desconhecido")
         item = {
-            "nome": nome,
-            "categoria": fonte.get("categoria", "Geral"),
-            "logo": fonte.get("logo", ""),
-            "url": url,
-            "codec_video": resultado.get("codec_video", "desconhecido"),
+            "nome": fonte.canal,
+            "categoria": fonte.categoria or "Geral",
+            "logo": fonte.logo or "",
+            "url": fonte.url,
+            "codec_video": codec,
         }
-        geral.append(item)
 
-        # Para Web/Safari, somente H.264 confirmado pelo ffprobe.
+        # Uma fonte funcional por canal na lista geral, sem excluir HEVC.
+        if chave_canal not in canais_geral:
+            canais_geral[chave_canal] = item
+
+        # Procura a primeira alternativa H.264 funcional, mesmo que a primeira
+        # fonte do canal seja HEVC ou esteja indisponível.
         if (
-            resultado.get("codec_video") == "h264"
+            chave_canal not in canais_web
+            and codec == "h264"
             and resultado.get("compativel_safari") is True
         ):
-            web.append(item)
+            canais_web[chave_canal] = item
 
     def serializar_m3u(itens: list[dict]) -> str:
         linhas = ["#EXTM3U"]
@@ -234,13 +243,24 @@ def gerar_playlists(resumo: dict) -> dict:
             linhas.append(item["url"])
         return "\n".join(linhas) + "\n"
 
+    geral = list(canais_geral.values())
+    web = list(canais_web.values())
+
+    LISTA_GERAL_FILE.parent.mkdir(parents=True, exist_ok=True)
     LISTA_GERAL_FILE.write_text(serializar_m3u(geral), encoding="utf-8")
     LISTA_WEB_FILE.write_text(serializar_m3u(web), encoding="utf-8")
 
     print(f"Playlist geral gerada: {LISTA_GERAL_FILE} ({len(geral)} canais)")
     print(f"Playlist Web H.264 gerada: {LISTA_WEB_FILE} ({len(web)} canais)")
-    return {"lista_geral": len(geral), "lista_web": len(web)}
-
+    print(
+        f"Canais online sem alternativa H.264 confirmada: "
+        f"{len(canais_geral) - len(canais_web)}"
+    )
+    return {
+        "lista_geral": len(geral),
+        "lista_web": len(web),
+        "canais_sem_h264_web": len(canais_geral) - len(web),
+    }
 
 def testar_fonte(info: FonteInfo, timeout: int = DEFAULT_TIMEOUT) -> FonteInfo:
     url = info.url
@@ -516,7 +536,7 @@ def executar_auditoria_completa(
         print(f"Relatório de saúde salvo em: {relatorio_path}")
 
         # Gera os arquivos finais consumidos pelos players.
-        resumo["playlists_geradas"] = gerar_playlists(resumo)
+        resumo["playlists_geradas"] = gerar_playlists(resumo, todas_fontes)
 
     return resumo
 
