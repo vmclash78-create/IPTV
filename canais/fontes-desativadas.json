@@ -1,4 +1,6 @@
 {
+  "ultima_atualizacao": "2026-12-07T10:56:47.195620+00:00",
+  "total_dominios_desativados": 66,
   "desativados": [
     "146.0.32.89",
     "16-5-0-235.sslip.io",
@@ -67,24 +69,7 @@
     "vods06.trendtopbr.org",
     "xn--l---------------------------_________________________-2w85c.null-null.shop"
   ],
-  "total_dominios_desativados": 66,
   "historico": [
-    {
-      "canal": "SBT News",
-      "url": "https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/543288b2-39de-4dc5-b427-44ac7b834905:ATL/variant/38cbb5fdcb3f7656595f37d8ed4a031d/bandwidth/623100.m3u8",
-      "motivo": "HTTP 410 (Não encontrado)",
-      "status_http": 410,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "SBT News",
-      "url": "https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/c121a444-ca56-4d33-9a2f-daaaaf920e1a:ATL/variant/38cbb5fdcb3f7656595f37d8ed4a031d/bandwidth/623100.m3u8",
-      "motivo": "HTTP 410 (Não encontrado)",
-      "status_http": 410,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
     {
       "canal": "Record News",
       "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=2116",
@@ -94,24 +79,16 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Anime Channel TV",
-      "url": "https://stmv2.painelvideocast.com.br/animetv/animetv/playlist.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Agro Canal",
-      "url": "https://aovivo.equipea.com.br:5443/aovivort/streams/pshRLrnv6isXq7RG4747567774043229.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
       "canal": "1001 Noites (720p) [Not 24/7]",
       "url": "https://cdn.jmvstream.com/w/LVW-8155/ngrp:LVW8155_41E1ciuCvO_all/playlist.m3u8",
+      "motivo": "HTTP 404 (Não encontrado)",
+      "status_http": 404,
+      "data_verificacao": "2026-12-07",
+      "origem": "catalogo/manuais"
+    },
+    {
+      "canal": "AgroCanal",
+      "url": "https://aovivo.equipea.com.br:5443/aovivort/streams/pshRLrnv6isXq7RG4747567774043229.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-07",
@@ -166,6 +143,14 @@
       "origem": "catalogo/manuais"
     },
     {
+      "canal": "Jovem Pan News (720p)",
+      "url": "http://186.219.52.187/jp_news/index.m3u8",
+      "motivo": "HTTP 404 (Não encontrado)",
+      "status_http": 404,
+      "data_verificacao": "2026-12-07",
+      "origem": "catalogo/manuais"
+    },
+    {
       "canal": "NickOnline Bob Esponja [Not 24/7]",
       "url": "https://bob.x1colegal.com/hls/stream.m3u8",
       "motivo": "HTTP 530",
@@ -206,10 +191,26 @@
       "origem": "catalogo/manuais"
     },
     {
+      "canal": "Rede TV! (720p)",
+      "url": "http://186.219.52.187/rede_tv/index.m3u8",
+      "motivo": "HTTP 404 (Não encontrado)",
+      "status_http": 404,
+      "data_verificacao": "2026-12-07",
+      "origem": "catalogo/manuais"
+    },
+    {
       "canal": "SBT Kids (1080p) [Geo-blocked]",
       "url": "https://8994803e454548319ffc0775bc04e0c1.mediatailor.us-east-1.amazonaws.com/v1/master/215c0da80606fed29372070168106400a6ca7e1a/SSAI-TVZyn/index.m3u8",
       "motivo": "HTTP 504",
       "status_http": 504,
+      "data_verificacao": "2026-12-07",
+      "origem": "catalogo/manuais"
+    },
+    {
+      "canal": "SBT Nacional (576p)",
+      "url": "https://media.cdntvms.com.br/sbt_sat/index.m3u8",
+      "motivo": "HTTP 404 (Não encontrado)",
+      "status_http": 404,
       "data_verificacao": "2026-12-07",
       "origem": "catalogo/manuais"
     },
@@ -230,14 +231,6 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "SBT Nacional (576p)",
-      "url": "https://media.cdntvms.com.br/sbt_sat/index.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
       "canal": "TikTok Radio Brasil (1080p)",
       "url": "https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992529",
       "motivo": "HTTP 400",
@@ -246,18 +239,18 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "TV A Folha (720p)",
-      "url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
       "canal": "TV Assembléia Ceará (720p)",
       "url": "https://jjn5dkk9bd.zoeweb.tv/z404-live/stream/playlist.m3u8",
       "motivo": "HTTP 503",
       "status_http": 503,
+      "data_verificacao": "2026-12-07",
+      "origem": "catalogo/manuais"
+    },
+    {
+      "canal": "TV Brasil (720p)",
+      "url": "http://170.84.165.204/TVBRASIL/index.m3u8",
+      "motivo": "HTTP 404 (Não encontrado)",
+      "status_http": 404,
       "data_verificacao": "2026-12-07",
       "origem": "catalogo/manuais"
     },
@@ -280,6 +273,14 @@
     {
       "canal": "TV Fronteira (480i)",
       "url": "https://tvfronteira.brasilstream.com.br/hls/tvfronteira/index.m3u8",
+      "motivo": "HTTP 404 (Não encontrado)",
+      "status_http": 404,
+      "data_verificacao": "2026-12-07",
+      "origem": "catalogo/manuais"
+    },
+    {
+      "canal": "TV Gazeta (720p)",
+      "url": "http://186.219.52.187/gazeta/index.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-07",
@@ -358,14 +359,6 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "TVitapé (720p)",
-      "url": "https://stream01.msolutionbrasil.com.br/hls/tvitape/live.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
       "canal": "TV Cultura",
       "url": "https://v-us-01.wisestream.io/memfs/e8740862-7a1f-45f3-acb2-4f357e144059.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
@@ -374,34 +367,10 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "RedeTV!",
-      "url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/chunklist.m3u8",
-      "motivo": "HTTP 403 (Autenticação/Proibido)",
-      "status_http": 403,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
       "canal": "Blits TV",
       "url": "https://stmv1.transmissaodigital.com/blitstv/blitstv/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Arte 1",
-      "url": "https://video37.mais.uol.com.br/live/292.m3u8",
-      "motivo": "HTTP 401 (Autenticação/Proibido)",
-      "status_http": 401,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Sabor & Arte",
-      "url": "https://video37.mais.uol.com.br/live/3066.m3u8",
-      "motivo": "HTTP 401 (Autenticação/Proibido)",
-      "status_http": 401,
       "data_verificacao": "2026-12-07",
       "origem": "catalogo/manuais"
     },
@@ -462,14 +431,6 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Record (720p)",
-      "url": "http://170.84.165.204/Record_HD/index.m3u8",
-      "motivo": "HTTP 403 (Autenticação/Proibido)",
-      "status_http": 403,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
       "canal": "RCTV Brasil",
       "url": "https://stmv.webtvninjas.com.br/rctv/rctv/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
@@ -478,64 +439,16 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Record News (720p) [Geo-blocked]",
-      "url": "https://playplusnews-lh.akamaihd.net/i/pp_nws@377849/master.m3u8",
+      "canal": "Record (720p)",
+      "url": "http://170.84.165.204/Record_HD/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-07",
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Record TV Belem (720p) [Geo-blocked]",
-      "url": "https://playpluspa-lh.akamaihd.net/i/pp_pa@377468/index_720_av-p.m3u8",
-      "motivo": "HTTP 403 (Autenticação/Proibido)",
-      "status_http": 403,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Record TV Brasilia (720p) [Geo-blocked]",
-      "url": "https://playplusbsa-lh.akamaihd.net/i/pp_bsa@377860/index_720_av-p.m3u8",
-      "motivo": "HTTP 403 (Autenticação/Proibido)",
-      "status_http": 403,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Record TV Goias (720p) [Geo-blocked]",
-      "url": "https://playplusgoya-lh.akamaihd.net/i/pp_gna@377833/index_720_av-p.m3u8",
-      "motivo": "HTTP 403 (Autenticação/Proibido)",
-      "status_http": 403,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Record TV Itapoan (720p) [Geo-blocked]",
-      "url": "https://playplussdr-lh.akamaihd.net/i/pp_sdr@377858/index_720_av-b.m3u8",
-      "motivo": "HTTP 403 (Autenticação/Proibido)",
-      "status_http": 403,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Record TV Rio (720p) [Geo-blocked]",
-      "url": "https://playplusrjo-lh.akamaihd.net/i/pp_rj@377859/index_720_av-p.m3u8",
-      "motivo": "HTTP 403 (Autenticação/Proibido)",
-      "status_http": 403,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Record TV RS (720p) [Geo-blocked]",
-      "url": "https://playpluspoa-lh.akamaihd.net/i/pp_poa@377864/index_720_av-p.m3u8",
-      "motivo": "HTTP 403 (Autenticação/Proibido)",
-      "status_http": 403,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Record TV SP (720p) [Geo-blocked]",
-      "url": "https://playplusspo-lh.akamaihd.net/i/pp_sp@350176/index_720_av-p.m3u8",
+      "canal": "Rede CNT Rio de Janeiro (720p)",
+      "url": "http://170.84.165.204/CNT_HD/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-07",
@@ -552,6 +465,22 @@
     {
       "canal": "Rede TV! Mais (720p)",
       "url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8",
+      "motivo": "HTTP 403 (Autenticação/Proibido)",
+      "status_http": 403,
+      "data_verificacao": "2026-12-07",
+      "origem": "catalogo/manuais"
+    },
+    {
+      "canal": "Rede Vida (720p)",
+      "url": "http://170.84.165.204/REDEVIDA_HD/index.m3u8",
+      "motivo": "HTTP 403 (Autenticação/Proibido)",
+      "status_http": 403,
+      "data_verificacao": "2026-12-07",
+      "origem": "catalogo/manuais"
+    },
+    {
+      "canal": "RIT TV (720p)",
+      "url": "http://170.84.165.204/RIT_TV/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-07",
@@ -576,6 +505,14 @@
     {
       "canal": "SBT Rondonopolis (720p)",
       "url": "https://video09.logicahost.com.br/sbtroo/sbtroo/playlist.m3u8",
+      "motivo": "HTTP 403 (Autenticação/Proibido)",
+      "status_http": 403,
+      "data_verificacao": "2026-12-07",
+      "origem": "catalogo/manuais"
+    },
+    {
+      "canal": "Sony Channel (720p)",
+      "url": "https://cdn-5.nxplay.com.br/SONY_CHANNEL/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-07",
@@ -622,6 +559,14 @@
       "origem": "catalogo/manuais"
     },
     {
+      "canal": "TV Cultura (720p)",
+      "url": "http://170.84.165.204/CULTURA_HD/index.m3u8",
+      "motivo": "HTTP 403 (Autenticação/Proibido)",
+      "status_http": 403,
+      "data_verificacao": "2026-12-07",
+      "origem": "catalogo/manuais"
+    },
+    {
       "canal": "TV Cultura (480p)",
       "url": "https://cdn-5.nxplay.com.br/TV_CULTURA/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
@@ -654,1002 +599,18 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "TV Profissao",
-      "url": "https://stmv.webtvninjas.com.br/tvprofissao/tvprofissao/playlist.m3u8",
+      "canal": "TV Globo Sao Paulo (720p)",
+      "url": "https://cdn-5.nxplay.com.br/GLOBO_SP_TK/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-07",
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Adult Swim",
-      "url": "https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/adultswim/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "A&E",
-      "url": "https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/aee/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Animal Planet",
-      "url": "https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/animalplanet/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "AMC",
-      "url": "https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/amc/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Cartoon Network",
-      "url": "https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/cartoonnetwork/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "CNN Brasil",
-      "url": "https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/cnnbrasil/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "GE TV",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/getv/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "GloboNews",
-      "url": "https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/globonews/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Globoplay Novelas",
-      "url": "https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/globoplaynovelas/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "GNT",
-      "url": "https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/gnt/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "History",
-      "url": "https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/history/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "History 2",
-      "url": "https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/history2/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Jovem Pan News",
-      "url": "https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/jovempannews/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Megapix",
-      "url": "https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/megapix/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Multishow",
-      "url": "https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/multishow/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Premiere 2",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/premiere2/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Premiere 3",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/premiere3/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Premiere 4",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/premiere4/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Premiere 5",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/premiere5/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Premiere 6",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/premiere6/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Premiere 7",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/premiere7/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Premiere 8",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/premiere8/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Premiere Clubes",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/premiereclubes/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Sony Channel",
-      "url": "https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/sonychannel/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "SporTV",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/sportv/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "SporTV 2",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/sportv2/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "SporTV 3",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/sportv3/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Canal OFF",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/canaloff/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Telecine Action",
-      "url": "https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/tcaction/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Telecine Pipoca",
-      "url": "https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/tcpipoca/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Telecine Premium",
-      "url": "https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/tcpremium/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Warner",
-      "url": "https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/warner/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Globo SP",
-      "url": "https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/globosp/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Cartoonito",
-      "url": "https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/cartoonito/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Cinemax",
-      "url": "https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/cinemax/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Discovery Channel",
-      "url": "https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/discoverychannel/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Discovery Kids",
-      "url": "https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/discoverykids/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Discovery Theater",
-      "url": "https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/discoverytheater/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "ESPN",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/espn/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "ESPN 2",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/espn2/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "ESPN 4",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/espn4/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "ESPN 5",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/espn5/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "ESPN 6",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/espn6/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "HBO",
-      "url": "https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/hbo/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "HBO2",
-      "url": "https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/hbo2/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "HBO Family",
-      "url": "https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/hbofamily/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "HBO Mundi",
-      "url": "https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/hbomundi/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "HBO Plus",
-      "url": "https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/hboplus/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "HBO Pop",
-      "url": "https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/hbopop/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "HBO Signature",
-      "url": "https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/hbosignature/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "HBO Xtreme",
-      "url": "https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/hboxtreme/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Space",
-      "url": "https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/space/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "TNT",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/tnt/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "TNT Séries",
-      "url": "https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/tntseries/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Universal TV",
-      "url": "https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/universaltv/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Discovery Turbo",
-      "url": "https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/discoveryturbo/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "USA Network",
-      "url": "https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/usa/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Telecine Fun",
-      "url": "https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/tcfun/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Telecine Cult",
-      "url": "https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/tccult/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Telecine Touch",
-      "url": "https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/tctouch/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "TNT Novelas",
-      "url": "https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/tntnovelas/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Discovery Science",
-      "url": "https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/discoveryscience/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "AXN",
-      "url": "https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/axn/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Band News",
-      "url": "https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/bandnews/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Band Sports",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/bandsports/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "RedeTV!",
-      "url": "https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/redetv/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "TV Cultura",
-      "url": "https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/tvcultura/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "ESPN 3",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/espn3/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Record News",
-      "url": "https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/recordnews/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Canção Nova",
-      "url": "https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/cancaonova/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "TV Aparecida",
-      "url": "https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/tvaparecida/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Rede Vida",
-      "url": "https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/redevida/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Discovery ID",
-      "url": "https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/discoveryid/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "X Sports",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/xsports/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Band SP",
-      "url": "https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/bandsp/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "SBT SP",
-      "url": "https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/sbtsp/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Record SP",
-      "url": "https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/recordsp/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "TV Pai Eterno",
-      "url": "https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/paieterno/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Rede Gospel",
-      "url": "https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/redegospel/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "TV Evangelizar",
-      "url": "https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/tvevangelizar/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "TV Novo Tempo",
-      "url": "https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/novotempo/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Discovery Home & Health",
-      "url": "https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/discoveryhh/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Combate",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/combate/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Studio Universal",
-      "url": "https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/studiouniversal/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Gloob",
-      "url": "https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/gloob/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Gloobinho",
-      "url": "https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/gloobinho/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "TV Rá Tim Bum",
-      "url": "https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/tvratimbum/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Food Network",
-      "url": "https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/foodnetwork/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Discovery World",
-      "url": "https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/discoveryworld/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Globo RJ",
-      "url": "https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/globorj/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Globo RS",
-      "url": "https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/globors/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Record MG",
-      "url": "https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/recordmg/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Amazon Prime Video 02",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/amazonprimevideo02/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Canal GOAT",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/canalgoat/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Paramount+ (Jogo 1)",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/paramountplus/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Paramount+ (Jogo 2)",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/paramountplus02/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Amazon Prime Video 01",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/amazonprimevideo/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "SportyNet+ 2",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/sportynet2/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "CazeTV",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/cazetv/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "SportyNet+ 3",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/sportynet3/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "SportyNet",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/sportynet/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "CazeTV 2",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/cazetv2/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Record RJ",
-      "url": "https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/recordrj/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Disney+ 01",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/disneyplus/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Paramount + 4",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/paramountplus04/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "CazeTV 3",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/cazetv3/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Globo MG",
-      "url": "https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/globomg/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Globo DF",
-      "url": "https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/globodf/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Sony One Classics",
-      "url": "https://spt-sonyoneclassicas-1-br.samsung.wurl.tv/playlist.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Record DF",
-      "url": "https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/recorddf/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "CazeTV 4",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/cazetv4/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Disney+ 02",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/disneyplus02/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "N Sports",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/nsports/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Paramount+ 03",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/paramountplus03/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "AMC Séries",
-      "url": "https://d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/amcseries/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Record ES",
-      "url": "https://d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/recordes/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "DAZN",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/dazn/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "SportyNet +1",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/sportynet1/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Disney+ 07",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/disneyplus07/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Disney+ 08",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/disneyplus08/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Disney+ 03",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/disneyplus03/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Disney+ 04",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/disneyplus04/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Disney+ 05",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/disneyplus05/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Disney+ 06",
-      "url": "https://d1-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz/disneyplus06/index.m3u8",
-      "motivo": "Falha permanente de DNS (domínio inexistente)",
-      "status_http": 0,
+      "canal": "TV Profissao",
+      "url": "https://stmv.webtvninjas.com.br/tvprofissao/tvprofissao/playlist.m3u8",
+      "motivo": "HTTP 403 (Autenticação/Proibido)",
+      "status_http": 403,
       "data_verificacao": "2026-12-07",
       "origem": "catalogo/manuais"
     }
