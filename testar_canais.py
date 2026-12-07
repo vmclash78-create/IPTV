@@ -530,13 +530,13 @@ def executar_auditoria_completa(
         )
         print(f"Registro de fontes desativadas atualizado: {FONTES_DESATIVADAS_FILE}")
 
-        # Salva relatório completo
+        # Gera os arquivos finais antes de salvar o relatório, para registrar as contagens.
+        resumo["playlists_geradas"] = gerar_playlists(resumo, todas_fontes)
+
+        # Salva relatório completo, incluindo os totais das playlists geradas.
         relatorio_path = CANAIS_DIR / "relatorio_saude.json"
         relatorio_path.write_text(json.dumps(resumo, indent=2, ensure_ascii=False), encoding="utf-8")
         print(f"Relatório de saúde salvo em: {relatorio_path}")
-
-        # Gera os arquivos finais consumidos pelos players.
-        resumo["playlists_geradas"] = gerar_playlists(resumo, todas_fontes)
 
     return resumo
 
