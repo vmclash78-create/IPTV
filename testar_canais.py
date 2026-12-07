@@ -29,7 +29,7 @@ from typing import Optional
 
 ROOT = Path(__file__).resolve().parent
 CANAIS_DIR = ROOT / "canais"
-CATALOGO_FILE = CANAIS_DIR / "catalogo.txt"
+CATALOGO_FILE = CANAIS_DIR / "catalogo.txt"\n# Compatibilidade com a estrutura atualmente publicada no repositório.\nif not CATALOGO_FILE.exists():\n    CATALOGO_FILE = CANAIS_DIR / "canais.txt"
 MANUAIS_FILE = CANAIS_DIR / "manuais.txt"
 FONTES_DESATIVADAS_FILE = CANAIS_DIR / "fontes-desativadas.json"
 
