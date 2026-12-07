@@ -442,6 +442,16 @@
 1	14	dub	21:262620
 1	15	dub	21:262602
 1	16	dub	21:262611
+2	1	dub	21:310341
+2	2	dub	21:310342
+2	3	dub	21:310343
+2	4	dub	21:310344
+2	5	dub	21:310345
+2	6	dub	21:310346
+2	7	dub	21:310347
+2	8	dub	21:310348
+2	9	dub	21:310349
+2	10	dub	21:310350
 @Pac-Man e as Aventuras Fantasmagóricas
 1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2876899.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/17924.mp4
 1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2876900.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/17925.mp4

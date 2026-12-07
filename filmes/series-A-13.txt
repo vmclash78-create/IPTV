@@ -1,3 +1,11 @@
+@Arquivos Alienígenas Reabertos	2023
+1	1	dub	21:232401
+1	2	dub	21:232399
+1	3	dub	21:232404
+1	4	dub	21:232388
+1	5	dub	21:232385
+1	6	dub	21:232382
+1	7	dub	21:232389
 @Arquivos Desclassificados com David Duchovny
 1	1	dub	19:287291/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2985160.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/48410.mp4
 1	2	dub	19:287291/1/2,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2985161.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/48412.mp4
@@ -3768,10 +3776,3 @@
 1	4	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2840601.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/134026.mp4
 1	5	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2840602.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/134027.mp4
 1	6	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2840603.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/134028.mp4
-@As Mães dos Pinguins	2024
-1	1	dub	21:254314
-1	2	dub	21:254311
-1	3	dub	21:254313
-1	4	dub	21:254322
-1	5	dub	21:254312
-1	6	dub	21:254320

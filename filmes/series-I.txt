@@ -98,6 +98,7 @@ Imortais - Immortals - Yasamayanlar		0	8
 Impacto		0	1
 Impacto - Carpma		0	5
 Imperatriz Ki		0	51
+Imperatriz das Chamas		0	6
 Imperfeitos		0	10
 Imperio de Amsterda		0	7
 Impiedoso		0	20
@@ -124,7 +125,7 @@ In the Long Run		0	19
 In/Spectre		0	14
 Inacreditável		0	8
 Inacreditável com Dan Aykroyd		0	10
-Inacreditável com Dan Aykroyd	2023	0	10
+Inacreditável com Dan Aykroyd	2023	1	10
 Inapropriados Para O Trabalho		1	9
 Inapropriados Para O Trabalho	2026	1	9
 Inari,Konkon,Koi Iroha.		1	10
@@ -244,7 +245,7 @@ Irmandade		1	14
 Irmandade Ariana: Terror Nos Estados Unidos		1	4
 Irmandade Ariana: Terror nos Estados Unidos	2025	1	4
 Irmã ao Quadrado		1	118
-Irmão do Jorel		1	126
+Irmão do Jorel		2	126
 Irmãos Construtores e a Fábrica de Sonhos		2	15
 Irmãos Construtores e a Fábrica de Sonhos	2023	2	15
 Irmãos Coragem	1995	2	153

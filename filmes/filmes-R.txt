@@ -112,7 +112,7 @@ Rambo 2	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804459.mp4,
 Rambo 3	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804477.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/6753.mp4
 Rambo 4 (2008)	dub=18:7555,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804133.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/6761.mp4
 Rambo II - A Missão (1985)	dub=18:1369,20:2093,20:63890,20:91391
-Rambo III (1988)	dub=18:1370,20:2094,20:63891,20:91392
+Rambo III (1988)	dub=18:1370,20:2094,20:91392,20:63891
 Rambo IV (2008)	dub=20:2095,20:63888,20:91393
 Rambo Last Blood Legendado	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792260.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/87662.mp4
 Rambo: Até o Fim (2019)	dub=18:522938,20:3051,20:63887,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804489.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/6757.mp4	leg=20:158305
@@ -180,6 +180,7 @@ Raça Negra - Ao Vivo	dub=18:561041
 Raça da Ganância	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792149.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/87717.mp4
 Raça das Trevas	dub=18:20481,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784303.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/51616.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792181.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/87722.mp4
 Raça e Redenção (2019)	dub=18:458131,20:65201,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779718.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/31078.mp4
+Raízes	dub=18:1267741
 Raízes Macabras (2020)	dub=18:752505,20:65520,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784331.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/51621.mp4	leg=20:158306,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792268.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/87734.mp4
 Raízes de Sangue (2018)	dub=18:420915,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782994.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/45843.mp4
 Raízes do Amor (2019)	dub=18:472497,20:42494,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779520.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/31050.mp4
@@ -213,7 +214,7 @@ Reação em Cadeia	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2
 Reação em Cadeia (2021)	dub=18:12123,20:126388
 Rebecca - A Mulher Inesquecível	dub=18:223,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782169.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/42761.mp4
 Rebecca - A Mulher Inesquecível (2020)	dub=18:505379,20:71660
-Rebel Moon - Parte 1: A Menina do Fogo (2023)	dub=18:848326,20:239335,20:216787,20:246275,20:260007,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785700.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785729.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/58266.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/58267.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780900.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780931.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36438.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36443.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792399.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792455.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/87757.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/87762.mp4
+Rebel Moon - Parte 1: A Menina do Fogo (2023)	dub=18:848326,20:239335,20:246275,20:260007,20:216787,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785700.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785729.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/58266.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/58267.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780900.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780931.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36438.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36443.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792399.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792455.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/87757.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/87762.mp4
 Rebel Moon - Parte 2: A Marcadora de Cicatrizes (2024)	dub=18:934632,20:239642,20:234067,20:246274,20:260008,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785892.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/58278.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780960.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780987.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36448.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36452.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792060.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792092.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/87769.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/87774.mp4
 Rebel Ridge (2024)	dub=18:646097,20:248158,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786036.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802439.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/58293.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804405.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/6795.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792123.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/87779.mp4
 Rebelde com Causa (2009)	dub=18:22327,20:287109,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776716.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/19118.mp4
@@ -341,7 +342,7 @@ Reféns na Ponte (2024)	dub=20:258668
 Refúgio	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781048.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36462.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792242.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/87938.mp4
 Refúgio (2021)	dub=18:760873,20:282372
 Refúgio Macabro	dub=18:1190071,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802658.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802708.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802659.mp4
-Refúgio Macabro (2023)	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805607.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805622.mp4
+Refúgio Macabro (2023)	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805622.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805607.mp4
 Refúgio de Inverno (2026)	dub=18:1125701,20:302019
 Refúgio do Silêncio	dub=18:308017
 Refúgio dos Pássaros	dub=18:1399267
@@ -714,14 +715,14 @@ Rocketman Legendado	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/
 RocknRolla A Grande Roubada	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804516.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/6983.mp4
 Rockstar DUKI desde el fin del mundo	dub=18:1546933	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792452.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/88419.mp4
 Rocky 3: O Desafio Supremo (1982)	dub=20:63876
-Rocky 4 (1985)	dub=20:2110,20:63877
-Rocky 5 (1990)	dub=20:2111,20:63879
+Rocky 4 (1985)	dub=20:63877,20:2110
+Rocky 5 (1990)	dub=20:63879,20:2111
 Rocky Balboa (2006)	dub=18:1246,20:63874,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779480.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/31271.mp4
 Rocky II - A Revanche (1979)	dub=18:1367,20:63875,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779515.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/31275.mp4
 Rocky III O Desafio Supremo	dub=18:1371,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779543.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/31280.mp4
 Rocky IV	dub=18:1374,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779599.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/31289.mp4
 Rocky V	dub=18:1375,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779627.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/31293.mp4
-Rocky: Um Lutador (1976)	dub=18:1366,20:2112,20:63878,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779571.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/31284.mp4
+Rocky: Um Lutador (1976)	dub=18:1366,20:63878,20:2112,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779571.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/31284.mp4
 Roda Gigante	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779652.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/31298.mp4
 Roda de Fogo	dub=18:56087,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804499.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/6979.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794074.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/97089.mp4
 Rodada Final (2018)	dub=18:484972,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779710.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/31307.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792481.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/88424.mp4
@@ -753,6 +754,8 @@ Romance Real na Estrada (2022)	dub=18:944946,20:283167,http://encontreaquix.org:
 Romance com a Ex Exposa	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799249.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/303158.mp4
 Romance da Empregada	dub=18:258979,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782145.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/42819.mp4
 Romance de Formação	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795639.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254286.mp4
+Romance de Outro Mundo	dub=18:1751598
+Romance de Outro Mundo (2026)	dub=20:310359
 Romance e Cigarros	dub=18:13994,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776895.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/19194.mp4
 Romance na Ficção (2023)	dub=18:1085648,20:289030,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794514.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/98802.mp4
 Romance nas Alturas (2022)	dub=18:723266,20:121115,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782165.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/42823.mp4
@@ -820,7 +823,7 @@ Roubo do Cão	dub=18:1436376,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099
 Roubo em Monte Carlo (2019)	dub=18:567801,20:40799
 Roubo nas Alturas (2011)	dub=18:59108,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804520.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/7040.mp4
 Roubo no Subúrbio	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802068.mp4
-Roubo pelos Ares (2023)	dub=18:1018228,20:151399,20:287574,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785783.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/58400.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777273.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/21860.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792529.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/88525.mp4
+Roubo pelos Ares (2023)	dub=18:1018228,20:287574,20:151399,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785783.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/58400.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777273.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/21860.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792529.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/88525.mp4
 Rover Dangerfield - Uma Vida de Cachorro	dub=18:22466
 Roxanne	dub=18:11584,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776857.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/19192.mp4
 Roxette ‎– Live in Zürich	leg=18:296648.mp4?lang=leg

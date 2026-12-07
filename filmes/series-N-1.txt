@@ -1022,6 +1022,10 @@
 1	22	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/312260.mp4
 1	23	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/312800.mp4
 1	24	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/312801.mp4
+@Night Warriors: Darkstalkers Revenge
+1	1	leg	19:88506/1/1.mp4?lang=leg
+1	2	leg	19:88506/1/2.mp4?lang=leg
+1	4	leg	19:88506/1/4.mp4?lang=leg
 @Nightflyers
 1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2853442.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/147895.mp4,21:126891
 1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2853443.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/147896.mp4,21:126892
@@ -2238,6 +2242,14 @@
 @No Longer Allowed in Another World
 1	1	leg	19:205743/1/1.mp4?lang=leg
 1	2	leg	19:205743/1/2.mp4?lang=leg
+1	3	leg	19:205743/1/3.mp4?lang=leg
+1	4	leg	19:205743/1/4.mp4?lang=leg
+1	5	leg	19:205743/1/5.mp4?lang=leg
+1	6	leg	19:205743/1/6.mp4?lang=leg
+1	7	leg	19:205743/1/7.mp4?lang=leg
+1	8	leg	19:205743/1/8.mp4?lang=leg
+1	9	leg	19:205743/1/9.mp4?lang=leg
+1	10	leg	19:205743/1/10.mp4?lang=leg
 1	11	leg	19:205743/1/11.mp4?lang=leg
 1	12	leg	19:205743/1/12.mp4?lang=leg
 @No Man's Land

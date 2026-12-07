@@ -1440,13 +1440,19 @@
 @The World's Strongest Witch	2026
 1	1	leg	https://nsrv.classotaku.app/file/classtaku/00_lanc/220757.mp4
 1	2	leg	https://nsrv.classotaku.app/file/classtaku/00_lanc/220876.mp4
+1	3	dub	19:321518/1/3
 1	3	leg	https://nsrv.classotaku.app/file/classtaku/00_lanc/221044.mp4
+1	4	dub	19:321518/1/4
 1	4	leg	https://nsrv.classotaku.app/file/classtaku/00_lanc/221150.mp4
+1	5	dub	19:321518/1/5
 1	5	leg	https://nsrv.classotaku.app/file/classtaku/00_lanc/221255.mp4
+1	6	dub	19:321518/1/6
 1	6	leg	https://nsrv.classotaku.app/file/classtaku/00_lanc/221382.mp4
 1	7	leg	https://nsrv.classotaku.app/file/classtaku/00_lanc/221497.mp4
 1	8	dub	19:321518/1/8
 1	8	leg	19:321518/1/8.mp4?lang=leg
+1	9	dub	19:321518/1/9
+1	9	leg	19:321518/1/9.mp4?lang=leg
 @The Wrong Way to Use Healing Magic
 1	1	dub	19:131365/1/1,https://nsrv.classotaku.app/file/classgg/1334/1.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/42066.mp4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2888189.mp4
 1	1	leg	https://nsrv.classotaku.app/file/classgg/1333/1.mp4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3020538.mp4

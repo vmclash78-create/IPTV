@@ -2545,6 +2545,13 @@
 1	49	leg	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2893685.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/83346.mp4
 1	50	leg	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2893686.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/83347.mp4
 1	51	leg	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2893687.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/83348.mp4
+@Imperatriz das Chamas
+1	1	dub	19:334379/1/1
+1	2	dub	19:334379/1/2
+1	3	dub	19:334379/1/3
+1	4	dub	19:334379/1/4
+1	5	dub	19:334379/1/5
+1	6	dub	19:334379/1/6
 @Imperfeitos
 1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2848968.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/143344.mp4
 1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2848969.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/143345.mp4
@@ -3377,14 +3384,3 @@
 1	8	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2834451.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/51652.mp4
 1	9	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2834452.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/51654.mp4
 1	10	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2834453.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/51655.mp4
-@Inacreditável com Dan Aykroyd	2023
-1	1	dub	21:240501
-1	2	dub	21:240497
-1	3	dub	21:240500
-1	4	dub	21:240512
-1	5	dub	21:240498
-1	6	dub	21:240520
-1	7	dub	21:240519
-1	8	dub	21:240505
-1	9	dub	21:240494
-1	10	dub	21:240499

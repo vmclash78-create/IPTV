@@ -163,7 +163,7 @@ Velozes e Furiosos	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2
 Velozes e Furiosos (2001)	dub=18:9799,20:2213,20:62686
 Velozes e Furiosos 4 (2009)	dub=18:13804,20:2209,20:62689,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804534.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8008.mp4
 Velozes e Furiosos 5 Operação Rio	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804560.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8012.mp4
-Velozes e Furiosos 5: Operação Rio (2011)	dub=20:2210,20:62690
+Velozes e Furiosos 5: Operação Rio (2011)	dub=20:62690,20:2210
 Velozes e Furiosos 6 (2013)	dub=18:82992,20:2211,20:62694,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804586.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8016.mp4
 Velozes e Furiosos 7 (2015)	dub=20:62692
 Velozes e Furiosos 8 (2017)	dub=20:2212,20:62693
@@ -374,7 +374,7 @@ Vidas em Jogo	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/278308
 Vidas em Jogo (2022)	dub=18:2649,20:159669
 Vidas que se Encontram	dub=18:652009,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780181.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33119.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793886.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95422.mp4
 Vidas à Deriva	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796331.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804895.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8057.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254853.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793955.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95438.mp4
-Vidas à Deriva (2018)	dub=18:429300,20:2220,20:3143	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797315.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301282.mp4
+Vidas à Deriva (2018)	dub=18:429300,20:3143,20:2220	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797315.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301282.mp4
 Vidas à Deriva (2023)	dub=20:296404
 Vidente Por Acidente (2024)	dub=18:1239083,20:244919,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785982.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59252.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781458.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/39585.mp4
 Video Games: O Filme (2014)	dub=18:269100,20:42728
@@ -424,6 +424,7 @@ Vingança (2017)	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/280
 Vingança (2018)	dub=18:467938
 Vingança (2022)	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797338.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301283.mp4
 Vingança - O Último Desejo	dub=18:32812
+Vingança Abaixo de Zero	dub=18:583898
 Vingança Acima da Lei (2023)	dub=18:1195585,20:258953,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804682.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8090.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793862.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95489.mp4
 Vingança Ancestral (2023)	dub=18:1114743,20:276650,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784660.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52642.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793892.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95494.mp4
 Vingança Brutal	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795177.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795202.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253325.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253326.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794160.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/97033.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794201.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/97111.mp4
@@ -530,6 +531,7 @@ Vittoria	leg=18:1295517.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g
 Vitória (2025)	dub=18:1043808,20:264115,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781594.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/39614.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793944.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95631.mp4
 Viva - A Vida é uma Festa (2017)	dub=18:354912,20:2893,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774870.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11761.mp4
 Viva Django (1968)	dub=18:46443,20:218838,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780648.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35335.mp4
+Viva Marília	dub=18:1376387
 Viva a França!	dub=18:351192
 Viva a Liberdade (2013)	dub=18:167221,20:287205,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777135.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20864.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793965.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95638.mp4
 Viva a Vida (2025)	dub=18:1186940,20:263018,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781551.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/39605.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793985.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95635.mp4
@@ -596,6 +598,7 @@ Você Está Aí	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784
 Você Está Sendo Filmado	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781573.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/39609.mp4
 Você Já Foi à Bahia	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780933.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/37459.mp4
 Você Já Foi à Bahia? (1944)	dub=20:21122
+Você Já Sentiu Medo?	dub=18:1124158
 Você Nem Imagina (2020)	dub=18:597219,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797014.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/300948.mp4,20:42161,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777389.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20899.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795405.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253644.mp4
 Você Nunca Esteve Realmente Aqui	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780016.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33168.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794093.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95693.mp4
 Você Nunca Me Encontrará (2023)	dub=18:1117321,20:257819,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784580.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52692.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793685.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95722.mp4
@@ -694,6 +697,7 @@ Vulcões e Tubarões: Havaí (2023)	dub=18:1126543,20:154847
 Vulcões: A Tragédia de Katia e Maurice Krafft (2022)	dub=18:913823,20:145764	leg=20:158562
 Vyzov	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794004.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95844.mp4
 Vá e Veja	leg=18:25237.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793951.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95828.mp4
+Vão das Almas	dub=18:1169163
 Véu, Sangue e Grinalda (2022)	dub=18:965717,20:282644
 Vênus Negra	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793984.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95835.mp4
 Vício Frenético (2009)	dub=18:11699,20:239615,20:216358.mkv,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780133.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33183.mp4

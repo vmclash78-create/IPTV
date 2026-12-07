@@ -1,3 +1,19 @@
+@Agentes do Mistério
+1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2839366.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/248631.mp4
+1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2839367.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/248632.mp4
+1	3	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2839368.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/248633.mp4
+1	4	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2839369.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/248634.mp4
+1	5	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2839370.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/248635.mp4
+1	6	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2839371.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/248636.mp4
+2	1	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/248637.mp4
+2	2	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/248638.mp4
+2	3	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/248639.mp4
+2	4	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/248640.mp4
+2	5	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/248641.mp4
+2	6	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/248642.mp4
+2	7	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/248643.mp4
+2	8	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/248644.mp4
+2	9	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/248645.mp4
 @Agents of Mystery
 1	1	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/132614.mp4
 1	2	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/132615.mp4
@@ -3755,12 +3771,3 @@
 1	6	dub	19:258063/1/6,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3030100.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/165192.mp4
 1	7	dub	19:258063/1/7,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3030101.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/165193.mp4
 1	8	dub	19:258063/1/8,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3030102.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/165194.mp4
-@Alma Gêmea	2026
-1	1	dub	21:167668
-1	2	dub	21:167664
-1	3	dub	21:167684
-1	4	dub	21:167665
-1	5	dub	21:167661
-1	6	dub	21:167674
-1	7	dub	21:167679
-1	8	dub	21:167681

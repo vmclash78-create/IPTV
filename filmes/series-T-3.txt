@@ -449,6 +449,8 @@
 @The Good Daughter	2026
 1	1	dub	21:309889
 1	2	dub	21:309890
+1	3	dub	21:310330
+1	4	dub	21:310331
 @The Good Doctor
 1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2829060.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/112481.mp4
 1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2829061.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/112482.mp4
@@ -2138,6 +2140,10 @@
 7	8	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2948625.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/222160.mp4
 7	9	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2948626.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/222161.mp4
 7	10	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2948627.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/222162.mp4
+8	6	dub	19:154521/8/6
+8	7	dub	19:154521/8/7
+8	8	dub	19:154521/8/8
+8	9	dub	19:154521/8/9
 @The Kids in the Hall
 1	1	dub	19:1551/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2880748.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/23016.mp4
 1	2	dub	19:1551/1/2,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2880749.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/23017.mp4
