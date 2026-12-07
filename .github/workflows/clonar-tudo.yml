@@ -60,9 +60,17 @@ jobs:
             exit 0
           fi
           git commit -m "chore(sync): mirror Prisma source and VOD catalogs [skip ci]"
+          # Os scripts podem gerar arquivos auxiliares fora de PrismaPlayer/filmes.
+          # Guarda essas alterações locais para permitir o rebase sem descartá-las.
+          STASH_BEFORE=$(git rev-parse -q --verify refs/stash || true)
+          git stash push --include-untracked -m "workflow-sync-temporary-artifacts"
+          STASH_AFTER=$(git rev-parse -q --verify refs/stash || true)
           git fetch origin main
           git rebase origin/main
           git push origin HEAD:main
+          if [ -n "$STASH_AFTER" ] && [ "$STASH_AFTER" != "$STASH_BEFORE" ]; then
+            git stash drop stash@{0}
+          fi
 
       - name: Notify on failure
         if: failure()
