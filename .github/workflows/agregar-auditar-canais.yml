@@ -1,0 +1,52 @@
+name: Agregar e auditar canais públicos
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "30 5 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: prisma-catalog-aggregate-audit
+  cancel-in-progress: false
+
+jobs:
+  agregar-auditar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar FFmpeg e FFprobe
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+
+      - name: Validar sintaxe dos scripts
+        run: python -m py_compile agregar_fontes.py testar_canais.py
+
+      - name: Agregar fontes públicas e autorizadas
+        run: python agregar_fontes.py
+
+      - name: Auditar catálogo consolidado
+        run: python testar_canais.py
+
+      - name: Publicar catálogo, playlists e relatório
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add canais/catalogo.txt canais/lista.m3u canais/lista-web.m3u canais/canais.m3u canais/relatorio_saude.json canais/fontes-desativadas.json
+          if git diff --cached --quiet; then
+            echo "Nenhuma alteração nos arquivos gerados."
+          else
+            git commit -m "chore(iptv): agrega e audita fontes públicas"
+            git push origin HEAD:main
+          fi
