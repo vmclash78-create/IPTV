@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Testador e Validador Completo de Canais IPTV (Health Check Avançado) - Prisma TV.
 
+Gera lista.m3u e lista-web.m3u após auditoria e sondagem ffprobe.
+
 Realiza auditoria e health check automatizado em paralelo:
 - Validação HTTP / HTTPS com tratamento de redirecionamentos
 - Verificação de DNS, timeouts e erros de SSL
