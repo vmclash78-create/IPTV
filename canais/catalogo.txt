@@ -1,5 +1,5 @@
 # PRISMA TV — LISTA DE CANAIS
-# Atualizado em: 2026-12-07 10:55:23 UTC
+# Atualizado em: 2026-12-07 14:37:52 UTC
 # Auditoria completa: sem /error.txt, sem links mortos, failover ordenado
 # ──────────────────────────────────────────────────────────
 
@@ -496,6 +496,8 @@ fonte: https://live.lixe.net/hls/g3/CNN%20BRASIL%20UHD%20TV/index.m3u8
 qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/CNN%20BRASIL%20HD%2B%20TV/index.m3u8
 qualidade: FHD
+fonte: https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8
+qualidade: Backup (Nexonic Verified BR)
 
 canal: CNN International
 logo: https://pixcdn.cfd/stella/img/xmvDhP/logo.png
@@ -1704,12 +1706,16 @@ fonte: https://live.lixe.net/hls/g7/TV%20Rede%20Gospel%20TV/index.m3u8
 qualidade: HD
 fonte: https://live.lixe.net/hls/g3/TV%20Rede%20Gospel%20TV/index.m3u8
 qualidade: HD
+fonte: https://redegospel-aovivo.nuvemplay.live/hls/stream.m3u8
+qualidade: Backup (Nexonic Verified BR)
 
 canal: Rede Minas
 logo: https://pixcdn.cfd/stella/img/hLpVvR/logo.png
 categoria: TV Aberta
 fonte: https://live.lixe.net/hls/g3/REDE%20MINAS%20TV/index.m3u8
 qualidade: HD
+fonte: https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
+qualidade: Backup (Nexonic Verified BR)
 
 canal: Rede Super
 logo: https://pixcdn.cfd/stella/img/aUK9JR/logo.png
@@ -2110,6 +2116,8 @@ logo: https://pixcdn.cfd/stella/img/76MtB6/logo.png
 categoria: Variedades
 fonte: https://live.lixe.net/hls/g3/Terra%20Viva%20TV/index.m3u8
 qualidade: HD
+fonte: https://9ada494d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfVXBseW5rLU5ld2NvX0hMUw/playlist.m3u8
+qualidade: Backup (Nexonic Verified BR)
 
 canal: TLC
 logo: https://img.faz-o-eli.online/tlc.png
@@ -2387,6 +2395,8 @@ logo: https://i.imgur.com/vstHOYx.png
 categoria: Notícias
 fonte: https://eitvplay.appmembers.com.br/event100/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
 qualidade: HD · 1280x720
+fonte: https://video01.logicahost.com.br/tvideonews/tvideonews/playlist.m3u8
+qualidade: Backup (Nexonic Verified BR)
 
 canal: UFC Fight Pass
 logo: https://img.faz-o-eli.online/ufcfightpass.png
@@ -3956,3 +3966,394 @@ canal: KpopTV Play (720p)
 categoria: TV Aberta
 fonte: https://live.kpoptv.top/cdn/index.m3u8
 qualidade: HD · iptv-org
+
+canal: KpopTV Play
+categoria: Brazil
+fonte: https://live.kpoptv.top/cdn/index.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: TV UFOP
+categoria: Brazil
+fonte: https://app.tvufop.com.br/hls/tvufop.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: TVE RS
+categoria: Brazil
+fonte: https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: TVLatinaSat
+categoria: Brazil
+fonte: https://www.latinasat.com.br/hls/live/stream/index.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: Amazon Sat
+logo: https://i.imgur.com/7rjCS5i.png
+categoria: Brazil
+fonte: https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: Araruna TV
+logo: https://i.imgur.com/jl39ula.png
+categoria: Brazil
+fonte: https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: Canal 25 Jundiai
+logo: https://i.imgur.com/7igGMwH.png
+categoria: Brazil
+fonte: https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: Chroma TV
+logo: https://i.imgur.com/SnaIMgj.png
+categoria: Brazil
+fonte: https://5c483b9d1019c.streamlock.net/8054/8054/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: CINDIE TV
+logo: https://a.jsrdn.com/hls/23208/cindie-tv/logo_20250225_222520_68.png
+categoria: Brazil
+fonte: https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: Classique TV
+logo: https://i.imgur.com/rHxcraT.png
+categoria: Brazil
+fonte: https://stmv1.srvif.com/classique/classique/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: Comedy Central Brasil
+logo: https://comcastadvertising.com/wp-content/uploads/2021/10/Comedy-Central-White.png
+categoria: Brazil
+fonte: https://stmv2.srvif.com/gafeab/gafeab/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: Conecta Mais TV
+logo: https://i.imgur.com/qHwTWlz.png
+categoria: Brazil
+fonte: https://adylnet.streampool.net/10324/live/hls/Conecta/index.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: ConecTV Brasil
+logo: https://i.imgur.com/XN6jjMR.png
+categoria: Brazil
+fonte: https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: Conexao TV
+logo: https://i.imgur.com/CJ9SPsZ.png
+categoria: Brazil
+fonte: https://5a57bda70564a.streamlock.net/conexaotv/conexaotv.sdp/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: Demais TV
+logo: https://i.imgur.com/Md3xibE.png
+categoria: Brazil
+fonte: https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: Despertar TV
+logo: https://res.cloudinary.com/dpkehkbpv/image/upload/v1721839192/logo/mixtv/despertar_tv_ieb2l3.png
+categoria: Brazil
+fonte: https://br.conectmy.com.br/DespertarTV/index.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: ElyTV
+logo: https://i.imgur.com/1eHNe91.png
+categoria: Brazil
+fonte: https://stmv1.srvsite.com/ely/ely/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: Fala Litoral
+logo: https://i.imgur.com/NF6PL8O.png
+categoria: Brazil
+fonte: https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: Gospel Cartoon
+logo: https://i.imgur.com/yxjPno5.png
+categoria: Brazil
+fonte: https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: Gospel Movie TV
+logo: https://i.imgur.com/cQN3nWt.png
+categoria: Brazil
+fonte: https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: ISTV
+logo: https://i.imgur.com/RUKVrOH.png
+categoria: Brazil
+fonte: https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: Lamore Rock Show WebTV
+logo: https://www.lamorerockshowwebtv.com.br/wp-content/uploads/2024/11/logo_rockshow.avif
+categoria: Brazil
+fonte: https://a.cdni.live/rodrigo2364/rodrigo2364/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: MyTime Movie Network
+logo: https://i.imgur.com/aiGQtzI.png
+categoria: Brazil
+fonte: https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: O Dia TV
+logo: https://i.imgur.com/1LUbAVP.png
+categoria: Brazil
+fonte: https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: Petlovers TV
+logo: https://petloverstv.com.br/storage/357/config/yqP4nOugWRxRFCmgLqXF4gRKyM9ybsAOfHgUaqPt.png
+categoria: Brazil
+fonte: https://video04.logicahost.com.br/petloverstv/petloverstv/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: Plenitude TV
+categoria: Brazil
+fonte: https://strv.painelvox.top/plenitude/plenitude/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: Rede Impacto Gospel TV
+logo: https://redeimpactogospel.com/assets/logo-512.png
+categoria: Brazil
+fonte: https://radiosnet.site/hls/redeimpactogospeltv/redeimpactogospeltv.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: Rede Meio Norte
+logo: https://i.imgur.com/KVdTi0M.png
+categoria: Brazil
+fonte: https://maystreaming.cloudecast.com/redemeio/index.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: Rede NGT
+logo: https://i.imgur.com/ZFN1R4B.png
+categoria: Brazil
+fonte: https://isaocorp.cloudecast.com/ngt/index.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: Rede SPTV
+logo: https://i.imgur.com/kh3LGAP.png
+categoria: Brazil
+fonte: https://video01.logicahost.com.br/websptv/websptv/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: SBT Nacional
+logo: https://i.imgur.com/tc1ALuu.png
+categoria: Brazil
+fonte: https://sbt.cdnsimba.com.br/bpk-tv/SBTrj/default/index.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: SIC TV
+logo: https://i.imgur.com/mHxQyB2.png
+categoria: Brazil
+fonte: https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: SOU TV
+logo: https://i.ibb.co/8cKmCNm/ezgif-com-gif-maker.png
+categoria: Brazil
+fonte: https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: TCM 10 HD
+logo: https://i.imgur.com/aMuMVvB.png
+categoria: Brazil
+fonte: https://live.tcm10.com.br/tcm10hd/stream.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: Times Brasil
+logo: https://i.ibb.co/yTZgcyQ/timesbr.jpg
+categoria: Brazil
+fonte: https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: TV Aldeia
+logo: https://i.imgur.com/rsfnv4Z.png
+categoria: Brazil
+fonte: https://stmv1.samcast.com.br/giovane7843/giovane7843/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: TV Alianca Catarinense
+logo: https://i.imgur.com/eqmOhtP.png
+categoria: Brazil
+fonte: https://video01.logicahost.com.br/tvalianca/tvalianca/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: TV Alternativa
+logo: https://i.imgur.com/wM9xXhc.png
+categoria: Brazil
+fonte: https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: TV Arapuan
+logo: https://i.imgur.com/3395A2h.png
+categoria: Brazil
+fonte: https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: TV Brasil Oeste
+logo: https://i.imgur.com/noqGfuy.png
+categoria: Brazil
+fonte: https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: TV Brusque
+logo: https://i.imgur.com/J2EAZPS.png
+categoria: Brazil
+fonte: https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: TV Caravelas
+logo: https://i.imgur.com/naVyW1Z.png
+categoria: Brazil
+fonte: https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: TV Clube
+logo: https://i.imgur.com/CpXjcyE.png
+categoria: Brazil
+fonte: https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: TV Comunitaria
+logo: https://i.imgur.com/uxefHY3.png
+categoria: Brazil
+fonte: https://5b7f3c45ab7c2.streamlock.net/8008/smil:8008.smil/playlist.m3u8?DVR=
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: TV Curuca
+logo: https://i.imgur.com/JdCKNZ4.png
+categoria: Brazil
+fonte: https://stmv1.srvif.com/tvcurucasp/tvcurucasp/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: TV Difusao
+logo: https://storage.googleapis.com/soultv-prod-media/media/brand/LOGO_TV_DIFUS%C3%83O_100x100px_doiivZN.png
+categoria: Brazil
+fonte: https://tvdsoultv.acessaradios.com.br/tvdsoultv/tvdsoultv.stream/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: TV Guara
+logo: https://i.imgur.com/8PErNBT.png
+categoria: Brazil
+fonte: https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: TV Life America
+logo: https://i.imgur.com/HZI0ilU.png
+categoria: Brazil
+fonte: https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: TV Litoral RN
+logo: https://upload.wikimedia.org/wikipedia/commons/3/3e/TV_LITORAL_RN.jpg
+categoria: Brazil
+fonte: https://5ad482a77183d.streamlock.net/tvnordesteegmail.com/tvnordesteegmail.com/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: TV Mais Marica
+logo: https://i.imgur.com/lgCRX7q.png
+categoria: Brazil
+fonte: https://5cf4a2c2512a2.streamlock.net/tvmaismarica/tvmaismarica/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: TV Mega Brejo
+logo: https://i.postimg.cc/C57vfsDw/Whats-App-Image-2026-11-30-at-21-30-08.jpg
+categoria: Brazil
+fonte: https://video11.logicahost.com.br/megabrejo/megabrejo/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: TV Padre Cicero
+logo: https://i.imgur.com/Y7b29VG.png
+categoria: Brazil
+fonte: https://video01.logicahost.com.br/tvpadrecicero/tvpadrecicero/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: TV Passo Fundo
+logo: https://i.imgur.com/QFE6TiV.png
+categoria: Brazil
+fonte: https://5a57bda70564a.streamlock.net/tvpasso/tvpasso.sdp/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: TV Petropolis
+logo: https://web2.petropolis.rj.gov.br/imc/film-commission/uploads/profissional/perfil/785b645d9c574b4d88504a85dbd6ef37.png
+categoria: Brazil
+fonte: https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: TV Sao Raimundo
+logo: https://i.imgur.com/f34CQIG.png
+categoria: Brazil
+fonte: https://stmv1.voxtvhd.com.br/9030/9030/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: TV Series
+logo: https://i.imgur.com/Ff5mj0o.png
+categoria: Brazil
+fonte: https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: TV Show Fortaleza
+logo: https://static.wixstatic.com/media/9af6b8_e963e864c8fb40d3954f5c1c8cab1b40~mv2.png
+categoria: Brazil
+fonte: https://stmv8.samcast.com.br/raimundoanselmolimamororo1908/raimundoanselmolimamororo1908/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: TV Sim Cachoeiro
+logo: https://i.imgur.com/t5oUK3C.png
+categoria: Brazil
+fonte: https://5cf4a2c2512a2.streamlock.net/8104/8104/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: TV Sim Sao Mateus
+logo: https://i.imgur.com/t5oUK3C.png
+categoria: Brazil
+fonte: https://5cf4a2c2512a2.streamlock.net/8236/8236/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: TV Sul Bahia
+logo: https://i.imgur.com/qM6nMWm.png
+categoria: Brazil
+fonte: https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: TV Terceiro Anjo
+logo: https://i.imgur.com/PExKWNv.png
+categoria: Brazil
+fonte: https://streamer1.streamhost.org/salive/GMI3anjoh/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: TV Universal
+logo: https://i.imgur.com/TIsk5zN.png
+categoria: Brazil
+fonte: https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: TV Vicosa
+logo: https://i.imgur.com/TZF55f9.png
+categoria: Brazil
+fonte: http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: TVCOM Maceio
+logo: https://i.imgur.com/IE7IZzi.png
+categoria: Brazil
+fonte: https://srv5.zcast.com.br/tvcommaceio/tvcommaceio/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: TVitape
+logo: https://i.imgur.com/XeqcwKe.png
+categoria: Brazil
+fonte: https://stream01.msolutionbrasil.com.br/hls/tvitape/live.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: VEJA+ TV
+logo: https://i.imgur.com/n0pxHo4.png
+categoria: Brazil
+fonte: https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8
+qualidade: Fonte pública · Nexonic Verified BR

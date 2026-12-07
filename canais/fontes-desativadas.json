@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-07T10:56:47.195620+00:00",
+  "ultima_atualizacao": "2026-12-07T14:39:12.540672+00:00",
   "total_dominios_desativados": 66,
   "desativados": [
     "146.0.32.89",
@@ -79,14 +79,6 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "1001 Noites (720p) [Not 24/7]",
-      "url": "https://cdn.jmvstream.com/w/LVW-8155/ngrp:LVW8155_41E1ciuCvO_all/playlist.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
       "canal": "AgroCanal",
       "url": "https://aovivo.equipea.com.br:5443/aovivort/streams/pshRLrnv6isXq7RG4747567774043229.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
@@ -143,14 +135,6 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Jovem Pan News (720p)",
-      "url": "http://186.219.52.187/jp_news/index.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
       "canal": "NickOnline Bob Esponja [Not 24/7]",
       "url": "https://bob.x1colegal.com/hls/stream.m3u8",
       "motivo": "HTTP 530",
@@ -187,14 +171,6 @@
       "url": "https://v4-slbps-sambavideos.akamaized.net/live/3282,8114,ec4b5a296d97fa99bf990662f5b4f8e1;base64np;Mc8VDxqNjXKCAf8!/amlst:Mc_tFgfGiHOdQXPB/chunklist_.m3u8",
       "motivo": "HTTP 301",
       "status_http": 301,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Rede TV! (720p)",
-      "url": "http://186.219.52.187/rede_tv/index.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
       "data_verificacao": "2026-12-07",
       "origem": "catalogo/manuais"
     },
@@ -239,18 +215,18 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "TV Assembléia Ceará (720p)",
-      "url": "https://jjn5dkk9bd.zoeweb.tv/z404-live/stream/playlist.m3u8",
-      "motivo": "HTTP 503",
-      "status_http": 503,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
       "canal": "TV Brasil (720p)",
       "url": "http://170.84.165.204/TVBRASIL/index.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
+      "data_verificacao": "2026-12-07",
+      "origem": "catalogo/manuais"
+    },
+    {
+      "canal": "TV Assembléia Ceará (720p)",
+      "url": "https://jjn5dkk9bd.zoeweb.tv/z404-live/stream/playlist.m3u8",
+      "motivo": "HTTP 503",
+      "status_http": 503,
       "data_verificacao": "2026-12-07",
       "origem": "catalogo/manuais"
     },
@@ -279,16 +255,16 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "TV Gazeta (720p)",
-      "url": "http://186.219.52.187/gazeta/index.m3u8",
+      "canal": "TV Futuro (1080p)",
+      "url": "https://tv02.zas.media:1936/tvfuturo/tvfuturo/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-07",
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "TV Futuro (1080p)",
-      "url": "https://tv02.zas.media:1936/tvfuturo/tvfuturo/playlist.m3u8",
+      "canal": "TV Litoral RN (720p)",
+      "url": "https://5ad482a77183d.streamlock.net/tvnordesteegmail.com/tvnordesteegmail.com/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-07",
@@ -305,6 +281,14 @@
     {
       "canal": "TV Paraense (720p)",
       "url": "https://video09.logicahost.com.br/tvparaense/tvparaense/playlist.m3u",
+      "motivo": "HTTP 404 (Não encontrado)",
+      "status_http": 404,
+      "data_verificacao": "2026-12-07",
+      "origem": "catalogo/manuais"
+    },
+    {
+      "canal": "TV Pai Eterno (720p)",
+      "url": "https://video09.logicahost.com.br/paieterno/paieterno/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-07",
@@ -335,8 +319,8 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "TV Sul Bahia (320p)",
-      "url": "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8",
+      "canal": "TV Viçosa (480p)",
+      "url": "http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-07",
@@ -353,14 +337,6 @@
     {
       "canal": "TVC-Rio",
       "url": "https://video05.logicahost.com.br/comunitariario/comunitariario/playlist.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "TV Cultura",
-      "url": "https://v-us-01.wisestream.io/memfs/e8740862-7a1f-45f3-acb2-4f357e144059.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-07",
@@ -479,16 +455,16 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "RIT TV (720p)",
-      "url": "http://170.84.165.204/RIT_TV/index.m3u8",
+      "canal": "Rede Vida (576p)",
+      "url": "https://cdn-5.nxplay.com.br/REDE_VIDA/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-07",
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Rede Vida (576p)",
-      "url": "https://cdn-5.nxplay.com.br/REDE_VIDA/index.m3u8",
+      "canal": "RIT TV (720p)",
+      "url": "http://170.84.165.204/RIT_TV/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-07",
