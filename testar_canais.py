@@ -43,10 +43,8 @@ DEFAULT_USER_AGENT = (
     "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
 )
 
-# Contexto SSL permissivo para testes
+# Mantém a validação TLS padrão; certificados inválidos são reportados como SSL_ERROR.
 SSL_CTX = ssl.create_default_context()
-SSL_CTX.check_hostname = False
-SSL_CTX.verify_mode = ssl.CERT_NONE
 
 
 @dataclass
