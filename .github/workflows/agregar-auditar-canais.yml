@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: prisma-catalog-aggregate-audit
+  group: prisma-catalog-publish
   cancel-in-progress: false
 
 jobs:
@@ -48,5 +48,7 @@ jobs:
             echo "Nenhuma alteração nos arquivos gerados."
           else
             git commit -m "chore(iptv): agrega e audita fontes públicas"
+            git fetch origin main
+            git rebase origin/main
             git push origin HEAD:main
           fi
