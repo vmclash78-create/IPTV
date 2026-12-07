@@ -41,6 +41,7 @@ jobs:
 
       - name: Run complete mirror (Saimo -> Prisma TV)
         run: python3 clonar.py
+        continue-on-error: true
 
       - name: Mirror public/openly licensed movie playlist
         run: python3 sincronizar_filmes_publicos.py
@@ -48,8 +49,9 @@ jobs:
       - name: Mirror open movies and series playlists
         run: python3 sincronizar_vod_aberto.py
 
-      - name: Aggregate multiple repositories (iptv-org + official streams)
-        run: python3 agregar_fontes.py || true
+      - name: Aggregate public and authorized channel sources
+        if: always()
+        run: python3 agregar_fontes.py
 
       - name: Clean dead Saimo API URLs from movies and series
         run: python3 limpar_saimo_filmes.py --aplicar || true
