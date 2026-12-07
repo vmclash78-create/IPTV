@@ -96,8 +96,8 @@ def baixar_m3u(url: str, country_filter: str | None = None, origem: str = "exter
             nome = l.split(",")[-1].strip()
             # Remove indicação de resolução/status do título para melhorar
             # correspondência com os nomes canônicos dos canais.
-            nome = re.sub(r"\\s*\\([^)]*\\)\\s*$", "", nome)
-            nome = re.sub(r"\\s*\\[(?:Not 24/7|Geo-blocked|Geo-blocked in [^]]+)\\]\\s*$", "", nome, flags=re.I)
+            nome = re.sub(r"\s*\([^)]*\)\s*$", "", nome)
+            nome = re.sub(r"\s*\[(?:Not 24/7|Geo-blocked|Geo-blocked in [^]]+)\]\s*$", "", nome, flags=re.I)
             logo_m = re.search(r'tvg-logo="([^"]*)"', l)
             logo = logo_m.group(1).strip() if logo_m else ""
             group_m = re.search(r'group-title="([^"]*)"', l)
