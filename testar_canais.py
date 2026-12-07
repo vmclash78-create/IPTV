@@ -18,6 +18,7 @@ import json
 import os
 import re
 import ssl
+import subprocess
 import sys
 import time
 import urllib.error
@@ -35,6 +36,9 @@ if not CATALOGO_FILE.exists():
     CATALOGO_FILE = CANAIS_DIR / "canais.txt"
 MANUAIS_FILE = CANAIS_DIR / "manuais.txt"
 FONTES_DESATIVADAS_FILE = CANAIS_DIR / "fontes-desativadas.json"
+FONTES_AUTORIZADAS_FILE = CANAIS_DIR / "fontes-autorizadas.json"
+LISTA_GERAL_FILE = CANAIS_DIR / "lista.m3u"
+LISTA_WEB_FILE = CANAIS_DIR / "lista-web.m3u"
 
 DEFAULT_TIMEOUT = 8
 DEFAULT_WORKERS = 20
@@ -142,6 +146,100 @@ def carregar_dominios_desativados() -> set[str]:
     return set()
 
 
+def sondar_codec_ffprobe(url: str, timeout: int = 4) -> str:
+    """Identifica o codec real do primeiro stream de vídeo, inclusive HLS media playlists."""
+    comando = [
+        "ffprobe",
+        "-v", "error",
+        "-select_streams", "v:0",
+        "-show_entries", "stream=codec_name",
+        "-of", "default=noprint_wrappers=1:nokey=1",
+        url,
+    ]
+    try:
+        proc = subprocess.run(
+            comando,
+            capture_output=True,
+            text=True,
+            timeout=timeout,
+            check=False,
+        )
+    except (FileNotFoundError, subprocess.TimeoutExpired, OSError):
+        return "desconhecido"
+
+    codecs = (proc.stdout or "").strip().splitlines()
+    if proc.returncode != 0 or not codecs:
+        return "desconhecido"
+    codec = codecs[0].strip().lower()
+    return codec if codec in ("h264", "hevc") else "desconhecido"
+
+
+def gerar_playlists(resumo: dict) -> dict:
+    """Gera playlists apenas com fontes explicitamente autorizadas e ONLINE."""
+    if not FONTES_AUTORIZADAS_FILE.exists():
+        raise FileNotFoundError(
+            f"Arquivo de allowlist não encontrado: {FONTES_AUTORIZADAS_FILE}"
+        )
+
+    autorizadas = json.loads(FONTES_AUTORIZADAS_FILE.read_text(encoding="utf-8"))
+    fontes_permitidas = autorizadas.get("fontes", [])
+    online_por_url = {
+        fonte.get("url"): fonte
+        for fonte in resumo.get("fontes_online", [])
+        if fonte.get("url")
+    }
+
+    geral = []
+    web = []
+    vistos = set()
+
+    for fonte in fontes_permitidas:
+        url = str(fonte.get("url", "")).strip()
+        nome = str(fonte.get("nome", "")).strip()
+        if not url or not nome or url in vistos:
+            continue
+        vistos.add(url)
+
+        resultado = online_por_url.get(url)
+        if not resultado or resultado.get("status") != "ONLINE":
+            continue
+
+        item = {
+            "nome": nome,
+            "categoria": fonte.get("categoria", "Geral"),
+            "logo": fonte.get("logo", ""),
+            "url": url,
+            "codec_video": resultado.get("codec_video", "desconhecido"),
+        }
+        geral.append(item)
+
+        # Para Web/Safari, somente H.264 confirmado pelo ffprobe.
+        if (
+            resultado.get("codec_video") == "h264"
+            and resultado.get("compativel_safari") is True
+        ):
+            web.append(item)
+
+    def serializar_m3u(itens: list[dict]) -> str:
+        linhas = ["#EXTM3U"]
+        for item in itens:
+            nome = item["nome"].replace('"', "'")
+            categoria = str(item["categoria"]).replace('"', "'")
+            logo = str(item.get("logo") or "").replace('"', "'")
+            linhas.append(
+                f'#EXTINF:-1 tvg-name="{nome}" tvg-logo="{logo}" group-title="{categoria}",{nome}'
+            )
+            linhas.append(item["url"])
+        return "\n".join(linhas) + "\n"
+
+    LISTA_GERAL_FILE.write_text(serializar_m3u(geral), encoding="utf-8")
+    LISTA_WEB_FILE.write_text(serializar_m3u(web), encoding="utf-8")
+
+    print(f"Playlist geral gerada: {LISTA_GERAL_FILE} ({len(geral)} canais)")
+    print(f"Playlist Web H.264 gerada: {LISTA_WEB_FILE} ({len(web)} canais)")
+    return {"lista_geral": len(geral), "lista_web": len(web)}
+
+
 def testar_fonte(info: FonteInfo, timeout: int = DEFAULT_TIMEOUT) -> FonteInfo:
     url = info.url
 
@@ -191,34 +289,24 @@ def testar_fonte(info: FonteInfo, timeout: int = DEFAULT_TIMEOUT) -> FonteInfo:
                 # Analisa o conteúdo HLS se for playlist
                 try:
                     conteudo = resp.read(8192).decode("utf-8", errors="replace")
-                    # Detecta vídeo codec
-                    if "avc1" in conteudo or "avc" in conteudo.lower():
-                        info.codec_video = "h264"
-                    elif "hev1" in conteudo or "hvc1" in conteudo:
-                        info.codec_video = "hevc"
+                    # O manifesto pode ser uma media playlist .ts sem metadados de codec.
+                    # A identificação é feita nos segmentos pelo ffprobe (timeout de 4 s).
+                    info.codec_video = sondar_codec_ffprobe(info.url, timeout=4)
 
-                    # Detecta áudio codec
-                    if "mp4a.40" in conteudo or "aac" in conteudo.lower():
-                        info.codec_audio = "aac"
-                    elif "mp3" in conteudo.lower():
-                        info.codec_audio = "mp3"
-
-                    # Avaliação de compatibilidade Safari / iPhone
-                    # Safari/iOS suporta HLS H.264 nativamente.
-                    # HEVC em MPEG-TS (.ts) causa tela preta no iOS/Safari (apenas fMP4 é suportado).
+                    # Não presumir compatibilidade quando o codec não foi identificado.
                     if info.codec_video == "hevc":
                         info.compativel_safari = False
                         info.motivo_incompatibilidade = (
-                            "HEVC/H.265 em MPEG-TS causa tela preta no Safari/iOS"
+                            "HEVC/H.265: excluído da playlist Web/Safari"
                         )
                     elif info.codec_video == "h264":
                         info.compativel_safari = True
-                    elif "#EXTM3U" in conteudo:
-                        # HLS padrão sem tag explícita de codec
-                        info.codec_video = "desconhecido"
-                        info.compativel_safari = True  # Maioria dos HLS sem tag é AVC/AAC padrão
+                        info.motivo_incompatibilidade = ""
                     else:
-                        info.codec_video = "desconhecido"
+                        info.compativel_safari = False
+                        info.motivo_incompatibilidade = (
+                            "Codec não confirmado pelo ffprobe; excluído da playlist Web"
+                        )
                 except Exception:
                     pass
             else:
@@ -424,6 +512,9 @@ def executar_auditoria_completa(
         relatorio_path = CANAIS_DIR / "relatorio_saude.json"
         relatorio_path.write_text(json.dumps(resumo, indent=2, ensure_ascii=False), encoding="utf-8")
         print(f"Relatório de saúde salvo em: {relatorio_path}")
+
+        # Gera os arquivos finais consumidos pelos players.
+        resumo["playlists_geradas"] = gerar_playlists(resumo)
 
     return resumo
 
