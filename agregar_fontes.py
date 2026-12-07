@@ -35,12 +35,18 @@ EXTERNAL_M3U_SOURCES = [
     {
         "url": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/br.m3u",
         "label": "iptv-org BR",
-        "country": "BR",
+        # A própria URL já é a playlist brasileira; iptv-org não inclui
+        # tvg-country em cada entrada. Usar filtro BR aqui descartava tudo.
+        "country": None,
+        # Feed de descoberta: não importar automaticamente porque o projeto
+        # não fornece prova de autorização por entrada para todos os streams.
+        "auto_import": False,
     },
     {
         "url": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/main/playlists/verified.m3u",
         "label": "Nexonic Verified BR",
         "country": "BR",
+        "auto_import": True,
     },
 ]
 
@@ -88,6 +94,10 @@ def baixar_m3u(url: str, country_filter: str | None = None, origem: str = "exter
         l = linhas[i].strip()
         if l.startswith("#EXTINF:"):
             nome = l.split(",")[-1].strip()
+            # Remove indicação de resolução/status do título para melhorar
+            # correspondência com os nomes canônicos dos canais.
+            nome = re.sub(r"\\s*\\([^)]*\\)\\s*$", "", nome)
+            nome = re.sub(r"\\s*\\[(?:Not 24/7|Geo-blocked|Geo-blocked in [^]]+)\\]\\s*$", "", nome, flags=re.I)
             logo_m = re.search(r'tvg-logo="([^"]*)"', l)
             logo = logo_m.group(1).strip() if logo_m else ""
             group_m = re.search(r'group-title="([^"]*)"', l)
@@ -97,14 +107,18 @@ def baixar_m3u(url: str, country_filter: str | None = None, origem: str = "exter
             if country_filter and country != country_filter.upper():
                 i += 1
                 continue
-            if i + 1 < len(linhas):
-                url_line = linhas[i + 1].strip()
+            # Algumas listas inserem #EXTVLCOPT entre EXTINF e a URL.
+            j = i + 1
+            while j < len(linhas) and (not linhas[j].strip() or linhas[j].strip().startswith("#")):
+                j += 1
+            if j < len(linhas):
+                url_line = linhas[j].strip()
                 if url_line.startswith("http"):
                     canais.append({
                         "nome": nome, "logo": logo, "cat": cat, "url": url_line,
                         "origem": origem, "pais": country,
                     })
-                    i += 2
+                    i = j + 1
                     continue
         i += 1
     return canais
@@ -150,8 +164,14 @@ def executar_agregacao() -> int:
             country_filter=fonte_externa.get("country"),
             origem=fonte_externa["label"],
         )
-        print(f"  {len(lista)} canais importados de {fonte_externa['label']}.")
-        externos.extend(lista)
+        if fonte_externa.get("auto_import", True):
+            print(f"  {len(lista)} canais verificados importados de {fonte_externa['label']}.")
+            externos.extend(lista)
+        else:
+            print(
+                f"  {len(lista)} entradas encontradas em {fonte_externa['label']} "
+                "(somente descoberta; não importadas sem comprovação de autorização por stream)."
+            )
 
     externos_por_nome: dict[str, list[dict[str, str]]] = defaultdict(list)
     for ext in externos:
