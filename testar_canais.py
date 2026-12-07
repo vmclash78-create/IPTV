@@ -95,7 +95,7 @@ def extrair_fontes_catalogo(caminho: Path) -> list[FonteInfo]:
             logo_atual = ""
         elif linha.startswith("logo:"):
             logo_atual = linha[5:].strip()
-        elif linha.startswith("categoria:")
+        elif linha.startswith("categoria:"):
             categoria_atual = linha[10:].strip()
         elif linha.startswith("referer:"):
             referer_atual = linha[8:].strip()
