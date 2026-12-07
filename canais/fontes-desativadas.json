@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-07T14:39:12.540672+00:00",
+  "ultima_atualizacao": "2026-12-07T14:49:57.399750+00:00",
   "total_dominios_desativados": 66,
   "desativados": [
     "146.0.32.89",
@@ -79,6 +79,14 @@
       "origem": "catalogo/manuais"
     },
     {
+      "canal": "1001 Noites (720p) [Not 24/7]",
+      "url": "https://cdn.jmvstream.com/w/LVW-8155/ngrp:LVW8155_41E1ciuCvO_all/playlist.m3u8",
+      "motivo": "HTTP 404 (Não encontrado)",
+      "status_http": 404,
+      "data_verificacao": "2026-12-07",
+      "origem": "catalogo/manuais"
+    },
+    {
       "canal": "AgroCanal",
       "url": "https://aovivo.equipea.com.br:5443/aovivort/streams/pshRLrnv6isXq7RG4747567774043229.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
@@ -143,16 +151,16 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Record (576p)",
-      "url": "https://media.cdntvms.com.br/record_nacional_sat/index.m3u8",
+      "canal": "Rede Brasil (720p)",
+      "url": "http://170.84.165.204/REDEBRASIL/index.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-07",
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Rede Brasil (720p)",
-      "url": "http://170.84.165.204/REDEBRASIL/index.m3u8",
+      "canal": "Record (576p)",
+      "url": "https://media.cdntvms.com.br/record_nacional_sat/index.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-07",
@@ -183,18 +191,18 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "SBT Nacional (576p)",
-      "url": "https://media.cdntvms.com.br/sbt_sat/index.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
       "canal": "SESC TV (1080p)",
       "url": "https://slbps-ml-sambatech.akamaized.net/samba-live/2472/7424/8a00fe7cc36ac263b2c3e9324497d5ff/video/93a9920d-1b24-4c5e-a7d2-63d5489f59b5_index.m3u8",
       "motivo": "HTTP 400",
       "status_http": 400,
+      "data_verificacao": "2026-12-07",
+      "origem": "catalogo/manuais"
+    },
+    {
+      "canal": "SBT Nacional (576p)",
+      "url": "https://media.cdntvms.com.br/sbt_sat/index.m3u8",
+      "motivo": "HTTP 404 (Não encontrado)",
+      "status_http": 404,
       "data_verificacao": "2026-12-07",
       "origem": "catalogo/manuais"
     },
@@ -215,18 +223,18 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "TV Brasil (720p)",
-      "url": "http://170.84.165.204/TVBRASIL/index.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
       "canal": "TV Assembléia Ceará (720p)",
       "url": "https://jjn5dkk9bd.zoeweb.tv/z404-live/stream/playlist.m3u8",
       "motivo": "HTTP 503",
       "status_http": 503,
+      "data_verificacao": "2026-12-07",
+      "origem": "catalogo/manuais"
+    },
+    {
+      "canal": "TV Brasil (720p)",
+      "url": "http://170.84.165.204/TVBRASIL/index.m3u8",
+      "motivo": "HTTP 404 (Não encontrado)",
+      "status_http": 404,
       "data_verificacao": "2026-12-07",
       "origem": "catalogo/manuais"
     },
@@ -271,6 +279,14 @@
       "origem": "catalogo/manuais"
     },
     {
+      "canal": "TV Pai Eterno (720p)",
+      "url": "https://video09.logicahost.com.br/paieterno/paieterno/playlist.m3u8",
+      "motivo": "HTTP 404 (Não encontrado)",
+      "status_http": 404,
+      "data_verificacao": "2026-12-07",
+      "origem": "catalogo/manuais"
+    },
+    {
       "canal": "TV Pantanal MS (360p) [Not 24/7]",
       "url": "https://5a2b083e9f360.streamlock.net/tvpantanal/tvpantanal.sdp/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
@@ -281,14 +297,6 @@
     {
       "canal": "TV Paraense (720p)",
       "url": "https://video09.logicahost.com.br/tvparaense/tvparaense/playlist.m3u",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
-      "data_verificacao": "2026-12-07",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "TV Pai Eterno (720p)",
-      "url": "https://video09.logicahost.com.br/paieterno/paieterno/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-07",
