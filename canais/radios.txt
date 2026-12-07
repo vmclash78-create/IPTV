@@ -343,6 +343,7 @@ Rádio Boa Nova|https://servidor27-2.brlogic.com:8016/live
 Rádio Boas Novas Trindade|https://clicstma1.clicradio.com.br:6676/stream
 Rádio Bons Ventos 107.3 FM|https://stream1.svrdedicado.org:7105/;
 Rádio Brasil de Fato|https://s09.hstbr.net:8238/live|https://img.radios.com.br/radio/lg/radio63689_1524753430.jpeg
+Rádio Brasil Forró|https://stm10.xcast.com.br:9296/stream|https://img.radios.com.br/radio/lg/radio119124_1649700024.jpg
 Rádio Brazil Imperial|https://hts03.brascast.com:8430/live|https://spaceks.net/sites/webradiobrazilimperial.com.br/images/logo/logo_1681801929.png
 Rádio Buteco Sertanejo|https://stream.zeno.fm/6kumndewqbruv
 Rádio C|https://stm5.painelcast.com:7578/stream|https://www.capital.it/wp-content/themes/network-capital/favicon.ico
@@ -427,6 +428,7 @@ Rádio Evangelizar FM 99.5|https://8239.brasilstream.com.br/stream
 Radio Facopp|https://radio.saopaulo01.com.br/8276/stream|http://facopp.unoeste.br/facopp/wp-content/uploads/2021/08/logos_LABS-20-1-275x300.jpg
 Rádio Federal FM 107.9|https://icecast2.ufpel.edu.br/live
 Rádio FEMA Educativa|https://servidor27-2.brlogic.com:8196/live
+Rádio Flashback Teresina|https://stm26.xcast.com.br:11378/stream|https://img.radios.com.br/radio/lg/radio40285_1670501185.jpg
 Rádio Forró|https://stm5.painelcast.com:7600/stream
 Rádio Furacão 2000|https://servidor24-1.brlogic.com:7516/live|https://public-rf-upload.minhawebradio.net/111279/mobileicon/d5b82a5ec287583c0d89eaa8726c323fx192.png
 Rádio Futebol FM|https://stm14.xcast.com.br:9116/stream|https://img.radios.com.br/radio/lg/radio89770_1736166164.png
@@ -587,6 +589,7 @@ Radio Studio Souto - The Beatles|https://centova5.transmissaodigital.com:20001/;
 Rádio Sucesso|https://stm5.painelcast.com:7582/stream|https://cordeiroplasticos.com.br/sucesso1.png
 Rádio SUD|https://cast2.hoost.com.br:20158/live|https://www.radiosud.be/favicon/android-icon-192x192.png
 Rádio Super 100.5 FM|https://servidor32-2.brlogic.com:8200/live|https://public-rf-upload.minhawebradio.net/3477/favicon/d65de0370c9deb1e7ae28fb3a721cb52.png
+Rádio Super Brega|https://stm7.xcast.com.br:10142/stream|https://img.radios.com.br/radio/lg/radio68047_1657292390.jpg
 Rádio Tapejara 101.5 FM|https://radio.saopaulo01.com.br/8026/stream
 Rádio Taquara 105.9 FM|https://r13.ciclano.io:8165/stream
 Rádio Temas de Novelas|https://server16.srvsh.com.br:8620/stream

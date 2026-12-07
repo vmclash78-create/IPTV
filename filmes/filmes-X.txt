@@ -1,40 +1,37 @@
-X A Marca da Morte	dub=18:760104,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59349.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52734.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96208.mp4
-X-Men 2	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59344.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8201.mp4
-X-Men Apocalipse	dub=18:246655,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59354.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8218.mp4
-X-Men Dias de um Futuro Esquecido	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59358.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8209.mp4
-X-Men Fênix Negra	dub=18:320288,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59341.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59363.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8205.mp4
-X-Men O Confronto Final	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59367.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8213.mp4
-X-Men O Filme	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59369.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8219.mp4
-X-Men Origens Wolverine	dub=18:2080,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8222.mp4
-X-Men Primeira Classe	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59374.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8226.mp4
-XENO Amizade do Além (2025)	dub=https://embedplayer2.xyz/cdn/hls/6ad1d933a18a52d1bb9964ec78e034cc/master.txt
-XMen 2 (2003)	dub=18:36658
-XMen Dias de um Futuro Esquecido (2014)	dub=18:127585
-XMen O Confronto Final (2006)	dub=18:36668
-XMen O Filme (2000)	dub=18:36657
-XMen Primeira Classe (2011)	dub=18:49538
+X Men Fenix Negra	dub=18:320288,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785812.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786010.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59341.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59363.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804614.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8205.mp4
+X-Men 2 (2003)	dub=18:36658,20:41920,20:2231,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785846.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59344.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804581.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8201.mp4
+X-Men Origens Wolverine	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804778.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8222.mp4
+X-Men Origens: Wolverine (2009)	dub=18:2080,20:63938
+X-Men Origens: Wolverine (2013)	dub=20:239572
+X-Men: Apocalipse (2016)	dub=18:246655,20:41921,20:63940,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785948.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59354.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804710.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805726.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8218.mp4
+X-Men: Dias de um Futuro Esquecido (2014)	dub=18:127585,20:41922,20:2229,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785980.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59358.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804645.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8209.mp4
+X-Men: Fênix Negra (2019)	dub=20:41923,20:64993	leg=20:158572
+X-Men: O Confronto Final (2006)	dub=18:36668,20:41924,20:63937,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786042.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59367.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804676.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8213.mp4
+X-Men: O Filme (2000)	dub=18:36657,20:41925,20:239568,20:63935,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786073.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59369.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804744.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8219.mp4
+X-Men: Primeira Classe (2011)	dub=18:49538,20:41926,20:239567,20:63939,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786109.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59374.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804811.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8226.mp4
+X: A Marca da Morte (2022)	dub=18:760104,20:145663,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785916.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59349.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784504.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52734.mp4	leg=20:158573,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794121.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96208.mp4
 XMen Wolverine (2013)	dub=18:219225
-XOXO: A Vida é Uma Festa (2016)	dub=18:352492,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33257.mp4
-Xama O Exorcista Pagao (2025)	dub=18:1339166,https://embedplayer2.xyz/cdn/hls/7e85cf09d3c1bac2d6cb3b04fbc4cea2/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/1326.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96236.mp4
+XOXO: A Vida é Uma Festa (2016)	dub=18:352492,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780198.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33257.mp4
+Xamã: O Exorcista Pagão (2025)	dub=18:1339166,20:280461,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796089.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/1326.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794147.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96236.mp4
 Xanadu	dub=18:15668
 Xenophobia	dub=18:620014
-Xeque Mate	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59379.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8235.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96214.mp4
-Xeque Mate (2024)	dub=18:711819,18:1217409,https://embedplayer2.xyz/cdn/hls/0d7e7f555a23a173d8b040cc17bdfbd8/master.txt
+Xeque Mate (2024)	dub=18:1217409,20:239563,20:222647
+Xeque-Mate	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786140.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59379.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804893.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8235.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794171.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96214.mp4
 Xeque-Mate (2006)	dub=18:186
-Xerife do Oeste	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35356.mp4
-Xica da Silva	dub=18:238334
-Xing He Ru Meng	dub=18:1359005	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/307315.mp4
-Xingu	dub=18:107203,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/39628.mp4
-Xtremo	dub=18:726429,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59386.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8230.mp4
-Xuxa Festa	dub=18:362526
+Xerife do Oeste	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780790.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35356.mp4
+Xica da Silva	dub=18:238334,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802533.mp4
+Xico, O Cachorro Mágico (2020)	dub=18:749618,20:42580
+Xing He Ru Meng	dub=18:1359005	leg=18:1359005.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799518.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/307315.mp4
+Xingu	dub=18:107203,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781673.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/39628.mp4
+Xtremo (2021)	dub=18:726429,20:42581,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786165.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59386.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804841.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8230.mp4
 Xuxa Gêmeas	dub=18:268702
 Xuxa Popstar (2000)	dub=18:84748
-Xuxa Requebra	dub=18:84746,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/310718.mp4
-Xuxa e o Tesouro da Cidade Perdida	dub=18:298298,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/310717.mp4
+Xuxa Requebra	dub=18:84746,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800433.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/310718.mp4
+Xuxa e o Tesouro da Cidade Perdida	dub=18:298298,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800404.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/310717.mp4
 Xuxa e os Duendes	dub=18:84751
 Xuxa e os Duendes 2 No Caminho das Fadas (2002)	dub=18:84756
 Xuxa em Abracadabra	dub=18:84761
-Xuxa em Sonho de Menina	dub=18:354305
 Xuxa em: O Mistério de Feiurinha	dub=18:50642
 Xuxinha e Guto Contra os Monstros do Espaço	dub=18:71685
-xXx Reativado (2017)	dub=18:47971,https://embedplayer2.xyz/cdn/hls/3c97a5470a961f22f95c68e37c496c5e/master.txt,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8231.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/308399.mp4
+xXx 2: Estado de Emergência (2005)	dub=18:11679,20:239685,20:2233
+xXx: Reativado (2017)	dub=18:47971,20:239684,20:2234,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804868.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8231.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799846.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/308399.mp4

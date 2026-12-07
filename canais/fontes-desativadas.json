@@ -1,6 +1,4 @@
 {
-  "ultima_atualizacao": "2026-12-07T10:22:45.351479+00:00",
-  "total_dominios_desativados": 66,
   "desativados": [
     "146.0.32.89",
     "16-5-0-235.sslip.io",
@@ -69,6 +67,7 @@
     "vods06.trendtopbr.org",
     "xn--l---------------------------_________________________-2w85c.null-null.shop"
   ],
+  "total_dominios_desativados": 66,
   "historico": [
     {
       "canal": "SBT News",

@@ -88,13 +88,13 @@ guiadetv	arte1	arte-1
 guiadetv	axn	axn
 guiadetv	band	band
 guiadetv	band sp	band
-guiadetv	band campinas	band
-guiadetv	band curitiba	band
-guiadetv	band mg	band
+guiadetv	band campinas	xml-br-band-campinas
+guiadetv	band curitiba	xml-br-band-curitiba
+guiadetv	band mg	xml-br-band-mg
 guiadetv	band para	band
 guiadetv	band recife tv tribuna	band
-guiadetv	band rn	band
-guiadetv	band rs	band
+guiadetv	band rn	xml-br-band-rn
+guiadetv	band rs	xml-br-band-rs
 guiadetv	band sergipe	band
 guiadetv	band rj	band-rj
 guiadetv	band news	bandnews
@@ -150,12 +150,12 @@ guiadetv	globo	globo-sp
 guiadetv	globo sp	globo-sp
 guiadetv	globo am	globo-sp
 guiadetv	globo ce	globo-sp
-guiadetv	globo df	globo-sp
+guiadetv	globo df	xml-br-globo-df
 guiadetv	globo es	globo-sp
 guiadetv	globo go	globo-sp
-guiadetv	globo mg	globo-sp
+guiadetv	globo mg	xml-br-globo-mg
 guiadetv	globo pb	globo-sp
-guiadetv	globo pe	globo-sp
+guiadetv	globo pe	xml-br-globo-pe
 guiadetv	globo rs	globo-sp
 guiadetv	gloob	gloob
 guiadetv	gloobinho	gloobinho
@@ -199,9 +199,9 @@ guiadetv	record news	record-news
 guiadetv	record	record-tv
 guiadetv	record tv	record-tv
 guiadetv	record sp	record-tv
-guiadetv	record go	record-tv
+guiadetv	record go	xml-br-record-go
 guiadetv	record mg	record-tv
-guiadetv	record rj	record-tv
+guiadetv	record rj	xml-br-record-rj
 guiadetv	record internacional	record-tv
 guiadetv	recordtv	record-tv
 guiadetv	rede brasil	rede-brasil
@@ -212,13 +212,13 @@ guiadetv	rede tv	rede-tv
 guiadetv	rede vida	rede-vida
 guiadetv	sbt	sbt
 guiadetv	sbt sp	sbt
-guiadetv	sbt alterosa	sbt
-guiadetv	sbt ba	sbt
-guiadetv	sbt go	sbt
-guiadetv	sbt interior	sbt
+guiadetv	sbt alterosa	xml-br-sbt-mg
+guiadetv	sbt ba	xml-br-sbt-ba
+guiadetv	sbt go	xml-br-sbt-go
+guiadetv	sbt interior	xml-br-sbt-interior
 guiadetv	sbt londrina	sbt
 guiadetv	sbt maringa	sbt
-guiadetv	sbt mg	sbt
+guiadetv	sbt mg	xml-br-sbt-mg
 guiadetv	sbt pi	sbt
 guiadetv	sbt pr	sbt
 guiadetv	sbt news	sbt-news
@@ -279,6 +279,192 @@ guiadetv	warner channel	warner
 guiadetv	woohoo	woohoo
 guiadetv	x sports	xsports
 guiadetv	xsports	xsports
+# --- Canais BR extras (via XMLTV em gerar_epg.py) ---
+guiadetv	amc series	xml-br-amc-series
+guiadetv	canal do boi	xml-br-canal-do-boi
+guiadetv	canal gov	xml-br-canal-gov
+guiadetv	cnbc brasil	xml-br-cnbc
+guiadetv	times brasil cnbc	xml-br-cnbc
+guiadetv	cnn international	xml-br-cnn-intl
+guiadetv	dog tv	xml-br-dog-tv
+guiadetv	dogtv	xml-br-dog-tv
+guiadetv	dreamworks	xml-br-dreamworks
+guiadetv	fashion tv	xml-br-fashion-tv
+guiadetv	fashiontv	xml-br-fashion-tv
+guiadetv	fish tv	xml-br-fish-tv
+guiadetv	fishtv	xml-br-fish-tv
+guiadetv	golf channel	xml-br-golf-channel
+guiadetv	modo viagem	xml-br-modo-viagem
+guiadetv	nhk world	xml-br-nhk-world
+guiadetv	paramount jogo 1	xml-br-paramount-1
+guiadetv	paramount 1	xml-br-paramount-1
+guiadetv	paramount jogo 2	xml-br-paramount-2
+guiadetv	paramount 2	xml-br-paramount-2
+guiadetv	paramount 03	xml-br-paramount-3
+guiadetv	paramount 3	xml-br-paramount-3
+guiadetv	paramount 4	xml-br-paramount-4
+guiadetv	playtv	xml-br-playtv
+guiadetv	play tv	xml-br-playtv
+guiadetv	premiere 8	xml-br-premiere-8
+guiadetv	rai italia	xml-br-rai-italia
+guiadetv	rbi tv	xml-br-rbi-tv
+guiadetv	rede minas	xml-br-rede-minas
+guiadetv	rede super	xml-br-rede-super
+guiadetv	rit	xml-br-rit
+guiadetv	rit tv	xml-br-rit
+guiadetv	sabor arte	xml-br-sabor-e-arte
+guiadetv	sabor e arte	xml-br-sabor-e-arte
+guiadetv	tv climatempo	xml-br-tv-climatempo
+guiadetv	tv diario fortaleza	xml-br-tv-diario
+guiadetv	tv diario	xml-br-tv-diario
+guiadetv	tv evangelizar	xml-br-tv-evangelizar
+guiadetv	tv justica	xml-br-tv-justica
+guiadetv	tv novo tempo	xml-br-tv-novo-tempo
+guiadetv	tv5 monde	xml-br-tv5-monde
+guiadetv	tve	xml-br-tve
+guiadetv	tve bahia	xml-br-tve-bahia
+# --- Afiliadas BR com grade local real (via XMLTV) ---
+guiadetv	band bahia	xml-br-band-bahia
+guiadetv	globo bahia salvador	xml-br-globo-ba
+guiadetv	globo eptv campinas	xml-br-eptv-campinas
+guiadetv	globo eptv ribeirao preto	xml-br-eptv-ribeirao
+guiadetv	globo inter tv cabugi natal	xml-br-globo-natal
+guiadetv	globo nsc tv florianopolis	xml-br-nsc-florianopolis
+guiadetv	globo rpc curitiba	xml-br-rpc-curitiba
+guiadetv	globo tv anhanguera palmas	xml-br-anhanguera-palmas
+guiadetv	globo tv cabo branco	xml-br-cabo-branco
+guiadetv	globo tv gazeta alagoas	xml-br-gazeta-alagoas
+guiadetv	globo tv liberal belem	xml-br-tv-liberal
+guiadetv	globo tv morena ms	xml-br-tv-morena
+guiadetv	globo tv sergipe aracaju	xml-br-tv-sergipe
+guiadetv	globo tv tem sorocaba	xml-br-tv-tem-sorocaba
+guiadetv	globo tv tribuna santos	xml-br-tv-tribuna-santos
+guiadetv	globo tv vanguarda s j dos campos	xml-br-tv-vanguarda
+guiadetv	record ba itapoan	xml-br-record-ba
+guiadetv	record curitiba	xml-br-record-curitiba
+guiadetv	record tv atalaia	xml-br-record-atalaia
+guiadetv	record tv cidade ceara	xml-br-record-ceara
+guiadetv	record tv tropical rn	xml-br-record-rn
+guiadetv	sbt serra dourada	xml-br-sbt-go
+guiadetv	sbt tv alterosa leste	xml-br-sbt-mg
+guiadetv	sbt tv alterosa mg	xml-br-sbt-mg
+guiadetv	sbt tv aratu bahia	xml-br-sbt-ba
+guiadetv	sbt tv jangadeiro ceara	xml-br-sbt-ce
+guiadetv	sbt tv jornal recife	xml-br-sbt-pe
+# --- Demais afiliadas BR (grade regional via epg-rich ou rede nacional) ---
+guiadetv	band amazonas	xml-br-band-amazonas
+guiadetv	band presidente prudente	band
+guiadetv	band tribuna recife	band
+guiadetv	globo eptv central sao carlos	globo-sp
+guiadetv	globo eptv sul de minas	globo-sp
+guiadetv	globo inter tv alto litoral	globo-rio-de-janeiro
+guiadetv	globo inter tv costa branca rn	globo-sp
+guiadetv	globo inter tv serra mar	globo-rio-de-janeiro
+guiadetv	globo mg inter tv grande minas	globo-sp
+guiadetv	globo nsc tv chapeco	globo-sp
+guiadetv	globo pe asa branca	globo-sp
+guiadetv	globo rede amazonica rio branco	globo-sp
+guiadetv	globo rede amazonica rondonia	globo-sp
+guiadetv	globo rpc foz do iguacu	globo-sp
+guiadetv	globo rpc ponta grossa	globo-sp
+guiadetv	globo tv centro america cuiaba	globo-sp
+guiadetv	globo tv oeste barreiras ba	globo-sp
+guiadetv	globo tv tem bauru	globo-sp
+guiadetv	record campinas	xml-br-record-campinas
+guiadetv	record df	record-tv
+guiadetv	record es	record-tv
+guiadetv	record litoral vale do parnaiba	record-tv
+guiadetv	record manaus	xml-br-record-manaus
+guiadetv	record recife	record-tv
+guiadetv	record rs	xml-br-record-rs
+guiadetv	sbt campinas	sbt
+guiadetv	sbt nordeste	xml-br-sbt-nordeste
+guiadetv	sbt norte	sbt
+guiadetv	sbt para	sbt
+guiadetv	sbt rn	sbt
+guiadetv	sbt rs	xml-br-sbt-rs
+guiadetv	sbt tv ponta verde alagoas	sbt
+guiadetv	dumdum	xml-br-dumdum
+guiadetv	tv brasil 2	xml-br-tv-brasil-2
+guiadetv	tv pai eterno	xml-br-tv-pai-eterno
+guiadetv	tv sudoeste	xml-br-tv-sudoeste
+# --- Canais de Portugal (via XMLTV PT em gerar_epg.py) ---
+guiadetv	a bola	xml-pt-a-bola
+guiadetv	pt a bola	xml-pt-a-bola
+guiadetv	benfica tv	xml-pt-benfica-tv
+guiadetv	pt benfica tv	xml-pt-benfica-tv
+guiadetv	canal 11	xml-pt-canal-11
+guiadetv	pt canal 11	xml-pt-canal-11
+guiadetv	dazn 2	xml-pt-dazn-2
+guiadetv	eleven 3	xml-pt-dazn-3
+guiadetv	pt eleven 3	xml-pt-dazn-3
+guiadetv	euronews	xml-pt-euronews
+guiadetv	eurosport 1	xml-pt-eurosport-1
+guiadetv	eurosport 2	xml-pt-eurosport-2
+guiadetv	kuriakos tv	xml-pt-kuriakos-tv
+guiadetv	porto canal	xml-pt-porto-canal
+guiadetv	rtp 1	xml-pt-rtp-1
+guiadetv	tvi	xml-pt-tvi
+guiadetv	sport tv 1	xml-pt-sporttv-1
+guiadetv	sporttv 1	xml-pt-sporttv-1
+guiadetv	pt sporttv 1	xml-pt-sporttv-1
+guiadetv	sport tv 2	xml-pt-sporttv-2
+guiadetv	sporttv 2	xml-pt-sporttv-2
+guiadetv	pt sporttv 2	xml-pt-sporttv-2
+guiadetv	sport tv 3	xml-pt-sporttv-3
+guiadetv	sporttv 3	xml-pt-sporttv-3
+guiadetv	pt sporttv 3	xml-pt-sporttv-3
+guiadetv	sport tv 4	xml-pt-sporttv-4
+guiadetv	sporttv 4	xml-pt-sporttv-4
+guiadetv	pt sporttv 4	xml-pt-sporttv-4
+guiadetv	sport tv 5	xml-pt-sporttv-5
+guiadetv	sporttv 5	xml-pt-sporttv-5
+guiadetv	pt sporttv 5	xml-pt-sporttv-5
+guiadetv	sport tv 6	xml-pt-sporttv-6
+guiadetv	sporttv 6	xml-pt-sporttv-6
+guiadetv	pt sporttv 6	xml-pt-sporttv-6
+guiadetv	sport tv	xml-pt-sporttv-plus
+guiadetv	sport tv plus	xml-pt-sporttv-plus
+guiadetv	tv cine action	xml-pt-tvcine-action
+guiadetv	tvcine action	xml-pt-tvcine-action
+guiadetv	tv cine edition	xml-pt-tvcine-edition
+guiadetv	tvcine edition	xml-pt-tvcine-edition
+guiadetv	tv cine emotion	xml-pt-tvcine-emotion
+guiadetv	tvcine emotion	xml-pt-tvcine-emotion
+guiadetv	tv cine top	xml-pt-tvcine-top
+guiadetv	tvcine top	xml-pt-tvcine-top
+# --- Canais FAST / EUA com grade real (Pluto TV BR + NBA TV) ---
+guiadetv	masterchef	xml-pluto-masterchef
+guiadetv	runtime acao	xml-pluto-runtime
+guiadetv	nba tv	xml-us-nba-tv
+# --- EPG dinâmico real de eventos ao vivo (gerado a partir de eventos-redeflix.json) ---
+guiadetv	cazetv	ev-cazetv
+guiadetv	cazetv 2	ev-cazetv-2
+guiadetv	cazetv 3	ev-cazetv-3
+guiadetv	cazetv 4	ev-cazetv-4
+guiadetv	cazetv 5	ev-cazetv-5
+guiadetv	cazetv 6	ev-cazetv-6
+guiadetv	canal goat	ev-canal-goat
+guiadetv	amazon prime video 01	ev-amazon-prime-video-01
+guiadetv	amazon prime video 02	ev-amazon-prime-video-02
+guiadetv	amazon prime video 03	ev-amazon-prime-video-03
+guiadetv	amazon prime video 04	ev-amazon-prime-video-04
+guiadetv	amazon prime video 05	ev-amazon-prime-video-05
+guiadetv	disney 01	ev-disney-01
+guiadetv	disney 02	ev-disney-02
+guiadetv	disney 03	ev-disney-03
+guiadetv	disney 04	ev-disney-04
+guiadetv	disney 05	ev-disney-05
+guiadetv	disney 06	ev-disney-06
+guiadetv	disney 07	ev-disney-07
+guiadetv	disney 08	ev-disney-08
+guiadetv	max	ev-max
+guiadetv	max 01	ev-max
+guiadetv	max 02	ev-max-02
+guiadetv	max 03	ev-max-03
+guiadetv	max 04	ev-max-04
+guiadetv	max 05	ev-max-05
+guiadetv	max 06	ev-max-06
 alias	adult swim	trutv
 alias	history	history channel
 alias	sony channel	sony
@@ -296,6 +482,7 @@ alias	universal reality	universal reality br
 alias	tnt novelas	tnt novelas br
 alias	trace brazuca	trace brasil hd br
 alias	record sp	recordtv sp
+feed	-	https://vinnyoliveira.github.io/epg-br/epg-rich.xml
 feed	-	https://iptv-epg.org/files/epg-br.xml
 feed	-	https://www.open-epg.com/files/brazil3.xml
 pluto	-	https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/PlutoTV/br.xml
