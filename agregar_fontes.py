@@ -28,8 +28,20 @@ FONTES_DESATIVADAS_FILE = CANAIS_DIR / "fontes-desativadas.json"
 
 USER_AGENT = "Mozilla/5.0 (compatible; PrismaTV-Aggregator/3.0)"
 
-IPTV_ORG_URLS = [
-    ("https://raw.githubusercontent.com/iptv-org/iptv/master/streams/br.m3u", "Brasil"),
+# Fontes públicas com critérios explícitos de distribuição gratuita.
+# Nexonic publica somente feeds com base documentada de distribuição oficial
+# e playlist "verified" com checagem recente. Importamos apenas tvg-country=BR.
+EXTERNAL_M3U_SOURCES = [
+    {
+        "url": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/br.m3u",
+        "label": "iptv-org BR",
+        "country": "BR",
+    },
+    {
+        "url": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/main/playlists/verified.m3u",
+        "label": "Nexonic Verified BR",
+        "country": "BR",
+    },
 ]
 
 # Streams conhecidamente HEVC em MPEG-TS (incompatíveis com Safari/iOS tela preta)
@@ -61,7 +73,7 @@ def carregar_dominios_desativados() -> set[str]:
     return dominios
 
 
-def baixar_m3u(url: str) -> list[dict[str, str]]:
+def baixar_m3u(url: str, country_filter: str | None = None, origem: str = "externa") -> list[dict[str, str]]:
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     try:
         with urllib.request.urlopen(req, timeout=15) as resp:
@@ -80,10 +92,18 @@ def baixar_m3u(url: str) -> list[dict[str, str]]:
             logo = logo_m.group(1).strip() if logo_m else ""
             group_m = re.search(r'group-title="([^"]*)"', l)
             cat = group_m.group(1).strip() if group_m else "TV Aberta"
+            country_m = re.search(r'tvg-country="([^"]*)"', l, re.IGNORECASE)
+            country = country_m.group(1).strip().upper() if country_m else ""
+            if country_filter and country != country_filter.upper():
+                i += 1
+                continue
             if i + 1 < len(linhas):
                 url_line = linhas[i + 1].strip()
                 if url_line.startswith("http"):
-                    canais.append({"nome": nome, "logo": logo, "cat": cat, "url": url_line})
+                    canais.append({
+                        "nome": nome, "logo": logo, "cat": cat, "url": url_line,
+                        "origem": origem, "pais": country,
+                    })
                     i += 2
                     continue
         i += 1
@@ -124,9 +144,13 @@ def executar_agregacao() -> int:
 
     # 2. iptv-org M3Us (GitHub)
     externos = []
-    for url, rotulo in IPTV_ORG_URLS:
-        lista = baixar_m3u(url)
-        print(f"  {len(lista)} canais baixados de iptv-org ({rotulo}).")
+    for fonte_externa in EXTERNAL_M3U_SOURCES:
+        lista = baixar_m3u(
+            fonte_externa["url"],
+            country_filter=fonte_externa.get("country"),
+            origem=fonte_externa["label"],
+        )
+        print(f"  {len(lista)} canais importados de {fonte_externa['label']}.")
         externos.extend(lista)
 
     externos_por_nome: dict[str, list[dict[str, str]]] = defaultdict(list)
@@ -227,7 +251,7 @@ def executar_agregacao() -> int:
                 if ext["url"] not in urls_no_canal and adicionados < 2:
                     ch["fontes"].append({
                         "url": ext["url"],
-                        "qualidade": "Backup (iptv-org)",
+                        "qualidade": f"Backup ({ext.get('origem', 'fonte pública')})",
                         "referer": None,
                         "agente": None,
                     })
@@ -262,8 +286,8 @@ def executar_agregacao() -> int:
                 canais_existentes.append({
                     "nome": ext["nome"],
                     "logo": ext["logo"],
-                    "categoria": ext["cat"] if ext["cat"] != "Geral" else "Regional / Aberta",
-                    "fontes": [{"url": u, "qualidade": "HD · iptv-org", "referer": None, "agente": None}],
+                    "categoria": ext["cat"] if ext["cat"] != "Geral" else "TV Aberta",
+                    "fontes": [{"url": u, "qualidade": f"Fonte pública · {ext.get('origem', 'externa')}", "referer": None, "agente": None}],
                 })
                 canais_processados.add(norm)
                 novos_iptv_org += 1
