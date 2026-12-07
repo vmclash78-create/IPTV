@@ -29,7 +29,10 @@ from typing import Optional
 
 ROOT = Path(__file__).resolve().parent
 CANAIS_DIR = ROOT / "canais"
-CATALOGO_FILE = CANAIS_DIR / "catalogo.txt"\n# Compatibilidade com a estrutura atualmente publicada no repositório.\nif not CATALOGO_FILE.exists():\n    CATALOGO_FILE = CANAIS_DIR / "canais.txt"
+CATALOGO_FILE = CANAIS_DIR / "catalogo.txt"
+# Compatibilidade com a estrutura atualmente publicada no repositório.
+if not CATALOGO_FILE.exists():
+    CATALOGO_FILE = CANAIS_DIR / "canais.txt"
 MANUAIS_FILE = CANAIS_DIR / "manuais.txt"
 FONTES_DESATIVADAS_FILE = CANAIS_DIR / "fontes-desativadas.json"
 
@@ -314,6 +317,11 @@ def executar_auditoria_completa(
                 print(f"  [{concluidos}/{len(testar_lista)}] {concluidos/len(testar_lista)*100:.0f}% | Online: {on} | Tempo: {int(time.time()-inicio_total)}s")
 
     duracao_total = round(time.time() - inicio_total, 1)
+    if not resultados:
+        raise RuntimeError(
+            f"Nenhuma fonte encontrada em {CATALOGO_FILE} e {MANUAIS_FILE}. "
+            "Confira os caminhos e o conteúdo dos catálogos."
+        )
 
     # 3. Consolidação dos resultados
     online = [r for r in resultados if r.status == "ONLINE"]
