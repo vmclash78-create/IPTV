@@ -1,0 +1,29 @@
+{
+  "descricao": "Allowlist de streams públicos e oficiais aprovados manualmente para geração das playlists Prisma TV. Adicione somente fontes com autorização clara de redistribuição.",
+  "fontes": [
+    {
+      "nome": "TV Brasil",
+      "categoria": "TV Aberta",
+      "logo": "https://mondrian.claro.com.br/channels/inverse/tv-brasil.png",
+      "url": "https://tvbrasil-stream.ebc.com.br/index.m3u8"
+    },
+    {
+      "nome": "Canal Gov",
+      "categoria": "Governo",
+      "logo": "",
+      "url": "https://canalgov-stream.ebc.com.br/index.m3u8"
+    },
+    {
+      "nome": "TV Câmara",
+      "categoria": "Governo",
+      "logo": "",
+      "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8"
+    },
+    {
+      "nome": "TV Senado",
+      "categoria": "Governo",
+      "logo": "",
+      "url": "http://170.83.49.66:8083/TVSENADOHD/index.m3u8"
+    }
+  ]
+}
