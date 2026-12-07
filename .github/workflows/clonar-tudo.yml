@@ -49,21 +49,17 @@ jobs:
       - name: Mirror open movies and series playlists
         run: python3 sincronizar_vod_aberto.py
 
-      - name: Aggregate public and authorized channel sources
-        if: always()
-        run: python3 agregar_fontes.py
-
       - name: Clean dead Saimo API URLs from movies and series
         run: python3 limpar_saimo_filmes.py --aplicar || true
 
       - name: Commit mirrored content
         run: |
-          git add PrismaPlayer canais filmes
+          git add PrismaPlayer filmes
           if git diff --cached --quiet; then
             echo "Sem alterações para commitar."
             exit 0
           fi
-          git commit -m "chore(sync): mirror Prisma source and catalogs [skip ci]"
+          git commit -m "chore(sync): mirror Prisma source and VOD catalogs [skip ci]"
           git fetch origin main
           git rebase origin/main
           git push origin HEAD:main
