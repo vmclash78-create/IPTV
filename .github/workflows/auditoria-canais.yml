@@ -1,0 +1,46 @@
+name: Auditoria e geração das listas de canais
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 8 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auditoria-canais
+  cancel-in-progress: false
+
+jobs:
+  auditar-e-gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar ffprobe
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+
+      - name: Auditar fontes e gerar playlists
+        run: python testar_canais.py
+
+      - name: Salvar resultados no GitHub
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add canais/relatorio_saude.json canais/fontes-desativadas.json canais/lista.m3u canais/lista-web.m3u
+          if git diff --cached --quiet; then
+            echo "Nenhuma alteração nas listas ou relatórios."
+          else
+            git commit -m "Atualiza auditoria e playlists de canais"
+            git push
+          fi
