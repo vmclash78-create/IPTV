@@ -109,7 +109,7 @@ def baixar_m3u(url: str, country_filter: str | None = None, origem: str = "exter
                 continue
             # Algumas listas inserem #EXTVLCOPT entre EXTINF e a URL.
             j = i + 1
-            while j < len(linhas) and (not linhas[j].strip() or linhas[j].strip().startswith("#")):
+            while j < len(linhas) and (not linhas[j].strip() or linhas[j].strip().startswith("#EXTVLCOPT:")):
                 j += 1
             if j < len(linhas):
                 url_line = linhas[j].strip()
