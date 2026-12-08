@@ -142,14 +142,32 @@ def baixar_m3u(url: str, country_filter: str | None = None, origem: str = "exter
                 continue
             # Algumas listas inserem #EXTVLCOPT entre EXTINF e a URL.
             j = i + 1
-            while j < len(linhas) and (not linhas[j].strip() or linhas[j].strip().startswith("#EXTVLCOPT:")):
-                j += 1
+            referer_ext = referer
+            agente_ext = ""
+            while j < len(linhas):
+                extra = linhas[j].strip()
+                if not extra:
+                    j += 1
+                    continue
+                if extra.startswith("#EXTVLCOPT:"):
+                    opt = extra[len("#EXTVLCOPT:"):]
+                    if opt.lower().startswith(("http-referrer=", "http-referer=")):
+                        referer_ext = opt.split("=", 1)[1].strip().strip('"')
+                    elif opt.lower().startswith("http-user-agent="):
+                        agente_ext = opt.split("=", 1)[1].strip().strip('"')
+                    j += 1
+                    continue
+                if extra.startswith("#"):
+                    j += 1
+                    continue
+                break
             if j < len(linhas):
                 url_line = linhas[j].strip()
                 if url_line.startswith("http"):
                     canais.append({
                         "nome": nome, "logo": logo, "cat": cat, "url": url_line,
-                        "origem": origem, "pais": country, "referer": referer,
+                        "origem": origem, "pais": country,
+                        "referer": referer_ext, "agente": agente_ext,
                     })
                     i = j + 1
                     continue
@@ -306,7 +324,7 @@ def executar_agregacao() -> int:
                         "url": ext["url"],
                         "qualidade": f"Backup ({ext.get('origem', 'fonte pública')})",
                         "referer": ext.get("referer") or None,
-                        "agente": None,
+                        "agente": ext.get("agente") or None,
                     })
                     urls_no_canal.add(ext["url"])
                     adicionados += 1
@@ -340,7 +358,7 @@ def executar_agregacao() -> int:
                     "nome": ext["nome"],
                     "logo": ext["logo"],
                     "categoria": ext["cat"] if ext["cat"] != "Geral" else "TV Aberta",
-                    "fontes": [{"url": u, "qualidade": f"Fonte pública · {ext.get('origem', 'externa')}", "referer": ext.get("referer") or None, "agente": None}],
+                    "fontes": [{"url": u, "qualidade": f"Fonte pública · {ext.get('origem', 'externa')}", "referer": ext.get("referer") or None, "agente": ext.get("agente") or None}],
                 })
                 canais_processados.add(norm)
                 novos_iptv_org += 1
