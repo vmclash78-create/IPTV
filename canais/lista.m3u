@@ -134,7 +134,7 @@ https://amg01391-sbtinfast-amg01391c4-lg-br-4597.playouts.now.amagi.tv/playlist/
 #EXTINF:-1 tvg-name="CNN International" tvg-logo="https://pixcdn.cfd/stella/img/xmvDhP/logo.png" group-title="Notícias",CNN International
 https://live.lixe.net/hls/g3/CNN%20INTERNATIONAL%20TV/index.m3u8
 #EXTINF:-1 tvg-name="Com Brasil" tvg-logo="https://i.imgur.com/GrjGwKM.png" group-title="Variedades",Com Brasil
-https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/NewCo/New_Brasil_BR/New_Brasil.m3u8
+https://br5093.streamingdevideo.com.br/abc/abc/playlist.m3u8
 #EXTINF:-1 tvg-name="Combate" tvg-logo="https://img.faz-o-eli.online/combate.png" group-title="Esportes",Combate
 https://live.lixe.net/hls/g3/COMBATE%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-name="Curta" tvg-logo="https://img.faz-o-eli.online/curta.png" group-title="Documentários",Curta
@@ -621,8 +621,6 @@ https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd749
 https://video24.mais.uol.com.br/live/6146.m3u8
 #EXTINF:-1 tvg-name="1001 Noites (480p)" tvg-logo="" group-title="TV Aberta",1001 Noites (480p)
 https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8
-#EXTINF:-1 tvg-name="1001 Noites (720p) [Not 24/7]" tvg-logo="" group-title="TV Aberta",1001 Noites (720p) [Not 24/7]
-https://cdn.jmvstream.com/w/LVW-8155/ngrp:LVW8155_41E1ciuCvO_all/playlist.m3u8
 #EXTINF:-1 tvg-name="+MaisUm (720p)" tvg-logo="" group-title="TV Aberta",+MaisUm (720p)
 https://stream.ichibansys.com:3230/hybrid/play.m3u8
 #EXTINF:-1 tvg-name="Adesso TV (720p)" tvg-logo="" group-title="TV Aberta",Adesso TV (720p)
@@ -687,6 +685,8 @@ https://stmv1.srvif.com/classique/classique/playlist.m3u8
 https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8
 #EXTINF:-1 tvg-name="COM Brasil (720p)" tvg-logo="" group-title="TV Aberta",COM Brasil (720p)
 https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/NewCo/New_Brasil_BR/New_Brasil.m3u8
+#EXTINF:-1 tvg-name="COM Brasil (1080p) [Not 24/7]" tvg-logo="" group-title="TV Aberta",COM Brasil (1080p) [Not 24/7]
+https://br5093.streamingdevideo.com.br/abc/abc/playlist.m3u8
 #EXTINF:-1 tvg-name="Comedy Central Brasil (480p)" tvg-logo="" group-title="TV Aberta",Comedy Central Brasil (480p)
 https://stmv2.srvif.com/gafeab/gafeab/playlist.m3u8
 #EXTINF:-1 tvg-name="Conecta Mais TV (720p)" tvg-logo="" group-title="TV Aberta",Conecta Mais TV (720p)

@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-08T17:03:57.382391+00:00",
+  "ultima_atualizacao": "2026-12-08T20:10:38.170040+00:00",
   "total_dominios_desativados": 66,
   "desativados": [
     "146.0.32.89",
@@ -71,14 +71,6 @@
   ],
   "historico": [
     {
-      "canal": "Com Brasil",
-      "url": "https://br5093.streamingdevideo.com.br/abc/abc/playlist.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
-      "data_verificacao": "2026-12-08",
-      "origem": "catalogo/manuais"
-    },
-    {
       "canal": "Record News",
       "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=2116",
       "motivo": "HTTP 400",
@@ -87,8 +79,24 @@
       "origem": "catalogo/manuais"
     },
     {
+      "canal": "TV Pai Eterno",
+      "url": "https://video09.logicahost.com.br/paieterno/paieterno/playlist.m3u8",
+      "motivo": "HTTP 404 (Não encontrado)",
+      "status_http": 404,
+      "data_verificacao": "2026-12-08",
+      "origem": "catalogo/manuais"
+    },
+    {
       "canal": "AgroCanal",
       "url": "https://aovivo.equipea.com.br:5443/aovivort/streams/pshRLrnv6isXq7RG4747567774043229.m3u8",
+      "motivo": "HTTP 404 (Não encontrado)",
+      "status_http": 404,
+      "data_verificacao": "2026-12-08",
+      "origem": "catalogo/manuais"
+    },
+    {
+      "canal": "1001 Noites (720p) [Not 24/7]",
+      "url": "https://cdn.jmvstream.com/w/LVW-8155/ngrp:LVW8155_41E1ciuCvO_all/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-08",
@@ -343,16 +351,16 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "BandNews (1080p)",
-      "url": "https://cdn-5.nxplay.com.br/BAND_NEWS/index.m3u8",
+      "canal": "Band Sports (1080p)",
+      "url": "https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-08",
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Band Sports (1080p)",
-      "url": "https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8",
+      "canal": "BandNews (1080p)",
+      "url": "https://cdn-5.nxplay.com.br/BAND_NEWS/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-08",
