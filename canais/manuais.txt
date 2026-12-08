@@ -36,4 +36,12 @@ Canal Futura||Documentários|http://186.219.52.187/futura/index.m3u8
 BandSports||Esportes|http://170.83.49.66:8083/BANDSPORTSHD/index.m3u8
 AXN||Entretenimento|http://170.83.49.66:8083/AXNHD/index.m3u8
 
+# ── Inclusões brasileiras verificadas (08/12/2026) ───────────────────
+# Descobertas em catálogos brasileiros e mantidas somente quando a emissora
+# ou órgão público disponibiliza o fluxo abertamente.
+Canal Libras||Acessibilidade|https://canallibras-stream.ebc.com.br/mux_video_ts/index-1.m3u8
+Canal Saúde||Educação|https://eitv7.cdn.broadpeak.io/account351-i1495/event/canalsaude/format720p.m3u8
+TV UFOP||Educação|https://app.tvufop.com.br/hls/tvufop.m3u8
+TVE RS||TV Pública|https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8
+
 # ── Adicione abaixo seus canais personalizados ────────────────────────
