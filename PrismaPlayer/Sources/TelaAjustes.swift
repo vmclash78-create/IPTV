@@ -514,22 +514,22 @@ struct TelaAjustes: View {
                         case .parental:
                         secao("Controle parental") {
                             linha("Conteúdo adulto",
-                                  model.restrictedUnlocked ? "Liberado · clique para bloquear" : "Bloqueado · clique para liberar com a senha",
+                                  model.restrictedUnlocked ? "Liberado · clique para bloquear" : (Parental.senhaConfigurada ? "Bloqueado · clique para liberar com a senha" : "Defina uma senha de 6 números"),
                                   icone: model.restrictedUnlocked ? "lock.open" : "lock") {
                                 if model.restrictedUnlocked { model.bloquearAdulto() } else { abrirParental("liberar") }
                             }
-                            linha("Trocar a senha", Parental.ehPadrao ? "Ainda com a senha de fábrica" : "Senha própria",
-                                  icone: "key") { abrirParental("trocar") }
+                            linha(Parental.senhaConfigurada ? "Trocar a senha" : "Definir senha", Parental.senhaConfigurada ? "Senha protegida no Keychain" : "Obrigatória para liberar +18",
+                                  icone: "key") { abrirParental(Parental.senhaConfigurada ? "trocar" : "configurar") }
                             if let modo = parental {
                                 HStack(spacing: 10) {
-                                    SecureField(modo == "trocar" ? "Senha atual" : "Senha", text: $senha)
+                                    SecureField(Parental.senhaConfigurada ? (modo == "trocar" ? "Senha atual" : "Senha") : "Defina uma senha de 6 números", text: $senha)
                                         .textFieldStyle(.roundedBorder).frame(width: 140)
                                         .onSubmit { confirmarParental() }
                                     if modo == "trocar" {
-                                        SecureField("Senha nova", text: $senhaNova).textFieldStyle(.roundedBorder).frame(width: 140)
+                                        SecureField("Senha nova (6 números)", text: $senhaNova).textFieldStyle(.roundedBorder).frame(width: 140)
                                             .onSubmit { confirmarParental() }
                                     }
-                                    Button(modo == "trocar" ? "Trocar" : "Liberar") { confirmarParental() }
+                                    Button(modo == "trocar" ? "Trocar" : (Parental.senhaConfigurada ? "Liberar" : "Definir e liberar")) { confirmarParental() }
                                     Button("Cancelar") { parental = nil }
                                     Text(avisoParental).font(.escalado(12)).foregroundStyle(Color(red: 1, green: 0.7, blue: 0.7))
                                 }
@@ -597,11 +597,29 @@ struct TelaAjustes: View {
     }
 
     private func confirmarParental() {
+        if Parental.segundosDeBloqueio > 0 {
+            avisoParental = "Muitas tentativas. Aguarde \(Parental.segundosDeBloqueio)s."
+            return
+        }
+        if !Parental.senhaConfigurada {
+            guard Parental.configurar(nova: senha) else {
+                avisoParental = "Use pelo menos 6 números."
+                return
+            }
+            if model.liberarAdulto(senha: senha) { parental = nil }
+            return
+        }
         if parental == "liberar" {
-            if model.liberarAdulto(senha: senha) { parental = nil } else { avisoParental = "Senha errada."; senha = "" }
+            if model.liberarAdulto(senha: senha) { parental = nil }
+            else { avisoParental = "Senha errada."; senha = "" }
         } else {
-            guard Parental.conferir(senha) else { avisoParental = "Senha atual errada."; senha = ""; return }
-            if Parental.trocar(atual: senha, nova: senhaNova) { parental = nil } else { avisoParental = "A senha nova tem 4 números." }
+            guard Parental.conferir(senha) else {
+                avisoParental = Parental.segundosDeBloqueio > 0 ? "Muitas tentativas. Aguarde \(Parental.segundosDeBloqueio)s." : "Senha atual errada."
+                senha = ""
+                return
+            }
+            if Parental.configurar(nova: senhaNova) { parental = nil }
+            else { avisoParental = "A senha nova precisa ter pelo menos 6 números." }
         }
     }
 
