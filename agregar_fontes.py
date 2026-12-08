@@ -35,12 +35,8 @@ EXTERNAL_M3U_SOURCES = [
     {
         "url": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/br.m3u",
         "label": "iptv-org BR",
-        # A própria URL já é a playlist brasileira; iptv-org não inclui
-        # tvg-country em cada entrada. Usar filtro BR aqui descartava tudo.
         "country": None,
-        # Feed de descoberta: não importar automaticamente porque o projeto
-        # não fornece prova de autorização por entrada para todos os streams.
-        "auto_import": False,
+        "auto_import": False,  # descoberta; requer revisão por canal
     },
     {
         "url": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/main/playlists/verified.m3u",
@@ -48,7 +44,42 @@ EXTERNAL_M3U_SOURCES = [
         "country": "BR",
         "auto_import": True,
     },
+    {
+        "url": "https://raw.githubusercontent.com/SamuelSantos-R/cattv-playlist/main/playlist/br.m3u",
+        "label": "CatTV Brasil (abertos testados)",
+        "country": None,
+        "auto_import": True,
+    },
+    {
+        "url": "https://raw.githubusercontent.com/josemtocco/iptv-br-updater/main/playlists/canais_br_estaveis.m3u",
+        "label": "IPTV-BR Updater (estáveis e blocklist)",
+        "country": None,
+        "auto_import": True,
+    },
+    {
+        "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_brazil.m3u8",
+        "label": "Free-TV Brasil",
+        "country": None,
+        "auto_import": False,  # descoberta complementar; sem importação cega
+    },
 ]
+
+# Normaliza os grupos mais comuns das playlists externas para a navegação PT-BR.
+CATEGORIAS_PT = {
+    "adventure": "Documentários", "aventura": "Documentários",
+    "animation": "Animação", "anime": "Animes", "cartoons": "Infantil",
+    "children": "Infantil", "kids": "Infantil", "comedy": "Comédia",
+    "culture": "Cultura", "documentary": "Documentários",
+    "education": "Educação", "entertainment": "Entretenimento",
+    "general": "TV Aberta", "news": "Notícias", "religious": "Religiosos",
+    "religion": "Religiosos", "science": "Ciência", "sports": "Esportes",
+    "music": "Música", "movies": "Filmes", "series": "Séries",
+    "shopping": "Compras", "public": "TV Pública", "government": "TV Pública",
+}
+
+def categoria_pt(valor: str) -> str:
+    chave = normalizar(valor)
+    return CATEGORIAS_PT.get(chave, valor or "TV Aberta")
 
 # Streams conhecidamente HEVC em MPEG-TS (incompatíveis com Safari/iOS tela preta)
 HEVC_STREAMS = {
@@ -101,7 +132,9 @@ def baixar_m3u(url: str, country_filter: str | None = None, origem: str = "exter
             logo_m = re.search(r'tvg-logo="([^"]*)"', l)
             logo = logo_m.group(1).strip() if logo_m else ""
             group_m = re.search(r'group-title="([^"]*)"', l)
-            cat = group_m.group(1).strip() if group_m else "TV Aberta"
+            cat = categoria_pt(group_m.group(1).strip()) if group_m else "TV Aberta"
+            referer_m = re.search(r'(?:http-referrer|http-user-agent-referrer)="([^"]*)"', l, re.IGNORECASE)
+            referer = referer_m.group(1).strip() if referer_m else ""
             country_m = re.search(r'tvg-country="([^"]*)"', l, re.IGNORECASE)
             country = country_m.group(1).strip().upper() if country_m else ""
             if country_filter and country != country_filter.upper():
@@ -116,7 +149,7 @@ def baixar_m3u(url: str, country_filter: str | None = None, origem: str = "exter
                 if url_line.startswith("http"):
                     canais.append({
                         "nome": nome, "logo": logo, "cat": cat, "url": url_line,
-                        "origem": origem, "pais": country,
+                        "origem": origem, "pais": country, "referer": referer,
                     })
                     i = j + 1
                     continue
@@ -272,7 +305,7 @@ def executar_agregacao() -> int:
                     ch["fontes"].append({
                         "url": ext["url"],
                         "qualidade": f"Backup ({ext.get('origem', 'fonte pública')})",
-                        "referer": None,
+                        "referer": ext.get("referer") or None,
                         "agente": None,
                     })
                     urls_no_canal.add(ext["url"])
@@ -307,7 +340,7 @@ def executar_agregacao() -> int:
                     "nome": ext["nome"],
                     "logo": ext["logo"],
                     "categoria": ext["cat"] if ext["cat"] != "Geral" else "TV Aberta",
-                    "fontes": [{"url": u, "qualidade": f"Fonte pública · {ext.get('origem', 'externa')}", "referer": None, "agente": None}],
+                    "fontes": [{"url": u, "qualidade": f"Fonte pública · {ext.get('origem', 'externa')}", "referer": ext.get("referer") or None, "agente": None}],
                 })
                 canais_processados.add(norm)
                 novos_iptv_org += 1
