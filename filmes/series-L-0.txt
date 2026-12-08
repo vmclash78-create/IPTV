@@ -3305,19 +3305,6 @@
 2	6	dub	19:118876/2/6
 2	7	dub	19:118876/2/7
 2	8	dub	19:118876/2/8
-@Last Exile
-1	1	dub	19:31679/1/1.m3u8,19:31679/1/1
-1	2	dub	19:31679/1/2.m3u8,19:31679/1/2
-1	3	dub	19:31679/1/3.m3u8,19:31679/1/3
-1	4	dub	19:31679/1/4.m3u8,19:31679/1/4
-1	5	dub	19:31679/1/5.m3u8,19:31679/1/5
-1	6	dub	19:31679/1/6.m3u8,19:31679/1/6
-1	8	dub	19:31679/1/8.m3u8,19:31679/1/8
-1	9	dub	19:31679/1/9.m3u8,19:31679/1/9
-1	10	dub	19:31679/1/10.m3u8,19:31679/1/10
-1	11	dub	19:31679/1/11.m3u8,19:31679/1/11
-1	12	dub	19:31679/1/12.m3u8,19:31679/1/12
-1	13	dub	19:31679/1/13.m3u8,19:31679/1/13
 @Last Light
 1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2813329.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/35294.mp4
 1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2813330.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/35296.mp4

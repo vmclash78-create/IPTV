@@ -157,19 +157,6 @@
 1	11	leg	https://nsrv.classotaku.app/file/classgg/2250/11.mp4
 1	12	leg	https://nsrv.classotaku.app/file/classgg/2250/12.mp4
 1	13	leg	https://nsrv.classotaku.app/file/classgg/2250/13.mp4
-@Tenchi Souzou Design-bu
-1	1	dub	19:105044/1/1.m3u8,19:105044/1/1
-1	2	dub	19:105044/1/2.m3u8,19:105044/1/2
-1	3	dub	19:105044/1/3.m3u8,19:105044/1/3
-1	4	dub	19:105044/1/4.m3u8,19:105044/1/4
-1	5	dub	19:105044/1/5.m3u8,19:105044/1/5
-1	6	dub	19:105044/1/6.m3u8,19:105044/1/6
-1	7	dub	19:105044/1/7.m3u8,19:105044/1/7
-1	8	dub	19:105044/1/8.m3u8,19:105044/1/8
-1	9	dub	19:105044/1/9.m3u8,19:105044/1/9
-1	10	dub	19:105044/1/10.m3u8,19:105044/1/10
-1	11	dub	19:105044/1/11.m3u8,19:105044/1/11
-1	12	dub	19:105044/1/12.m3u8,19:105044/1/12
 @Tenho Que Morrer Todas as Noites
 1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2879989.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/22652.mp4
 1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2879990.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/22654.mp4
@@ -3411,24 +3398,6 @@
 2	7	dub	19:3150/2/7,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2947944.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/221723.mp4
 2	8	dub	19:3150/2/8,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2947945.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/221724.mp4
 2	9	dub	19:3150/2/9,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2947946.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/221725.mp4
-@Texhnolyze
-1	1	dub	19:8838/1/1.m3u8,19:8838/1/1
-1	2	dub	19:8838/1/2.m3u8,19:8838/1/2
-1	5	dub	19:8838/1/5.m3u8,19:8838/1/5
-1	6	dub	19:8838/1/6.m3u8,19:8838/1/6
-1	7	dub	19:8838/1/7.m3u8,19:8838/1/7
-1	8	dub	19:8838/1/8.m3u8,19:8838/1/8
-1	9	dub	19:8838/1/9.m3u8,19:8838/1/9
-1	10	dub	19:8838/1/10.m3u8,19:8838/1/10
-1	11	dub	19:8838/1/11.m3u8,19:8838/1/11
-1	12	dub	19:8838/1/12.m3u8,19:8838/1/12
-1	13	dub	19:8838/1/13.m3u8,19:8838/1/13
-1	14	dub	19:8838/1/14.m3u8,19:8838/1/14
-1	16	dub	19:8838/1/16.m3u8,19:8838/1/16
-1	17	dub	19:8838/1/17.m3u8,19:8838/1/17
-1	18	dub	19:8838/1/18.m3u8,19:8838/1/18
-1	19	dub	19:8838/1/19.m3u8,19:8838/1/19
-1	20	dub	19:8838/1/20.m3u8,19:8838/1/20
 @Thame e Po Bate Coracao
 1	1	leg	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2898779.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/90310.mp4
 1	2	leg	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2898780.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/90311.mp4

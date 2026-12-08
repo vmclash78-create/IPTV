@@ -20,8 +20,8 @@ base: 18 https://nixplay.lat/movie/saimo-vods/221097/
 base: 19 https://nixplay.lat/series/saimo-vods/221097/
 base: 20 http://z.newlive.cfd:80/movie/tva18915vod/Rx939baRGP3TJkXb3vh/
 base: 21 http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/
-#	463	158	0
-A	5448	1871	0
+#	490	158	0
+A	5448	1870	0
 B	1193	617	0
 C	2104	993	0
 D	1522	729	0

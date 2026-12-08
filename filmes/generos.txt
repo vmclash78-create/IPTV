@@ -360,6 +360,7 @@ f	999	Drama,Crime,Ação,Suspense,Terror
 f	9: A Salvação (2009)	Ação,Aventura,Animação,Ficção científica,Suspense
 f	9mm O Preço da Vingança	Ação,Crime,Drama,Suspense
 f	9º Pelotão	Guerra,Drama,História
+f	???	Drama,História,Guerra
 f	A 100 Passos de Um Sonho (2014)	Drama,Comédia
 f	A 13ª Emenda (2016)	Documentário
 f	A 5ª Onda (2016)	Ficção científica,Aventura,Ação
@@ -26496,9 +26497,16 @@ f	Μινόρε	Drama,História,Guerra
 f	Μινόρε (2024)	Drama,História,Guerra
 f	Вниз	Drama,História,Guerra
 f	Голосовой помощник	Drama,História,Guerra
+f	Кукушка	Drama,História,Guerra
 f	Мать моего сына (2022)	Drama,História,Guerra
+f	Я был спутником солнца	Drama,História,Guerra
+f	السرب	Drama,História,Guerra
+f	الليل	Drama,História,Guerra
 f	المجهولة	Drama,História,Guerra
 f	المهايطية	Drama,História,Guerra
+f	سیصد و شانزده	Drama,História,Guerra
+f	شعلوں میں	Drama,História,Guerra
+f	ماریا	Drama,História,Guerra
 f	एलएसडी 2: लव, सेक्स और धोखा 2 (2024)	Drama,Comédia,Crime
 f	धुरंधर	Drama,História,Guerra
 f	ப்யார் ப்ரேமா கல்யாணம்	Drama,História,Guerra
@@ -26510,19 +26518,38 @@ f	పుష్పా 2 - The Rule (2024)	Ação,Drama,Suspense,Crime
 f	మాస్ జాతర	Drama,História,Guerra
 f	ഭ്രമയുഗം	Drama,História,Guerra
 f	ഭ്രമയുഗം (2024)	Drama,História,Guerra
+f	വുൾഫ്	Drama,História,Guerra
+f	ท่าแร่	Drama,História,Guerra
 f	‎Operação Panda: Missão Resgate (2024)	Ação,Comédia
 f	‎Um Grande Despertar (2026)	História,Drama
 f	“O Morro dos Ventos Uivantes” (2026)	Drama,Romance
+f	スパイダーマン	Drama,História,Guerra
+f	スラムダンク 全国制覇だ！桜木花道	Drama,História,Guerra
+f	スラムダンク 湘北最大の危機! 燃えろ桜木花道	Drama,História,Guerra
+f	ソクラテス	Drama,História,Guerra
+f	デッド・ウォーター	Drama,História,Guerra
+f	ヘルタースケルター	Drama,História,Guerra
+f	东极岛	Drama,História,Guerra
+f	名探偵コナン- 工藤新一への挑戦状	Drama,História,Guerra
+f	名探偵コナンドラマスペシャル「工藤新一の復活！黒の組織との対決」	Drama,História,Guerra
 f	壹獄壹世界II：劫數難逃 (2023)	Crime,Drama
+f	媽, 如果我是吸血鬼	Drama,História,Guerra
 f	宇宙大戦争	Drama,História,Guerra
 f	宇宙大戦争 (1959)	Drama,História,Guerra
+f	志愿军：存亡之战	Drama,História,Guerra
 f	映画 ギヴン 海へ	Drama,História,Guerra
 f	映画 ギヴン 海へ (2024)	Drama,História,Guerra
+f	木兰之巾帼英豪	Drama,História,Guerra
 f	木兰：横空出世 (2020)	Drama,História,Guerra
 f	焚城	Drama,História,Guerra
+f	燃冬	Drama,História,Guerra
+f	维和防暴队	Drama,História,Guerra
+f	过家家	Drama,História,Guerra
 f	鄧麗君的1978 香港篇	Terror,Mistério,Drama
+f	齐天大圣·万妖之城	Drama,História,Guerra
 f	다신, 태어나, 다시 (2020)	Drama,História,Guerra
 f	물방울을 그리는 남자 (2021)	Drama,História,Guerra
+f	버티고	Drama,História,Guerra
 s	#Amor	Drama,Novela
 s	#blackAF	Comédia
 s	(Des)encanto	Animação,Comédia,Ação e aventura,Ficção e fantasia
@@ -27265,7 +27292,6 @@ s	After Moving Seats,The Boy Behind Me Has A Crush On Me (2026)	Drama
 s	After School Doctor	Drama
 s	After War Gundam X	Animação,Ficção e fantasia
 s	Afterglow	Drama
-s	Afterschool Hanakokun	Animação,Comédia,Ficção e fantasia
 s	Against the Current	Drama,Família
 s	Agarre Seu Amor	Drama
 s	Agatha Desde Sempre	Ficção e fantasia,Mistério
@@ -29137,7 +29163,6 @@ s	Day of the Dead	Ação e aventura,Ficção e fantasia
 s	Day One	Drama
 s	Daybreak	Ficção e fantasia,Ação e aventura
 s	Days	Comédia
-s	Days with My Stepsister	Animação,Drama
 s	DC Super Hero Girls	Animação,Família
 s	DC's Legends Of Tomorrow	Ação e aventura,Ficção e fantasia,Drama
 s	De Ator a Cantor	Reality
@@ -29441,7 +29466,6 @@ s	Do Que Riem?	Comédia,Reality
 s	Do reparo ao par	Drama,Comédia,Mistério
 s	Do Velho Ao Novo	Reality
 s	Do Velho ao Novo: O Hotel	Reality
-s	Do You Love Your Mom and Her TwoHit MultiTarget Attacks	Animação,Ação e aventura,Comédia,Ficção e fantasia
 s	Doc	Drama
 s	Doc Investigacao	Documentário,Crime
 s	DOC – Uma Nova Vida	Drama,Ação e aventura
@@ -29952,7 +29976,6 @@ s	Fate/stay night	Animação,Ficção e fantasia,Ação e aventura
 s	Fate/strange Fake	Animação,Ação e aventura,Ficção e fantasia,Drama
 s	Fate: A Saga Winx	Ficção e fantasia,Drama
 s	Fated to Love You	Drama
-s	Fatekaleid liner Prisma Illya	Animação,Drama,Ação e aventura,Ficção e fantasia,Comédia
 s	Fatih	Drama,Ação e aventura
 s	Fatih Terim: Lenda do Futebol	Documentário
 s	Fatma	Crime,Drama
@@ -30209,7 +30232,6 @@ s	Ganhei um Poder Apelão em Outro Mundo e Agora Sou Imbatível no Mundo Real	An
 s	Gantz	Animação,Ação e aventura,Ficção e fantasia,Drama
 s	Garavito: O Monstro Serial	Documentário
 s	García!	Ação e aventura,Ficção e fantasia,Drama
-s	GaReiZero	Ação e aventura,Ficção e fantasia,Animação
 s	Garfield e Seus Amigos	Animação,Comédia,Infantil
 s	Gargantia on the Verdurous Planet	Ação e aventura,Animação,Ficção e fantasia
 s	GARO: HONOO NO KOKUIN	Animação,Ficção e fantasia,Comédia,Drama

@@ -106,7 +106,7 @@ A Caçadora de Cobras		0	10
 A Caçadora de Pedófilos		0	6
 A Caçadora de Pedófilos	2021	0	14
 A Centaur's Life		0	7
-A Certain Dark Item		0	2
+A Certain Dark Item		0	4
 A Certain Magical Index		0	70
 A Certain Scientific Accelerator		0	12
 A Certain Scientific Railgun		0	49
@@ -246,7 +246,6 @@ A Familia Addams		1	86
 A Familia do meu Marido - Kocamın Ailesi		1	26
 A Familia e um Teste - A.B.I. – Aile Bir Imtihandir		1	16
 A Família Baldwin		1	8
-Amor Entre Línguas	2024	10	1
 Amor Eterno		10	58
 Amor Eterno Amor		10	161
 Amor Eterno Amor	2012	10	161
@@ -366,7 +365,7 @@ Amor: Verdade ou Consequência – Sardenha		10	8
 Amor: Verdade ou Consequência – África do Sul		10	8
 Amora Negra - Amora Preta - Karadut		10	6
 Amores Bandidos		10	30
-Amores Bandidos	2025	11	14
+Amores Bandidos	2025	10	14
 Amores Inacabados - Yarim Kalan Asklar		11	7
 Amores Mortais		11	6
 Amores Roubados		11	10
@@ -486,7 +485,7 @@ Antes que Matem de Novo	2024	11	6
 Anti Reset		11	10
 Antidistúrbios	2020	11	6
 Antiks	2023	11	7
-Antologia do Medo		12	13
+Antologia do Medo		11	13
 Antologia do Medo	2008	12	13
 Antracite	2024	12	6
 Any Malu Show		12	26
@@ -606,7 +605,7 @@ Arquivo 81		12	8
 Arquivo Morto	2003	12	153
 Arquivo X	1993	12	218
 Arquivos Alienígenas Reabertos		12	8
-Arquivos Alienígenas Reabertos	2023	13	7
+Arquivos Alienígenas Reabertos	2023	12	7
 Arquivos Desclassificados com David Duchovny		13	10
 Arquivos Secretos do Vaticano: O Papa e o Demônio		13	4
 Arquivos do Céu	2026	13	2
@@ -726,7 +725,7 @@ As Mil Vidas de Bernard Tapie		13	7
 As Mortas		13	6
 As Mortas	2025	13	6
 As Mães dos Pinguins		13	6
-As Mães dos Pinguins	2024	14	6
+As Mães dos Pinguins	2024	13	6
 As Novas Aventuras de Christine		14	88
 As Novas Aventuras de Christine	2006	14	88
 As Novas Aventuras de Gasparzinho		14	52
@@ -846,7 +845,7 @@ Até Que O Restaurante Nos Separe!		14	6
 Até Que O Restaurante Nos Separe!	2022	14	6
 Até Que o Design nos Separe		14	9
 Até a Camiseta Secar		14	10
-Até a Camiseta Secar	2026	15	8
+Até a Camiseta Secar	2026	14	8
 Até eu morrer - Ölene Kadar		15	13
 Até o Céu		15	7
 Até o Céu: A Série		15	7
@@ -879,7 +878,7 @@ Avenue 5		15	17
 Avisa Lá Que Eu Vou		15	40
 Avos de Primeira Viagem	2017	15	35
 Away		15	10
-Awkwafina - A Cozinheira Improvável		15	5
+Awkwafina - A Cozinheira Improvável		15	7
 Awkward		15	65
 Awkward - Os pés pelas mãos		15	89
 Ayakashi Triangle		15	12
@@ -1164,7 +1163,7 @@ A Mente do Assassino: Aaron Hernandez		4	3
 A Mente do Assassino: Aaron Hernandez	2020	4	3
 A Mente do Poder		4	8
 A Mentira		4	4
-A Mentira Perfeita		4	3
+A Mentira Perfeita		4	5
 A Mentira Perfeita	2026	4	8
 A Mesa Final		4	2
 A Mesa Final	2026	4	10
@@ -1492,7 +1491,6 @@ A.mar	2025	6	15
 A.mar Donde el Amor Teje sus Redes		6	81
 AARO All domain Anomaly Resolution Office		6	10
 AHO-GIRL		6	12
-AIKa ZERO		6	2
 AJ and the Queen		6	10
 AJIN: Demi-Human		6	20
 AKB0048		6	13
@@ -1550,7 +1548,6 @@ Acapulco	2021	7	40
 Acapulco Shore		7	13
 Acapulco Shore	2014	7	76
 Ace Attorney		7	24
-Ace of the Diamond		7	132
 Aceleradas		7	10
 Acerto de Contas		7	79
 Acesso Total Corinthians		7	5
@@ -1615,7 +1612,6 @@ After Life: Vocês Vão Ter de Me Engolir		7	18
 After Moving Seats,The Boy Behind Me Has A Crush On Me (2026)		7	2
 After School Doctor		7	10
 Afterglow		7	7
-Afterschool Hanakokun		7	8
 Against the Current	2026	7	7
 Agarre Seu Amor		7	24
 Agatha Desde Sempre	2024	7	9
@@ -1876,4 +1872,4 @@ Amor Disfarçado (2026)		9	12
 Amor Doce Amor		9	3
 Amor Entre Estranhos		9	52
 Amor Entre Linhas	2026	9	62
-Amor Entre Línguas		9	13
+Amor Entre Línguas	2024	9	13
