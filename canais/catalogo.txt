@@ -1,5 +1,5 @@
 # PRISMA TV — LISTA DE CANAIS
-# Atualizado em: 2026-12-08 13:34:00 UTC
+# Atualizado em: 2026-12-08 14:26:47 UTC
 # Auditoria completa: sem /error.txt, sem links mortos, failover ordenado
 # ──────────────────────────────────────────────────────────
 
@@ -4447,7 +4447,6 @@ qualidade: Fonte pública · Nexonic Verified BR
 canal: AWTV
 logo: https://i.imgur.com/2tdMyef.png
 categoria: Clássicos
-referer: https://awtv.com.br
 fonte: https://awtv.nuvemplay.live/hls/stream.m3u8
 qualidade: Fonte pública · CatTV Brasil (abertos testados)
 
@@ -4460,7 +4459,6 @@ qualidade: Fonte pública · CatTV Brasil (abertos testados)
 canal: Bem Mais TV
 logo: https://bemmaistv.com.br/wp-content/uploads/2025/08/0LASAmOtt4-150x150.jpg
 categoria: Cultura
-referer: https://bemmaistv.com.br/
 fonte: https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8
 qualidade: Fonte pública · CatTV Brasil (abertos testados)
 
@@ -4617,14 +4615,12 @@ qualidade: Fonte pública · CatTV Brasil (abertos testados)
 canal: TV Cidade Verde Cuiaba
 logo: https://i.imgur.com/e67h04h.png
 categoria: TV Aberta
-referer: https://www.tvcidadeverde.com.br
 fonte: https://televisaocidadeverde.brasilstream.com.br/hls/televisaocidadeverde/index.m3u8
 qualidade: Fonte pública · CatTV Brasil (abertos testados)
 
 canal: TV Guarapari
 logo: https://i.imgur.com/eDNzwK0.png
 categoria: TV Aberta
-referer: https://tvguarapari.com/
 fonte: https://video.welltecnologia.com.br/tvguarapari/tvguarapari/playlist.m3u8
 qualidade: Fonte pública · CatTV Brasil (abertos testados)
 
@@ -4709,7 +4705,6 @@ qualidade: Fonte pública · CatTV Brasil (abertos testados)
 canal: IMPD TV Worldwide
 logo: https://i.imgur.com/9dW3AUQ.png
 categoria: Religioso
-referer: https://igrejamundial.nuvemplay.live
 fonte: https://igrejamundial.nuvemplay.live/hls/stream.m3u8
 qualidade: Fonte pública · CatTV Brasil (abertos testados)
 
@@ -4743,7 +4738,6 @@ qualidade: Fonte pública · CatTV Brasil (abertos testados)
 
 canal: AWTV (1080p)
 categoria: TV Aberta
-referer: https://awtv.com.br
 fonte: https://awtv.nuvemplay.live/hls/stream.m3u8
 qualidade: Fonte pública · IPTV-BR Updater (estáveis e blocklist)
 
