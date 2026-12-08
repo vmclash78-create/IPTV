@@ -519,7 +519,7 @@ struct TelaAjustes: View {
                                 if model.restrictedUnlocked { model.bloquearAdulto() } else { abrirParental("liberar") }
                             }
                             linha(Parental.senhaConfigurada ? "Trocar a senha" : "Definir senha", Parental.senhaConfigurada ? "Senha protegida no Keychain" : "Obrigatória para liberar +18",
-                                  icone: "key") { abrirParental("trocar") }
+                                  icone: "key") { abrirParental(Parental.senhaConfigurada ? "trocar" : "configurar") }
                             if let modo = parental {
                                 HStack(spacing: 10) {
                                     SecureField(Parental.senhaConfigurada ? (modo == "trocar" ? "Senha atual" : "Senha") : "Defina uma senha de 6 números", text: $senha)
