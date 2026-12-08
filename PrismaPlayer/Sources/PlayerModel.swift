@@ -2123,10 +2123,12 @@ final class PlayerModel: NSObject, ObservableObject {
         typedAt = Date()
         typed = String((typed + digit).suffix(8))
         // A senha do controle parental é definida pelo usuário e fica no Keychain.
-        if typed.count >= Parental.tamanhoMinimo,
-           Parental.conferir(String(typed.suffix(Parental.tamanhoMinimo))) {
+        if typed.count == Parental.tamanhoMinimo {
+            let senha = typed
             typed = ""
-            setRestricted(!restrictedUnlocked)
+            if Parental.conferir(senha) {
+                setRestricted(!restrictedUnlocked)
+            }
         }
     }
 
