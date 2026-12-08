@@ -320,6 +320,7 @@ enum Parental {
         return configurar(nova: nova)
     }
 }
+}
 
 extension Notification.Name {
     static let perfisMudaram = Notification.Name("saimo.perfisMudaram")
