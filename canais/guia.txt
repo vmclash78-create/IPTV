@@ -486,3 +486,5 @@ feed	-	https://vinnyoliveira.github.io/epg-br/epg-rich.xml
 feed	-	https://iptv-epg.org/files/epg-br.xml
 feed	-	https://www.open-epg.com/files/brazil3.xml
 pluto	-	https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/PlutoTV/br.xml
+feed	-	https://iptv-org.github.io/epg/guides/br.xml
+feed	-	https://raw.githubusercontent.com/iptv-com/epg/main/guides/brazil.xml
