@@ -2,6 +2,14 @@ name: Agregar e auditar canais públicos
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "agregar_fontes.py"
+      - "testar_canais.py"
+      - "canais/guia.txt"
+      - "canais/catalogo.txt"
+      - ".github/workflows/agregar-auditar-canais.yml"
   schedule:
     - cron: "30 5 * * *"
 
