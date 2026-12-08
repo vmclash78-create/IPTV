@@ -598,7 +598,7 @@ struct TelaAjustes: View {
 
     private func confirmarParental() {
         if Parental.segundosDeBloqueio > 0 {
-            avisoParental = "Muitas tentativas. Aguarde \\(Parental.segundosDeBloqueio)s."
+            avisoParental = "Muitas tentativas. Aguarde \(Parental.segundosDeBloqueio)s."
             return
         }
         if !Parental.senhaConfigurada {
@@ -614,7 +614,7 @@ struct TelaAjustes: View {
             else { avisoParental = "Senha errada."; senha = "" }
         } else {
             guard Parental.conferir(senha) else {
-                avisoParental = Parental.segundosDeBloqueio > 0 ? "Muitas tentativas. Aguarde \\(Parental.segundosDeBloqueio)s." : "Senha atual errada."
+                avisoParental = Parental.segundosDeBloqueio > 0 ? "Muitas tentativas. Aguarde \(Parental.segundosDeBloqueio)s." : "Senha atual errada."
                 senha = ""
                 return
             }
