@@ -18,7 +18,7 @@ struct SemListaView: View {
 
     private var textoDeAjuda: String {
         if !temAlgumaLista {
-            return "Bem-vindo ao Saimo! Para começar, adicione uma lista M3U (só o link já basta), uma lista com usuário e senha, o endereço de uma lista do Saimo ou um addon HTTP Stremio."
+            return "Bem-vindo ao Prisma TV! Para começar, adicione uma lista M3U (só o link já basta), uma lista com usuário e senha, o endereço de uma lista do Saimo ou um addon HTTP Stremio."
         }
         return secao == .canais
             ? "Verifique a sua conexão com a internet ou adicione listas em Ajustes."
