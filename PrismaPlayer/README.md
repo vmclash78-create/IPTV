@@ -271,7 +271,7 @@ filme usa a posição. Canal remontado pelo ffmpeg (HEVC em TS, DASH) não tem
 régua: o celular toca o som sem o acerto fino.
 
 ```bash
-./build.sh        # monta build/Saimo TV.app
+./build.sh        # monta build/Prisma TV.app
 ./make_dmg.sh     # gera o DMG
 ```
 
