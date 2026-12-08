@@ -1,5 +1,5 @@
 # PRISMA TV — LISTA DE CANAIS
-# Atualizado em: 2026-12-08 14:26:47 UTC
+# Atualizado em: 2026-12-08 17:02:26 UTC
 # Auditoria completa: sem /error.txt, sem links mortos, failover ordenado
 # ──────────────────────────────────────────────────────────
 
@@ -4859,3 +4859,8 @@ logo: https://i.imgur.com/Yp3dbJo.png
 categoria: Educação
 fonte: http://flash.softhost.com.br:1935/ufg/tvufgweb/playlist.m3u8
 qualidade: Fonte pública · IPTV-com Brasil (curadoria PT-BR)
+
+canal: Canal Libras
+categoria: Acessibilidade
+fonte: https://canallibras-stream.ebc.com.br/mux_video_ts/index-1.m3u8
+qualidade: FHD · Stream Oficial
