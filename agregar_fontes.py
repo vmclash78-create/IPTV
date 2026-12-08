@@ -62,12 +62,6 @@ EXTERNAL_M3U_SOURCES = [
         "country": None,
         "auto_import": False,  # descoberta complementar; sem importação cega
     },
-    {
-        "url": "https://github.com/iptv-com/iptv/raw/refs/heads/main/lists/brazil.m3u",
-        "label": "IPTV-com Brasil (curadoria PT-BR)",
-        "country": None,
-        "auto_import": True,
-    },
 ]
 
 # Normaliza os grupos mais comuns das playlists externas para a navegação PT-BR.
