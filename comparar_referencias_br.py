@@ -6,7 +6,6 @@ ausentes e submetê-las à revisão da política em docs/POLITICA_CANAIS_BR.md.
 """
 from __future__ import annotations
 
-import re
 import urllib.request
 from pathlib import Path
 
