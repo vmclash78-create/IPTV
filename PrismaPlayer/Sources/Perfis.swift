@@ -1,6 +1,7 @@
 import AppKit
 import CryptoKit
 import Foundation
+import Security
 
 /// Perfis: cada um com os seus favoritos, onde parou, recentes e último canal;
 /// listas, fontes e ajustes são do aparelho todo. Contrato comum dos apps em
@@ -221,32 +222,99 @@ enum Perfis {
     static func imagem(_ avatar: String) -> NSImage? {
         guard avatares.contains(avatar),
               let url = Bundle.main.url(forResource: avatar, withExtension: "png", subdirectory: "avatares") else { return nil }
-        return NSImage(contentsOf: url)
-    }
-}
-
-/// Controle parental: a senha que libera o conteúdo adulto. Padrão 0000,
-/// trocável nos Ajustes; vale para o aparelho todo. No Kids nunca destranca.
+        return NSImage(contentsOf/// Controle parental para conteúdo adulto. A senha nunca é gravada em
+/// UserDefaults: somente o seu SHA-256 é armazenado no Keychain do macOS.
 enum Parental {
-    static let padrao = "0000"
-    private static let chave = "parental.senha"
+    static let tamanhoMinimo = 6
+    static let maxTentativas = 5
+    private static let service = "br.com.prismatv.controle-parental"
+    private static let account = "senha-adulto"
+    private static let chaveTentativas = "parental.tentativas"
+    private static let chaveBloqueio = "parental.bloqueio-ate"
 
     private static func hash(_ senha: String) -> String {
-        SHA256.hash(data: Data("saimo-parental:\(senha)".utf8)).map { String(format: "%02x", $0) }.joined()
+        SHA256.hash(data: Data("prismatv-parental-v2:\\(senha)".utf8))
+            .map { String(format: "%02x", $0) }.joined()
     }
 
-    static var ehPadrao: Bool { (UserDefaults.standard.string(forKey: chave) ?? "").isEmpty }
+    private static func senhaValida(_ senha: String) -> Bool {
+        senha.count >= tamanhoMinimo && senha.count <= 32 && senha.allSatisfy(\\.isNumber)
+    }
+
+    private static func senhaGuardada() -> String? {
+        let query: [String: Any] = [
+            kSecClass as String: kSecClassGenericPassword,
+            kSecAttrService as String: service,
+            kSecAttrAccount as String: account,
+            kSecReturnData as String: true,
+            kSecMatchLimit as String: kSecMatchLimitOne,
+        ]
+        var resultado: CFTypeRef?
+        guard SecItemCopyMatching(query as CFDictionary, &resultado) == errSecSuccess,
+              let dados = resultado as? Data else { return nil }
+        return String(data: dados, encoding: .utf8)
+    }
+
+    private static func guardar(_ valor: String) -> Bool {
+        let dados = Data(valor.utf8)
+        let chave: [String: Any] = [
+            kSecClass as String: kSecClassGenericPassword,
+            kSecAttrService as String: service,
+            kSecAttrAccount as String: account,
+        ]
+        let atualizacao: [String: Any] = [kSecValueData as String: dados]
+        let status = SecItemUpdate(chave as CFDictionary, atualizacao as CFDictionary)
+        if status == errSecSuccess { return true }
+        guard status == errSecItemNotFound else { return false }
+        var novo = chave
+        novo[kSecValueData as String] = dados
+        return SecItemAdd(novo as CFDictionary, nil) == errSecSuccess
+    }
+
+    static var senhaConfigurada: Bool { senhaGuardada() != nil }
+    /// Mantido para compatibilidade da tela existente: agora significa que falta configurar.
+    static var ehPadrao: Bool { !senhaConfigurada }
+
+    static var segundosDeBloqueio: Int {
+        let ate = UserDefaults.standard.double(forKey: chaveBloqueio)
+        return max(0, Int(ceil(ate - Date().timeIntervalSince1970)))
+    }
+
+    private static func limparTentativas() {
+        UserDefaults.standard.removeObject(forKey: chaveTentativas)
+        UserDefaults.standard.removeObject(forKey: chaveBloqueio)
+    }
+
+    private static func registrarFalha() {
+        let defaults = UserDefaults.standard
+        let total = defaults.integer(forKey: chaveTentativas) + 1
+        if total >= maxTentativas {
+            defaults.set(Date().addingTimeInterval(60).timeIntervalSince1970, forKey: chaveBloqueio)
+            defaults.set(0, forKey: chaveTentativas)
+        } else {
+            defaults.set(total, forKey: chaveTentativas)
+        }
+    }
+
+    @discardableResult
+    static func configurar(nova: String) -> Bool {
+        guard senhaValida(nova) else { return false }
+        let salva = guardar(hash(nova))
+        if salva { limparTentativas() }
+        return salva
+    }
 
     static func conferir(_ senha: String) -> Bool {
-        if Perfis.kidsAtivo { return false }
-        let guardada = UserDefaults.standard.string(forKey: chave) ?? ""
-        return guardada.isEmpty ? senha == padrao : hash(senha) == guardada
+        guard !Perfis.kidsAtivo, segundosDeBloqueio == 0,
+              let guardada = senhaGuardada() else { return false }
+        let confere = hash(senha) == guardada
+        if confere { limparTentativas() } else { registrarFalha() }
+        return confere
     }
 
     static func trocar(atual: String, nova: String) -> Bool {
-        guard conferir(atual), nova.count == 4, nova.allSatisfy(\.isNumber) else { return false }
-        UserDefaults.standard.set(hash(nova), forKey: chave)
-        return true
+        guard conferir(atual) else { return false }
+        return configurar(nova: nova)
     }
 }
 
