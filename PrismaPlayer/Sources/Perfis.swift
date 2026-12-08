@@ -222,7 +222,11 @@ enum Perfis {
     static func imagem(_ avatar: String) -> NSImage? {
         guard avatares.contains(avatar),
               let url = Bundle.main.url(forResource: avatar, withExtension: "png", subdirectory: "avatares") else { return nil }
-        return NSImage(contentsOf/// Controle parental para conteúdo adulto. A senha nunca é gravada em
+        return NSImage(contentsOf: url)
+    }
+}
+
+/// Controle parental para conteúdo adulto. A senha nunca é gravada em
 /// UserDefaults: somente o seu SHA-256 é armazenado no Keychain do macOS.
 enum Parental {
     static let tamanhoMinimo = 6
@@ -233,12 +237,12 @@ enum Parental {
     private static let chaveBloqueio = "parental.bloqueio-ate"
 
     private static func hash(_ senha: String) -> String {
-        SHA256.hash(data: Data("prismatv-parental-v2:\\(senha)".utf8))
+        SHA256.hash(data: Data("prismatv-parental-v2:\(senha)".utf8))
             .map { String(format: "%02x", $0) }.joined()
     }
 
     private static func senhaValida(_ senha: String) -> Bool {
-        senha.count >= tamanhoMinimo && senha.count <= 32 && senha.allSatisfy(\\.isNumber)
+        senha.count >= tamanhoMinimo && senha.count <= 32 && senha.allSatisfy(\.isNumber)
     }
 
     private static func senhaGuardada() -> String? {
@@ -272,7 +276,6 @@ enum Parental {
     }
 
     static var senhaConfigurada: Bool { senhaGuardada() != nil }
-    /// Mantido para compatibilidade da tela existente: agora significa que falta configurar.
     static var ehPadrao: Bool { !senhaConfigurada }
 
     static var segundosDeBloqueio: Int {
