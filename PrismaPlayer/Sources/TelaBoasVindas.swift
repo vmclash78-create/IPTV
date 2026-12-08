@@ -31,9 +31,9 @@ struct TelaBoasVindas: View {
                 cartao(destaque: false) {
                     Text("Entrar sem login").font(.escalado(30, weight: .bold))
                     (Text("A conta não é obrigatória. ").bold()
-                     + Text("Dá para usar o Saimo TV inteiro sem entrar: tudo fica guardado só neste computador."))
+                     + Text("Dá para usar o Prisma TV inteiro sem entrar: tudo fica guardado só neste computador."))
                         .font(.escalado(16)).foregroundStyle(Tema.textoSecundario).padding(.top, 6)
-                    Text("Crie a conta quando quiser, em Ajustes > Conta Saimo.")
+                    Text("Crie a conta quando quiser, em Ajustes > Conta Prisma TV.")
                         .font(.escalado(16)).foregroundStyle(Tema.textoSecundario)
                     Button {
                         UserDefaults.standard.set(true, forKey: Self.chave)
