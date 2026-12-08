@@ -1,4 +1,4 @@
-#Amor	2026	0	6
+#Amor	2026	0	10
 #blackAF		0	8
 (Des)encanto	2018	0	50
 (fdp)		0	13
@@ -61,8 +61,8 @@
 24 Horas pra Redecorar		0	37
 24 Horas: O Legado		0	12
 24 em 24: O Último Chef de Pé	2024	0	17
-25 Anos de Você		0	20
 25 Anos de Você	2026	0	7
+25 Anos de Você		0	20
 28 Dias Assombrados		0	6
 3 Palavrinhas		0	30
 3 Tonelada$: Assalto ao Banco Central	2022	0	3
@@ -75,7 +75,7 @@
 365 Days To The Wedding		0	12
 365 Repita o Ano		0	24
 38 Police Squad		0	16
-3D Kanojo: Real Girl		0	20
+3D Kanojo: Real Girl		0	21
 3Hz		0	13
 3x Artico O Alerta do Gelo		0	3
 4 Blocks Zero		0	4
@@ -105,6 +105,7 @@
 7 Seeds		0	35
 72 Animais Perigosos - America Latina		0	12
 72 Animais Perigosos: Ásia		0	24
+7O3X Fastest Finger First		0	12
 7Seeds		0	23
 7th Time Loop: The Villainess Enjoys a Carefree Life Married to Her Worst Enemy!	2024	0	23
 8 Days		0	8
@@ -115,9 +116,10 @@
 8 em Istambul - Bir Baskadir		0	8
 86		0	11
 86 EIGHTY-SIX	2021	0	46
+9 Anos de Você		0	8
 9-1-1	2018	0	151
-9-1-1: Lone Star	2020	0	72
-9-1-1: Nashville	2025	0	18
+9-1-1: Lone Star	2020	1	72
+9-1-1: Nashville	2025	1	18
 90 Dias Na Cama: Tô na Caça		1	15
 90 Dias Na Cama: Tô na Caça!	2025	1	15
 90 Dias Para Casar		1	165
@@ -149,7 +151,7 @@
 トランスフォーマー スーパーリンク		1	38
 兰香如故·花胜秋宴		1	2
 坂本ですが？		1	11
-百日成王	2026	1	25
+百日成王	2026	1	26
 隐身的名字		1	13
 隠の王		1	25
 颜不由心		1	19

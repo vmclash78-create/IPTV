@@ -5,7 +5,7 @@ E Não Sobrou Nenhum		0	3
 E Se voce Amar Demais - Ya Çok Seversen		0	13
 E.T. - Edu e Tatá	2026	0	10
 EDENS ZERO	2021	0	25
-EF - A Tale of Memories		0	24
+EF - A Tale of Memories		0	25
 ELES	2021	0	28
 ER: Plantão Médico	1994	0	332
 ERASED		0	10
@@ -36,14 +36,14 @@ Ed Stafford: O Sobrevivente		0	23
 Ed Stafford: O Sobrevivente	2014	0	17
 Ed Stafford: Vida de Cigano		0	2
 Eden		0	8
-Eden of the East		0	11
+Eden of the East		0	12
 Edição de Amanhã		0	90
 Educando Através da Música		0	6
 Efeitos Colaterais		0	10
 Efeitos Colaterais	2025	0	10
 Ego		0	13
-Ei Arnold!	1996	0	100
-Eikyuu Shounen: Eternal Boys		0	11
+Ei Arnold!	1996	0	104
+Eikyuu Shounen: Eternal Boys		0	12
 Einstein		0	33
 Einstein	2017	0	33
 Eizouken ni wa Te wo Dasu na		0	12
@@ -66,7 +66,7 @@ Elas por Elas	1982	0	170
 Ele Não		0	12
 Electric Bloom A Melhor Banda do Mundo		0	17
 Electric Bloom: A Melhor Banda do Mundo	2025	0	13
-Elegant Yokai Apartment Life		0	1
+Elegant Yokai Apartment Life		0	2
 Eleita		0	7
 Elementar		0	153
 Elementary		0	152
@@ -97,8 +97,8 @@ Em Busca de Vingança	2022	0	12
 Em Busca de um Chefe		0	12
 Em Busca de um Chefe	2021	0	11
 Em Busca de uma Filha	2024	0	2
-Em Busca do Amor		0	8
 Em Busca do Amor	2026	0	8
+Em Busca do Amor		0	8
 Em Busca do Unicórnio		0	10
 Em Casa com Tyson Fury		0	19
 Em Coma		0	50
@@ -140,10 +140,10 @@ Encontro Inesperado - Darısı Başımıza		1	5
 Encontro Selvagem com Coyote Peterson		1	18
 Encontros Extraterrestres	2023	1	4
 Encontros com Extraterrestres: Fato ou Ficção?	2024	1	7
-Endride		1	23
+Endride		1	43
 Endro~!		1	9
-Enemies With Benefits		1	5
 Enemies With Benefits	2026	1	10
+Enemies With Benefits		1	5
 Enfermeira		1	4
 Enfermeira	2023	1	4
 Enfermeira Exorcista		1	6
@@ -163,7 +163,7 @@ Enloqueciendo Contigo		1	20
 Enloqueciendo contigo	2025	1	20
 Enquanto Você Dormia		1	16
 Enredos da Liberdade O Grito do Samba pela Democracia		1	5
-Ensemble Stars!		1	24
+Ensemble Stars!		1	25
 Entourage: Fama e Amizade	2004	1	96
 Entrapped		1	6
 Entre Casamentos		1	8
@@ -191,7 +191,7 @@ Entre os Nossos Passos		1	2
 Entre os Nossos Passos	2026	1	8
 Entrelinhas Pontilhadas	2021	1	6
 Entrevista com o Vampiro	2022	1	22
-Entrevías	2022	1	32
+Entrevías	2022	1	33
 Então é Amor	2026	1	51
 Enxame		1	7
 Enxame	2023	1	7
@@ -207,8 +207,8 @@ Era uma Segunda Vez	2019	1	4
 Era uma Vez em Istambul - Bir Zamanlar Istanbul		1	16
 Era uma Vez no País das Maravilhas		1	9
 Era uma vez em Chipre -Bir Zamanlar Kıbrıs		1	21
-Erementar Gerad		1	25
-Eren the Southpaw		1	10
+Erementar Gerad		1	26
+Eren the Southpaw		1	20
 Ergo Proxy		1	44
 Eric		1	6
 Eric	2024	1	6
@@ -306,19 +306,19 @@ Estranho Amor		2	5
 Estranho Amor	2024	2	5
 Estranho Poder		2	82
 Estranho Poder	2023	2	17
-Estranho: Contos de Junji Ito para Noites Intranquilas		2	3
 Estranho: Contos de Junji Ito para Noites Intranquilas	2026	2	4
+Estranho: Contos de Junji Ito para Noites Intranquilas		2	4
 Estrela Distante - Yildizlar Bana Uzak		2	4
 Estrela da Casa		2	105
 Estrela do Pastor - Coban Yildiz		2	16
 Estrela fascinante Patrine		2	52
 Estrela-Guia		2	83
 Estrelas da Música		2	8
-Estrelas no Altar: Anele & Buzza		2	4
 Estrelas no Altar: Anele & Buzza	2026	2	4
+Estrelas no Altar: Anele & Buzza		2	4
 Estudos Sociais Crescendo na Era Digital		2	5
 Estética		2	100
-Eta Mundo Melhor		2	220
+Eta Mundo Melhor		2	221
 Eternal Yesterday		2	8
 Eternamente Apaixonados		2	120
 Ethan o Caminhão Basculante	2017	2	26
@@ -372,7 +372,7 @@ Euphoria	2019	3	26
 Eureka		3	64
 Eva Longoria: Em Busca da Espanha		3	8
 Eva, a Coruja		3	9
-Even a Replica Can Fall in Love		3	23
+Even a Replica Can Fall in Love		3	24
 Everlasting Longing		3	30
 Everwood: Uma Segunda Chance	2002	3	89
 Every Witch Way		3	80
@@ -389,7 +389,7 @@ Exagerado		3	33
 Exagerado	2026	3	1
 Exception		3	8
 Exclusive Love		3	12
-Exhumed		3	10
+Exhumed		3	11
 Exilados - Surgunler		3	10
 Exilio em Azul - Maviye Sürgün		3	21
 Expatriadas		3	6
@@ -420,7 +420,7 @@ Extraordinária	2023	3	16
 Extraordinária Você		3	64
 Extrapolations: Um Futuro Inquietante		3	8
 Extremamente Inadequado!	2024	3	5
-Extreme Hearts		3	8
+Extreme Hearts		3	9
 Extremistas.br		3	8
 Extremistas.br	2023	3	3
 Exumação: A História Não Acabou		3	10
@@ -428,7 +428,7 @@ Eye Love You	2024	3	5
 Eyeshield 21		3	290
 Ezel		3	212
 e o Bebê!		3	8
-elDLIVE		3	1
+elDLIVE		3	2
 encanto		3	50
 exception	2022	3	8
 É Amor ou Falsidade		3	8
@@ -442,7 +442,7 @@ exception	2022	3	8
 É o Bruno!		3	8
 Élite Historias Breves- Samuel Omar		3	3
 Élite Historias Breves: Patrick		3	3
-Éramos Seis		3	162
+Éramos Seis		3	216
 Étoile: a Dança das Estrelas		3	8
 Êta Mundo Bom!		3	100
 Êta Mundo Bom!	2016	3	187

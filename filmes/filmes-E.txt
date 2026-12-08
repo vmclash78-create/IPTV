@@ -100,13 +100,13 @@ Echo	dub=18:238603
 Echo Boomers: A Geração Esquecida (2020)	dub=18:558574,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777097.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/21319.mp4	leg=20:154819,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788299.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/70850.mp4
 Echo Valley (2025)	dub=18:1097311,20:263334,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785174.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/55678.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782406.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/44459.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788327.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/70854.mp4
 Eclipse	dub=18:1557793
-Eclipse Mortal	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803695.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3459.mp4
+Eclipse Mortal	dub=18:244839,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803695.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3459.mp4
 Eclipse Mortal (2000)	dub=18:2787,20:275387
 Eclipse Total	dub=18:11929,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778518.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25551.mp4
 Ecos de um Crime (2022)	dub=18:842052,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783697.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/48591.mp4	leg=20:154817,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788378.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/70865.mp4
 Ecos do Além (1999)	dub=18:11601,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783397.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/48601.mp4
 Ecos do Além 2	dub=18:34734
-Ecos do Passado	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778191.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25561.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788353.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/70859.mp4
+Ecos do Passado	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778191.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25561.mp4	leg=18:174412.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788353.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/70859.mp4
 Ecos do Passado (2021)	dub=18:844227,20:227987
 Ed Sheeran: Jumpers for Goalposts (2015)	dub=20:64793
 Ed Stafford Desafio em Família	dub=18:632037	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788431.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/70875.mp4
@@ -151,13 +151,13 @@ Ehrengard: A Ninfa do Lago (2023)	dub=18:1113448,20:159326,http://encontreaquix.
 Ei Arnold! Na Selva: O Filme	dub=18:439058
 Eiffel (2021)	dub=18:655082,20:113132,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782080.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/41962.mp4	leg=20:154827,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788482.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/70941.mp4
 Eike: Tudo ou Nada (2022)	dub=18:875295,20:145885	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788517.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/70957.mp4
-Eileen	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788752.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/70952.mp4
+Eileen	leg=18:481372.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788752.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/70952.mp4
 Einstein e a Bomba (2024)	dub=18:1168709,20:239532,20:220527,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785238.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/55688.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788549.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/70947.mp4
 Eko	leg=18:1070186.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788791.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/70963.mp4
 El	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788454.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71014.mp4
 El (2021)	leg=20:154829
 El ABC del amor	dub=18:268659
-El Ascensor	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780891.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35784.mp4
+El Ascensor	dub=18:409722,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780891.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35784.mp4
 El Camino: A Breaking Bad Film (2019)	dub=18:559969,20:2288,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778212.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25565.mp4
 El Chanfle	dub=18:96424
 El Chicano: O Mito (2019)	dub=18:547590,20:40649,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778276.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25573.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788848.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/70973.mp4
@@ -191,7 +191,7 @@ El satánico	dub=18:331086
 El ser querido	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802324.mp4
 El vestido	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806349.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806426.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806296.mp4
 El vestido (2022)	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806280.mp4
-Ela	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778300.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25575.mp4
+Ela	dub=18:1017049,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778300.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25575.mp4
 Ela 2013 (2013)	dub=20:272683
 Ela Dança, Eu Danço (2006)	dub=18:9762,20:275391
 Ela Dança, Eu Danço 2 (2008)	dub=18:8328,20:275392
@@ -225,6 +225,7 @@ Eldorado	dub=18:93030
 Eldorado - Mengele Vivo ou Morto?	dub=18:688290
 Ele Acredita em Papai Noel! (2022)	dub=18:1053110,20:146767,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782051.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/41903.mp4	leg=20:154835,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788712.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71059.mp4
 Ele Disse	dub=18:574547,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775922.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/14801.mp4
+Ele Disse, Ela Disse	dub=18:17956
 Ele Esta Viciado Nela	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799105.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/303405.mp4
 Ele Está Lá Fora (2018)	dub=20:278431
 Ele Está de Volta	dub=18:318917,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775555.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775943.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/14805.mp4
@@ -237,15 +238,16 @@ Ele disse, ela disse: Blake Lively contra Justin Baldoni (2025)	dub=18:1455244,2
 Ele e as Três Noviças	dub=18:18694
 Ele é Demais (2021)	dub=18:347626,20:65522,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785332.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/55701.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775592.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/14813.mp4	leg=20:154834,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788733.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71064.mp4
 Ele é Um Gato! (2023)	dub=18:984185,20:260901,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782077.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/41908.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788381.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71074.mp4
-Electra	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778398.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25589.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788445.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71085.mp4
+Electra	dub=18:1029555,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778398.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25589.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788445.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71085.mp4
 Electra (2024)	dub=18:516940,20:273327
+Elefante	dub=18:1145974
 Elefante (2011)	dub=18:1702678,20:42747
 Elefante [665135]	dub=18:665135
 Elefantes Fantasmas	dub=18:1451867	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794473.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/99514.mp4
 Eleições (2018)	dub=18:544484
 Elektra	dub=18:9947,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803761.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3467.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802281.mp4
 Elementa (2020)	dub=18:715930,20:73701
-Elementos	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784979.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/55709.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2773965.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9410.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788414.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71080.mp4
+Elementos	dub=18:1077430,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784979.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/55709.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2773965.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9410.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788414.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71080.mp4
 Elementos (2023)	dub=18:976573,20:159318
 Elementos Naturais	dub=18:726197
 Elena Sabe (2023)	dub=18:948038,20:180000,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785363.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/55704.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778422.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25594.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788513.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71095.mp4
@@ -315,10 +317,10 @@ Em Busca da Justiça (2015)	dub=20:153382
 Em Busca da Liberdade	dub=18:346684,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794951.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/250819.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794804.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/250466.mp4
 Em Busca da Liberdade [47562]	dub=18:47562
 Em Busca da Terra do Nunca	dub=18:866
-Em Busca da Verdade	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795213.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/250814.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794864.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/250468.mp4
+Em Busca da Verdade	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795213.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/250814.mp4	leg=18:1115142.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794864.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/250468.mp4
 Em Busca da Verdade (2019)	dub=20:292597
 Em Busca da Verdade: A História de Amanda Knox	dub=18:1534081
-Em Busca da Vitória	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803439.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3483.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794874.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/249219.mp4
+Em Busca da Vitória	dub=18:30069,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803439.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3483.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794874.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/249219.mp4
 Em Busca da Vitória (2019)	dub=18:608813,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804627.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/251419.mp4,20:40653
 Em Busca de 'Ohana (2021)	dub=18:644092,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803862.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3479.mp4
 Em Busca de Justiça	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805105.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/307659.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799642.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/307674.mp4
@@ -330,14 +332,14 @@ Em Busca de Vingança (2017)	dub=18:390051,http://encontreaquix.org:80/movie/3ll
 Em Busca de Zoe (2019)	dub=18:602198,20:920,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778597.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25654.mp4
 Em Busca de um Caminho	dub=18:59468
 Em Busca de um Lar (2013)	dub=18:232175,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778535.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25640.mp4
-Em Busca de um Milagre	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778580.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25649.mp4
+Em Busca de um Milagre	dub=18:25248,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778580.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25649.mp4
 Em Busca de um Milagre (2020)	dub=18:699060,20:42299
-Em Busca do Amor	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794416.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/98879.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794629.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/98993.mp4
+Em Busca do Amor	dub=18:42819,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794416.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/98879.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794629.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/98993.mp4
 Em Busca do Anel Perdido (2023)	dub=18:911252,20:249101,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774642.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11963.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788434.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71150.mp4
 Em Busca do Barco Perdido (2021)	dub=18:731110,20:238949,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774609.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11959.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788528.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71164.mp4
 Em Busca do Bilhete Premiado (2022)	dub=18:1034337,20:145754,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785067.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/55717.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777138.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/21324.mp4	leg=20:154842,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788589.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71174.mp4
 Em Busca do Castelo Dourado (2019)	dub=18:561557,20:42540,20:40818
-Em Busca do Cálice Sagrado	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781183.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36913.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788562.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71169.mp4
+Em Busca do Cálice Sagrado	dub=18:996897,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781183.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36913.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788562.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71169.mp4
 Em Busca do Cálice Sagrado (2022)	dub=20:254203
 Em Busca do Enfermeiro da Noite (2022)	dub=18:1018647,20:145743,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785122.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/55725.mp4
 Em Busca do Enfermeiro da Noite LEG (2022)	leg=20:145949
@@ -383,7 +385,7 @@ Em Guerra com o Vovô (2020)	dub=18:425001,20:42300,http://encontreaquix.org:80/
 Em Lados Opostos	dub=18:553425
 Em Meus Sonhos (2015)	dub=18:266353,20:298759,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801148.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/313977.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801274.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/313938.mp4
 Em Má Companhia	dub=18:3132
-Em Nome da Honra	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778648.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25663.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788737.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71205.mp4
+Em Nome da Honra	dub=18:18670,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778648.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25663.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788737.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71205.mp4
 Em Nome da Honra (2023)	dub=18:958219,20:252968
 Em Nome da Lei	dub=18:359806,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782437.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/44464.mp4
 Em Nome de Deus	dub=18:8094
@@ -427,7 +429,7 @@ Em Um Relacionamento Sério (2018)	dub=18:448447,20:42301,http://encontreaquix.o
 Em Uma Ilha Bem Distante	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782158.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/41922.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788468.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71236.mp4
 Em Uma Ilha Bem Distante (2023)	dub=20:151170
 Em busca de Sheela (2021)	dub=18:816836,20:73702
-Em seu lugar	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775770.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775798.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/14841.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788438.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71231.mp4
+Em seu lugar	dub=18:11931,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775770.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775798.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/14841.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788438.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71231.mp4
 Em seu lugar (2018)	dub=20:285390
 Em um Bairro de Nova York (2021)	dub=18:467909,20:42687,20:126609,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778183.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25677.mp4	leg=20:154857
 Em um Passe de Mágica (2022)	dub=18:821119,20:129902,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775827.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/14846.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788501.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71241.mp4
@@ -444,22 +446,22 @@ Embattled	dub=18:592643,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/
 Embattled: Dias de Luta (2020)	dub=20:65492
 Emblema da Fe	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805328.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/40780.mp4
 Emblema de Fé	dub=18:543515
-Emboscada	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803631.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3507.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788650.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71261.mp4
+Emboscada	dub=18:828109,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803631.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3507.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788650.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71261.mp4
 Emboscada (2022)	dub=18:766907,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805116.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/300814.mp4,20:91159	leg=20:154853
 Emboscada (2023)	dub=18:507250,20:238971
 Emboscada Selvagem (2025)	dub=20:306491
 Embriagado de Amor (2002)	dub=18:8051,20:2585,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781920.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/41937.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788674.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71271.mp4
-Emergência	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775945.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/14852.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788739.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71287.mp4
+Emergência	dub=18:819309,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775945.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/14852.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788739.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71287.mp4
 Emergência (2022)	dub=18:1028884,20:125361
 Emicida: AmarElo - É Tudo Pra Ontem (2020)	dub=18:765613
 Emilia Pérez (2024)	dub=18:974950,20:297247,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796484.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796496.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/255433.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/255489.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/40596.mp4,20:254912
 Emily the Criminal	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777165.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/21329.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788717.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71281.mp4
 Emily the Criminal (2022)	dub=20:145879
 Emily the Criminal LEG (2022)	leg=20:145986
-Emma	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775529.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/14861.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799441.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/307283.mp4
+Emma	dub=18:12254,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775529.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/14861.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799441.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/307283.mp4
 Emma (2020)	dub=18:556678,20:42067
 Emma: Uma Menina de Fé	dub=18:554579
-Emmanuelle	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778241.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25690.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788769.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71292.mp4
+Emmanuelle	dub=18:976576,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778241.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25690.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788769.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71292.mp4
 Emmanuelle (2024)	dub=18:24402,20:277881
 Emmanuelle 2 - Antivirgem	dub=18:28209
 Emmanuelle 4 – E Sua forma de Amar	dub=18:40978
@@ -499,7 +501,7 @@ Encontrando um Amor no Natal	dub=18:1213628,http://encontreaquix.org:80/movie/3l
 Encontrando um Propósito (2021)	dub=18:943049,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778344.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25707.mp4	leg=20:154855,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788664.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71332.mp4
 Encontro	dub=18:694774
 Encontro Arriscado (2021)	dub=18:890244,20:238947,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782464.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/44469.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788687.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71337.mp4
-Encontro Com A Morte	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777284.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/21343.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788708.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71342.mp4
+Encontro Com A Morte	dub=18:15543,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777284.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/21343.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788708.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71342.mp4
 Encontro Com A Morte (2020)	dub=18:777236
 Encontro Com o Ditador (2024)	dub=18:1257400	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788731.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71347.mp4
 Encontro Criminoso (2019)	dub=18:666139,20:287483,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782493.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/44473.mp4
@@ -520,7 +522,7 @@ Encontro de Natal (2020)	dub=18:744952,http://encontreaquix.org:80/movie/3llohwk
 Encontro por Acaso	dub=18:795980,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775799.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/14900.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788844.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71367.mp4
 Encontro às Escuras	dub=18:918
 Encontro.com	dub=18:416530
-Encontros	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785354.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/55749.mp4,20:126637,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780579.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35803.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788419.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71377.mp4
+Encontros	dub=18:387586,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785354.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/55749.mp4,20:126637,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780579.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35803.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788419.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71377.mp4
 Encontros (2021)	dub=18:153
 Encontros [728526]	dub=18:728526
 Encontros ao Acaso (2019)	dub=18:610781,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778399.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25716.mp4
@@ -532,7 +534,7 @@ Encounter	dub=18:529483
 EncrenCão (2019)	dub=18:570480,20:42304,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803698.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3512.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801299.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/313939.mp4
 Encruzilhada (2013)	dub=18:158426,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803800.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3525.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788471.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71390.mp4
 Encurralado	dub=18:839
-Encurralados	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801611.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777226.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/21334.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788505.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71394.mp4
+Encurralados	dub=18:356334,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801611.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777226.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/21334.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788505.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71394.mp4
 Encurralados (2007)	dub=18:13250	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797148.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301088.mp4
 Encurralados (2023)	dub=18:944152,20:151932
 Encurralados em Veneza	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783570.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/48629.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788612.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71410.mp4
@@ -565,7 +567,7 @@ Engula me Inteiro Swallow Me Whole	leg=http://encontreaquix.org:80/movie/3llohwk
 Enigma	dub=18:10491,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778479.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25730.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788395.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71449.mp4
 Enigma do Poder (1999)	dub=18:21430
 Enigmas de um Crime	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799564.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/306331.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797173.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301089.mp4
-Enjaulada	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783601.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/48634.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788420.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71455.mp4
+Enjaulada	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783601.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/48634.mp4	leg=18:1202944.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788420.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71455.mp4
 Enjaulada [353979]	dub=18:353979
 Enjaulado	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783655.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/48643.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788446.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71459.mp4
 Enjaulado (1997)	dub=20:152925	leg=18:265569.mp4?lang=leg
@@ -576,7 +578,7 @@ Enola Holmes 3 (2026)	dub=18:1202033,20:301180,http://encontreaquix.org:80/movie
 Enquanto Ela Dorme (2019)	dub=18:655426,20:249103,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783676.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/48644.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788510.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71469.mp4
 Enquanto Ela Está Fora (2008)	dub=18:15749,20:152926,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778509.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25734.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788542.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71472.mp4
 Enquanto Estivermos Juntos (2020)	dub=18:585244,20:42306,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803834.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3526.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797199.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301090.mp4
-Enquanto Houver Amor	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778206.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25743.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788636.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71483.mp4
+Enquanto Houver Amor	dub=18:139997,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778206.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25743.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788636.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71483.mp4
 Enquanto Houver Amor (2019)	dub=18:537140,20:308470
 Enquanto Houver Esperança (2015)	dub=18:493511,20:71595,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781944.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/41942.mp4
 Enquanto Somos Jovens (2015)	dub=18:252512
@@ -645,13 +647,13 @@ Entre Idas E Vindas	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/
 Entre Idas e Vindas (2016)	dub=20:283643
 Entre Inimigos	dub=18:78215
 Entre Irmãos (2009)	dub=18:7445,20:2289.mkv,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778326.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25760.mp4
-Entre Irmãs	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778438.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25774.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788783.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71587.mp4
+Entre Irmãs	dub=18:800104,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778438.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25774.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788783.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71587.mp4
 Entre Irmãs (2017)	dub=20:254938
 Entre Lobos 2026 - Só o Crime Está Seguro (2026)	dub=18:1766669,20:306229,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801510.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/314379.mp4
-Entre Mentiras e Segredos	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782599.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/44492.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788812.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71592.mp4
+Entre Mentiras e Segredos	dub=18:672489,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782599.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/44492.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788812.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71592.mp4
 Entre Mentiras e Segredos (2021)	dub=18:46503,20:236550
 Entre Montanhas (2025)	dub=18:950396,20:255254,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785421.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/55757.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783699.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/48648.mp4	leg=20:261313,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788398.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71598.mp4
-Entre Mortos e Vivos	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085066.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085591.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085622.mp4
+Entre Mortos e Vivos	dub=18:1063882,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085066.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085591.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085622.mp4
 Entre Mulheres (2022)	dub=18:777245,20:157951,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778387.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25765.mp4	leg=20:154880,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788462.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71608.mp4
 Entre Mundos (2018)	dub=18:500921,20:64875,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803440.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3533.mp4
 Entre Nesta Dança Hip Hop no Pedaço	dub=18:14114,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778412.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25769.mp4
@@ -691,12 +693,12 @@ Entrevista Com o Vampiro (1994)	dub=18:628,20:2290.mkv,20:152929,http://encontre
 Entrevista com Deus (2018)	dub=18:534338,20:2590,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805354.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/40794.mp4
 Entrevista com Hitman	dub=18:118737
 Entrevista com o Demônio (2024)	dub=18:938614,20:247330,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785451.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/55762.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783722.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/48650.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788685.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71649.mp4
-Então é Natal	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795804.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/468.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788727.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71660.mp4
+Então é Natal	dub=18:878417,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795804.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/468.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788727.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71660.mp4
 Enviado do Céu	dub=18:412524
 Envolvidos com o Perigo	dub=18:20859
 Enxame	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775800.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/14942.mp4	leg=18:1402293.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788707.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71654.mp4
 Enxame (2020)	dub=18:760484
-Enzo	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788782.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71669.mp4
+Enzo	leg=18:1277872.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788782.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71669.mp4
 Epa! Cade o Noe? (2015)	dub=18:326215,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2773979.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9470.mp4
 Epa! Cade o Noe? 2 (2020)	dub=18:587562,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774013.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9474.mp4
 Epidemia	dub=18:6950,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778192.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25792.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794673.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/249874.mp4
@@ -711,7 +713,7 @@ Equipe Assassina (2019)	dub=20:40866
 Era Só Uma Brincadeira (2019)	dub=18:586044,20:40656,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783432.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/48668.mp4
 Era Tarde Demais para Pedir Perdão	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794727.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/97819.mp4
 Era Tarde Demais para Perdir Perdão Dublado	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802569.mp4
-Era Uma Vez	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778173.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25787.mp4
+Era Uma Vez	dub=18:39393,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778173.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25787.mp4
 Era Uma Vez Brasília	dub=18:426420
 Era Uma Vez Carnaval (2023)	dub=18:1091245,20:151040
 Era Uma Vez Em Roma	dub=18:612298,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782027.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/41953.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788432.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71679.mp4
@@ -817,7 +819,7 @@ Escrito nas Estrelas (1993)	dub=18:260448,20:285413
 Escrito nas Estrelas (2001)	dub=18:9778
 Escritores da Liberdade	dub=18:1646,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777365.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/21357.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788701.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71788.mp4
 Esculturas da Vida (2022)	dub=18:790416,20:218804,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775758.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/14995.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788720.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71790.mp4
-Escuridão	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780864.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36924.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788746.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71795.mp4
+Escuridão	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780864.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36924.mp4	leg=18:866020.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788746.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71795.mp4
 Escuridão (2022)	dub=20:220863
 Escuridão Mortal	dub=18:15039
 Escuridão Profunda	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805899.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805969.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802813.mp4
@@ -831,7 +833,7 @@ Esfera	dub=18:10153
 Espada da Vingança Até a Última Linha	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803681.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3558.mp4
 Espada de Deus: A Última Cruzada (2020)	dub=18:548392,20:73710,20:152932,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783663.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/48706.mp4
 Espanglês (2004)	dub=18:2539,20:267119,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800814.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/310018.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800461.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/310028.mp4
-Espantalho	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783686.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/48711.mp4
+Espantalho	dub=18:31587,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783686.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/48711.mp4
 Espantalho (2011)	dub=18:56906,20:273018
 Espantalho Assassino (2013)	dub=18:226948,20:273019
 Espantosa e Horrorosa	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785481.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/55769.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775730.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/14991.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788811.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71802.mp4
@@ -904,7 +906,7 @@ Esquadrão Sem Limites (2012)	dub=18:116613,20:2593,http://encontreaquix.org:80/
 Esquadrão Suicida (2016)	dub=18:297761,20:740,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803845.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3574.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796745.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/290764.mp4
 Esquadrão Suicida: Acerto de Contas (2018)	dub=18:487242,20:741,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785080.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/55781.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780635.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35812.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788635.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71834.mp4
 Esquadrão Trovão (2021)	dub=18:615678,20:20211,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803812.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3570.mp4
-Esquadrão de Elite	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803499.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3583.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788550.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71822.mp4
+Esquadrão de Elite	dub=18:491854,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803499.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3583.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788550.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71822.mp4
 Esquadrão de Elite [348060]	dub=18:348060
 Esquadrão de Elite [545441]	dub=18:545441
 Esquadrão de Elite [64091]	dub=18:64091
@@ -966,7 +968,7 @@ Estrada Mortal (2018)	dub=18:545659,http://encontreaquix.org:80/movie/3llohwk4g9
 Estrada Para o Natal (2018)	dub=18:550017,20:1026,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781720.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/39830.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805975.mp4
 Estrada Real da Cachaça	dub=18:297283,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806431.mp4
 Estrada Sem Lei (2019)	dub=18:500682,20:41785,20:64879,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785137.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/55788.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778367.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25885.mp4
-Estrada da Morte	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783639.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/48732.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788666.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71898.mp4
+Estrada da Morte	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783639.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/48732.mp4	leg=18:41393.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788666.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71898.mp4
 Estrada da Morte (2023)	dub=20:256866
 Estrada da Ressureição	dub=18:1260794,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084599.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084604.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084610.mp4
 Estrada da Ressureição (2025)	dub=20:309821
@@ -997,7 +999,8 @@ Estrelas de Cinema Nunca Morrem	dub=18:398174,http://encontreaquix.org:80/movie/
 Estritamente Confidencial (2024)	dub=18:1182297,20:239640,20:234070,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782742.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/44511.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788842.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71935.mp4
 Estrondo na Escuridão (2023)	dub=18:844416,20:239555
 Estudante Exemplar (2023)	dub=18:862561,20:272276,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782773.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/44515.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788867.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71940.mp4
-Está Tudo Bem	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778395.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25890.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788888.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71942.mp4
+Está Chegando	dub=18:1107574
+Está Tudo Bem	dub=18:1314808,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778395.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25890.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788888.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71942.mp4
 Está Tudo Bem Comigo (2024)	dub=18:641934,20:238700,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785196.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/55796.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782196.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/41982.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788492.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71949.mp4
 Estão Todos Bem	dub=18:26171
 Estômago (2007)	dub=18:69335,20:274639,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778426.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25895.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085014.mp4
@@ -1005,10 +1008,10 @@ Estômago 2: O Poderoso Chef (2024)	dub=18:1225683,20:249256,http://encontreaqui
 Eternal Beauty	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788524.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71951.mp4
 Eternal Winter	dub=18:501960,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778451.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25899.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788457.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71946.mp4
 Eternamente Demais pra Mim	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803801.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3613.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788556.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71956.mp4
-Eternidade	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785227.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796529.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/55799.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/256451.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796057.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/488.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788688.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71982.mp4
+Eternidade	dub=18:671015,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785227.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796529.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/55799.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/256451.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796057.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/488.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788688.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71982.mp4
 Eternidade (2025)	dub=18:1259102,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796897.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/300774.mp4,20:281267
 Eterno 831	dub=18:857756,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9486.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774120.mp4
-Eterno Amor	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778478.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25904.mp4
+Eterno Amor	dub=18:2841,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778478.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25904.mp4
 Eterno Amor [1307264]	dub=18:1307264
 Eternos (2021)	dub=18:524434,20:76632,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785256.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/55801.mp4,20:126626,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803735.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3606.mp4	leg=18:524434.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788586.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71962.mp4
 Eternos Companheiros	dub=18:603772,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778537.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25913.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788617.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71967.mp4
@@ -1107,7 +1110,7 @@ Eu e Meu Avô Nihonjin (2025)	dub=18:1453589,20:282295,http://encontreaquix.org:
 Eu e Meu Guarda Chuva	dub=18:65105,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784725.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/53071.mp4
 Eu não sou um Serial Killer	dub=18:381034
 Eu os Declaro Marido e... Larry (2007)	dub=18:3563,20:2597,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775632.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15086.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799970.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/308824.mp4
-Eu sei que vou te amar	dub=18:1014524,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778282.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25939.mp4
+Eu sei que vou te amar	dub=18:74649,18:1014524,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778282.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25939.mp4
 Eu sou Bolt	dub=18:422469	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788818.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/72005.mp4
 Eu sou Frankelda (2025)	dub=18:1119090,20:299839,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800393.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/311227.mp4
 Eu, Capitão (2023)	dub=18:937746,20:236551
@@ -1125,14 +1128,14 @@ Eu,Mamãe e os Meninos	dub=18:190880
 Eu,Tonya (2017)	dub=18:389015,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778419.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25961.mp4
 Eu,Você,Ele e os Outros	dub=18:8833
 Eu. Empresa (2021)	dub=18:788040,20:100768,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801342.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/314616.mp4
-Euforia	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778500.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25978.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788702.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/72052.mp4
+Euforia	dub=18:517940,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778500.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25978.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788702.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/72052.mp4
 Euforia [1208439]	dub=18:1208439
 Euforia [275076]	dub=18:275076
 Euller Miller - Entre Dois Mundos	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800972.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/313971.mp4
 Eulália (2023)	dub=18:1156698,20:179999,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778528.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25982.mp4
 Eunice Gutman Tem Histórias	dub=18:1620677,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/99771.mp4
 Euphoria: Um Olhar para Trás (2026)	dub=18:1732097,20:303728,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800543.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/309867.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800695.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/309859.mp4
-Eureka	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796748.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/256476.mp4
+Eureka	leg=18:730087.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796748.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/256476.mp4
 Eureka Seven Hi-Evolution 1	dub=18:467169
 Eureka Seven Hi-Evolution 2: Anemone	dub=18:550080
 Eurotrip: Passaporte para a Confusão (2004)	dub=18:9352,20:285403,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775719.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15095.mp4
@@ -1144,7 +1147,7 @@ Evangelion: 3.0+1.0 A Esperança (2021)	dub=18:283566,https://embedplayer2.xyz/c
 Evangelion: Death	dub=18:857862,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9495.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/72068.mp4
 Evel Knievel Desafio em Duas Rodas	dub=18:95578,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778470.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25973.mp4
 Even Hell Has Its Heroes	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788806.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/72069.mp4
-Everest	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778205.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25991.mp4
+Everest	dub=18:21736,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778205.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25991.mp4
 Everest: Procurando Michael	leg=18:1044050.mp4?lang=leg
 Evereste (2015)	dub=18:253412,20:260336,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778555.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25987.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788857.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/72079.mp4
 Everly: Implacável e Perigosa	dub=18:277355
@@ -1154,7 +1157,7 @@ Everything's Going to Be Great	dub=http://encontreaquix.org:80/movie/3llohwk4g9/
 Evidencias Chitaozinho e Xororo	dub=20:102101
 Evidências de um Crime (2007)	dub=18:13252,20:287501,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782553.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/44549.mp4
 Evidências do Amor (2024)	dub=18:1109778,20:238403,20:238404,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785351.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/55816.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781425.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/38245.mp4
-Evie	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783933.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/48770.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788511.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/72082.mp4
+Evie	dub=18:848723,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783933.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/48770.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788511.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/72082.mp4
 Evie (2023)	dub=20:268915
 Evie [880289]	dub=18:880289
 Evil - Raízes do mal (2003)	dub=18:11197,20:280140	leg=20:154909
@@ -1177,7 +1180,7 @@ Excellent Cadavers	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2
 Excesso de Bagagem (1997)	dub=18:26180
 Excluídos (2023)	dub=18:1063422,20:150978,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785382.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/55821.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782802.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/44520.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788603.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/72096.mp4
 Exhuma (2024)	leg=18:838209.mp4?lang=leg,20:282818,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788631.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/72101.mp4
-Exit	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803449.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3630.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788657.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/72106.mp4
+Exit	dub=18:1250180,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803449.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3630.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788657.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/72106.mp4
 Exit 8 (2025)	dub=20:299940,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799366.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799653.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/306428.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/306438.mp4	leg=18:1408208.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794109.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/97733.mp4
 Exit Elena	dub=18:116306
 Exit [142507]	leg=18:142507.mp4?lang=leg
@@ -1230,14 +1233,14 @@ Expresso para o Inferno	dub=18:11893,http://encontreaquix.org:80/movie/3llohwk4g
 Exterminador 2	dub=18:69343
 Exterminador: Cavaleiros e Dragões (2020)	dub=18:703771,20:41977,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774290.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9503.mp4
 Exterminadores do Além Contra a Loira do Banheiro (2018)	dub=18:560491,20:64880,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783589.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783646.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/48800.mp4
-Extermínio	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783831.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/48810.mp4
+Extermínio	dub=18:843651,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783831.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/48810.mp4
 Extermínio (2002)	dub=18:170,20:152952
 Extermínio 2 (2007)	dub=18:1562,20:267960,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783862.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/48812.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799844.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/306380.mp4
 Extermínio: A Evolução (2025)	dub=18:1100988,20:267958,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785413.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/55825.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783892.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/48816.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788695.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/72195.mp4
 Extermínio: O Templo dos Ossos (2026)	dub=18:1272837,20:287436,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794755.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795212.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/97825.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/250904.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794211.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/97757.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794135.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/97738.mp4
 Exterritorial (2025)	dub=18:1233069,20:259449,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785020.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801023.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/55833.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/312036.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782436.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/44529.mp4	leg=20:261446,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788738.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/72205.mp4
 Extinction	dub=18:279988
-Extinção	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785054.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/55835.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780967.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35835.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788795.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/72215.mp4
+Extinção	dub=18:515589,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785054.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/55835.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780967.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35835.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788795.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/72215.mp4
 Extinção (2018)	dub=18:429415,20:1930,20:2974
 Extinção Humana	dub=18:86305
 Extra Geography	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806671.mp4
@@ -1249,16 +1252,16 @@ Extremis	leg=18:393443.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9
 Exército de Ladrões: Invasão da Europa (2021)	dub=18:796499,20:73106,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803638.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3650.mp4	leg=20:154926,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788853.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/72226.mp4
 Exército do Amanhã (2022)	dub=18:518896,20:145902,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778392.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26016.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788825.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/72221.mp4
 Exército do Amanhã LEG (2022)	leg=20:146001
-Exílio	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795636.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/500.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788516.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/72236.mp4
+Exílio	dub=18:618734,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795636.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/500.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788516.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/72236.mp4
 Exílio (2025)	dub=18:1298257,20:279178
 Eye Without a Face (2021)	leg=20:154927
-Eye for an Eye	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794114.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/97349.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794415.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/97365.mp4
+Eye for an Eye	dub=18:807395,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794114.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/97349.mp4	leg=18:404423.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794415.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/97365.mp4
 Ezra	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788766.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/72210.mp4
 eHero (2018)	dub=18:435696	leg=20:154825,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788425.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/70931.mp4
 eXistenZ	dub=18:1946
 ela disse Blake Lively contra Justin Baldoni	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788428.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71009.mp4
 eu sou do futuro	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780667.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35817.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788526.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/72025.mp4
-É Amor	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796064.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/1334.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797056.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301287.mp4
+É Amor	dub=18:862431,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796064.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/1334.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797056.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301287.mp4
 É Amor (2022)	dub=20:279539	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799581.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/307317.mp4
 É Apenas o Fim do Mundo (2016)	dub=18:338189,20:267629
 É Assim Que Acaba	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785868.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59425.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782183.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/43416.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794205.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96488.mp4
@@ -1273,9 +1276,9 @@ eu sou do futuro	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/278
 É Hora de Passar o Natal em Casa	dub=18:874230,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781916.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/40496.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794325.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96514.mp4
 É Hora de Viajar!	dub=18:234567,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774698.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11856.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794357.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96520.mp4
 É Hora do Show	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804780.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8278.mp4
-É Natal de Novo	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794943.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796511.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/250514.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254859.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795351.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/250508.mp4
+É Natal de Novo	dub=18:1035369,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794943.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796511.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/250514.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254859.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795351.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/250508.mp4
 É Noite na América	dub=18:997661
-É Para o Seu Próprio Bem	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777121.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/21030.mp4
+É Para o Seu Próprio Bem	dub=18:435050,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777121.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/21030.mp4
 É Para o Seu Próprio Bem (2020)	dub=20:74099
 É Preciso Acreditar (2024)	dub=18:1143508,20:272729,20:272788,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780284.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33322.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794001.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96525.mp4
 É Preciso um Vilarejo… (2026)	dub=18:1561758,20:293137,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795960.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796081.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/250647.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254860.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795003.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/250639.mp4
@@ -1283,7 +1286,7 @@ eu sou do futuro	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/278
 É Proibido Fumar	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796538.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/255479.mp4
 É Quase Verdade (2026)	dub=18:1618937,20:293682,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795092.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796110.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/251719.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254861.mp4
 É Rocha e Rio, Negro Leo	dub=18:667248
-É Tempo de Amar	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782221.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/43426.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794206.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96536.mp4
+É Tempo de Amar	dub=18:820696,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782221.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/43426.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794206.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96536.mp4
 É Tempo de Amar (2021)	dub=18:872842,20:248475
 É Tempo de Amoras	dub=18:1451130,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802006.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802116.mp4
 É de Chuá!	dub=18:268339,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777078.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/21022.mp4

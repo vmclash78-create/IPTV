@@ -18,6 +18,7 @@ Ultra Violeta e o Escorpião Negro		0	16
 Ultra Violeta e o Escorpião Negro	2022	0	10
 Ultraman		0	44
 Ultraman Omega		0	8
+Ultraman Teo		0	38
 Ulysses: Jeanne d'Arc and the Alchemist Knight		0	12
 Um Advogado por um Dólar		0	12
 Um Amor Diferente do Seu		0	2
@@ -33,8 +34,8 @@ Um Amor de Familia		0	183
 Um Amor de Familia	1987	0	35
 Um Amor no Paraíso		0	12
 Um Amor no Paraíso	2025	0	12
-Um Anjo Caiu do Céu		0	140
 Um Anjo Caiu do Céu	2001	0	140
+Um Anjo Caiu do Céu		0	140
 Um Anjo dos Infernos		0	13
 Um Artista Polêmico		0	6
 Um Assassino Entre Amigos		0	6
@@ -100,7 +101,7 @@ Um Maluco na TV		0	138
 Um Maluco no Pedaço		0	296
 Um Maluco no Pedaço	1990	0	147
 Um Menino Muito Maluquinho		0	26
-Um Milagre		0	197
+Um Milagre		0	261
 Um Milagre	2019	0	197
 Um Milhao de Vezes Amor		0	10
 Um Milhão de Coisas	2018	0	87
@@ -114,11 +115,11 @@ Um Passo de Cada Vez		0	10
 Um Passo de Cada Vez	2022	0	10
 Um Pedaco da Sua Mente	2020	0	12
 Um Pedaço da Sua Mente		0	12
-Um Pesadelo Americano		0	3
+Um Pesadelo Americano		0	6
 Um Pesadelo Americano	2024	0	3
 Um Pesadelo de Casamento		0	12
-Um Pesadelo de Casamento	2022	0	12
 Undead Murder Farce		0	13
+Um Pesadelo de Casamento	2022	1	12
 Um Planeta Perfeito		1	5
 Um Planeta Perfeito	2021	1	5
 Um Pouco Grande Demais	2018	1	13
@@ -238,9 +239,9 @@ Universal Basic Guys	2024	1	13
 Universo Ashley Garcia		1	8
 Universos Paralelos		1	6
 União de Sangue		1	4
-Unknown		1	12
-Unlucky Bae		2	2
+Unknown		2	12
 Unlucky Bae	2026	2	6
+Unlucky Bae		2	2
 Unmasked		2	3
 Unnamed Memory		2	24
 Unsolved		2	10
@@ -262,9 +263,10 @@ Usakame		2	12
 Use Sua Voz		2	3
 Ushinawareta Mirai Wo Motomete		2	12
 Ushio e Tora		2	26
+Uta No Prince-Sama		2	13
 Utawarerumono		2	47
 Utopia		2	8
-Uzak Sehir		2	57
+Uzak Sehir		2	61
 Uzaki-chan Wants to Hang Out!		2	18
 Uzaki-chan wa Asobitai!		2	50
 Uzumaki		2	5
