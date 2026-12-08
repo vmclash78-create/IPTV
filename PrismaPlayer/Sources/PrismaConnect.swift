@@ -240,7 +240,7 @@ final class SaimoConnect: ObservableObject {
     /// Algo da sincronia mudou aqui (progresso, favorito, listas): manda ao
     /// celular conectado, juntando as mudanças de alguns segundos num envio só.
     func avisarDados(atraso: TimeInterval = 1) {
-        // Com a Conta Saimo, a mudança também vai para a conta (em alguns segundos).
+        // Com a Conta Prisma TV, a mudança também vai para a conta (em alguns segundos).
         if !aplicandoDados { Conta.shared.agendar() }
         guard !aplicandoDados, !servidor.autenticados().isEmpty else { return }
         envioDeDados?.cancel()
@@ -384,7 +384,7 @@ final class SaimoConnect: ObservableObject {
             telas.append(tela(1, canal, fonte: model.segunda.fonte, player: model.segunda.player))
         }
         e["screens"] = telas
-        // Saimo Connect 2: a lista de fontes do canal ativo e o favorito.
+        // Prisma Connect 2: a lista de fontes do canal ativo e o favorito.
         if let canal = model.canalAtivo {
             e["versaoConnect"] = 2
             e["recursos"] = ["fontes", "favorito", "brilho"]
