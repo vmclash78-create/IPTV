@@ -2,7 +2,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 
-APP="build/Saimo TV.app"
+APP="build/Prisma TV.app"
 STAGE="build/dmg"
 DMG="build/SaimoTV.dmg"
 
@@ -15,6 +15,6 @@ mkdir -p "$STAGE"
 cp -R "$APP" "$STAGE/"
 ln -s /Applications "$STAGE/Applications"
 
-hdiutil create -volname "Saimo TV" -srcfolder "$STAGE" -ov -format UDZO "$DMG" >/dev/null
+hdiutil create -volname "Prisma TV" -srcfolder "$STAGE" -ov -format UDZO "$DMG" >/dev/null
 rm -rf "$STAGE"
 echo "DMG: $DMG ($(du -h "$DMG" | cut -f1))"

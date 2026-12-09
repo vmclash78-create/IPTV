@@ -1,9 +1,9 @@
-# Conta Saimo (opcional)
+# Conta Prisma TV (opcional)
 
 Login opcional para guardar perfis, onde parou, favoritos, listas e addons
 na nuvem e ter tudo em qualquer aparelho. **Sem conta, nada muda**: os dados
-ficam no aparelho e o Saimo Connect segue funcionando na rede de casa. Nenhuma
-tela pede login; a conta só aparece em Ajustes > Conta Saimo (fora do perfil
+ficam no aparelho e o Prisma Connect segue funcionando na rede de casa. Nenhuma
+tela pede login; a conta só aparece em Ajustes > Conta Prisma TV (fora do perfil
 Kids).
 
 Servidor: repositório `SaimoConta` (Cloudflare Worker + D1). A API está no
@@ -26,7 +26,7 @@ README de lá.
   5 erros seguidos travam o login com senha por 15 min.
 - O QR leva a `https://saimo-tv.com.br/conectar?c=ABCD2345`: com a conta
   aberta no navegador, um toque aprova a TV; sem conta, entra ali mesmo.
-  No celular, Ajustes > Conta Saimo > Entrar numa TV aceita o código digitado.
+  No celular, Ajustes > Conta Prisma TV > Entrar numa TV aceita o código digitado.
 - Na TV, o código vence em 10 min; a TV pergunta a cada 8 s nos 2 primeiros
   minutos (o servidor diz em `intervalo`), depois a cada 15 s e, passados 5 min,
   a cada 20 s; com o app atrás de outro, não pergunta. Venceu, para de perguntar e mostra "Gerar novo
@@ -37,7 +37,7 @@ README de lá.
 
 ## O que sincroniza
 
-O mesmo pacote do Saimo Connect (`{"t":"dados"}`, ver `docs/perfis.md`):
+O mesmo pacote do Prisma Connect (`{"t":"dados"}`, ver `docs/perfis.md`):
 perfis (com Kids), onde parou, títulos e canais favoritos de cada perfil,
 listas (os dois endereços e as Minhas listas de link) e addons/Debrid. O
 servidor junta com as mesmas regras do Connect: progresso vale o mais novo,

@@ -5,7 +5,7 @@ import Combine
 import CryptoKit
 import dnssd
 
-/// Saimo Connect no Mac: o celular controla o app e ouve o som dele no fone.
+/// Prisma Connect no Mac: o celular controla o app e ouve o som dele no fone.
 ///
 /// O mesmo protocolo da TV Box (`Connect.kt`), na porta 8999:
 /// 1. `GET /info` — descoberta pela rede local (o celular varre a sub-rede);
@@ -67,7 +67,7 @@ final class SaimoConnect: ObservableObject {
             defaults.set(tvId, forKey: Self.chaveId)
         }
         confiaveis = Set(defaults.stringArray(forKey: Self.chaveConfiaveis) ?? [])
-        nome = "Saimo TV - Mac (\(Host.current().localizedName ?? "Mac"))"
+        nome = "Prisma TV - Mac (\(Host.current().localizedName ?? "Mac"))"
         autorizados = confiaveis.count
     }
 
@@ -77,11 +77,11 @@ final class SaimoConnect: ObservableObject {
         guard !ativo else { return }
         let versao = Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "?"
         guard servidor.iniciar(Identidade(id: tvId, nome: nome, versao: versao)) else {
-            Log.shared.write("Saimo Connect: não consegui abrir a porta \(Self.porta)")
+            Log.shared.write("Prisma Connect: não consegui abrir a porta \(Self.porta)")
             return
         }
         ativo = true
-        Log.shared.write("Saimo Connect em \(ProxyServer.lanAddress() ?? "127.0.0.1"):\(Self.porta)")
+        Log.shared.write("Prisma Connect em \(ProxyServer.lanAddress() ?? "127.0.0.1"):\(Self.porta)")
         anunciar()
 
         // Qualquer mudança no que está no ar vira um estado novo para os
@@ -109,7 +109,7 @@ final class SaimoConnect: ObservableObject {
         if erro == kDNSServiceErr_NoError {
             anuncio = ref
         } else {
-            Log.shared.write("Saimo Connect: anúncio Bonjour falhou (\(erro))")
+            Log.shared.write("Prisma Connect: anúncio Bonjour falhou (\(erro))")
         }
     }
 
@@ -141,7 +141,7 @@ final class SaimoConnect: ObservableObject {
         UserDefaults.standard.removeObject(forKey: Self.chaveConfiaveis)
         autorizados = 0
         for c in servidor.todos() { c.fechar() }
-        Log.shared.write("Saimo Connect: celulares esquecidos")
+        Log.shared.write("Prisma Connect: celulares esquecidos")
     }
 
     private func confiar(_ cid: String) {
@@ -187,7 +187,7 @@ final class SaimoConnect: ObservableObject {
         let cliente = filaDeAprovacao.removeFirst()
 
         let alerta = NSAlert()
-        alerta.messageText = "Saimo Connect"
+        alerta.messageText = "Prisma Connect"
         alerta.informativeText = "\(cliente.nome) quer se conectar a este Mac.\nDeseja permitir?"
         alerta.icon = NSImage(systemSymbolName: "iphone.radiowaves.left.and.right",
                               accessibilityDescription: nil)
@@ -218,7 +218,7 @@ final class SaimoConnect: ObservableObject {
             confiar(cid)
             boasVindas(cliente)
         } else {
-            Log.shared.write("Saimo Connect: \(cliente.nome) recusado")
+            Log.shared.write("Prisma Connect: \(cliente.nome) recusado")
             enviar(["t": "denied"], para: [cliente])
             DispatchQueue.main.asyncAfter(deadline: .now() + 0.3) { cliente.fechar() }
         }
@@ -227,7 +227,7 @@ final class SaimoConnect: ObservableObject {
     private func boasVindas(_ cliente: ClienteConnect) {
         cliente.autenticar()
         enviar(["t": "welcome", "tv": ["id": tvId, "name": nome]], para: [cliente])
-        Log.shared.write("Saimo Connect: \(cliente.nome) conectado")
+        Log.shared.write("Prisma Connect: \(cliente.nome) conectado")
         atualizarConectados()
         avisarEstado(forcado: true)
         // Progresso, favoritos e listas vão ao celular assim que ele entra.
@@ -240,7 +240,7 @@ final class SaimoConnect: ObservableObject {
     /// Algo da sincronia mudou aqui (progresso, favorito, listas): manda ao
     /// celular conectado, juntando as mudanças de alguns segundos num envio só.
     func avisarDados(atraso: TimeInterval = 1) {
-        // Com a Conta Saimo, a mudança também vai para a conta (em alguns segundos).
+        // Com a Conta Prisma TV, a mudança também vai para a conta (em alguns segundos).
         if !aplicandoDados { Conta.shared.agendar() }
         guard !aplicandoDados, !servidor.autenticados().isEmpty else { return }
         envioDeDados?.cancel()
@@ -384,7 +384,7 @@ final class SaimoConnect: ObservableObject {
             telas.append(tela(1, canal, fonte: model.segunda.fonte, player: model.segunda.player))
         }
         e["screens"] = telas
-        // Saimo Connect 2: a lista de fontes do canal ativo e o favorito.
+        // Prisma Connect 2: a lista de fontes do canal ativo e o favorito.
         if let canal = model.canalAtivo {
             e["versaoConnect"] = 2
             e["recursos"] = ["fontes", "favorito", "brilho"]
@@ -586,7 +586,7 @@ final class SaimoConnect: ObservableObject {
         let ouvindo = somNoCelular.values.filter { ["0", "1", "both"].contains($0.src) }
         for o in ouvindo {
             let qual = !model.multiTela ? "o Mac" : o.src == "0" ? "a tela 1" : o.src == "1" ? "a tela 2" : "as duas telas"
-            Log.shared.write("Saimo Connect: \(o.nome) ouvindo \(qual) no celular")
+            Log.shared.write("Prisma Connect: \(o.nome) ouvindo \(qual) no celular")
         }
     }
 
@@ -716,7 +716,7 @@ final class SaimoConnect: ObservableObject {
         }
         // Fora do acervo: o endereço que o celular mandou.
         guard let direto else {
-            Log.shared.write("Saimo Connect: \(titulo) não encontrado no acervo")
+            Log.shared.write("Prisma Connect: \(titulo) não encontrado no acervo")
             return
         }
         comecar()

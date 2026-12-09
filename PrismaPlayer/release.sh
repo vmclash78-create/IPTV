@@ -237,13 +237,13 @@ PY
 # comando para publicar depois (por exemplo, quando outra pessoa publica).
 if [ "${SAIMO_SO_MONTAR:-0}" = "1" ]; then
   echo "==> montado em build/release (não publicado). Para publicar:"
-  echo "    cd \"$PWD\" && gh release create v$versao --repo $REPO_DOWNLOADS --title \"Saimo TV $versao\" --notes-file $notas \\"
+  echo "    cd \"$PWD\" && gh release create v$versao --repo $REPO_DOWNLOADS --title \"Prisma TV $versao\" --notes-file $notas \\"
   echo "      $(cd build/release && ls SaimoTV.dmg SaimoTV.apk SaimoTV-Windows.zip versao.json SaimoTV-Samsung.wgt SaimoTV-LG.ipk SaimoTV-Roku.zip SaimoTV-Linux-* SaimoCell.apk 2>/dev/null | sed 's#^#build/release/#' | tr '\n' ' ')"
   exit 0
 fi
 
 gh release create "v$versao" --repo "$REPO_DOWNLOADS" \
-  --title "Saimo TV $versao" \
+  --title "Prisma TV $versao" \
   --notes-file "$notas" \
   $extra \
   build/release/SaimoTV.dmg build/release/SaimoTV.apk \

@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>Saimo TV</h1>
+<h1>Prisma TV</h1>
 
 ### canais ao vivo, filmes e séries — na TV, no celular, no computador e no navegador
 
@@ -24,12 +24,12 @@
 </div>
 
 <p align="center">
-  Saimo TV: <a href="https://github.com/SaimoTV/SaimoTV-Android">TV Box</a> · <a href="https://github.com/SaimoTV/Saimo-Cell-V2">Celular</a> · <a href="https://github.com/SaimoTV/SaimoWin">Windows</a> · <b>Mac e catálogo</b> · <a href="https://github.com/SaimoTV/Saimo-Site">Site</a> · <a href="https://github.com/SaimoTV">todos os apps</a>
+  Prisma TV: <a href="https://github.com/SaimoTV/SaimoTV-Android">TV Box</a> · <a href="https://github.com/SaimoTV/Saimo-Cell-V2">Celular</a> · <a href="https://github.com/SaimoTV/SaimoWin">Windows</a> · <b>Mac e catálogo</b> · <a href="https://github.com/SaimoTV/Saimo-Site">Site</a> · <a href="https://github.com/SaimoTV">todos os apps</a>
 </p>
 
 ## Sobre
 
-Este repositório é o centro do Saimo TV: o **app do Mac**, a **lista de canais e
+Este repositório é o centro do Prisma TV: o **app do Mac**, a **lista de canais e
 o acervo publicados** (que todos os apps leem daqui), os scripts que mantêm esses
 dados e o **release único** que distribui todos os apps.
 
@@ -240,16 +240,16 @@ lista M3U ou conta Xtream é classificado em canal, filme ou episódio pelas reg
 `minhas_listas/<id>-acervo/` (capa pelo `tvg-logo`, grupo como gênero) que o `Vod` lê junto
 do publicado. Conta Xtream: canais pela API, filmes e séries pelo M3U completo da conta.
 
-Sincronia pelo Saimo Connect (`{"t":"dados"}`, mesmo formato na TV Box, Mac, Windows e celular): ao conectar e a cada mudança vão onde parou em filmes e episódios, títulos favoritos, canais favoritos, os dois endereços das listas (vale o escolhido por último; quem nunca escolheu fica com o do outro aparelho) e as listas adicionadas por link (união; a que veio de arquivo fica só no aparelho). Código em `SincroniaConnect.swift`. **Minhas listas** (`MinhasListas.swift`, Ajustes > Minhas listas): listas .m3u por link, canais na seção "Minhas listas" do Ao vivo; os de adulto só com o restrito desbloqueado.
+Sincronia pelo Prisma Connect (`{"t":"dados"}`, mesmo formato na TV Box, Mac, Windows e celular): ao conectar e a cada mudança vão onde parou em filmes e episódios, títulos favoritos, canais favoritos, os dois endereços das listas (vale o escolhido por último; quem nunca escolheu fica com o do outro aparelho) e as listas adicionadas por link (união; a que veio de arquivo fica só no aparelho). Código em `SincroniaConnect.swift`. **Minhas listas** (`MinhasListas.swift`, Ajustes > Minhas listas): listas .m3u por link, canais na seção "Minhas listas" do Ao vivo; os de adulto só com o restrito desbloqueado.
 
-Saimo Connect (`SaimoConnect.swift`, `ConnectHls.swift`, `Historico.swift`; Connect 2: a
+Prisma Connect (`SaimoConnect.swift`, `ConnectHls.swift`, `Historico.swift`; Connect 2: a
 lista de fontes do canal e o favorito, com `recursos: [fontes, favorito]`): o
 celular com o app Saimo acha e controla o Mac do mesmo jeito que a TV Box, pelo
 mesmo protocolo, na porta 8999. O Mac aparece na varredura da rede (`GET /info`)
-e no Bonjour (`_saimotv._tcp`) como "Saimo TV - Mac (nome do computador)".
+e no Bonjour (`_saimotv._tcp`) como "Prisma TV - Mac (nome do computador)".
 Igual à TV Box, o celular na mesma rede entra direto, sem PIN nem aviso na tela
 (o alerta modal travava o vídeo e deixava o celular preso em "aguardando"); o
-aparelho fica lembrado (Ajustes > Saimo Connect mostra o
+aparelho fica lembrado (Ajustes > Prisma Connect mostra o
 endereço, quantos estão autorizados e esquece todos). Pelo celular dá para trocar
 de canal (lista, setas, canal +/−, número), ligar a multi tela e escolher a tela
 ativa, trocar de fonte, abrir filme ou episódio do acervo, pausar e avançar,
@@ -271,14 +271,14 @@ filme usa a posição. Canal remontado pelo ffmpeg (HEVC em TS, DASH) não tem
 régua: o celular toca o som sem o acerto fino.
 
 ```bash
-./build.sh        # monta build/Saimo TV.app
+./build.sh        # monta build/Prisma TV.app
 ./make_dmg.sh     # gera o DMG
 ```
 
 ### Listas: o app vem vazio
 
 O app do Mac não carrega lista nenhuma. Na primeira abertura as telas mostram
-"Bem-vindo ao Saimo!" com dois caminhos (`SemListaView.swift`):
+"Bem-vindo ao Prisma TV!" com dois caminhos (`SemListaView.swift`):
 
 - **Adicionar lista** (`MinhasListas.pedirNova`): um link **M3U** (só ele já
   basta) ou **servidor + usuário + senha** (Xtream; usuário e senha são
@@ -295,7 +295,7 @@ O app do Mac não carrega lista nenhuma. Na primeira abertura as telas mostram
   (`UserDefaults` `linkCanais`/`linkFilmes`). `Enderecos.swift`,
   `scripts/testar_enderecos.sh`.
 
-Na sincronia pelo Saimo Connect, quem nunca escolheu endereço (`linksEm` 0)
+Na sincronia pelo Prisma Connect, quem nunca escolheu endereço (`linksEm` 0)
 adota o que o outro aparelho enviou.
 
 Formato do Saimo (quando há endereço). **Quer montar a sua própria lista? O formato
@@ -403,12 +403,12 @@ No Mac: `Perfis.swift` (uma suíte do UserDefaults por perfil; trocar de perfil 
 
 ## Brilho do app
 
-`Sources/Brilho.swift` (Ajustes > Tela e Saimo Connect): véu preto por cima da janela, 0 a 100. Em
+`Sources/Brilho.swift` (Ajustes > Tela e Prisma Connect): véu preto por cima da janela, 0 a 100. Em
 até 5% qualquer tecla ou clique traz o brilho de volta, devagar (o evento não chega ao app).
 
-## Conta Saimo (opcional)
+## Conta Prisma TV (opcional)
 
-Mac: Ajustes > Conta Saimo mostra o QR (o celular ou o site logado aprova) e tem "Entrar com e-mail e senha". Código em `Sources/Conta.swift` e `Sources/TelaConta.swift`; sincroniza pelo pacote do Connect (`SincroniaConnect`). Teste: `SAIMO_CONTA_API=http://127.0.0.1:8787`. Contrato comum de todos os apps: `docs/conta.md`. Sem conta, nada muda.
+Mac: Ajustes > Conta Prisma TV mostra o QR (o celular ou o site logado aprova) e tem "Entrar com e-mail e senha". Código em `Sources/Conta.swift` e `Sources/TelaConta.swift`; sincroniza pelo pacote do Connect (`SincroniaConnect`). Teste: `SAIMO_CONTA_API=http://127.0.0.1:8787`. Contrato comum de todos os apps: `docs/conta.md`. Sem conta, nada muda.
 
 Remoções (3.3.3): o que sai do Continue assistindo, dos favoritos e das Minhas listas é anotado em `Sources/Remocoes.swift` e viaja no pacote, para a sincronia não trazer de volta (regras em `docs/perfis.md`). Remover uma série do Continue assistindo tira todos os episódios dela. Uma sincronia é um pedido só (PUT com mudança, GET sem), no máximo um envio a cada 2 min. O QR para de perguntar quando o código vence e mostra "Gerar novo QR".
 

@@ -34,7 +34,7 @@ struct TelaConta: View {
 
     private var logado: some View {
         VStack(alignment: .leading, spacing: 14) {
-            Text("Conta Saimo").font(.escalado(26, weight: .bold)).foregroundStyle(.white)
+            Text("Conta Prisma TV").font(.escalado(26, weight: .bold)).foregroundStyle(.white)
             Text(conta.email ?? "").font(.escalado(16)).foregroundStyle(.white)
             Text(conta.sincronizando ? "sincronizando…" : (conta.erro ?? Conta.haQuanto(conta.sincronizadaEm)))
                 .font(.escalado(14)).foregroundStyle(Tema.textoSecundario)
@@ -59,8 +59,8 @@ struct TelaConta: View {
             }
             .frame(width: embutida ? 190 : 240, height: embutida ? 190 : 240)
             VStack(alignment: .leading, spacing: 12) {
-                if !embutida { Text("Entrar na Conta Saimo").font(.escalado(24, weight: .bold)).foregroundStyle(.white) }
-                Text("No celular com o Saimo e a sua conta, leia o QR com a câmera. Ou abra Ajustes > Conta Saimo > Entrar numa TV e digite o código:")
+                if !embutida { Text("Entrar na Conta Prisma TV").font(.escalado(24, weight: .bold)).foregroundStyle(.white) }
+                Text("No celular com o Prisma TV e a sua conta, leia o QR com a câmera. Ou abra Ajustes > Conta Prisma TV > Entrar numa TV e digite o código:")
                     .font(.escalado(14)).foregroundStyle(Tema.textoSecundario).fixedSize(horizontal: false, vertical: true)
                 Text(codigo).font(.escalado(38, weight: .heavy, design: .monospaced)).tracking(4)
                     .foregroundStyle(Color(red: 0.18, green: 0.83, blue: 0.75)).textSelection(.enabled)

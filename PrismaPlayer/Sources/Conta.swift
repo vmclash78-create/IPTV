@@ -74,7 +74,7 @@ final class Conta: ObservableObject {
         if let corpo { req.httpBody = try JSONSerialization.data(withJSONObject: corpo) }
         let (dados, resposta): (Data, URLResponse)
         do { (dados, resposta) = try await URLSession.shared.data(for: req) } catch {
-            throw Erro(mensagem: "Sem conexão com a conta Saimo agora")
+            throw Erro(mensagem: "Sem conexão com a Conta Prisma TV agora")
         }
         let codigo = (resposta as? HTTPURLResponse)?.statusCode ?? 0
         let j = (try? JSONSerialization.jsonObject(with: dados)) as? [String: Any] ?? [:]
@@ -232,7 +232,7 @@ final class Conta: ObservableObject {
 
     var resumo: String {
         guard logado else { return "Entrar pelo celular (QR)" }
-        return "\(email ?? "Conta Saimo") · \(erro ?? Conta.haQuanto(sincronizadaEm))"
+        return "\(email ?? "Conta Prisma TV") · \(erro ?? Conta.haQuanto(sincronizadaEm))"
     }
 
     static func haQuanto(_ ms: Double) -> String {

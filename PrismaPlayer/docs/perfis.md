@@ -1,4 +1,4 @@
-# Perfis no Saimo TV
+# Perfis no Prisma TV
 
 Contrato comum dos apps (TV Box, celular, Mac, Windows/Linux, Roku e site,
 que também é o app da Samsung e da LG). Mudou aqui, muda em todos.
@@ -49,7 +49,7 @@ que também é o app da Samsung e da LG). Mudou aqui, muda em todos.
 | canais favoritos | endereços das listas e Minhas listas |
 | títulos favoritos (filmes e séries) | fontes desativadas, addons, contas de debrid |
 | onde parou / continuar assistindo | ajustes do app (zero delay, áudio, legenda padrão...) |
-| último canal assistido | pareamento e celulares de confiança do Saimo Connect |
+| último canal assistido | pareamento e celulares de confiança do Prisma Connect |
 | canais, rádios e buscas recentes | atualização, telemetria, controle parental |
 | lembretes de programa | downloads (arquivos no aparelho) |
 
@@ -76,7 +76,7 @@ não viaja pelo Connect.
 - Trocar de perfil recarrega favoritos, progresso e recentes; o vídeo que
   estava tocando para.
 
-## Saimo Connect (`{"t":"dados"}`)
+## Prisma Connect (`{"t":"dados"}`)
 
 O pacote continua com os campos de sempre (`progresso`, `favTitulos`,
 `favCanais`, `listas`, `addons`...), **preenchidos com os dados do perfil
@@ -150,6 +150,6 @@ esconder tudo é o lado seguro.
 (256 px). Cada app leva uma cópia (site: `public/avatares/*.svg`; apps nativos:
 os PNG). Ids nunca são renomeados; avatar novo entra no fim da lista.
 
-## Conta Saimo
+## Conta Prisma TV
 
-A Conta Saimo (opcional) leva este mesmo pacote para a nuvem: ver `docs/conta.md`.
+A Conta Prisma TV (opcional) leva este mesmo pacote para a nuvem: ver `docs/conta.md`.
