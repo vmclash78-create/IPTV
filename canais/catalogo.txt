@@ -1,5 +1,5 @@
 # PRISMA TV — LISTA DE CANAIS
-# Atualizado em: 2026-12-08 17:02:26 UTC
+# Atualizado em: 2026-12-09 19:17:37 UTC
 # Auditoria completa: sem /error.txt, sem links mortos, failover ordenado
 # ──────────────────────────────────────────────────────────
 
@@ -2928,6 +2928,8 @@ fonte: https://video01.logicahost.com.br/ypetv/ypetv/playlist.m3u8
 qualidade: HD · iptv-org
 fonte: https://cdn.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8
 qualidade: Backup (CatTV Brasil (abertos testados))
+fonte: https://srt01.logicahost.com.br/kc_eutv/index.m3u8
+qualidade: Backup (Nexonic Verified BR)
 
 canal: Fala Litoral (480p)
 categoria: TV Aberta
@@ -4864,3 +4866,15 @@ canal: Canal Libras
 categoria: Acessibilidade
 fonte: https://canallibras-stream.ebc.com.br/mux_video_ts/index-1.m3u8
 qualidade: FHD · Stream Oficial
+
+canal: TV CAJUI WEB
+logo: https://github.com/user-attachments/assets/e7af691d-0d31-4576-a1eb-bcf85507c891
+categoria: Brazil
+fonte: https://stmv2.srvif.com/tvcajui/tvcajui/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: Rede TV! Mais
+logo: https://i.ibb.co/F0Tm2WP/2103f4c07b851d64b4c96955765a9a95.png
+categoria: TV Aberta
+fonte: https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8
+qualidade: Fonte pública · CatTV Brasil (abertos testados)
