@@ -11,7 +11,7 @@ KING OF PRISM -Shiny Seven Stars-		0	4
 KLASS 95: O Poder da Beleza		0	45
 KND: A Turma do Bairro	2002	0	110
 KOKKOKU		0	12
-KONOSUBA -An Explosion on This Wonderful World!	2023	0	24
+KONOSUBA -An Explosion on This Wonderful World!	2023	0	12
 KOWLOON GENERIC ROMANCE		0	13
 KURAU Phantom Memory		0	22
 Kabe Koji		0	8
@@ -76,8 +76,8 @@ Kaulitz and Kaulitz		0	16
 Kawaii dake ja Nai Shikimori-san		0	24
 Kaya chan Isnt Scary		0	5
 Kaze No Stigma		0	24
-Kaçış: Fuga Terrorista	2022	0	8
 Kaçış: Fuga Terrorista		0	8
+Kaçış: Fuga Terrorista	2022	0	8
 Kdabra	2009	0	33
 Keep Your Hands Off Eizouken!		0	12
 Keijo!!!!!!!!		0	12
@@ -99,8 +99,8 @@ Kevin Pode Esperar		0	48
 Kevin Spacey: A História Não Contada		0	2
 Kevin Spacey: A História Não Contada	2024	0	2
 Key & Peele	2012	0	18
-Khemjira	2025	0	12
 Khemjira		0	12
+Khemjira	2025	0	12
 Kiba		0	51
 Kick Buttowski: Um Projeto de Dublê		0	52
 Kick Kick Kick Kick		0	12
@@ -122,6 +122,8 @@ Kim Possible	2002	0	86
 Kimberley: O Oeste Selvagem da Austrália		0	3
 Kimi Ga Aruji De Shitsuji Ga Ore De		0	13
 Kinokoinu Mushroom Pup		0	11
+Kirakira Precure A La Mode		0	19
+Kochouki: Wakaki Nobunaga		0	8
 Koro Sensei Quest!		0	12
 Kusunokis Garden of Gods		0	2
 Kimi wa Houkago Insomnia		1	13
@@ -133,12 +135,11 @@ Kindred: Segredos e Raízes		1	8
 Kindred: Segredos e Raízes	2022	1	8
 King of Boys- The Return of the King		1	7
 King's Raid: Ishi wo Tsugumono-tachi		1	26
-Kingdom		1	166
+Kingdom		1	167
 Kingdom	2007	1	12
 KinnPorsche		1	14
 Kino's Journey		1	12
 Kipo e os Animonstros	2020	1	10
-Kirakira Precure A La Mode		1	19
 Kirby Buckets		1	58
 Kisarazu Cat's Eye		1	9
 Kiseijuu Sei no Kakuritsu		1	24
@@ -164,7 +165,6 @@ Knuckles	2024	1	6
 Koala Man		1	8
 Koala Man	2023	1	8
 Kobato.		1	24
-Kochouki: Wakaki Nobunaga		1	8
 Kodomo No Jikan		1	12
 Koi Kaze		1	13
 Koi To Uso		1	12
@@ -176,7 +176,7 @@ Komi Can't Communicate		1	47
 Komi San Wa Comyushou Desu		1	60
 Komori-san Wa Kotowarenai!		1	12
 Kono Minikuku Mo Utsukushii Sekai		1	12
-Konosuba As Bencaos De Deus Neste Mundo Maravilhoso Dublado		1	37
+Konosuba As Bencaos De Deus Neste Mundo Maravilhoso Dublado		1	33
 Konosuba As Bencaos de Deus Neste Mundo Maravilhoso		1	33
 Konosuba Uma Explosao Neste Mundo Maravilhoso		1	12
 Kore wa Zombie Desu ka?		1	12
@@ -198,7 +198,7 @@ Kuma Kuma Kuma Bear		1	13
 Kuma Miko		1	12
 Kun por Agüero		1	4
 Kung Fu		1	36
-Kung Fu	1972	1	15
+Kung Fu	1972	1	7
 Kung Fu Panda: Lendas do Dragão Guerreiro	2011	1	80
 Kung Fu Panda: O Cavaleiro Dragão		1	42
 Kung Fu Wa!		1	49
@@ -212,7 +212,7 @@ Kuromukuro		1	18
 Kurt Seyit ve Şura		1	20
 Kurukshetra A Grande Guerra de Mahabharata		1	18
 Kurukshetra: A Grande Guerra de Mahabharata	2025	1	9
-Kurulus Orhan		1	25
+Kurulus Orhan		1	24
 Kuruluş Osman	2019	1	55
 Kururi Whos in Love with me		1	11
 Kusunoki's Garden of Gods		1	2

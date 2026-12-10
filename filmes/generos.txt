@@ -1,31 +1,5 @@
 # Gênero de cada título, do TMDB. Gerado por gerar_generos.py — não editar à mão.
 # tipo	título	gêneros separados por vírgula
-f	#Alive (2020)	Ação,Terror,Ficção científica
-f	#Alto Realidade	Comédia
-f	#Alto Realidade (2017)	Comédia
-f	#AMFAD All My Friends Are Dead	Terror,Comédia,Suspense
-f	#Captured	Terror,Suspense
-f	#Captured (2017)	Terror,Suspense
-f	#ComVocê Volume 1	Comédia,Drama
-f	#ComVocê Volume 2	Drama,Comédia
-f	#Comvocê: Volume 2 (2022)	Drama,Comédia
-f	#ComVocê: Volume: 1 (2021)	Comédia,Drama
-f	#eagoraoque	Documentário
-f	#Horror	Crime,Terror,Suspense
-f	#Like	Suspense
-f	#Manhole - Desvio Fatal	Drama,Suspense
-f	#NUDES	Romance
-f	#PartiuFama Cancelado no Amor	Comédia
-f	#PartiuFama: Cancelado no Amor (2022)	Comédia
-f	#REALITYHIGH	Comédia
-f	#SalveRosa	Suspense,Drama,Crime
-f	#SalveRosa (2025)	Suspense,Drama,Crime
-f	#SeAcabó Diário das Campeãs	Documentário
-f	#SeAcabó: Diário das Campeãs (2024)	Documentário
-f	#Sem_Filtro - Noite Sangrenta	Terror,Suspense,Fantasia,TV
-f	#SemSaída	Terror,Suspense
-f	#SemSaída (2020)	Terror,Suspense
-f	#SKYKING	Documentário
 f	(2007)	Drama,História,Guerra
 f	(2024)	Drama,História,Guerra
 f	(A) Fronteira	Suspense,Crime
@@ -64,7 +38,6 @@ f	007: Um Novo Dia para Morrer (2002)	Aventura,Ação,Suspense
 f	1 - Harry Potter E A Pedra Filosofal	Aventura,Fantasia
 f	1 Contra Todos - O Filme	Drama
 f	1 Milhão de Seguidores (2024)	Suspense
-f	10	Ação,Crime,Suspense
 f	10 000 A C (2008)	Aventura,Ação,Drama,Fantasia
 f	10 Anos de Pura Amizade	Comédia,Drama
 f	10 Coisas Que Deveríamos Fazer Antes de Nos Separar (2020)	Drama,Romance
@@ -387,7 +360,6 @@ f	999	Drama,Crime,Ação,Suspense,Terror
 f	9: A Salvação (2009)	Ação,Aventura,Animação,Ficção científica,Suspense
 f	9mm O Preço da Vingança	Ação,Crime,Drama,Suspense
 f	9º Pelotão	Guerra,Drama,História
-f	???	Drama,História,Guerra
 f	A 100 Passos de Um Sonho (2014)	Drama,Comédia
 f	A 13ª Emenda (2016)	Documentário
 f	A 5ª Onda (2016)	Ficção científica,Aventura,Ação
@@ -909,7 +881,6 @@ f	A Escolha de Maria (2021)	Drama,Romance
 f	A Escolha de Natal (2023)	Comédia,Romance
 f	A Escolha de Summer	TV,Comédia,Drama,Romance
 f	A Escolha de Summer (2023)	TV,Comédia,Drama,Romance
-f	A Escolha Perfeita	Comédia,Música,Romance
 f	A Escolha Perfeita (2012)	Comédia,Música,Romance
 f	A Escolha Perfeita 1	Comédia,Música,Romance
 f	A Escolha Perfeita 2 (2015)	Comédia,Música
@@ -1178,7 +1149,6 @@ f	A Garota no Trem (2013)	Crime,Mistério,Suspense
 f	A Garota Perdida (2025)	Terror,Suspense,Mistério
 f	A Garota Perfeita (2017)	Comédia
 f	A Garota que Conquistou o Tempo	Fantasia,Animação,Drama,Ficção científica
-f	A Gente	Drama
 f	A Gente Se Vê Ontem (2019)	Ficção científica,Drama,Aventura,Crime,Ação
 f	A Geração do Mal (2022)	Drama,Suspense
 f	A Gestora (2022)	Drama
@@ -2034,7 +2004,6 @@ f	A Poucos Passos de Paris	Comédia
 f	A Praga (2025)	Terror
 f	A Praia	Drama,Aventura,Romance,Suspense
 f	A Premonicao	Mistério,Suspense,Terror
-f	A Presa	Terror,Suspense
 f	A Presa (2016)	Terror,Suspense
 f	A Presença (2020)	Ficção científica,Drama
 f	A Prima Sofia (2019)	Comédia,Drama
@@ -2102,7 +2071,6 @@ f	A Proposta	Comédia,Romance,Drama
 f	A Proposta (2005)	Comédia,Romance,Drama
 f	A Proposta (2009)	Comédia,Romance,Drama
 f	A Prova de Morte (2007)	Ação,Suspense
-f	A Prova Final	Suspense
 f	A Própria Carne (2025)	Terror,Mistério
 f	A Próxima	Terror,Suspense,Crime
 f	A Próxima Vítima	Terror,Suspense
@@ -3025,7 +2993,6 @@ f	Alien: Rubicon	Ficção científica,Ação,Terror
 f	Alienoid (2022)	Ficção científica,Ação,Fantasia,Aventura
 f	Alienoide: Corrida Para o Futuro (2024)	Ação,Fantasia,Aventura,Ficção científica
 f	Aliens: O Resgate (1986)	Ação,Suspense,Ficção científica
-f	Alienígena	Terror
 f	Alienígena (2024)	Terror
 f	Alienóide O Regresso ao Futuro	Ação,Fantasia,Aventura,Ficção científica
 f	Alimento de Família	Ação,Drama,Comédia
@@ -4593,7 +4560,6 @@ f	Bad Therapy	Comédia,Drama
 f	Bad Trip (2021)	Comédia
 f	BADBOYS O Filme (2025)	Aventura
 f	Badh	Ação,Suspense
-f	Badi	Terror
 f	Badla (2019)	Crime,Suspense,Mistério,Drama
 f	Bagagem de Risco (2024)	Suspense,Ação
 f	Bagdad	Aventura
@@ -4821,7 +4787,6 @@ f	Batman: O Cavaleiro das Trevas (2008)	Ação,Suspense,Crime
 f	Batman: O Cavaleiro das Trevas Ressurge (2012)	Ação,Crime,Drama,Suspense
 f	Batman: O Misterio da Mulher Morcego (2003)	Fantasia,Animação,Aventura,Crime,Ação,Drama
 f	Batman: O Retorno (1992)	Ação,Fantasia
-f	Batman: O Retorno do Cavaleiro das Trevas	Ficção científica,Ação,Animação,Mistério
 f	Batman: Sangue Ruim (2016)	Ficção científica,Ação,Animação,Aventura,Crime
 f	Battle Star Wars (2020)	Ficção científica,Ação,TV
 f	Battlecreek	Drama
@@ -5199,7 +5164,6 @@ f	bluish	Drama
 f	Blush (2021)	Animação,Romance,Ficção científica,Família,Fantasia
 f	Boa Menina (2024)	Drama
 f	Boa Noite (2019)	Documentário
-f	Boa Noite, Mamãe!	Terror,Suspense,Mistério
 f	Boa Noite, Mamãe! (2022)	Terror,Suspense,Mistério
 f	Boa noite, Oppy (2022)	Documentário
 f	Boa Sorte	Drama
@@ -5272,7 +5236,6 @@ f	Bones, o Anjo das Trevas (2001)	Terror,Suspense,Crime,Fantasia
 f	Bonga, o Vagabundo	Comédia,Família
 f	Bonita Como Nunca	Romance,Comédia
 f	Bonitinha mas Ordinária ou Otto Lara Rezende	Drama,Suspense
-f	Bonitinha, Mas Ordinária	Suspense,Drama
 f	Bonitinha, Mas Ordinária (1963)	Suspense,Drama
 f	Bonitinha, Mas Ordinária (2013)	Suspense,Drama
 f	Bonnie & Clyde: Justified	Ação
@@ -5944,7 +5907,6 @@ f	Caça Explosiva (2021)	Ação,Crime,Suspense
 f	Caça Implacável (2022)	Ação,Suspense
 f	Caça Invisível (2021)	Suspense
 f	Caça Jurássica	Ação,Ficção científica,Suspense,Terror
-f	Caça Mortal	Suspense,Ação,Crime
 f	Caça Mortal (2020)	Suspense,Ação,Crime
 f	Caça às Bruxas	Aventura,Fantasia,Ação
 f	Caça-Fantasmas - Na Trilha do Gelo (2015)	Comédia,Família,Fantasia
@@ -5988,7 +5950,6 @@ f	Caçadores de Recompensa	Ação,Ficção científica
 f	Caçadores de Recompensas	Ação,Aventura,Suspense
 f	Caçadores de Recompensas (2022)	Ação,Aventura,Suspense
 f	Caçadores de Tesouros	Ação
-f	Caçadores de Vampiros	Documentário
 f	Caçadores de Vampiros (2022)	Documentário
 f	Caçadores do Fim do Mundo (2025)	Ação,Ficção científica,Comédia
 f	Caçados	Aventura,Terror,Suspense
@@ -6173,7 +6134,6 @@ f	Cholo Zombies Monstro (2023)	Comédia,Terror
 f	Chopin, Uma Sonata em Paris (2025)	Drama,História,Música
 f	Choque e Pavor: A Verdade Importa (2018)	História,Drama,Suspense
 f	Choque Mortal	Terror,Ficção científica
-f	CHORUS	Drama,Música
 f	Chorus Line - Em Busca da Fama	Drama,Música
 f	Chorão: Marginal Alado (2021)	Documentário
 f	Chris and Martina The Final Set (2026)	Documentário
@@ -6579,7 +6539,6 @@ f	Compulsão Assassina	Suspense,Drama
 f	Con Air,A Rota da Fuga (1997)	Ação,Suspense,Crime
 f	Conan	Aventura,Fantasia,Ação
 f	Conan (1997)	Aventura,Fantasia,Ação
-f	Conan, o Bárbaro	Aventura,Fantasia,Ação
 f	Conan, o Bárbaro (1982)	Aventura,Fantasia,Ação
 f	Conan, o Bárbaro (2011)	Aventura,Fantasia,Ação
 f	Conan, O Destruidor (1984)	Aventura,Fantasia,Ação
@@ -6698,7 +6657,6 @@ f	Construindo uma Carreira	Romance,Comédia
 f	Consumed	Terror
 f	Conta Comigo (1986)	Drama,Aventura
 f	Contagem	Crime,Suspense,Romance
-f	Contagem Regressiva	Drama,Suspense
 f	Contagem Regressiva (2013)	Drama,Suspense
 f	Contagem Regressiva (2016)	Documentário
 f	Contagem regressiva Katie Taylor vs. Amanda Serrano	Documentário
@@ -6919,7 +6877,6 @@ f	Correndo Por Um Sonho	Drama
 f	Correndo Por Um Sonho (2019)	Drama
 f	Corrente da Morte	Suspense
 f	Corrente do Mal (2014)	Terror,Mistério
-f	Correntes	Documentário
 f	Correr Atirando (2022)	Ação,Suspense
 f	Correspondentes Especiais	Comédia
 f	Corrida Contra o Destino	Ação,Crime,Drama,Suspense
@@ -6997,7 +6954,6 @@ f	Crepusculo 3 - Eclipse	Aventura,Fantasia,Drama,Romance
 f	Crepusculo 4 - Amanhecer Parte 1	Aventura,Fantasia,Romance
 f	Crepusculo 5 - Amanhecer Parte 2	Fantasia,Drama,Romance
 f	Crepusculo dos Deuses (1950)	Drama
-f	Crepúsculo	Fantasia,Drama,Romance
 f	Crepúsculo (2008)	Fantasia,Drama,Romance
 f	Crepúsculo de Aço (1987)	Ação,Aventura,Ficção científica
 f	Crepúsculo dos Guerreiros Walled In	Ação,Crime,Suspense
@@ -7948,7 +7904,6 @@ f	Diga Quem Morre	Ação,Crime,Drama
 f	Diga Quem Sou (2019)	Documentário,Drama,Mistério
 f	Diga-me Baixinho (2025)	Romance,Drama
 f	Diga-me Quando (2020)	Drama,Romance
-f	Digger	Drama
 f	Digger (2021)	Drama
 f	Digimon Adventure 02 O Início	Animação,Aventura,Fantasia,Ficção científica
 f	Digimon Adventure 02 Revenge of Diaboromon	Aventura,Animação,Família,Ficção científica
@@ -8359,7 +8314,6 @@ f	Drop: Ameaça Anônima (2025)	Mistério,Suspense
 f	Drugstore Cowboy	Drama,Crime
 f	Drugstore June	Comédia,Crime,Mistério
 f	Druk: Mais uma Rodada (2020)	Comédia,Drama
-f	Drácula	Terror
 f	Drácula (1931)	Terror
 f	Drácula (2000)	Terror
 f	Drácula - Uma História de Amor Eterno (2025)	Terror,Fantasia,Romance
@@ -8596,7 +8550,6 @@ f	Eldorado	Comédia,Terror,Faroeste
 f	Eldorado - Mengele Vivo ou Morto?	Documentário
 f	Ele Acredita em Papai Noel! (2022)	Romance,Comédia
 f	Ele Disse	Comédia,Romance
-f	Ele Disse, Ela Disse	Comédia,Romance
 f	Ele disse, ela disse: Blake Lively contra Justin Baldoni (2025)	Documentário
 f	Ele e as Três Noviças	Crime,Drama,Música,Romance
 f	Ele Está de Volta	Comédia
@@ -8608,7 +8561,6 @@ f	Ele é Demais (2021)	Comédia,Romance
 f	Ele é Um Gato! (2023)	Romance,Comédia
 f	Electra	Drama
 f	Electra (2024)	Drama
-f	Elefante	Drama
 f	Elefante (2011)	Drama
 f	Elefantes Fantasmas	Documentário
 f	Eleições (2018)	Documentário
@@ -9278,7 +9230,6 @@ f	Estrelas de Cinema Nunca Morrem	Romance,Drama
 f	Estritamente Confidencial (2024)	Mistério,Suspense
 f	Estrondo na Escuridão (2023)	Suspense,Ação
 f	Estudante Exemplar (2023)	Suspense
-f	Está Chegando	Faroeste,Ação
 f	Está Tudo Bem	Comédia,Drama
 f	Está Tudo Bem Comigo (2024)	Comédia,Romance,Drama
 f	Estão Todos Bem	Drama
@@ -9552,7 +9503,6 @@ f	Fale Comigo (2023)	Terror
 f	Falei	Comédia,Drama
 f	Fall & Order	TV,Romance
 f	FALL IN LOVE AGAIN	Música
-f	Fallen	Crime,Drama,Suspense,Fantasia
 f	Fallen (2022)	Crime,Drama,Suspense,Fantasia
 f	Falling - Ainda Há Tempo	Drama
 f	Fallout A Lenha do Ghoul	Fantasia,Ficção científica,Música
@@ -9606,7 +9556,6 @@ f	Fantasy Football	Comédia,Família
 f	Fantasy Football (2022)	Comédia,Família
 f	Fantasy Football (2023)	Comédia,Família
 f	Fantástica - Uma Aventura no Mundo Boonie Bears (2017)	Animação,Fantasia,Família,Ação
-f	Fanático	Terror
 f	Fanático (2019)	Terror
 f	Farejando Vingança (2023)	Ação,Suspense,TV
 f	Farejando Vingança 2: Cidade dos Lobos (2025)	Ação,Suspense,Mistério
@@ -9699,7 +9648,6 @@ f	Felon	Crime,Drama,Suspense,Ação
 f	Felpudo - O Cachorro Promotor	Comédia,Família,Fantasia
 f	Feminices	Comédia
 f	Feministas: O Que Elas Estavam Pensando? (2018)	Documentário
-f	Femme Fatale	Mistério,Crime,Suspense
 f	Femme Fatale (2002)	Mistério,Crime,Suspense
 f	Fendas	Drama
 f	Fentasy (2024)	Crime,Suspense
@@ -9740,7 +9688,6 @@ f	Festival Eurovision da Canção: A Saga de Sigrit e Lars (2022)	Música,Coméd
 f	Festival of the Living Dead (2024)	Terror
 f	Festival Sangrento (2018)	Comédia,Terror
 f	Fetiches (2022)	Comédia,Romance
-f	Fica Comigo	Suspense,Romance,Drama
 f	Fica Comigo (2017)	Suspense,Romance,Drama
 f	Ficção Americana	Comédia,Drama
 f	Ficção Americana (2023)	Comédia,Drama
@@ -9760,7 +9707,6 @@ f	Filha Tóxica	Terror,Suspense
 f	Filhas	Comédia,Suspense,Drama
 f	Filhas do Sol	Drama,Guerra
 f	Filhas Roubadas: Sequestro pelo Boko Haram (2018)	Documentário
-f	Filhas, Deu Ruim!	Comédia,Suspense,Drama
 f	Filhas, Deu Ruim! (2026)	Comédia,Suspense,Drama
 f	Filhinho da Mamãe	Comédia,Drama,Romance
 f	Filho da Mãe (2022)	Documentário
@@ -10665,7 +10611,6 @@ f	Guerra dos Mundos (2005)	Aventura,Suspense,Ficção científica
 f	Guerra dos Sexos (2010)	Comédia
 f	Guerra e Revolta	Ação,Drama,História
 f	Guerra Entre Herdeiros (2022)	Comédia,Drama
-f	Guerra Fria	Romance,Música,Drama
 f	Guerra Fria (2018)	Romance,Música,Drama
 f	Guerra Interior	Fantasia,Drama
 f	Guerra Mundial Z (2013)	Ação,Terror,Ficção científica
@@ -10764,7 +10709,6 @@ f	Halloween II: O Pesadelo Continua (1981)	Terror,Suspense
 f	Halloween Kills O Terror Continua	Terror
 f	Halloween Kills: O Terror Continua (2021)	Terror
 f	Halloween Kills: O Terror Continua (2022)	Terror
-f	Halloween Macabro	Comédia,Terror
 f	Halloween Macabro (2004)	Comédia,Terror
 f	HALLOWEEN MIDNIGHT CIRCUS	Música,Documentário
 f	Halloween O Inicio	Terror
@@ -11778,7 +11722,6 @@ f	Jackass: O Último é o Melhor (2026)	Ação,Comédia,Documentário
 f	Jackie & Ryan: Amor Sem Medidas	Drama
 f	Jackie Brown	Crime,Drama,Suspense
 f	Jackpot: Loteria Mortal! (2024)	Comédia,Ação
-f	Jaco	Aventura,Drama,TV
 f	Jaco (2014)	Aventura,Drama,TV
 f	Jacquin Como Você Nunca Viu! (2025)	Documentário
 f	Jade Black, a Agente Secreta (2020)	Ação
@@ -12225,7 +12168,6 @@ f	Já Estou Te Vendo (2023)	Terror,Mistério,Suspense
 f	Já Fui Famoso (2022)	Comédia,Drama,Música
 f	Já Não Me Sinto em Casa Nesse Mundo (2017)	Suspense,Drama,Crime,Comédia
 f	Já que Ninguém me Tira Para Dançar	Documentário
-f	Júpiter	Ficção científica,Fantasia
 f	Júpiter (2022)	Ficção científica,Fantasia
 f	K-9 D.P. Um Policial Bom pra Cachorro	Ação,Comédia,Crime
 f	K-911: Um Policial Bom pra Cachorro 2	Ação,Comédia,Crime
@@ -12753,7 +12695,6 @@ f	Liga da Justiça x RWBY Super-Heróis e Caçadores - Parte 2	Animação,Ação
 f	Liga da Justiça x RWBY: Super-Heróis e Caçadores - Parte 1 (2023)	Animação,Ação,Fantasia,Aventura
 f	Liga da Justiça x RWBY: Super-Heróis e Caçadores - Parte 2 (2023)	Animação,Ação,Fantasia,Aventura
 f	Liga da Justiça: Crise nas Infinitas Terras - Parte 1 (2024)	Animação,Ficção científica,Ação
-f	Liga da Justiça: Crise nas Infinitas Terras - Parte Dois	Animação,Ficção científica,Ação
 f	Liga da Justiça: Crise nas Infinitas Terras - Parte Dois (2024)	Animação,Ficção científica,Ação
 f	Liga da Justiça: Crise nas Infinitas Terras - Parte Três (2024)	Animação,Ficção científica,Ação
 f	Liga da Justiça: Mundo Bélico (2023)	Animação,Ação,Ficção científica,Aventura
@@ -12793,7 +12734,6 @@ f	Limbo (2021)	Crime,Drama,Mistério,Suspense
 f	Limbo - Entre o Céu e o Inferno (2019)	Comédia,Terror
 f	Limbo Entre O Ceu E O Inferno	Comédia,Terror
 f	Limerence	Comédia,Romance
-f	Limiar	Drama,Ficção científica,Ação
 f	Limite da Honra (2017)	Crime,Ação
 f	Limite Tóxico	Documentário
 f	Limite Vertical (2000)	Aventura,Ação,Suspense
@@ -12842,7 +12782,6 @@ f	Liuben	Romance,Drama
 f	Live dos Infernos (2026)	Terror,Comédia
 f	Live is Life	Comédia,Aventura
 f	Live is Life (2022)	Comédia,Aventura
-f	Lively vs Baldoni: Escândalo em Hollywood	Documentário
 f	Lively vs Baldoni: Escândalo em Hollywood (2025)	Documentário
 f	Livestream from Hell	Terror,Comédia
 f	Living	Mistério,Suspense
@@ -13456,7 +13395,6 @@ f	Marco Polo	Aventura,Drama,TV,História
 f	Marco Polo: One Hundred Eyes	Ação,História,Drama
 f	Marco: A Verdade Inventada (2024)	Drama,História
 f	Marco: Justiça Implacável (2024)	Ação,Crime,Suspense
-f	Mare nostrum	Drama
 f	Mare nostrum (1948)	Drama
 f	Maresia	Drama
 f	Margarita com Canudinho	Drama
@@ -14507,7 +14445,6 @@ f	Morte Subita (1995)	Ação,Drama,Suspense,Crime
 f	Morte Súbita	Ação,Drama,Suspense,Crime
 f	Morte Súbita (2007)	Ação,Drama,Suspense,Crime
 f	Morte às Seis da Tarde	Crime,Ação,Suspense
-f	Morte, Morte, Morte	Drama
 f	Morte, Morte, Morte (2022)	Drama
 f	Morto Não Fala (2019)	Suspense,Terror,Mistério
 f	Mortos de Fome	Aventura,Faroeste,Terror,Comédia,Drama
@@ -14521,7 +14458,6 @@ f	Mosley	Animação,Família,Aventura,Fantasia
 f	Mosquito Man	Terror,Ficção científica,TV
 f	Mosquitos Assassinos (2018)	Terror,Comédia
 f	Mostra-Me O Pai (2021)	Documentário
-f	Mosul	Guerra,Drama,Ação
 f	Mosul (2019)	Guerra,Drama,Ação
 f	Mota y Rocanrol	Música,Comédia,História
 f	Motel Acácia (2020)	Mistério,Terror
@@ -14644,7 +14580,6 @@ f	Mundo Estranho (2022)	Animação,Família,Aventura,Fantasia,Ficção científi
 f	Mundo Estranho (2023)	Animação,Família,Aventura,Fantasia,Ficção científica
 f	Mundo Novo	Ação,Suspense,Ficção científica
 f	Mundo Sombrio Equilibrium	Aventura,Fantasia
-f	Mundos Opostos	Romance,Ficção científica,Drama,Fantasia
 f	Mundos Opostos (2012)	Romance,Ficção científica,Drama,Fantasia
 f	Mundos Paralelos	Animação,Drama,Romance,Ficção científica,Fantasia,Ação
 f	Mune, O Guardião da Lua (2015)	Animação,Família,Aventura,Fantasia
@@ -15220,7 +15155,6 @@ f	No Silêncio da Floresta (2024)	Drama,Mistério
 f	No Silêncio das Ondas (2023)	Drama
 f	No Tempo das Diligências	Faroeste
 f	No Tempo de Deus (2017)	Drama
-f	No Topo do Mundo	Drama,Romance,Comédia
 f	No Topo do Mundo (2020)	Drama,Romance,Comédia
 f	No Topo do Poder	Drama
 f	No Vale das Sombras (2007)	História,Drama,Suspense,Crime,Mistério
@@ -15520,7 +15454,6 @@ f	O ABC da Proibição de Livros	Documentário
 f	O Abismo	Aventura,Suspense,Ficção científica
 f	O Abismo (2023)	Aventura,Suspense,Ficção científica
 f	O Abismo entre Nós	Terror
-f	O Abrigo	Terror,Ficção científica,Suspense
 f	O Abrigo (2011)	Terror,Ficção científica,Suspense
 f	O Abutre (2014)	Crime,Drama,Suspense
 f	O Acampamento de Férias	Comédia
@@ -16074,7 +16007,6 @@ f	O Corcunda de Notre Dame	Drama,Animação,Família
 f	O Corcunda de Notre Dame (1996)	Drama,Animação,Família
 f	O Corcunda de Notre Dame II – O Segredo do Sino (2002)	Animação,Família,Comédia,Romance
 f	O Coreto (2025)	Drama
-f	O Corpo	Suspense,Mistério
 f	O Corpo (2024)	Suspense,Mistério
 f	O Corpo Aberto (2022)	Terror,Drama,Mistério
 f	O Corpo da Outra (2021)	Terror,Suspense,Drama
@@ -16284,7 +16216,6 @@ f	O Diário Vigilante	Ação,Crime,Suspense
 f	O Doador de Memórias	Drama,Ficção científica
 f	O Doador de Memórias (2014)	Drama,Ficção científica
 f	O Dobro Mais Quinze (2020)	Drama
-f	O Doce Sal dos Seus Fadigosos Lábios	Romance,Drama
 f	O Doce Sal dos Seus Fadigosos Lábios (2025)	Romance,Drama
 f	O Documentário da IA: Ou Como Me Tornei Otimista Diante do Apocalipse (2026)	Documentário
 f	O Dom da Premonição	Terror,Drama,Suspense,Mistério
@@ -16567,7 +16498,6 @@ f	O Fogo Interior (2024)	Drama,História
 f	O Fora da Lei (2021)	Faroeste
 f	O Fora da Lei de Deus - William Tyndale	Drama,História
 f	O Foragido	Ação,Aventura,Comédia
-f	O Forasteiro	Ação,Suspense
 f	O Forasteiro (2003)	Ação,Suspense
 f	O Forasteiro 2	Ação
 f	O Fotografo de Mauthausen	Drama,História,Suspense
@@ -17262,7 +17192,6 @@ f	O Monastério (2022)	Terror,Mistério
 f	O Monge Desce a Montanha	Ação
 f	O Monge e a Arma	Comédia,Drama
 f	O Monge à Prova de Balas (2003)	Ação,Comédia,Fantasia
-f	O Monstro	Comédia
 f	O Monstro (2006)	Comédia
 f	O Monstro da Ilha	Terror,Ação
 f	O Monstro da Ilha (2025)	Terror,Ação
@@ -17893,7 +17822,6 @@ f	O Salário do Medo (2024)	Drama,Suspense,Aventura
 f	O Sangue de Romeu	Crime,Drama,Romance
 f	O Santo	Suspense,Ação,Romance,Ficção científica,Aventura
 f	O Santo de Todos - Claret	História
-f	O Segredo	Ação,Aventura,Fantasia,Mistério
 f	O Segredo da Borboleta	Terror,Suspense
 f	O Segredo da Cabana (2012)	Terror,Mistério,Comédia
 f	O Segredo da Chef (2025)	Drama,Comédia,Música
@@ -18452,7 +18380,6 @@ f	Olhar Alheio (2023)	Terror,Suspense
 f	Olhar de Anjo	Drama,Romance,Suspense
 f	Olhar de Nise	Documentário
 f	Olhar Instigado (2017)	Documentário
-f	Olho por Olho	Terror
 f	Olho por Olho (1996)	Terror
 f	Olho por Olho (2025)	Terror
 f	Olhos Assassinos	Terror,Suspense
@@ -19106,7 +19033,6 @@ f	Os Últimos Machões	Faroeste
 f	Os Últimos na Terra (2015)	Drama,Romance,Ficção científica,Suspense
 f	Os Últimos Passos de um Homem	Drama
 f	Os Últimos Românticos	Drama
-f	Oscar	Ação,Crime,Suspense,Faroeste
 f	Oscar (2021)	Comédia,Drama,Crime
 f	Oscar (2022)	Ação,Crime,Suspense,Faroeste
 f	Oscar - Minha Filha quer Casar (1991)	Comédia
@@ -19390,7 +19316,6 @@ f	Parte 2	Ação,Mistério,Suspense,Ficção científica
 f	Partes Ignoradas	Comédia,Drama,Romance
 f	Parthenope: Os Amores de Nápoles (2024)	Drama
 f	Partida Fria	Drama,Suspense
-f	Partido	Romance
 f	Partido Alto	Documentário,Música
 f	Partiu América (2024)	Comédia
 f	Parto Forcado (2020)	Terror,Suspense,TV
@@ -20528,7 +20453,6 @@ f	Quarta Série	Drama,Comédia
 f	Quarta Série (2021)	Drama,Comédia
 f	Quarteto Amigo (2018)	Comédia
 f	Quarteto Fantastico 2	Ficção científica,Aventura,Ação
-f	Quarteto Fantástico	Ficção científica,Aventura,Ação
 f	Quarteto Fantástico (2005)	Ação,Aventura,Ficção científica
 f	Quarteto Fantástico (2015)	Ação,Aventura,Ficção científica
 f	Quarteto Fantástico e o Surfista Prateado (2007)	Ficção científica,Aventura,Ação
@@ -20881,7 +20805,6 @@ f	Rebirth	Ficção científica,Aventura,Ação
 f	Rebirth (2016)	Ficção científica,Aventura,Ação
 f	Reboot Camp	Comédia
 f	Reboot Seleção	Documentário,História
-f	REC	Terror,Mistério
 f	Receba! (2024)	Crime
 f	Receita para Amar (2022)	Romance,Drama,TV
 f	Receita Secreta (2020)	Comédia
@@ -21042,7 +20965,6 @@ f	Rendel: Cycle of Revenge (2024)	Ação
 f	Render-se Jamais	Ação,Comédia,Crime,Drama
 f	Renegades	Suspense,Ação,Guerra
 f	Renegado Imortal: Descida Divina (2025)	Animação,Ação,Aventura,Fantasia
-f	Renegados	Drama
 f	Renegados (2012)	Drama
 f	Renegados (2022)	Ação,Suspense
 f	Renfield: Dando Sangue pelo Chefe (2023)	Comédia,Fantasia,Terror
@@ -21105,7 +21027,6 @@ f	Resident Evil: O Hóspede Maldito (2002)	Terror,Ação,Ficção científica
 f	Residente	Música,Documentário
 f	Resiliência (2020)	Documentário
 f	Resistance	Guerra,História,Drama
-f	Resistentes	Drama
 f	Resistentes (2024)	Drama
 f	Resistindo às Tentações (2003)	Comédia,Música,Romance
 f	Resistência	Ficção científica,Ação,Aventura
@@ -21737,7 +21658,6 @@ f	Search And Destroy	Ação,Comédia,Drama,Suspense
 f	Seaspiracy	Documentário,Crime
 f	Seaspiracy Mar Vermelho	Documentário,Crime
 f	Sebastian	Drama
-f	Sebastiana	Animação,Fantasia
 f	Sebastiana: La maldición	Terror
 f	Seberg Contra Todos (2019)	Suspense,Drama
 f	Secret A Hidden Score	Romance,Fantasia,Drama
@@ -21792,7 +21712,6 @@ f	Segredos Oficiais (2019)	Suspense,História,Drama
 f	Segredos Proibidos	Terror,Suspense
 f	Seguindo as Pistas	Família,Comédia,Mistério
 f	Seguindo em Frente	Comédia,Drama
-f	Segunda Chance	Romance,Drama
 f	Segunda Chance para o Primeiro Amor (2020)	Romance,TV,Drama
 f	Segunda Guerra: O Tuskegee Airmen (2024)	Documentário
 f	Segunda-Feira (2020)	Drama,Romance
@@ -21860,7 +21779,6 @@ f	Sem correntes, sem mestres (2024)	Drama,História
 f	Sem Culpa	Ação,Suspense,Crime
 f	Sem Culpa (2022)	Ação,Suspense,Crime
 f	Sem Deixar Vestigios (2024)	Suspense
-f	Sem Destino	Drama
 f	Sem Destino (2012)	Drama
 f	Sem Direito a Resgate (2013)	Comédia,Crime
 f	Sem Dor, Sem Ganho (2013)	Comédia,Crime,Ação
@@ -22354,7 +22272,6 @@ f	Sob a Lua Cheia (2024)	Fantasia,Suspense
 f	Sob a Lua de Outono	Romance,TV
 f	Sob a Luz da Fama: O Poder da Paixão (2008)	Drama,Música,Romance
 f	Sob A Luz das Estrelas	Drama
-f	Sob a Pele	Suspense,Ficção científica,Drama
 f	Sob a Sombra	Drama,Terror,Guerra
 f	Sob a Torre Eiffel	Romance,Comédia
 f	Sob as Escadas de Paris	Drama,Comédia
@@ -22494,7 +22411,6 @@ f	Sombras de Goya	Drama,História
 f	Sombras de um Crime (2023)	Crime
 f	Sombras de um Desejo (2009)	Mistério,Suspense
 f	Sombras do Deserto (2022)	Terror
-f	Sombras do Passado	Ação,Drama,Crime,Mistério
 f	Sombras do Passado (2022)	Ação,Drama,Crime,Mistério
 f	Sombras do Passado (2023)	Ação,Drama,Crime,Mistério
 f	Sombras do Terror	Terror,Suspense
@@ -22671,7 +22587,6 @@ f	Sra. Harris Vai a Paris (2022)	Drama,Comédia,História
 f	Sri Asih (2022)	Ação,Aventura,Ficção científica
 f	Stake Land - Anoitecer Violento (2010)	Drama,Terror,Ficção científica
 f	Stalingrado - A Batalha Final (1993)	Drama,História,Guerra
-f	Stalingrado: A Batalha Final	Drama,História,Guerra
 f	Stalingrado: A Batalha Final (2013)	Drama,História,Guerra
 f	Stalker e Mortal	Crime,Documentário
 f	Stalker: O Jogo da Morte (2021)	Terror
@@ -22755,7 +22670,6 @@ f	Straight	Drama,TV
 f	Straight Outta Compton A Historia do NWA (2015)	Drama,Música,História
 f	Straight Outta Compton A História do N.W.A.	Drama,Música,História
 f	Strain 100	Terror,Ação,Aventura
-f	Strangers	Romance,Drama,Fantasia
 f	Strangers (2024)	Romance,Drama,Fantasia
 f	Stray	Ação,Crime,Fantasia,Suspense
 f	Stray Kids The dominATE Experience	Música,Documentário
@@ -22991,7 +22905,6 @@ f	Tall Tales	Música,Animação
 f	Tallulah	Drama,Comédia
 f	Talvez uma História de Amor (2018)	Comédia,Romance
 f	Tamanho Real (2024)	Comédia,Drama
-f	Tamara	Comédia,Romance
 f	Tamara (2005)	Terror,Suspense
 f	Também Somos Irmãos	Drama
 f	Tammy: Fora de Controle (2014)	Comédia
@@ -23213,7 +23126,6 @@ f	Terra à Deriva 2: Destino (2023)	Ficção científica,Ação,Aventura
 f	Terras de Sangue (2014)	Mistério,Suspense,Terror
 f	Terras do Norte	Aventura,Romance,Faroeste
 f	Terras Perigosas	Suspense,Ação,Drama,Faroeste
-f	Terremoto	Ação,Drama,Suspense
 f	Terremoto (2018)	Ação,Drama,Suspense
 f	Terremoto em Lisboa	Drama,Ficção científica
 f	Terremoto Magnitude 9.5 (2023)	Drama,Ação
@@ -23262,7 +23174,6 @@ f	Terror no Pântano 4	Comédia,Terror
 f	Terror no Rio (2025)	Terror,Ação,Aventura,Suspense
 f	Terror no Triângulo das Bermudas	Ficção científica
 f	Terror nos Bastidores (2015)	Comédia,Terror
-f	Terror Online	Suspense,Crime,Terror
 f	Terror Online (2017)	Suspense,Crime,Terror
 f	Terror Profundo (2017)	Terror,Suspense
 f	Terror Sobre Rodas	Terror,Suspense,Ficção científica
@@ -25290,7 +25201,6 @@ f	Uma Noite Violenta em New York	Ação,Suspense,Crime
 f	Uma Noite Violenta em New York (2021)	Ação,Suspense,Crime
 f	Uma Noiva em Apuros (2018)	Romance,Comédia
 f	Uma Nota para o Amor (2023)	Música,Drama
-f	Uma Nova Chance	Romance,Comédia
 f	Uma Nova Chance (2017)	Romance,Comédia
 f	Uma Nova Educação	Comédia,Drama,Romance
 f	Uma Nova Educação (2022)	Comédia,Drama,Romance
@@ -26208,7 +26118,6 @@ f	Wicked Parte 2 (2025)	Fantasia,Aventura,Romance
 f	Wicked Parte II	Fantasia,Aventura,Romance
 f	Wicked: Parte II (2025)	Fantasia,Aventura,Romance
 f	WiFi Ralph: Quebrando a Internet (2018)	Ação,Aventura,Animação,Comédia,Família,Ficção científica
-f	Wig	Drama
 f	Wig (2019)	Drama
 f	Wild Bill	Faroeste,Drama,História
 f	Wild Card - A Queda de um Falastrão do Rádio	Documentário,TV
@@ -26586,16 +26495,9 @@ f	Μινόρε	Drama,História,Guerra
 f	Μινόρε (2024)	Drama,História,Guerra
 f	Вниз	Drama,História,Guerra
 f	Голосовой помощник	Drama,História,Guerra
-f	Кукушка	Drama,História,Guerra
 f	Мать моего сына (2022)	Drama,História,Guerra
-f	Я был спутником солнца	Drama,História,Guerra
-f	السرب	Drama,História,Guerra
-f	الليل	Drama,História,Guerra
 f	المجهولة	Drama,História,Guerra
 f	المهايطية	Drama,História,Guerra
-f	سیصد و شانزده	Drama,História,Guerra
-f	شعلوں میں	Drama,História,Guerra
-f	ماریا	Drama,História,Guerra
 f	एलएसडी 2: लव, सेक्स और धोखा 2 (2024)	Drama,Comédia,Crime
 f	धुरंधर	Drama,História,Guerra
 f	ப்யார் ப்ரேமா கல்யாணம்	Drama,História,Guerra
@@ -26607,38 +26509,19 @@ f	పుష్పా 2 - The Rule (2024)	Ação,Drama,Suspense,Crime
 f	మాస్ జాతర	Drama,História,Guerra
 f	ഭ്രമയുഗം	Drama,História,Guerra
 f	ഭ്രമയുഗം (2024)	Drama,História,Guerra
-f	വുൾഫ്	Drama,História,Guerra
-f	ท่าแร่	Drama,História,Guerra
 f	‎Operação Panda: Missão Resgate (2024)	Ação,Comédia
 f	‎Um Grande Despertar (2026)	História,Drama
 f	“O Morro dos Ventos Uivantes” (2026)	Drama,Romance
-f	スパイダーマン	Drama,História,Guerra
-f	スラムダンク 全国制覇だ！桜木花道	Drama,História,Guerra
-f	スラムダンク 湘北最大の危機! 燃えろ桜木花道	Drama,História,Guerra
-f	ソクラテス	Drama,História,Guerra
-f	デッド・ウォーター	Drama,História,Guerra
-f	ヘルタースケルター	Drama,História,Guerra
-f	东极岛	Drama,História,Guerra
-f	名探偵コナン- 工藤新一への挑戦状	Drama,História,Guerra
-f	名探偵コナンドラマスペシャル「工藤新一の復活！黒の組織との対決」	Drama,História,Guerra
 f	壹獄壹世界II：劫數難逃 (2023)	Crime,Drama
-f	媽, 如果我是吸血鬼	Drama,História,Guerra
 f	宇宙大戦争	Drama,História,Guerra
 f	宇宙大戦争 (1959)	Drama,História,Guerra
-f	志愿军：存亡之战	Drama,História,Guerra
 f	映画 ギヴン 海へ	Drama,História,Guerra
 f	映画 ギヴン 海へ (2024)	Drama,História,Guerra
-f	木兰之巾帼英豪	Drama,História,Guerra
 f	木兰：横空出世 (2020)	Drama,História,Guerra
 f	焚城	Drama,História,Guerra
-f	燃冬	Drama,História,Guerra
-f	维和防暴队	Drama,História,Guerra
-f	过家家	Drama,História,Guerra
 f	鄧麗君的1978 香港篇	Terror,Mistério,Drama
-f	齐天大圣·万妖之城	Drama,História,Guerra
 f	다신, 태어나, 다시 (2020)	Drama,História,Guerra
 f	물방울을 그리는 남자 (2021)	Drama,História,Guerra
-f	버티고	Drama,História,Guerra
 s	#Amor	Drama,Novela
 s	#blackAF	Comédia
 s	(Des)encanto	Animação,Comédia,Ação e aventura,Ficção e fantasia
@@ -26714,7 +26597,6 @@ s	60 Dias Infiltrados na Prisão	Reality
 s	7 Chances Para...	Ação e aventura,Infantil
 s	7 Seeds	Animação,Drama,Ficção e fantasia
 s	72 Animais Perigosos - America Latina	Documentário
-s	7O3X Fastest Finger First	Animação,Comédia
 s	7Seeds	Animação,Drama,Ficção e fantasia
 s	7th Time Loop: The Villainess Enjoys a Carefree Life Married to Her Worst Enemy!	Animação,Drama,Ficção e fantasia
 s	8 Days	Documentário
@@ -26724,7 +26606,6 @@ s	8 em Istambul - Bir Baskadir	Drama,Mistério
 s	8 Regrinhas Básicas... para Namorar Minhas Filhas Adolescentes	Comédia,Drama
 s	86	Comédia,Ficção e fantasia
 s	86 EIGHTY-SIX	Animação,Ação e aventura,Ficção e fantasia,Guerra e política
-s	9 Anos de Você	Drama
 s	9-1-1	Drama,Crime,Ação e aventura
 s	9-1-1: Lone Star	Drama,Ação e aventura,Crime
 s	9-1-1: Nashville	Drama,Ação e aventura
@@ -26985,7 +26866,6 @@ s	A História de Ana Raio e Zé Trovão	Novela,Drama
 s	A História de Deus com Morgan Freeman	Documentário
 s	A História de Ester	Drama
 s	A História Distorcida de Amanda Knox	Drama
-s	A História do Contrato de Casamento de Park	Drama,Ficção e fantasia
 s	A História do Imagineering	Documentário
 s	A História do Mundo Através dos Tempos	Documentário
 s	A História do Mundo: Parte 2	Comédia
@@ -27048,7 +26928,6 @@ s	A Linha Invisível	Drama,Crime
 s	A Lista de Compras do Assassino	Comédia,Drama,Mistério
 s	A Lista Terminal	Ação e aventura,Drama
 s	A Lista Terminal: Lobo Negro	Ação e aventura,Drama
-s	A Livid Lady's Guide to Getting Even: How I Crushed My Homeland with My Mighty Grimoires	Animação,Ficção e fantasia,Ação e aventura
 s	A Lição	Drama,Crime
 s	A Louva-a-deus	Drama,Crime
 s	A Love So Beautiful	Drama
@@ -27384,7 +27263,6 @@ s	After Moving Seats,The Boy Behind Me Has A Crush On Me (2026)	Drama
 s	After School Doctor	Drama
 s	After War Gundam X	Animação,Ficção e fantasia
 s	Afterglow	Drama
-s	Afterschool Hanakokun	Animação,Comédia,Ficção e fantasia
 s	Against the Current	Drama,Família
 s	Agarre Seu Amor	Drama
 s	Agatha Desde Sempre	Ficção e fantasia,Mistério
@@ -27414,7 +27292,6 @@ s	Agência de Celebridades	Drama,Comédia
 s	Ah, o Natal...	Drama,Comédia
 s	AHO-GIRL	Comédia,Animação
 s	Ahsoka	Ficção e fantasia,Ação e aventura
-s	AI Girl	Animação,Comédia,Drama,Ficção e fantasia
 s	Ai Yori Aoshi	Animação,Comédia,Drama
 s	Aika	Ação e aventura,Animação,Comédia
 s	Aikatsu!	Animação,Comédia,Drama,Infantil,Ficção e fantasia
@@ -27932,6 +27809,7 @@ s	As Prisões Mais Notórias do Mundo	Documentário,Crime
 s	As Pupilas do Senhor Reitor	Novela,Drama
 s	As Quatro Estações do Ano	Comédia
 s	As Seguidoras	Comédia
+s	As Tartarugas Mutantes Ninja	Ação e aventura,Animação,Infantil
 s	As Tartarugas Ninjas	Infantil,Animação,Ação e aventura,Ficção e fantasia,Comédia
 s	As Telefonistas	Drama
 s	As Terríveis Aventuras de Billy e Mandy	Animação,Comédia,Infantil
@@ -28080,7 +27958,6 @@ s	Baki Hanma	Animação,Ação e aventura,Ficção e fantasia
 s	Baki the Grappler	Animação,Ação e aventura,Drama
 s	BAKI-DOU: O Samurai Invencível	Animação,Ação e aventura
 s	Bakuman	Animação,Comédia,Drama
-s	Bakumatsu	Animação,Ação e aventura
 s	Bakumatsu Kikansetsu Irohanihoheto	Animação,Drama,Ficção e fantasia,Mistério
 s	Bakuretsu Hunters	Animação,Ficção e fantasia,Comédia,Ação e aventura
 s	Balacobaco	Novela,Drama,Comédia
@@ -28186,7 +28063,6 @@ s	Bee e o Gatiorrinho	Animação,Comédia,Ficção e fantasia,Família
 s	Beelzebub	Animação,Comédia,Drama
 s	Beethoven	Animação,Infantil,Comédia
 s	Beforeigners: Os Visitantes	Drama,Ficção e fantasia
-s	Beheneko The Elf Girls Cat is Secretly an S Ranked Monster	Animação,Ação e aventura,Comédia,Ficção e fantasia
 s	Behind Cut	Drama
 s	Behind Your Touch	Drama,Comédia,Ficção e fantasia,Mistério
 s	Beijo Explosivo	Drama,Comédia
@@ -28674,7 +28550,6 @@ s	Casos Arquivados: Os Assassinatos de Rifkin	Crime,Documentário
 s	Casos Bizarros	Reality,Documentário
 s	Casos Chocantes da História	Reality,Documentário
 s	Cassandra	Ficção e fantasia
-s	Casseta & Planeta, Urgente!	Comédia
 s	Casshern Sins	Animação,Drama,Ficção e fantasia
 s	Castelo Ra Tim Bum	Infantil,Comédia,Família,Ficção e fantasia
 s	Castle	Drama,Crime
@@ -28742,7 +28617,6 @@ s	Chacrinha - A Minissérie	Drama
 s	Chad	Comédia
 s	Chad Powers: O Quarterback	Comédia
 s	Chai Chai	Comédia,Ficção e fantasia,Drama
-s	Chaika -The Coffin Princess-	Ação e aventura,Animação,Comédia,Ficção e fantasia
 s	Chainsaw Man	Animação,Ação e aventura,Ficção e fantasia,Comédia
 s	Chainsmoker Cat	Animação,Comédia,Ficção e fantasia
 s	Challenger: Voo Final	Documentário
@@ -28808,7 +28682,6 @@ s	Chihayafuru: Ciclo Completo	Drama
 s	Chilean Mine Rescue: Race Against Time	Documentário
 s	Chillin in Another World with Level 2 Super Cheat Powers	Animação,Ficção e fantasia,Ação e aventura
 s	Chimp Crazy	Documentário
-s	Chios School Road	Animação,Comédia
 s	Chip e Potato	Infantil,Animação
 s	Chiquinha Gonzaga	Drama
 s	Chiquititas	Família,Infantil,Novela
@@ -28862,7 +28735,6 @@ s	Cilada	Comédia
 s	Cinco Dias	Crime,Drama
 s	Cinco Dias no Hospital Memorial	Drama
 s	Cinco Quartos	Drama,Comédia
-s	Cinderella Chef	Comédia,Novela,Ficção e fantasia
 s	Cinderella Closet	Drama
 s	Cinderella e os Quatro Cavaleiros	Comédia,Drama
 s	Cinderella Game	Drama
@@ -29210,7 +29082,6 @@ s	da Marvel	Drama,Ficção e fantasia,Ação e aventura
 s	Da Ponte pra Lá	Drama
 s	Da Terra à Lua	Ação e aventura,Drama
 s	Da Vinci's Demons	Drama
-s	Dad is a Hero Mom is a Spirit Im a Reincarnator	Animação,Comédia,Ação e aventura,Ficção e fantasia
 s	Dadivas de Campanella	Animação,Ficção e fantasia,Ação e aventura
 s	Daemons do Reino das Sombras	Animação,Ação e aventura,Ficção e fantasia
 s	Dahab Ghali	Drama,Comédia
@@ -29264,7 +29135,6 @@ s	Day of the Dead	Ação e aventura,Ficção e fantasia
 s	Day One	Drama
 s	Daybreak	Ficção e fantasia,Ação e aventura
 s	Days	Comédia
-s	Days with My Stepsister	Animação,Drama
 s	DC Super Hero Girls	Animação,Família
 s	DC's Legends Of Tomorrow	Ação e aventura,Ficção e fantasia,Drama
 s	De Ator a Cantor	Reality
@@ -29356,7 +29226,6 @@ s	DEMON LORD	Animação,Ficção e fantasia,Ação e aventura
 s	Demon Lord, Retry!	Animação,Ação e aventura,Comédia,Ficção e fantasia
 s	Demon Slayer: Kimetsu no Yaiba	Animação,Ação e aventura,Ficção e fantasia
 s	Denki Gai no Honya san	Animação,Comédia
-s	Dennis, o Pimentinha	Comédia,Família
 s	Dente-de-Leão	Animação,Ficção e fantasia,Drama,Comédia
 s	Dentro do Círculo	Mistério,Crime
 s	Departamento de Conspirações	Comédia,Animação
@@ -29498,7 +29367,6 @@ s	Digman!	Comédia,Animação
 s	Dignidade	Drama
 s	Dilema	Reality
 s	Dinastia	Drama,Novela
-s	Dinastia de Jade	Animação,Ação e aventura
 s	Dinastia: A Família Murdoch	Documentário
 s	Dinastias	Documentário,Família
 s	Dinheiro Fácil: A Série	Crime,Drama
@@ -29570,7 +29438,6 @@ s	Do Que Riem?	Comédia,Reality
 s	Do reparo ao par	Drama,Comédia,Mistério
 s	Do Velho Ao Novo	Reality
 s	Do Velho ao Novo: O Hotel	Reality
-s	Do You Love Your Mom and Her TwoHit MultiTarget Attacks	Animação,Ação e aventura,Comédia,Ficção e fantasia
 s	Doc	Drama
 s	Doc Investigacao	Documentário,Crime
 s	DOC – Uma Nova Vida	Drama,Ação e aventura
@@ -29588,7 +29455,6 @@ s	Doctor Prisoner	Drama,Crime
 s	Doctor Who	Drama,Ação e aventura,Ficção e fantasia
 s	Doctor X: A Máfia do Jaleco Branco	Mistério,Drama,Crime
 s	Dog Days	Animação,Ficção e fantasia,Ação e aventura
-s	Dogeza de Tanondemita	Animação,Comédia
 s	Dois em Cena Encontro de Geracoes	Talk show
 s	Dois Homens e Meio	Comédia
 s	Dois Irmaos	Drama
@@ -30082,7 +29948,6 @@ s	Fate/stay night	Animação,Ficção e fantasia,Ação e aventura
 s	Fate/strange Fake	Animação,Ação e aventura,Ficção e fantasia,Drama
 s	Fate: A Saga Winx	Ficção e fantasia,Drama
 s	Fated to Love You	Drama
-s	Fatekaleid liner Prisma Illya	Animação,Drama,Ação e aventura,Ficção e fantasia,Comédia
 s	Fatih	Drama,Ação e aventura
 s	Fatih Terim: Lenda do Futebol	Documentário
 s	Fatma	Crime,Drama
@@ -30319,7 +30184,6 @@ s	Galera do Barulho	Família,Comédia
 s	Galera FC	Comédia
 s	Galilei Donna	Animação,Drama,Mistério
 s	Galileo	Drama,Mistério,Crime
-s	Gals Cant Be Kind to Otaku	Animação,Comédia
 s	Galvao Olha o Que Ele Fez	Documentário
 s	Galáxia Criativa	Infantil,Animação
 s	Game dos 100	Reality
@@ -30340,7 +30204,6 @@ s	Ganhei um Poder Apelão em Outro Mundo e Agora Sou Imbatível no Mundo Real	An
 s	Gantz	Animação,Ação e aventura,Ficção e fantasia,Drama
 s	Garavito: O Monstro Serial	Documentário
 s	García!	Ação e aventura,Ficção e fantasia,Drama
-s	GaReiZero	Ação e aventura,Ficção e fantasia,Animação
 s	Garfield e Seus Amigos	Animação,Comédia,Infantil
 s	Gargantia on the Verdurous Planet	Ação e aventura,Animação,Ficção e fantasia
 s	GARO: HONOO NO KOKUIN	Animação,Ficção e fantasia,Comédia,Drama
@@ -30416,7 +30279,6 @@ s	Ginga Nagareboshi	Ação e aventura,Animação
 s	Ginger	Família,Animação,Comédia,Infantil
 s	Ginny e Georgia	Comédia,Drama
 s	Gintama	Animação,Ação e aventura,Ficção e fantasia
-s	Gintama Mr Ginpachis Zany Class	Animação,Comédia
 s	Ginyuu Mokushiroku Meine Liebe	Animação
 s	GiriHaji	Crime,Drama
 s	Girl Rules	Drama
@@ -30444,7 +30306,6 @@ s	Glitch	Drama,Ficção e fantasia
 s	Glitter e Ganância: A História de Lisa Frank	Documentário
 s	GloboNews- 25 Anos Em 25 Entrevistas	Documentário
 s	Gloria	Drama,Mistério,Ação e aventura
-s	Glory of Special Forces	Drama
 s	GLOW	Comédia,Drama
 s	Glow Up: Quem Vai Brilhar Mais?	Reality
 s	GNOSIA	Animação,Mistério,Ficção e fantasia
@@ -30531,7 +30392,6 @@ s	Grisaia Phantom Trigger	Animação,Ação e aventura
 s	Griselda	Drama,Crime
 s	Grizzy e os Lemmings	Infantil,Animação,Comédia,Família
 s	Grotesquerie	Drama,Mistério,Crime
-s	Grow Up Show	Animação,Comédia
 s	Grown-ish	Comédia
 s	Grupo de Estudos	Ação e aventura,Comédia,Drama
 s	Grávida	Documentário,Reality
@@ -30601,7 +30461,6 @@ s	Hajime no Ippo	Animação,Comédia,Drama,Ação e aventura
 s	Hakenshimasu!	Animação,Comédia,Ação e aventura,Ficção e fantasia
 s	Hakkenden: Eight Dogs of the East	Animação,Ação e aventura,Mistério,Ficção e fantasia
 s	Hakumei to Mikochi	Animação,Ficção e fantasia,Comédia
-s	HAKYU HOSHIN ENGI	Animação,Ação e aventura
 s	Halo	Ficção e fantasia,Ação e aventura
 s	HALSTON	Drama
 s	Hana Kimi	Animação,Comédia
@@ -30691,7 +30550,6 @@ s	Hero Mask	Animação,Ação e aventura,Mistério,Ficção e fantasia
 s	Heroes	Ficção e fantasia,Drama
 s	Heroes Reborn	Ficção e fantasia
 s	Heroic Journey of Ne Zha	Ação e aventura,Ficção e fantasia
-s	Heroine? Saint? No, I'm an All-Works Maid (And Proud of It)!	Animação,Ficção e fantasia,Comédia
 s	Heróis da Selva	Documentário
 s	Heróis de Plantão	Drama,Comédia
 s	Heróis dos Trilhos	Drama
@@ -32156,7 +32014,6 @@ s	Minha vida - O Hayat Benim	Novela,Drama
 s	Minha Vida Animal	Reality
 s	Minha Vida com a Família Walter	Drama
 s	Minha Vida Nada Ortodoxa	Reality
-s	Minha Vida Perfeita	Drama
 s	Minhas Aventuras com o Superman	Animação,Ação e aventura,Ficção e fantasia
 s	Mini Caminhões	Animação,Infantil
 s	Ministério da Verdade	Talk show
@@ -32169,15 +32026,12 @@ s	Mira: A Vida Depois do Divórcio	Drama
 s	Miraculous Brothers	Mistério,Drama,Ficção e fantasia,Comédia
 s	Miraculous: As Aventuras de Ladybug	Ação e aventura,Animação,Infantil
 s	Mirage	Crime,Drama
-s	Mirzapur	Crime,Ação e aventura,Drama
 s	Misericordia - Merhamet	Drama
-s	Miss Austen	Drama
 s	Miss Caretaker of Sunohara-sou	Animação,Comédia
 s	Miss Hammurabi	Drama,Comédia
 s	Miss Kobayashis Dragon Maid	Animação,Comédia,Ficção e fantasia
 s	Miss KUROITSU from the Monster Development Department	Animação,Comédia,Ficção e fantasia
 s	Miss Monochrome	Animação,Comédia
-s	Miss Scarlet	Drama,Mistério,Crime
 s	Missa da Meia-Noite	Mistério,Drama
 s	Missao 347	Infantil,Animação
 s	Missing Crown Prince	Drama
@@ -32187,7 +32041,6 @@ s	Missão Silenciosa	Drama,Guerra e política
 s	Missão Sobrevivência	Reality,Comédia
 s	Mister Brau	Comédia
 s	Misterio em Cemetery Road	Drama,Mistério,Crime
-s	Misterios do Arquivo	Documentário,Guerra e política
 s	Mistletoe Murders	Drama,Mistério
 s	Mistress Kanan is Devilishly Easy	Animação,Comédia,Ficção e fantasia
 s	Misty Hearts	Drama
@@ -32209,31 +32062,24 @@ s	Mistérios Revelados: Edição Alienígena	Documentário
 s	Mistérios Revelados: Enigmas Militares	Documentário
 s	Mistérios sem Solução	Mistério,Drama,Crime
 s	Mito e Magnata: John Delorean	Documentário
-s	Mix Tape	Drama
 s	Mnemosyne	Animação,Mistério,Drama,Ficção e fantasia,Ação e aventura
 s	Mo	Comédia,Drama
 s	Mob Psycho 100	Animação,Ação e aventura,Comédia,Ficção e fantasia
 s	Mobile Suit Gundam GQuuuuuuX	Animação,Ação e aventura,Ficção e fantasia,Drama
-s	Mobile Suit Gundam Unicorn RE:0096	Animação,Ficção e fantasia,Guerra e política
 s	Mobile Suit Gundam- The Witch from Mercury	Animação,Ficção e fantasia,Ação e aventura
 s	Mobile Suit Gundam: Iron-Blooded Orphans	Animação,Guerra e política,Ação e aventura,Ficção e fantasia
 s	Mobile Suit Gundam: Requiem for Vengeance	Guerra e política,Ficção e fantasia
-s	Mobile Suit Gundam: The Origin	Animação,Ação e aventura,Ficção e fantasia,Guerra e política,Drama
 s	Mobius	Drama,Mistério,Crime,Ação e aventura
-s	Mocro Maffia	Crime,Ação e aventura
 s	Modernos de Meia Idade	Comédia
 s	Molang	Animação,Família
 s	Molly McGee e o Fantasma	Animação,Ficção e fantasia,Infantil
 s	Mom	Comédia,Drama
-s	Momentary Lily	Animação,Ação e aventura,Ficção e fantasia
 s	Momentos de calma	Documentário
-s	Momfluencer A Mae de Todas as Mentiras	Comédia
 s	Momma Named Me Sheriff	Animação,Comédia
 s	Momonstros	Animação,Infantil
 s	Monarca	Drama
 s	Monarch - Legado de Monstros	Ficção e fantasia,Drama,Ação e aventura
 s	Monarch: O Legado do Country	Drama
-s	Money & Violence	Crime
 s	Money Flower	Drama
 s	Monk: Um Detetive Diferente	Drama,Comédia,Crime,Mistério
 s	Monkey Wrench	Animação,Ficção e fantasia,Ação e aventura,Comédia
@@ -32319,7 +32165,6 @@ s	Ms. Marvel	Ficção e fantasia,Ação e aventura,Comédia
 s	Mucha Lucha	Infantil,Comédia,Animação
 s	Mudanças do Coração	Drama
 s	Mugen No Ryvius	Animação,Ação e aventura,Ficção e fantasia
-s	Mugyutto! Black Clover	Animação,Ação e aventura,Comédia
 s	Muhyo & Roji's Bureau of Supernatural Investigation	Animação,Mistério,Ação e aventura,Ficção e fantasia
 s	Muito Assustador Mesmo	Comédia,Ficção e fantasia,Infantil,Família
 s	Muito Esforçado	Comédia
@@ -32355,7 +32200,6 @@ s	Murderville	Comédia,Crime,Mistério
 s	Musafir Cafe	Drama
 s	Musashino	Animação
 s	Mushibugyo	Ação e aventura,Animação
-s	Mushoku no Eiyuu Betsu ni Skill Nanka Iranakatta n da ga	Animação,Ação e aventura,Comédia,Ficção e fantasia
 s	Mushoku Tensei: Jobless Reincarnation	Ação e aventura,Animação,Ficção e fantasia
 s	Mutante Rex	Animação,Ação e aventura,Infantil,Ficção e fantasia
 s	Muteking the Dancing Hero	Animação,Comédia,Ficção e fantasia
@@ -32369,7 +32213,6 @@ s	My Boss	Comédia,Drama
 s	My Brilliant Friend	Drama
 s	My Daemon	Animação,Ficção e fantasia,Ação e aventura,Drama
 s	My Dress-Up Darling	Animação,Comédia,Drama
-s	My Friends Little Sister Has It In for Me	Animação,Comédia
 s	My Gift Lvl 9999 Unlimited Gacha	Animação,Ação e aventura,Ficção e fantasia,Drama
 s	My Happy End	Mistério,Drama
 s	My Hero Academia	Ação e aventura,Animação,Ficção e fantasia
@@ -32391,7 +32234,6 @@ s	My Royal Nemesis	Drama,Comédia,Ficção e fantasia
 s	My Runway	Comédia,Drama
 s	My Safe Zone	Drama
 s	My Son Jeffrey The Dahmer Family Tapes	Documentário
-s	My Status as an Assassin Obviously Exceeds the Heros	Animação,Ação e aventura,Ficção e fantasia
 s	My Storm	Drama,Família,Comédia
 s	My Sweet Dear	Drama
 s	My Teen Romantic Comedy SNAFU	Animação,Comédia,Drama
@@ -32482,7 +32324,6 @@ s	Narcoworld: Histórias do Tráfico	Documentário,Crime
 s	Narrativas Negras Não Contadas	Documentário
 s	Narue No Sekai	Animação,Comédia,Ficção e fantasia
 s	Naruto	Animação,Ação e aventura,Ficção e fantasia
-s	Naruto Clássico	Animação,Ação e aventura,Ficção e fantasia
 s	Naruto Shippuden	Animação,Ação e aventura,Ficção e fantasia
 s	Nas Brechas da Lei	Comédia,Drama
 s	Nas Montanhas da Coruja	Crime,Mistério
@@ -32654,7 +32495,6 @@ s	Now Apocalypse	Comédia,Ficção e fantasia
 s	Nua e Crua	Drama
 s	Nua e Crua - Ciplak	Drama
 s	Nua na Rede: A Verdade Sobre Rose Leonel	Documentário
-s	Nukitashi the Animation	Animação,Comédia,Drama,Ficção e fantasia
 s	Numero 309	Drama,Comédia
 s	Nunca	Comédia,Drama
 s	Nunca Diga Jamais com Jeff Jenkins	Reality,Documentário
@@ -34205,7 +34045,6 @@ s	Receita de Amor	Comédia,Família,Drama
 s	Receiver	Documentário
 s	Recomeço	Drama
 s	Recomeço em Família	Reality
-s	Recommendations from Mr. Iwamoto	Animação,Mistério,Ficção e fantasia
 s	Record of Grancrest War	Animação,Ação e aventura,Ficção e fantasia,Guerra e política
 s	Record of Ragnarok	Ação e aventura,Animação,Ficção e fantasia
 s	Recovery of an MMO Junkie	Ação e aventura,Animação,Comédia,Drama
@@ -35381,7 +35220,6 @@ s	The Challenge: Campeonato Mundial	Reality
 s	The Changeling - Sombras de Nova York	Mistério,Drama,Ficção e fantasia
 s	The Chi	Drama
 s	The Choe Show	Documentário
-s	The Chosen	Ação e aventura,Família,Drama
 s	The Chosen: Os Escolhidos	Ação e aventura,Família,Drama
 s	The Circle	Reality
 s	The Circle Brasil	Reality

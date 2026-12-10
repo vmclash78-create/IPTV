@@ -85,7 +85,7 @@ Zoo: Uma Amizade Maior que a Vida (2018)	dub=18:472553,20:731,http://encontreaqu
 Zoolander	dub=18:9398,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777185.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20983.mp4
 Zoolander 2	dub=18:329833
 Zoolander Super Modelo	dub=18:458777,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774948.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11829.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794102.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96404.mp4
-Zoom	dub=18:442932,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777266.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20995.mp4
+Zoom	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777266.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20995.mp4
 Zoom (2015)	dub=18:351065,20:21124
 Zoom: Academia de Super-Heróis (2006)	dub=18:14113,20:287212,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777293.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/21000.mp4
 Zoombies	dub=18:385320
@@ -93,7 +93,7 @@ Zoopocalipse - Uma Aventura Animal (2025)	dub=18:1205229,20:278106,http://encont
 Zootopia (2016)	dub=20:2895
 Zootopia 2 (2025)	dub=18:1084242,20:290226,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794510.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/99877.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794683.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/99817.mp4	leg=20:283837,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794035.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96799.mp4
 Zootopia: Essa Cidade e o Bicho (2016)	dub=18:269149,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774975.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11833.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794918.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/99860.mp4
-Zoya	dub=18:713115,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779990.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33283.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794075.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96399.mp4
+Zoya	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779990.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33283.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794075.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96399.mp4
 Zoya (2021)	dub=20:145780
 Zoya (2024)	dub=18:1378884	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797027.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301286.mp4
 Zoya [1205430]	dub=18:1205430

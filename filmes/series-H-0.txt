@@ -333,8 +333,6 @@
 4	23	leg	19:60863/4/23.mp4?lang=leg
 4	24	leg	19:60863/4/24.mp4?lang=leg
 4	25	leg	19:60863/4/25.mp4?lang=leg
-@HAKYU HOSHIN ENGI
-1	1	dub	https://husky-denny-fenixflixaddon-ec8e842b.koyeb.app/stream/51389?hash=7c7b56d63625f6546e0cb6d0&d=true
 @HALSTON
 1	1	dub	19:99617/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2847524.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/141916.mp4
 1	2	dub	19:99617/1/2,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2847525.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/141917.mp4
@@ -476,7 +474,6 @@
 1	7	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2847562.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/141976.mp4
 1	8	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2847563.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/141977.mp4
 @Hachigatsu no Cinderella Nine
-1	1	dub	https://husky-denny-fenixflixaddon-ec8e842b.koyeb.app/stream/51389?hash=7c7b56d63625f6546e0cb6d0&d=true
 1	1	leg	https://nsrv.classotaku.app/file/classgg/4138/1.mp4
 1	2	leg	https://nsrv.classotaku.app/file/classgg/4138/2.mp4
 1	3	leg	https://nsrv.classotaku.app/file/classgg/4138/3.mp4
@@ -1253,7 +1250,6 @@
 1	11	leg	19:100567/1/11.mp4?lang=leg
 1	12	leg	19:100567/1/12.mp4?lang=leg
 @Hakkenden: Eight Dogs of the East
-1	1	dub	https://husky-denny-fenixflixaddon-ec8e842b.koyeb.app/stream/51389?hash=7c7b56d63625f6546e0cb6d0&d=true
 1	1	leg	https://nsrv.classotaku.app/file/classgg/2903/1.mp4
 1	2	leg	https://nsrv.classotaku.app/file/classgg/2903/2.mp4
 1	3	leg	https://nsrv.classotaku.app/file/classgg/2903/3.mp4
@@ -1282,7 +1278,6 @@
 1	12	dub	19:130266/1/12
 1	13	dub	19:130266/1/13
 @Hakumei to Mikochi
-1	1	dub	https://husky-denny-fenixflixaddon-ec8e842b.koyeb.app/stream/51389?hash=7c7b56d63625f6546e0cb6d0&d=true
 1	1	leg	https://nsrv.classotaku.app/file/classgg/906/1.mp4
 1	2	leg	https://nsrv.classotaku.app/file/classgg/906/2.mp4
 1	3	leg	https://nsrv.classotaku.app/file/classgg/906/3.mp4
@@ -1303,12 +1298,10 @@
 1	5	leg	21:293951
 1	6	leg	21:293952
 1	7	leg	21:293953
-1	8	leg	21:300367
 1	9	leg	21:293954
 1	10	leg	21:293955
 1	11	leg	21:293956
 1	12	leg	21:293957
-1	13	leg	21:300364
 1	14	leg	21:293958
 1	15	leg	21:293959
 1	16	leg	21:293960
@@ -1323,12 +1316,6 @@
 1	25	leg	21:293969
 1	26	leg	21:293970
 1	27	leg	21:293971
-1	28	leg	21:298845
-1	29	leg	21:298846
-1	30	leg	21:300363,21:298847
-1	31	leg	21:298848
-1	32	leg	21:300365
-1	33	leg	21:300366
 @Halloween of Car City
 1	1	dub	19:128014/1/1
 1	2	dub	19:128014/1/2
@@ -1495,7 +1482,6 @@
 2	11	dub	21:306607
 2	12	dub	21:306608
 @Hanabi-chan wa Okuregachi	2022
-1	1	dub	https://husky-denny-fenixflixaddon-ec8e842b.koyeb.app/stream/51389?hash=7c7b56d63625f6546e0cb6d0&d=true
 1	1	leg	19:130857/1/1.mp4?lang=leg
 1	2	leg	19:130857/1/2.mp4?lang=leg
 1	3	leg	19:130857/1/3.mp4?lang=leg
@@ -1545,15 +1531,6 @@
 2	22	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/38282.mp4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2885299.mp4
 2	23	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/38284.mp4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2885300.mp4
 2	24	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/38285.mp4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2885301.mp4
-@Hanako-kun Depois da Escola
-1	1	leg	19:233408/1/1.m3u8?lang=leg,19:233408/1/1.mp4?lang=leg
-1	2	leg	19:233408/1/2.m3u8?lang=leg
-1	3	leg	19:233408/1/3.m3u8?lang=leg,19:233408/1/3.mp4?lang=leg
-1	4	leg	19:233408/1/4.m3u8?lang=leg,19:233408/1/4.mp4?lang=leg
-1	5	leg	19:233408/1/5.mp4?lang=leg
-1	6	leg	19:233408/1/6.mp4?lang=leg
-1	7	leg	19:233408/1/7.mp4?lang=leg
-1	8	leg	19:233408/1/8.mp4?lang=leg
 @Hanaori-san Still Wants to Fight in the Next Life
 1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3034974.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/308793.mp4
 1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3034975.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/309234.mp4
@@ -1590,7 +1567,6 @@
 1	12	dub	https://nsrv.classotaku.app/file/classtaku/00_lanc/220603.mp4
 1	12	leg	https://nsrv.classotaku.app/file/classtaku/00_lanc/220604.mp4
 @Hanbun no Tsuki ga Noboru Sora
-1	1	dub	https://husky-denny-fenixflixaddon-ec8e842b.koyeb.app/stream/51389?hash=7c7b56d63625f6546e0cb6d0&d=true
 1	1	leg	https://animesfhd.net/api/v/s5?source=4503591148970541,https://animesfhd.net/api/v/s13?source=8956021314223501
 1	2	leg	https://animesfhd.net/api/v/s5?source=4503591148970542,https://animesfhd.net/api/v/s13?source=8956021314223502
 1	3	leg	https://animesfhd.net/api/v/s5?source=4503591148970543,https://animesfhd.net/api/v/s13?source=8956021314223503
@@ -1598,7 +1574,6 @@
 1	5	leg	https://animesfhd.net/api/v/s5?source=4503591148970545,https://animesfhd.net/api/v/s13?source=8956021314223505
 1	6	leg	https://animesfhd.net/api/v/s5?source=4503591148970546,https://animesfhd.net/api/v/s13?source=8956021314223506
 @Handa-kun
-1	1	dub	https://husky-denny-fenixflixaddon-ec8e842b.koyeb.app/stream/51389?hash=7c7b56d63625f6546e0cb6d0&d=true
 1	1	leg	https://nsrv.classotaku.app/file/classgg/4044/1.mp4
 1	2	leg	https://nsrv.classotaku.app/file/classgg/4044/2.mp4
 1	3	leg	https://nsrv.classotaku.app/file/classgg/4044/3.mp4
@@ -1612,7 +1587,6 @@
 1	11	leg	https://nsrv.classotaku.app/file/classgg/4044/11.mp4
 1	12	leg	https://nsrv.classotaku.app/file/classgg/4044/12.mp4
 @Hands off Sawaranaide Kotesashi kun
-1	1	dub	https://husky-denny-fenixflixaddon-ec8e842b.koyeb.app/stream/51389?hash=7c7b56d63625f6546e0cb6d0&d=true
 1	1	leg	https://nsrv.classotaku.app/file/classgg/6922/1.mp4
 @Handyman Saitou in another world
 1	1	leg	19:155942/1/1.mp4?lang=leg,https://saimo-tv.pages.dev/api/stream?tipo=series&id=155942&s=1&e=1&versao=leg
@@ -2217,7 +2191,6 @@
 1	5	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2937777.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/211153.mp4
 1	6	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2937778.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/211154.mp4
 @Harukana Receive
-1	1	dub	https://husky-denny-fenixflixaddon-ec8e842b.koyeb.app/stream/51389?hash=7c7b56d63625f6546e0cb6d0&d=true
 1	1	leg	https://nsrv.classotaku.app/file/classgg/4655/1.mp4
 1	2	leg	https://nsrv.classotaku.app/file/classgg/4655/2.mp4
 1	3	leg	https://nsrv.classotaku.app/file/classgg/4655/3.mp4
@@ -2291,7 +2264,6 @@
 2	24	dub	https://nsrv.classotaku.app/file/classgg/2092/24.mp4
 2	24	leg	19:45997/2/24.mp4?lang=leg,https://nsrv.classotaku.app/file/classgg/2091/24.mp4
 @Hatena☆Illusion
-1	1	dub	https://husky-denny-fenixflixaddon-ec8e842b.koyeb.app/stream/51389?hash=7c7b56d63625f6546e0cb6d0&d=true
 1	1	leg	19:95346/1/1.mp4?lang=leg,https://nsrv.classotaku.app/file/classgg/3478/1.mp4
 1	2	leg	19:95346/1/2.mp4?lang=leg,https://nsrv.classotaku.app/file/classgg/3478/2.mp4
 1	4	leg	19:95346/1/4.mp4?lang=leg,https://nsrv.classotaku.app/file/classgg/3478/4.mp4
@@ -2737,7 +2709,6 @@
 1	25	dub	21:271477
 1	26	dub	21:271478
 @Hayate No Gotoku
-1	1	dub	https://husky-denny-fenixflixaddon-ec8e842b.koyeb.app/stream/51389?hash=7c7b56d63625f6546e0cb6d0&d=true
 1	1	leg	https://animesfhd.net/api/v/s6?source=602460174050465&playlist=.m3u8
 1	2	leg	https://animesfhd.net/api/v/s6?source=848286383454584&playlist=.m3u8
 1	3	leg	https://animesfhd.net/api/v/s6?source=3408810025396714&playlist=.m3u8
@@ -3559,7 +3530,6 @@
 2	11	leg	19:112398/2/11.mp4?lang=leg
 2	12	dub	19:112398/2/12
 @Heaven's Lost Property
-1	1	dub	https://husky-denny-fenixflixaddon-ec8e842b.koyeb.app/stream/51389?hash=7c7b56d63625f6546e0cb6d0&d=true
 1	1	leg	https://nsrv.classotaku.app/file/classgg/4930/1.mp4
 1	2	leg	https://nsrv.classotaku.app/file/classgg/4930/2.mp4
 1	3	leg	https://nsrv.classotaku.app/file/classgg/4930/3.mp4
@@ -3620,6 +3590,15 @@
 1	6	dub	21:238021
 1	7	dub	21:238017
 1	8	dub	21:238016
+@Heeramandi O Bazar de Diamantes
+1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2991592.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/142269.mp4
+1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2991593.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/142270.mp4
+1	3	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2991594.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/142271.mp4
+1	4	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2991595.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/142272.mp4
+1	5	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2991596.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/142273.mp4
+1	6	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2991597.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/142274.mp4
+1	7	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2991598.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/142275.mp4
+1	8	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2991599.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/142276.mp4
 @Hinomaruzumou
 1	1	dub	https://saimo-tv.pages.dev/api/stream?tipo=series&id=82859&s=1&e=1&versao=dub
 1	2	dub	https://saimo-tv.pages.dev/api/stream?tipo=series&id=82859&s=1&e=2&versao=dub

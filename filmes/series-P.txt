@@ -3,13 +3,13 @@ P.O.L.I.C.I.A		0	52
 PCC, Poder Secreto		0	4
 PCC: Poder Secreto	2022	0	4
 PEN15		0	24
-PERSONA -trinity soul-		0	27
+PERSONA -trinity soul-		0	26
 PHOENIX: EDEN17	2023	0	4
 PJ Masks: Heróis de Pijama		0	58
 PLUTO		0	20
 PLUTO	2023	0	20
 PONIES		0	8
-PSYREN		0	7
+PSYREN		0	6
 PaJaMa		0	78
 Pablo Escobar O Senhor do Trafico		0	74
 Pablo e Luisao		0	16
@@ -26,11 +26,11 @@ Pacto de Silêncio	2023	0	18
 Padre Brown		0	70
 Padre Brown	2013	0	35
 Padre Cicero		0	20
-Padre no hay más que uno, la serie		0	13
+Padre no hay más que uno, la serie		0	12
 Pagan Peak		0	24
 Pai Herói		0	178
 Pai Herói	1979	0	40
-Pai Solo		0	7
+Pai Solo		0	6
 Pai de Primeira Viagem		0	194
 Paint with Love		0	12
 Pais Por Acidente		0	10
@@ -55,7 +55,7 @@ Pancho Villa: O Centauro do Norte		0	10
 Pandemia		0	6
 Pandora Além do Paraíso	2023	0	16
 Pandora Hearts		0	25
-Pandora In The Crimson Shell		0	12
+Pandora In The Crimson Shell		0	11
 Panelaco Ao Vivo		0	20
 Panhandle		0	8
 Panic		0	8
@@ -66,7 +66,7 @@ Pantheon		0	16
 Panty & Stocking With Garterbelt		0	15
 Panty e Stocking With Garterbelt		0	13
 Paolo		0	3
-Papa no Iukoto wo Kikinasai!		0	13
+Papa no Iukoto wo Kikinasai!		0	12
 Papai		0	100
 Papel de Rainha		0	16
 Papel de Rainha	2022	0	14
@@ -79,11 +79,11 @@ Para Além de Você		0	8
 Para Amar Sem Lei - Por Amar Sin Ley		0	178
 Para Sempre		0	8
 Para Sempre	2021	0	8
-Para Sempre no Meu Coração		0	296
+Para Sempre no Meu Coração		0	60
 Para Sempre no Meu Coração	2017	0	179
 Paradise		0	16
 Paradise	2025	0	16
-Paradise Kiss		0	13
+Paradise Kiss		0	12
 Paradise O Podcast Oficial		0	9
 Paradise PD		0	30
 Paradise Police	2018	0	40
@@ -97,7 +97,7 @@ Paranormal 911		0	6
 Parasyte -the maxim-	2014	0	48
 Parasyte: The Grey	2024	0	6
 Paraíso		0	181
-Paraíso	2009	0	173
+Paraíso	2009	0	7
 Paraíso Tropical		0	179
 Paraíso Tropical	2007	0	179
 Parceira suspeita		0	40
@@ -148,15 +148,15 @@ Paulo O Apostolo		1	25
 Paulo, o Apóstolo	2025	1	50
 Paw & Palaces	2025	1	6
 Payback		1	2
-Peach Girl		1	26
+Peach Girl		1	25
 Peaky Blinders		1	36
 Peaky Blinders: Sangue, Apostas e Navalhas		1	36
 Pearl Harbor: Minuto a Minuto		1	2
 Pearson		1	10
 Pearson	2019	1	9
 Pecado Capital	1975	1	167
-Pecado Mortal	2013	1	9
 Pecado Mortal		1	176
+Pecado Mortal	2013	1	9
 Pecados Inconfessáveis		1	18
 Pecados Inconfessáveis	2025	1	18
 Pecados Mortais		1	47
@@ -243,7 +243,7 @@ Perninha em Obras	2022	1	8
 Perola Negra - Siyah Inc		1	20
 Perola Vermelha		1	83
 Perry Mason		1	16
-Perry Mason	2020	1	16
+Perry Mason	2020	1	8
 Perseguindo Ondas		2	8
 Perseguindo as Chuvas		2	4
 Perseguição com John Walsh		2	42
@@ -254,7 +254,7 @@ Personalidade - Sahsiyet		2	12
 Personas		2	6
 Personas	2026	2	5
 Perícia Lab		2	19
-Perícia Lab	2022	2	24
+Perícia Lab	2022	2	6
 Pesadelo Americano		2	6
 Pesadelo na Cozinha		2	48
 Pesadelo na Cozinha Brasil	2017	2	47
@@ -278,23 +278,23 @@ Pet Channel		2	52
 Pet Stars		2	5
 Petals of Reincarnation		2	13
 Pete, o Gato	2017	2	41
-Peter Frederiksen: Anatomia de um Monstro	2026	2	4
 Peter Frederiksen: Anatomia de um Monstro		2	4
+Peter Frederiksen: Anatomia de um Monstro	2026	2	4
 Peter Grill and the Philosopher's Time		2	15
 Peter Nygard Alem da Moda		2	4
 Peter Punk		2	55
 Petit		2	39
 Petronix Defenders		2	26
-Phantasy Star Online 2: Episode Oracle		2	26
-Phantom in the Twilight		2	13
-Phantom: Requiem for the Phantom		2	27
-Phi Brain: Kami no Puzzle		2	26
+Phantasy Star Online 2: Episode Oracle		2	25
+Phantom in the Twilight		2	12
+Phantom: Requiem for the Phantom		2	26
+Phi Brain: Kami no Puzzle		2	25
 Phineas e Ferb	2007	2	156
 Phoenix Rising: Renascendo das Cinzas		2	2
 Photographer		2	6
 Photographer	2024	2	6
 Physical		2	30
-Piano		2	11
+Piano		2	10
 Pica-Pau	2018	2	57
 Pico da Neblina		2	20
 Pico dos Marins: O Caso do Escoteiro Marco Aurélio		2	8
@@ -306,7 +306,7 @@ Pijama Party		2	26
 Pilula de Farinha O Escandalo que Gerou Vidas		2	3
 Pindorama		2	5
 Pindorama	2024	2	5
-Ping Pong: The Animation		2	12
+Ping Pong: The Animation		2	11
 Pingu	1986	2	39
 Pinguim	2024	2	9
 Pinha e Pony		2	14
@@ -330,7 +330,7 @@ Pit Stop		2	10
 Pit Stop do Coração		2	25
 Pitch	2016	2	10
 Pivoting: Rodando Na Vida		2	10
-Planet With		2	13
+Planet With		2	12
 Planeta Azul		2	7
 Planeta Bizarro		2	12
 Planeta Estranho		2	10
@@ -341,7 +341,7 @@ Planeta Terra II	2016	2	6
 Planeta Tubarão		2	3
 Planeta Vivo		2	4
 Planeta dos Abutres	2023	2	12
-Planetes		2	27
+Planetes		2	26
 Plano Alto	2014	2	12
 Planos em Familia		2	6
 Plantão Noturno		2	45
@@ -353,18 +353,18 @@ Plastic Surgery Rewind		2	1
 Platinum End		2	48
 Platonico		2	8
 Platônico	2025	2	8
-Play It Cool,Guys		2	24
+Play It Cool,Guys		2	23
 Play Park		2	8
 Playback Juntas somos uma		2	20
 Playboy: Fama e Morte		2	19
 Players		2	10
-Please Excuse My Younger Brothers	2026	2	25
+Please Excuse My Younger Brothers	2026	2	24
 Plein		2	6
 Plumas & Paetês		2	184
 Plumas e Paetes		2	185
 Plunderer		2	10
 Pluribus	2025	2	11
-Plus sized Misadventures in Love		3	2
+Plus sized Misadventures in Love		3	1
 Pluto	2024	3	16
 Pobre Diabo		3	8
 Pocoyo		3	209
@@ -373,7 +373,7 @@ Poder Feminino	2017	3	52
 Poder de Princesa	2023	3	45
 PoderM		3	4
 Poderosas Magiespadas		3	29
-Poderosas do Cerrado		3	11
+Poderosas do Cerrado		3	10
 Poderosas do Cerrado	2025	3	3
 Poderosos Chefões: As Cinco Famílias da Máfia		3	3
 Poeira em Alto Mar		3	5
@@ -384,7 +384,6 @@ Poker Face	2023	3	16
 Pokémon	1997	3	1081
 Pokémon Crônicas		3	16
 Pokémon: As Neves de Hisui		3	3
-Polar Bear Cafe		3	45
 Polaris Conspiracao Politica		3	18
 Polaris: Conspiração Política	2025	3	9
 Poldark: Herói de Guerra		3	43
@@ -408,7 +407,7 @@ Ponto de Virada: 11/9 e a Guerra contra o Terror		3	5
 Ponto de Virada: A Bomba e a Guerra Fria		3	9
 Ponto de Virada: A Bomba e a Guerra Fria	2024	3	9
 Ponto de Virada: A Guerra do Vietnã		3	5
-Pop Culture Jeopardy!		3	21
+Pop Culture Jeopardy!		3	20
 Pop Star Academy: KATSEYE		3	8
 Popeye e Filho		3	11
 Popular Serizawa Acts Weird Around Me	2026	3	5
@@ -444,7 +443,7 @@ Porque me visto elegantemente para o amor		3	10
 Porta dos Fundos no Mercado Play		3	39
 Porto Papel		3	52
 Porto dos Milagres		3	306
-Portobello		3	4
+Portobello		3	3
 Portugal Show		3	40
 Pose		3	26
 Positively Yours		3	12
@@ -453,8 +452,8 @@ Possession		3	5
 Possessions		3	6
 Possibly the Greatest Alchemist of All Time		3	24
 Possibly the Greatest Alchemist of All Time	2025	3	2
-Posso Ajudar?	2022	3	32
 Posso Ajudar?		3	16
+Posso Ajudar?	2022	3	32
 Posso Explicar		3	12
 Posso te Contar um Segredo	2024	3	2
 Post Mortem		3	6
@@ -492,7 +491,7 @@ Predadores do Universo		4	6
 Predestinado		4	4
 Prefiro a Morte		4	8
 Prefiro a Morte	2026	4	8
-Presente		4	3
+Presente		4	4
 Presente de Amor		4	100
 Presente de Amor - Regalo de Amor		4	100
 Presença de Anita		4	16
@@ -513,20 +512,20 @@ PriPara		4	145
 Pride and Prejudice		4	21
 Primal	2019	4	40
 Primavera Antecipada		4	24
-Primavera Azul	2026	4	6
 Primavera Azul		4	11
+Primavera Azul	2026	4	6
 Primeira Morte		4	8
 Primeira Vez Amor		4	16
 Primeiro Homem		4	131
 Primeiro as Damas: Mulheres no Hip-Hop		4	4
 Primeiros Amores		4	6
 Primeiros Anos		4	6
-Prince of Stride: Alternative		4	13
+Prince of Stride: Alternative		4	12
 Princesas da Prisao		4	10
 Princesinha Sofia		4	107
 Princess Connect! Re Dive		4	9
-Princess Lover!		4	13
-Princess Principal		4	13
+Princess Lover!		4	12
+Princess Principal		4	12
 Princess Tutu		4	22
 Prisao de Mentiras - Mahkum		4	31
 Prisioneira do Profeta		4	3
@@ -535,8 +534,8 @@ Prisma	2026	4	8
 Prison Break		4	88
 Prison Break: Em Busca da Verdade		4	88
 Prison Playbook		4	16
-Prison School		4	11
-Prisoner		4	4
+Prison School		4	10
+Prisoner		4	3
 Prisão de Mentiras		4	97
 Prisão de Mentiras	2021	4	97
 Prisão de Mulheres		4	58
@@ -549,7 +548,7 @@ Privilegios		4	6
 Privilégios	2026	4	4
 Pro Bono		4	12
 Pro Bono	2025	4	12
-Problem Children are Coming from Another World,aren't they?		4	11
+Problem Children are Coming from Another World,aren't they?		4	10
 Procura-se: O Maior Fugitivo das Américas		4	3
 Procura-se: O Maior Fugitivo das Américas	2022	4	3
 Procurado - A Fuga de Carlos Ghosn	2023	4	4
@@ -570,7 +569,7 @@ Profundezas	2026	4	6
 Programa de Talentos		4	55
 Prohibida Obsesión		4	7
 Project Mc		4	26
-Project Scard: Praeter no Kizu		4	14
+Project Scard: Praeter no Kizu		4	13
 Projeto Clonagem		4	20
 Projeto Clonagem	2023	4	10
 Projeto Final		4	20
@@ -606,18 +605,18 @@ Psi		4	42
 Pssica	2025	4	4
 Psych: Agentes Especiais		5	233
 Psychic Princess		5	16
-Psycho-Pass		5	41
+Psycho-Pass		5	40
 Pucca		5	26
 Pucca [6782]		5	39
-Puella Magi Madoka Magica		5	13
+Puella Magi Madoka Magica		5	12
 Puffin Rock		5	26
 Puffin Rock	2015	5	39
 Pulso	2025	5	10
 Punho da Estrela do Norte		5	61
 Punky, a Levada da Breca		5	20
-Pupa		5	13
+Pupa		5	12
 Puppy Dog Pals		5	90
-Puraore! Pride of Orange	2021	5	13
+Puraore! Pride of Orange	2021	5	12
 Pure		5	6
 Pure	2017	5	12
 Pure Genius		5	6

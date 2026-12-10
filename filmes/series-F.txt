@@ -22,7 +22,7 @@ Failure Frame: I Became the Strongest and Annihilated Everything With Low-Level 
 Fair Trade: Jogo Sujo		0	8
 Fairfax		0	16
 Fairfax	2021	0	16
-Fairy Gone		0	13
+Fairy Gone		0	12
 Fairy Tail	2009	0	387
 Fairyland: A Era das Tentações		0	8
 Fairyland: A Era das Tentações	2023	0	8
@@ -32,8 +32,8 @@ Fala Dercy		0	21
 Falando a Real	2023	0	33
 Falas Femininas Apresenta Louca		0	1
 Falcão e o Soldado Invernal	2021	0	6
-Fall in Love Again	2026	0	21
-Fall in Love Again		0	21
+Fall in Love Again		0	6
+Fall in Love Again	2026	0	6
 Fall in You	2025	0	24
 Fallen: Luz e Sombra	2024	0	8
 Falling		0	4
@@ -65,11 +65,11 @@ Família em Concerto		0	10
 Família em Obras		0	204
 Família em Primeiro Lugar		0	8
 Família por Escolha		0	16
-Família é Tudo	2024	0	176
+Família é Tudo	2024	0	5
 Fancy Land		0	24
 Fanfare of Adolescence		0	13
+Fantasmas		0	72
 Fantasmas	2021	0	94
-Fantasmas		0	94
 Fantasmas [126027]		0	18
 Fantasmas de Beirute		0	4
 Fantasy Bishoujo Juniku Ojisan to		0	12
@@ -92,18 +92,16 @@ Fate/Apocrypha		0	17
 Fate/EXTRA Last Encore		0	10
 Fate/Grand Order Absolute Demonic Front: Babylonia		0	13
 Fate/Zero		0	46
-Fate/kaleid liner Prisma☆Illya		0	30
 Fate/stay night	2006	0	49
 Fate/stay night [Unlimited Blade Works]		0	22
 Fate/strange Fake		0	12
 Fate: A Saga Winx		0	13
 Fated to Love You		0	20
-Fatekaleid liner Prisma Illya		0	31
 Fatih		0	5
 Fatih Terim: Lenda do Futebol		0	4
 Fatih Terim: Lenda do Futebol	2022	0	4
 Fatma		0	6
-Fatmagül: A Força do Amor		0	338
+Fatmagül: A Força do Amor		0	268
 Fauda	2015	0	59
 Favela Gay- Periferias LGBTQI+		0	10
 Faz-me Rir		0	6
@@ -151,8 +149,8 @@ Felizes para Sempre		1	10
 Felizes para Sempre: Contos para Todas as Crianças		1	39
 Felizes para Sempre: Contos para Todas as Crianças	1995	1	39
 Fera Ferida		1	320
-Fera Radical	1988	1	202
 Fera Radical		1	203
+Fera Radical	1988	1	202
 Fera Sagrada		1	6
 Feria Segredos Obacuros		1	8
 Feria: Segredos Obscuros		1	6
@@ -211,7 +209,7 @@ Fingida	2026	1	8
 Fique Comigo		1	8
 Fique Comigo	2021	1	8
 Fique ao Meu Lado		1	11
-Fire Country	2022	1	132
+Fire Country	2022	1	137
 Fire Force	2019	1	146
 Fired on Mars		1	8
 Firefighter Daigo: Rescuer in Orange		1	23
@@ -243,7 +241,7 @@ Flesh and Bone	2015	1	8
 Flex x Cop		1	28
 Flint Town		2	8
 Flint, o Detetive do Tempo		2	25
-Flip Flappers		2	14
+Flip Flappers		2	13
 Flocos de Neve -Kardelenler		2	10
 Flor do Caribe		2	213
 Flor do Caribe - Edicao Especial		2	149
@@ -264,7 +262,7 @@ Flower Boy	2026	2	12
 Flower and Asura		2	10
 Flower of Evil		2	16
 Fluffy Paradise		2	12
-Flying Witch		2	2
+Flying Witch		2	1
 Fog Hill of Five Elements		2	7
 Fogo Ardente		2	39
 Fogo e Agua Criando os Filmes de Avatar		2	2
@@ -281,7 +279,7 @@ Food Wars! Shokugeki no Soma	2015	2	86
 Foodie Love		2	8
 Foodie Love	2019	2	8
 Fool Night		2	9
-Fool in love		2	14
+Fool in love		2	16
 For All Mankind	2019	2	50
 For Life		2	23
 For Life: Lutando Por Justiça		2	24
@@ -290,7 +288,7 @@ Fora da Bolha		2	6
 Fora da Prisão	2023	2	8
 Fora de Controle		2	4
 Fora de Órbita		2	6
-Foragida: A Busca pela Mulher Mais Procurada dos Estados Unidos		2	4
+Foragida: A Busca pela Mulher Mais Procurada dos Estados Unidos		2	3
 Forasteiros em Bollywood		2	7
 Forasteiros em Bollywood	2025	2	7
 Forca Negra A Lenda da Associacao Americana de Basquete		2	4
@@ -310,7 +308,7 @@ Força Danger		2	65
 Força Policial Indiana		2	7
 Força de Elite		2	4
 Força de Mulher		2	242
-Força de Mulher	2017	2	241
+Força de Mulher	2017	2	20
 Força de um Desejo		2	226
 Força de um Desejo	1999	2	226
 Força! Nakamura-kun!	2026	2	4
@@ -345,7 +343,7 @@ From Bureaucrat to Villainess: Dad's Been Reincarnated!		2	12
 From Far Away		2	4
 From Five to nine		2	10
 From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage	2026	2	23
-From The New World		2	26
+From The New World		2	25
 Fronteira		2	18
 Fronteiras		2	100
 Fronteiras	2008	2	100
@@ -365,7 +363,7 @@ Full Dive: This Ultimate Next-Gen Full Dive RPG Is Even Shittier than Real Life!
 Full Moon		3	26
 Fuller House		3	75
 Fullmetal Alchemist	2003	3	51
-Fullmetal Alchemist- Brotherhood		3	64
+Fullmetal Alchemist- Brotherhood		3	60
 Fumetsu no Anata e		3	124
 Fundamentos do Prazer		3	3
 Fundação	2021	3	30
@@ -375,7 +373,7 @@ Funkbol		3	5
 Funkbol	2022	3	18
 Furacao Katrina Corrida Contra o Tempo		3	4
 Furioza		3	4
-Futakoi		3	14
+Futakoi		3	13
 Futebol A Hora da Verdade		3	10
 Futebol de Rua		3	78
 Futsal Boys!!!!!		3	10
@@ -396,8 +394,8 @@ Férias Mortais		3	6
 Férias Mortais O Assassinato Selvagem		3	4
 Férias Mortais: O Assassino Selvagem		3	4
 Férias Mortais: O Assassino Selvagem	2021	3	4
-Física o química		3	78
+Física o química		3	77
 Fúria		3	8
-Fúria	2026	3	22
+Fúria	2026	3	14
 Fúria [292533]		3	6
 Fúria no Trânsito		3	20

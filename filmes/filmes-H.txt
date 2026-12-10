@@ -20,7 +20,7 @@ HUZ Desenhando a Vida (2026)	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kw
 Habit (2021)	dub=18:682376	leg=18:682376.mp4?lang=leg,20:155555
 Habitantes - Eles Estão Aqui	dub=18:421987
 Hachiko: Para Sempre (2023)	dub=18:1107387,20:252802,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778429.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26582.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789119.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74069.mp4
-Hacker	dub=18:449811,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782641.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/44635.mp4
+Hacker	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782641.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/44635.mp4
 Hacker - Privacidade Violada	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782726.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/44649.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789179.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74080.mp4
 Hacker - Privacidade Violada (2020)	dub=20:252179
 Hacker Todo Crime Tem Um Inicio (2016)	dub=18:413052,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796382.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/256190.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796539.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/256212.mp4
@@ -44,7 +44,7 @@ Hallelujah: Leonard Cohen, Uma Jornada, Uma canção	dub=18:854513
 Hallow Road	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789225.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74090.mp4
 Hallow Road: Caminho Sem Volta (2025)	dub=18:1205656,20:293680,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794339.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/98402.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789249.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74095.mp4
 Hallowarrior	leg=18:1393929.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2807013.mp4
-Halloween	dub=18:424139,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785379.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56126.mp4
+Halloween	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785379.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56126.mp4
 Halloween '87	dub=18:657929
 Halloween (2018)	dub=18:948,20:41799,20:792
 Halloween - A Noite do Terror	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783613.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49039.mp4
@@ -69,7 +69,6 @@ Halloween II: O Pesadelo Continua (1981)	dub=18:11281,20:152987,http://encontrea
 Halloween Kills O Terror Continua	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785479.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56140.mp4,20:126632,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783531.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49071.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788964.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74122.mp4
 Halloween Kills: O Terror Continua (2021)	dub=18:610253,20:73107,20:152988	leg=20:155559
 Halloween Kills: O Terror Continua (2022)	dub=20:91121
-Halloween Macabro	dub=18:35946
 Halloween Macabro (2004)	dub=20:152989
 Halloween O Inicio	dub=18:2082,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783619.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49084.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795885.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254265.mp4
 Halloween Party (2020)	dub=20:269126
@@ -81,7 +80,7 @@ Halloweentown: O Portal	dub=18:34560
 Halo: Nightfall	dub=18:487186
 Hamburger Hill	dub=18:10652,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803452.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4006.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796564.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/256213.mp4
 Hamilton (2020)	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805148.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/308808.mp4	leg=18:556574.mp4?lang=leg,20:155560,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788992.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74117.mp4
-Hamlet	dub=18:843342,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800083.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800283.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/308104.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/308161.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799897.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/308124.mp4
+Hamlet	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800083.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800283.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/308104.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/308161.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799897.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/308124.mp4
 Hamlet (2026)	dub=20:301483,20:309643	leg=18:10549.mp4?lang=leg
 Hamlet [10264]	leg=18:10264.mp4?lang=leg
 Hamlet [23383]	dub=18:23383
@@ -129,7 +128,7 @@ Hardcore No Submundo do Sexo	dub=18:42172,http://encontreaquix.org:80/movie/3llo
 Hardflip	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799498.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/306344.mp4
 Harmonia Silenciosa (2020)	dub=18:641023,20:160211,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778588.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26610.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789284.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74172.mp4
 Harmony From The Heart (2022)	leg=20:155565
-Harold	dub=18:13578,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775763.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15488.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789227.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74162.mp4
+Harold	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775763.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15488.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789227.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74162.mp4
 Harold e o Lápis Mágico	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785540.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56150.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775738.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15483.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789315.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74176.mp4
 Harold e o Lápis Mágico (2024)	dub=20:248269
 Harpia: Presença Maligna (2025)	dub=18:1090983,20:283201,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784700.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/53634.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789347.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74179.mp4
@@ -190,10 +189,10 @@ Heel	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800413.mp4,htt
 Heidi (2015)	dub=18:365045,20:257278,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774202.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9596.mp4
 Heks	dub=18:718022	leg=18:718022.mp4?lang=leg
 Held (2021)	leg=20:155573
-Helen	dub=18:724606,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801868.mp4
+Helen	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801868.mp4
 Helena de Guaratiba	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801716.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801741.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/315706.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/315720.mp4
 Heleno (2011)	dub=18:98525,20:283673,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781142.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/38318.mp4
-Hell	dub=18:73262,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803610.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4020.mp4
+Hell	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803610.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4020.mp4
 Hell Boy (2019)	dub=20:1938
 Hell Dogs (2022)	dub=18:910371,20:146792
 Hell Girl (2019)	dub=18:599484	leg=18:599484.mp4?lang=leg,20:155574
@@ -219,7 +218,7 @@ Hellboy e o Homem Torto (2024)	dub=18:1087822,20:249432,http://encontreaquix.org
 Hellboy: A Espada das Tempestades (2006)	dub=20:152490
 Helldose	dub=18:820940,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781471.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/38308.mp4
 Hellfire	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795158.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253584.mp4
-Hellion	dub=18:182970,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782817.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/44660.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789081.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74273.mp4
+Hellion	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782817.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/44660.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789081.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74273.mp4
 Hello Ghost	leg=18:811704.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789146.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74279.mp4
 Hello Kitty e Amigos: Vamos Aprender (2017)	dub=18:835192,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774268.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9604.mp4
 Hello Kitty e Amigos: Vamos Brincar (2019)	dub=18:835188,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774335.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9613.mp4
@@ -256,9 +255,9 @@ Henry & Klauss: Mestres da Mágica (2025)	leg=20:257722,20:261362
 Henry Danger: O Filme (2025)	dub=18:926670,20:255134,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785150.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56165.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803644.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4024.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789255.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74295.mp4
 Henry e June - Delírios Eróticos	dub=18:17993,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781936.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/42057.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789289.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74296.mp4
 Heranca de Sangue	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778337.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26633.mp4
-Herança	dub=18:1388238,18:1234902,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782447.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/44665.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789319.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74301.mp4
+Herança	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782447.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/44665.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789319.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74301.mp4
 Herança (2020)	leg=20:155581
-Herança Maldita	dub=18:796256,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806575.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806506.mp4
+Herança Maldita	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806575.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806506.mp4
 Herança Maldita (1995)	dub=18:18256,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783636.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49146.mp4
 Herança Maldita (2020)	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783705.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49156.mp4,20:42620
 Herança Maldita (2022)	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783729.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49158.mp4,20:153008	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789380.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74310.mp4,20:155580
@@ -278,7 +277,7 @@ Herdeira Unica no Mundo	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q
 Herdeira Verdadeira VS Rainha Falsa	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799327.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/303236.mp4
 Herdeiro (2021)	dub=18:754934,20:153009
 Herdeiros Indesejados	dub=18:816707
-Here	leg=18:98644.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789018.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74321.mp4
+Here	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789018.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74321.mp4
 Here After	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789051.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74326.mp4
 Here Are the Young Men (2021)	leg=18:540248.mp4?lang=leg,20:155584
 Hereditário (2018)	dub=18:493922,20:153010,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794521.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/249268.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796960.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301111.mp4
@@ -289,7 +288,7 @@ Herman Vermoordt Mensen (2021)	dub=18:922324	leg=20:155585
 Hermanoteu na Terra de Godah: O Filme (2021)	dub=18:806354,20:100788,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775894.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15497.mp4
 Hero Dog The Journey Home	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804823.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/566.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789116.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74333.mp4
 Heroes and Cowards (2019)	leg=18:650408.mp4?lang=leg,20:155583,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789202.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74344.mp4
-Heroína	dub=18:121961	leg=18:1356670.mp4?lang=leg,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74339.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789177.mp4
+Heroína	dub=18:121961	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74339.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789177.mp4,18:1356670.mp4?lang=leg
 Herói (2002)	dub=18:79,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803678.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4028.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806583.mp4
 Herói da Liberdade (2020)	dub=18:666219,20:127234,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778389.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26643.mp4	leg=20:155586,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789226.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74349.mp4
 Herói de Dois Mundos (2021)	dub=18:611698,20:74103,20:73686,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778440.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26652.mp4	leg=20:155587,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789280.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74356.mp4
@@ -298,7 +297,7 @@ Herói por Acidente	dub=18:10699,http://encontreaquix.org:80/movie/3llohwk4g9/kw
 Herói por Encomenda	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785179.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56175.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803711.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4032.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789252.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74352.mp4
 Herói por Encomenda (2023)	dub=20:239605,20:227966
 Heróico (2023)	leg=18:958182.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789312.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74361.mp4
-Heróis	dub=18:83481,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780930.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35920.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789370.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74370.mp4
+Heróis	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780930.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35920.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789370.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74370.mp4
 Heróis (2009)	dub=18:13455,20:282350
 Heróis 2	leg=18:740531.mp4?lang=leg
 Heróis Pokémon: Latios & Latias (2002)	dub=18:33875,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9622.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774397.mp4,https://embedplayer2.xyz/cdn/hls/3833525da7d8fe3b9a2b68199886d9ea/master.txt
@@ -359,11 +358,11 @@ Hippopotamus	leg=18:623670.mp4?lang=leg
 Hirokin O Último Samurai (2012)	dub=18:103551,20:705,20:2035
 His & Hers (2024)	dub=18:1325847
 His Killer Fan (2021)	leg=20:155597
-Histeria	dub=18:41797,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775671.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15533.mp4
+Histeria	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775671.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15533.mp4
 Histeria (2011)	dub=18:75802,20:281195,20:285422
 Histeria [4226]	dub=18:4226
 Historia de um Assassino	dub=18:1427,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778554.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26671.mp4
-Historias Cruzadas	dub=18:334532,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778305.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778703.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26693.mp4
+Historias Cruzadas	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778305.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778703.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26693.mp4
 Historietas Assombradas - O Filme	dub=18:477807,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2773981.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9630.mp4
 History of Evil (2023)	leg=18:940045.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789037.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74460.mp4
 História de Amor em Copenhague	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785305.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56190.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781963.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/42062.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789071.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74466.mp4
@@ -383,7 +382,7 @@ Histórias Invisíveis (2024)	dub=18:866124,20:255137,http://encontreaquix.org:8
 Histórias Que Nossas Babás Não Contavam	dub=18:75268,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775697.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15537.mp4
 Histórias Que Só Existem Quando Lembradas	dub=18:102860
 Histórias de Além-Túmulo	dub=18:429417
-Histórias de Amor	dub=18:84306,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781987.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/42065.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789135.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74474.mp4
+Histórias de Amor	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781987.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/42065.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789135.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74474.mp4
 Histórias de Amor (2012)	dub=20:284639	leg=18:11518.mp4?lang=leg
 Histórias de Meninas (2020)	dub=18:619443,20:159445,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778332.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26698.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789190.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74482.mp4
 Histórias de Terror Para Quem Odeia o Natal	dub=18:512474,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783837.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49173.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789164.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74477.mp4
@@ -401,7 +400,7 @@ Hitori No Shita - The Outcast	leg=18:1245103.mp4?lang=leg,http://encontreaquix.o
 Hitpig!	dub=18:756397,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799488.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799626.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/306960.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/307238.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799571.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/306943.mp4
 Hive (2016)	leg=20:155600
 Hiver à Sokcho	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789387.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74516.mp4
-Hoax	leg=18:230855.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789409.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74521.mp4
+Hoax	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789409.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74521.mp4
 Hoax (2016)	dub=18:9903	leg=20:155603
 Hoje Consertamos o Mundo	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778391.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26711.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789005.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74528.mp4
 Hoje Consertamos o Mundo (2022)	dub=20:117891
@@ -426,17 +425,17 @@ Holocausto Brasileiro	dub=18:417548
 Holocausto Canibal (1980)	leg=18:8689.mp4?lang=leg,20:279231,20:304649
 Holy Night Demon Hunters	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802144.mp4
 Holy Spider (2022)	leg=18:889699.mp4?lang=leg,20:155607
-Home	leg=18:1257727.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801276.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/314512.mp4
+Home	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801276.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/314512.mp4
 Home Sweet Home: Recomeço (2025)	dub=18:1353117,20:294603
 Home2Home (2022)	leg=20:154459
-Homebound	leg=18:312725.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789166.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74549.mp4
+Homebound	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789166.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74549.mp4
 Homem Aranha: O Desafio do Dragão (1980)	dub=18:225938
 Homem Formiga e a Vespa	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785387.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56200.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803794.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4088.mp4
 Homem Larva	dub=18:52244
 Homem Livre	dub=18:461531,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778469.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26725.mp4
 Homem Morto	dub=18:922
 Homem Onça (2021)	dub=18:853662,20:283649,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781279.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/38328.mp4
-Homem ao Mar	dub=18:819415,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782014.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/42067.mp4
+Homem ao Mar	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782014.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/42067.mp4
 Homem ao Mar (2018)	dub=18:454619,20:71607
 Homem com H (2025)	dub=18:1212121,20:263962,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781193.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/38323.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789192.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74560.mp4
 Homem de Deus (2022)	dub=18:952464,20:121128,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778499.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26729.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789216.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74565.mp4
@@ -463,14 +462,14 @@ Homem-Aranha: Um Novo Dia (2026)	dub=http://encontreaquix.org:80/movie/3llohwk4g
 Homem-Formiga (2015)	dub=18:102899,20:63919,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803859.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4096.mp4	leg=18:102899.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800767.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/311875.mp4
 Homem-Formiga e a Vespa (2018)	dub=20:3167,20:63920
 Homem-Formiga e a Vespa: Quantumania (2023)	dub=18:640146,20:239276,20:152017,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785602.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56225.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780592.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35924.mp4	leg=18:640146.mp4?lang=leg,20:155612,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789361.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74586.mp4
-Homens Brancos Não Sabem Enterrar	dub=18:920125,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785129.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56230.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775874.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775908.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15560.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789108.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74603.mp4
+Homens Brancos Não Sabem Enterrar	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785129.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56230.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775874.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775908.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15560.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789108.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74603.mp4
 Homens Brancos Não Sabem Enterrar (1992)	dub=18:10158
 Homens Brancos Não Sabem Enterrar (2023)	dub=20:152019	leg=20:155610
 Homens Indomáveis	dub=18:27443
 Homens Maus (2023)	dub=18:1054866,20:250175,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777427.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/21433.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789193.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74618.mp4
 Homens Não Choram	dub=18:824386,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778683.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26745.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789073.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74597.mp4
 Homens Perigosos	dub=18:22073,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800979.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/313914.mp4
-Homens de Bem	dub=18:1233094,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795807.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/574.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789452.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74592.mp4
+Homens de Bem	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795807.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/574.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789452.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74592.mp4
 Homens de Bem (2024)	dub=20:279551	leg=18:129730.mp4?lang=leg
 Homens de Coragem	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803893.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4100.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795035.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/251227.mp4
 Homens de Coragem (2016)	dub=18:340945,20:293829
@@ -490,7 +489,7 @@ Honest Thief	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789235
 Honestino	dub=18:1541074,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2807020.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2807022.mp4
 Honestino (2026)	dub=20:309830
 Honesty Weekend (2021)	leg=18:797484.mp4?lang=leg,20:155614,20:155611,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789264.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74634.mp4
-Honey	dub=18:1232174,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778742.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26755.mp4
+Honey	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778742.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26755.mp4
 Honey - No Ritmo dos Seus Sonhos (2003)	dub=18:10028
 Honey 2	dub=18:63710,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778706.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26750.mp4
 Honey 3	dub=18:412519,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778307.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26768.mp4
@@ -499,7 +498,7 @@ Honey Boy	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789297.mp
 Honey Girls: Garotas Talentosas (2021)	dub=18:873633	leg=18:873633.mp4?lang=leg,20:155617
 Honey, Não! (2025)	dub=18:1149504,20:280490
 Honeydew (2021)	leg=18:675575.mp4?lang=leg,20:155618
-Honeyland	dub=18:184547	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789388.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74655.mp4
+Honeyland	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789388.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74655.mp4
 Honeyland (2019)	leg=18:566213.mp4?lang=leg,20:155619
 Honor Among Thieves (2021)	leg=20:155620
 Honor Society (2022)	dub=18:929170,20:132691,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785157.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56234.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775931.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15565.mp4	leg=20:155621,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789360.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74650.mp4
@@ -507,7 +506,7 @@ Honra & Coragem - As Quatro Plumas	dub=18:9093,http://encontreaquix.org:80/movie
 Honra ao Merito	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778799.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26764.mp4
 Honra e Lealdade	dub=18:383001
 Hook: A Volta do Capitão Gancho (1991)	dub=18:879,20:73065,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780114.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780173.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33997.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/34003.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802177.mp4
-Hooking Up	dub=18:20983,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775967.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15574.mp4
+Hooking Up	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775967.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15574.mp4
 Hooking Up (2009)	dub=18:673159,20:42079
 Hooligans (2005)	dub=18:8923,20:303743,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778407.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26778.mp4
 Hooligans 2	dub=18:15809	leg=18:15809.mp4?lang=leg
@@ -534,7 +533,7 @@ Horas de Desespero [18612]	dub=18:18612
 Hordas Selvagens	dub=18:113220,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780803.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35021.mp4
 Horizon Uma Saga Americana - Capítulo 1	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785186.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56239.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780361.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35025.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789429.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74665.mp4
 Horizon: Uma Saga Americana - Capítulo 1 (2024)	dub=20:249297
-Horizonte	dub=18:1225914,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795506.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796196.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253453.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254759.mp4
+Horizonte	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795506.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796196.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253453.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254759.mp4
 Horizonte Profundo	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803492.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4112.mp4
 Horizonte Profundo: Desastre no Golfo (2016)	dub=18:296524,20:273863
 Hormônios à Flor da Pele (2023)	dub=18:1120628,20:152097,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775989.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15582.mp4	leg=20:155622,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789172.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74671.mp4
@@ -550,18 +549,18 @@ Hospedeira	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789276.m
 Hospital Colônia: Insanidade, Tortura e Morte (2024)	dub=20:262815
 Hospital Macabro	dub=18:53335,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783666.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49199.mp4
 Hospício Maldito	dub=18:35951
-Host	dub=18:286484	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783642.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49194.mp4
+Host	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783642.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49194.mp4
 Hostage House (2021)	leg=20:155624
 Hoste	dub=18:910802
 Hostile Guns (1967)	dub=20:63955
-Hostiles	dub=18:1143922,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780415.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35031.mp4
+Hostiles	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780415.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35031.mp4
 Hostis	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801336.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/313345.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801015.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/313367.mp4
 Hostis (2017)	dub=20:153387
 Hot Dog: O Filme	dub=18:21989
 Hot Milk	leg=18:933490.mp4?lang=leg
 Hot Potato: The Story of The Wiggles	leg=18:1034265.mp4?lang=leg
 Hot Rod Loucos Sobre Rodas (2007)	dub=18:10074,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775650.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15591.mp4
-Hot Seat	dub=18:1356742,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782548.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/44675.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789307.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74697.mp4
+Hot Seat	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782548.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/44675.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789307.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74697.mp4
 Hot Seat (2022)	dub=20:126589
 Hot Seat [454765]	leg=18:454765.mp4?lang=leg
 Hot Wheels AcceleRacers A Velocidade Do Silêncio	dub=18:39811,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774186.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9648.mp4
@@ -625,7 +624,7 @@ Hunter Hunter	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/278939
 Hunter x Hunter: A Última Missão (2013)	dub=18:239523,https://embedplayer2.xyz/cdn/hls/3415649bba580fa577d957cd981f27c8/master.txt	leg=https://embedplayer2.xyz/cdn/hls/0ad3ec9d9aa0392959ce1cb77ea0ba64/master.txt
 Hunter x Hunter: Fantasma Vermelho (2013)	dub=18:211755,https://embedplayer2.xyz/cdn/hls/2da576ac270c52341eb36505407c065c/master.txt	leg=https://embedplayer2.xyz/cdn/hls/07f4875e1dba3918bc464ae959121901/master.txt
 Hunting Games	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789591.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74792.mp4
-Hunting Grounds	dub=18:1424361	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789623.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74797.mp4
+Hunting Grounds	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789623.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74797.mp4
 Hunting Grounds [29706]	leg=18:29706.mp4?lang=leg
 Huntress	dub=18:1313507
 Hurricane O Furacão	dub=18:10400,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778543.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26795.mp4
@@ -639,7 +638,7 @@ Hypnotic: Ameaça Invisível (2023)	dub=18:536437,20:215483,http://encontreaquix
 Hysteria	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800926.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/311923.mp4
 Há Algo no Celeiro (2023)	dub=18:956920,20:209230,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775729.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15605.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789219.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74814.mp4
 Häxan: A Feitiçaria Através dos Tempos	leg=18:57283.mp4?lang=leg
-Hércules	dub=18:378135,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803553.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4120.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802008.mp4
+Hércules	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803553.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4120.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802008.mp4
 Hércules (1997)	dub=18:11970,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774385.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9670.mp4,20:21057
 Hércules (2014)	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804981.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/300820.mp4,20:256254,20:261496	leg=20:155582
 Hércules e as Amazonas	dub=18:37404,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804862.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253764.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795668.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253825.mp4
