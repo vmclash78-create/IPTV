@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-11T01:21:26.624905+00:00",
+  "ultima_atualizacao": "2026-12-11T22:19:20.449169+00:00",
   "total_dominios_desativados": 66,
   "desativados": [
     "146.0.32.89",
@@ -79,14 +79,6 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "TV Pai Eterno",
-      "url": "https://video09.logicahost.com.br/paieterno/paieterno/playlist.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
-      "data_verificacao": "2026-12-11",
-      "origem": "catalogo/manuais"
-    },
-    {
       "canal": "1001 Noites (720p) [Not 24/7]",
       "url": "https://cdn.jmvstream.com/w/LVW-8155/ngrp:LVW8155_41E1ciuCvO_all/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
@@ -105,22 +97,6 @@
     {
       "canal": "Band (576p)",
       "url": "https://media.cdntvms.com.br/band_sat/index.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
-      "data_verificacao": "2026-12-11",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Canal 25 Jundiaí (404p) [Not 24/7]",
-      "url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
-      "data_verificacao": "2026-12-11",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Boas Novas (1080p)",
-      "url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-11",
@@ -167,10 +143,10 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "NickOnline Bob Esponja [Not 24/7]",
-      "url": "https://bob.x1colegal.com/hls/stream.m3u8",
-      "motivo": "HTTP 530",
-      "status_http": 530,
+      "canal": "Rede Brasil (720p)",
+      "url": "http://170.84.165.204/REDEBRASIL/index.m3u8",
+      "motivo": "HTTP 404 (Não encontrado)",
+      "status_http": 404,
       "data_verificacao": "2026-12-11",
       "origem": "catalogo/manuais"
     },
@@ -183,34 +159,10 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Rede Brasil (720p)",
-      "url": "http://170.84.165.204/REDEBRASIL/index.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
-      "data_verificacao": "2026-12-11",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Rede Minas (1080p) [Not 24/7]",
-      "url": "https://v4-slbps-sambavideos.akamaized.net/live/3282,8114,ec4b5a296d97fa99bf990662f5b4f8e1;base64np;Mc8VDxqNjXKCAf8!/amlst:Mc_tFgfGiHOdQXPB/chunklist_.m3u8",
-      "motivo": "HTTP 301",
-      "status_http": 301,
-      "data_verificacao": "2026-12-11",
-      "origem": "catalogo/manuais"
-    },
-    {
       "canal": "SBT Kids (1080p) [Geo-blocked]",
       "url": "https://8994803e454548319ffc0775bc04e0c1.mediatailor.us-east-1.amazonaws.com/v1/master/215c0da80606fed29372070168106400a6ca7e1a/SSAI-TVZyn/index.m3u8",
       "motivo": "HTTP 504",
       "status_http": 504,
-      "data_verificacao": "2026-12-11",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "SBT Nacional (1080p)",
-      "url": "https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
       "data_verificacao": "2026-12-11",
       "origem": "catalogo/manuais"
     },
@@ -243,14 +195,6 @@
       "url": "https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992529",
       "motivo": "HTTP 400",
       "status_http": 400,
-      "data_verificacao": "2026-12-11",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "TV Arapuan (720p)",
-      "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
       "data_verificacao": "2026-12-11",
       "origem": "catalogo/manuais"
     },
@@ -343,6 +287,14 @@
       "origem": "catalogo/manuais"
     },
     {
+      "canal": "TV Sim São Mateus (720p)",
+      "url": "https://5cf4a2c2512a2.streamlock.net/8236/8236/playlist.m3u8",
+      "motivo": "HTTP 404 (Não encontrado)",
+      "status_http": 404,
+      "data_verificacao": "2026-12-11",
+      "origem": "catalogo/manuais"
+    },
+    {
       "canal": "TV Sul de Minas (720p)",
       "url": "https://5cf4a2c2512a2.streamlock.net/tvsuldeminas/tvsuldeminas/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
@@ -361,6 +313,14 @@
     {
       "canal": "TVC-Rio",
       "url": "https://video05.logicahost.com.br/comunitariario/comunitariario/playlist.m3u8",
+      "motivo": "HTTP 404 (Não encontrado)",
+      "status_http": 404,
+      "data_verificacao": "2026-12-11",
+      "origem": "catalogo/manuais"
+    },
+    {
+      "canal": "TVitapé (720p)",
+      "url": "https://stream01.msolutionbrasil.com.br/hls/tvitape/live.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-11",
@@ -409,14 +369,6 @@
     {
       "canal": "Cultura Para (720p)",
       "url": "http://170.84.165.204/CANAL_21_HD/index.m3u8",
-      "motivo": "HTTP 403 (Autenticação/Proibido)",
-      "status_http": 403,
-      "data_verificacao": "2026-12-11",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "ElyTV (360p)",
-      "url": "https://stmv1.srvsite.com/ely/ely/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-11",
