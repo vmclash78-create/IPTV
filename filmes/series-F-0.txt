@@ -4038,6 +4038,10 @@
 1	6	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2985528.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/9377.mp4
 1	7	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2985529.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/9378.mp4
 1	8	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2985530.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/9380.mp4
+@Fatal Games
+1	1	dub	19:338341/1/1
+1	2	dub	19:338341/1/2
+1	3	dub	19:338341/1/3
 @Fatal Injections
 1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2979562.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/9396.mp4
 1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2979563.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/9398.mp4
@@ -5139,12 +5143,6 @@
 1	3	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2992238.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/120302.mp4
 1	4	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2992239.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/120303.mp4
 1	5	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2992240.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/120304.mp4
-@Febre do Ouro: Austrália
-1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2990684.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/120305.mp4
-1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2990685.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/120306.mp4
-1	3	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2990686.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/120307.mp4
-1	4	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2990687.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/120308.mp4
-1	5	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2990688.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/120309.mp4
 @Food for the Soul
 1	1	leg	https://saimo-tv.pages.dev/api/stream?tipo=series&id=281042&s=1&e=1&versao=leg
 1	2	leg	https://saimo-tv.pages.dev/api/stream?tipo=series&id=281042&s=1&e=2&versao=leg

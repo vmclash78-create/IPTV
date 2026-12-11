@@ -4034,7 +4034,6 @@ f	As Irmãs Vampiras 3: Viagem para a Transilvânia	Aventura,Família,Fantasia
 f	As Ladras	Ação,Comédia,Drama
 f	As Ladras (2023)	Ação,Comédia,Drama
 f	As Legiões Emergentes	Drama,História,Guerra
-f	As Legiões Emergentes (2019)	Drama,História,Guerra
 f	As Leis da Fronteira	Crime
 f	As Leis da Fronteira (2021)	Crime
 f	As Leis da Termodinâmica (2018)	Romance,Comédia
@@ -5948,7 +5947,6 @@ f	Caçadores de Mentes (2004)	Mistério,Suspense,Crime
 f	Caçadores de Obras-Primas (2014)	Guerra,Drama,História
 f	Caçadores de Recompensa	Ação,Ficção científica
 f	Caçadores de Recompensas	Ação,Aventura,Suspense
-f	Caçadores de Recompensas (2022)	Ação,Aventura,Suspense
 f	Caçadores de Tesouros	Ação
 f	Caçadores de Vampiros (2022)	Documentário
 f	Caçadores do Fim do Mundo (2025)	Ação,Ficção científica,Comédia
@@ -28278,7 +28276,6 @@ s	Borderline	Crime,Drama
 s	Bordertown	Animação,Comédia
 s	Borgen	Drama
 s	Borges	Comédia
-s	Boruto- Naruto Next Generations	Animação,Ação e aventura,Comédia
 s	Boruto: Naruto Next Generations	Animação,Ação e aventura,Comédia
 s	Bosch	Mistério,Drama,Crime
 s	Bosch: O Legado	Crime,Drama
@@ -32342,6 +32339,7 @@ s	NBA 5 em Quadra	Documentário,Reality
 s	NCIS Havaí: Investigações Criminais	Crime,Drama
 s	NCIS: Investigação Naval	Crime,Drama,Ação e aventura
 s	NCIS: Los Angeles	Ação e aventura,Drama,Crime,Mistério
+s	NCIS: New York	Crime,Drama
 s	NCIS: Nova Orleans	Ação e aventura,Drama,Comédia
 s	NCIS: Origins	Crime,Drama
 s	NCIS: Sydney	Crime,Drama,Ação e aventura
@@ -36098,6 +36096,7 @@ s	Violet Evergarden	Animação,Drama,Ficção e fantasia,Guerra e política
 s	Violeta como O Mar	Crime,Drama,Mistério
 s	Violetta	Família,Drama,Comédia,Novela
 s	Violetta Momentos Favoritos	Infantil,Família
+s	Vira Lata	Novela,Drama,Comédia
 s	Viral Hit	Animação,Ação e aventura,Comédia
 s	Virando o Jogo dos Campeões	Família,Comédia
 s	Virei Vampira	Comédia,Família,Ficção e fantasia,Drama

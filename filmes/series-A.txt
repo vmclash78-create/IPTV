@@ -90,6 +90,7 @@ A Casa Mágica da Doozie		0	7
 A Casa Mágica da Gabby	2021	0	86
 A Casa da Rainha		0	100
 A Casa da Raven	2017	0	123
+A Casa de Bonecas da Gabby: Vamos Criar e Cozinhar no Natal		0	3
 A Casa de Moda	2024	0	10
 A Casa de Stassi Schroeder	2026	0	8
 A Casa do Disney Junior		0	81
@@ -117,7 +118,6 @@ A Chuva		0	12
 A Cidade e a Lei		0	4
 A Cidade É Nossa		0	6
 A Cidade É Nossa	2022	0	6
-A Clínica		0	4
 A Princesa Oferenda e o Rei das Feras		0	24
 AQUARION Myth of Emotions		0	12
 After War Gundam X		0	39
@@ -126,6 +126,7 @@ Ame-iro Cocoa		0	12
 Ameku M.D.: Doctor Detective		0	12
 And you thought there is never a girl online?		0	12
 Asobi ni Iku yo!		0	12
+A Clínica		1	4
 A Clínica	2026	1	5
 A Clínica do Dr. Coto		1	22
 A Cobertura	2020	1	48
@@ -193,6 +194,7 @@ A Dona Do Pedaço		1	161
 A Dona da Bola	2025	1	20
 A Duquesa		1	6
 A Elite: Rangers do Exército Americano		1	4
+A Elite: Rangers do Exército Americano	2026	1	4
 A Emissária Divina		1	24
 A Enciclopedia de Istambul		1	8
 A Enciclopédia de Istambul	2025	1	8
@@ -244,8 +246,10 @@ A Fada do Levantamento de Peso, Kim Bok-Joo	2016	1	16
 A Fada e o Pastor		1	24
 A Fada e o Pastor	2025	1	12
 A Familia Addams		1	86
-A Familia do meu Marido - Kocamın Ailesi		1	26
-A Familia e um Teste - A.B.I. – Aile Bir Imtihandir		1	16
+Amor Doce Amor		10	4
+Amor Entre Estranhos		10	52
+Amor Entre Linhas	2026	10	62
+Amor Entre Línguas	2024	10	13
 Amor Eterno		10	58
 Amor Eterno Amor		10	161
 Amor Eterno Amor	2012	10	161
@@ -362,10 +366,10 @@ Amor, Take Two		10	12
 Amor: Verdade ou Consequência		10	7
 Amor: Verdade ou Consequência – Polônia		10	7
 Amor: Verdade ou Consequência – Sardenha		10	8
-Amor: Verdade ou Consequência – África do Sul		10	8
-Amora Negra - Amora Preta - Karadut		10	6
-Amores Bandidos		10	30
-Amores Bandidos	2025	10	14
+Amor: Verdade ou Consequência – África do Sul		11	8
+Amora Negra - Amora Preta - Karadut		11	6
+Amores Bandidos		11	30
+Amores Bandidos	2025	11	14
 Amores Inacabados - Yarim Kalan Asklar		11	7
 Amores Mortais		11	6
 Amores Roubados		11	10
@@ -482,10 +486,10 @@ Antalya Gambit		11	10
 Antes de Você - Senden Önce		11	3
 Antes que Matem de Novo		11	6
 Antes que Matem de Novo	2024	11	6
-Anti Reset		11	10
-Antidistúrbios	2020	11	6
-Antiks	2023	11	7
-Antologia do Medo		11	13
+Anti Reset		12	10
+Antidistúrbios	2020	12	6
+Antiks	2023	12	7
+Antologia do Medo		12	13
 Antologia do Medo	2008	12	13
 Antracite	2024	12	6
 Any Malu Show		12	26
@@ -602,10 +606,10 @@ Arqueologias, em Busca dos Primeiros Brasileiros	2017	12	6
 Arquivando o Amor		12	24
 Arquivando o Amor	2026	12	12
 Arquivo 81		12	8
-Arquivo Morto	2003	12	153
-Arquivo X	1993	12	218
-Arquivos Alienígenas Reabertos		12	8
-Arquivos Alienígenas Reabertos	2023	12	7
+Arquivo Morto	2003	13	153
+Arquivo X	1993	13	218
+Arquivos Alienígenas Reabertos		13	8
+Arquivos Alienígenas Reabertos	2023	13	7
 Arquivos Desclassificados com David Duchovny		13	10
 Arquivos Secretos do Vaticano: O Papa e o Demônio		13	4
 Arquivos do Céu	2026	13	2
@@ -722,10 +726,10 @@ As Mil Mortes de Nora Dalmasso		13	3
 As Mil Mortes de Nora Dalmasso	2025	13	3
 As Mil Vidas de Bernard Tapie		13	7
 As Mortas		13	6
-As Mortas	2025	13	6
-As Mães dos Pinguins		13	6
-As Mães dos Pinguins	2024	13	6
-As Novas Aventuras de Christine		13	88
+As Mortas	2025	14	6
+As Mães dos Pinguins		14	6
+As Mães dos Pinguins	2024	14	6
+As Novas Aventuras de Christine		14	88
 As Novas Aventuras de Christine	2006	14	88
 As Novas Aventuras de Gasparzinho		14	52
 As Novas Aventuras de Jonny Quest	1986	14	13
@@ -842,10 +846,10 @@ Até Eu Destruir a Outra Família do Meu Marido	2024	14	12
 Até Onde Ela Vai	2024	14	10
 Até Onde Ele Vai	2025	14	10
 Até Que O Restaurante Nos Separe!		14	6
-Até Que O Restaurante Nos Separe!	2022	14	6
-Até Que o Design nos Separe		14	9
-Até a Camiseta Secar		14	10
-Até a Camiseta Secar	2026	14	8
+Até Que O Restaurante Nos Separe!	2022	15	6
+Até Que o Design nos Separe		15	9
+Até a Camiseta Secar		15	10
+Até a Camiseta Secar	2026	15	8
 Até eu morrer - Ölene Kadar		15	13
 Até o Céu		15	7
 Até o Céu: A Série		15	7
@@ -916,6 +920,8 @@ amor ilimitado - amor ilimitado		15	70
 Ángel Di María: Quebrando a Barreira	2024	15	3
 Ángela	2024	15	6
 Ângela Diniz: Assassinada e Condenada	2025	15	6
+A Familia do meu Marido - Kocamın Ailesi		2	26
+A Familia e um Teste - A.B.I. – Aile Bir Imtihandir		2	16
 A Família Baldwin		2	8
 A Família Baxter	2024	2	34
 A Família Drácula		2	16
@@ -1034,8 +1040,8 @@ A História do Mundo Através dos Tempos	2016	2	3
 A História do Mundo: Parte 2		2	8
 A História do Mundo: Parte 2	2023	2	8
 A Hora do Arrepio		2	66
-A Hora do Diabo	2022	2	11
-A Hora do Pesadelo: O Terror de Freddy Krueger		2	6
+A Hora do Diabo	2022	3	11
+A Hora do Pesadelo: O Terror de Freddy Krueger		3	6
 A Horda Dourada		3	16
 A Hospede		3	20
 A Hundred Scenes of AWAJIMA		3	11
@@ -1091,7 +1097,7 @@ A Killer Paradox		3	8
 A Ladeira Tingida de Rubro		3	12
 A Lavagem de Carros do Tom,O Caminhão do Reboque		3	27
 A Lei E O Crime		3	21
-A Lei de Alicia		3	10
+A Lei de Alicia		3	20
 A Lei de Alicia	2026	3	10
 A Lei de Ueki		3	97
 A Lei dos Monstros		3	4
@@ -1154,8 +1160,8 @@ A Melhor Irmã	2025	3	8
 A Melhor Pior Funcionária		3	8
 A Melhor Professora		3	10
 A Melhor Professora	2023	3	10
-A Menina Invisível		3	8
-A Menina da Janela - Camdaki Kız		3	82
+A Menina Invisível		4	8
+A Menina da Janela - Camdaki Kız		4	82
 A Menina dos Meus Olhos		4	121
 A Menina e o Porquinho		4	3
 A Menina que Matou os Pais: A Série		4	6
@@ -1274,8 +1280,8 @@ A Primeira-dama		4	10
 A Princesa Assassina		4	8
 A Princesa Espanhola		4	16
 A Princesa Espanhola	2019	4	16
-A Princesa Guerreira		4	27
-A Princesa Guerreira	2021	4	10
+A Princesa Guerreira		5	27
+A Princesa Guerreira	2021	5	10
 A Princesa Guerreira - Destan		5	119
 A Princesa Real		5	40
 A Prisioneira da Beleza		5	36
@@ -1318,8 +1324,8 @@ A Reinvencao do Flamengo		5	4
 A Reinvenção do Palmeiras		5	4
 A Reserva	2025	5	6
 A Retaliação		5	8
-A Returners Magic Should Be Special		5	16
-A Returner’s Magic Should Be Special		5	16
+A Returners Magic Should Be Special		5	20
+A Returner’s Magic Should Be Special		5	20
 A Rocha Encantada		5	96
 A Rocha Encantada: De Volta à Caverna	2022	5	96
 A Rocha Encantada: de volta à caverna		5	96
@@ -1394,8 +1400,8 @@ A Trap Called Desire	2026	5	4
 A Troca		5	26
 A Tropa da Roça		5	52
 A Turma da Pantera Cor-de-Rosa		5	26
-A Turma do Charlie Brown e Snoopy		5	13
-A Turma do Charlie Brown e Snoopy	1983	5	13
+A Turma do Charlie Brown e Snoopy		6	13
+A Turma do Charlie Brown e Snoopy	1983	6	13
 A Turma do Didi		6	5
 A Turma do Folclore		6	4
 A Turma do Pateta	1992	6	62
@@ -1456,6 +1462,7 @@ A Vinganca de Analia - La Venganza de Analia		6	114
 A Vingança da Branca de Neve		6	102
 A Vingança das Juanas		6	18
 A Vingança de Kuzgun		6	21
+A Vingança de Yunchu		6	5
 A Vingança do Casamento Perfeito		6	12
 A Vingança do Nerd		6	8
 A Vingança do Nerd	2023	6	7
@@ -1512,9 +1519,9 @@ Ab Dekh Khuda Kya Karta Hai		6	11
 Abandono de Evento		6	4
 Abarenbou Rikishi!! Matsutarou		6	21
 Abbott Elementary	2021	6	193
-Abdelmassih- Do Milagre ao Crime		6	4
-Abdução em Manhattan		6	3
-Abel O Grande		6	4
+Abdelmassih- Do Milagre ao Crime		7	4
+Abdução em Manhattan		7	3
+Abel O Grande		7	4
 Aberto ao Publico		7	4
 Aberto ao Público	2025	7	4
 Abismo de Paixao		7	162
@@ -1604,6 +1611,7 @@ Aeroporto: Estados Unidos		7	66
 Aeroporto: Área Restrita	2017	7	93
 Affair		7	8
 Affinity		7	40
+Afinal, Quem é Hamish?		7	6
 Afinal, o que Querem as Mulheres?		7	4
 Africa		7	6
 Afro Samurai		7	5
@@ -1629,10 +1637,10 @@ Agente K.C		7	81
 Agente Kim: Reativado		7	10
 Agente Kim: Reativado	2026	7	10
 Agente P. Disfarçado	2026	7	8
-Agentes da S.H.I.E.L.D. da Marvel	2013	7	136
-Agentes do Caos		7	2
-Agentes do FBI		7	8
-Agentes do FBI	2023	7	8
+Agentes da S.H.I.E.L.D. da Marvel	2013	8	136
+Agentes do Caos		8	2
+Agentes do FBI		8	8
+Agentes do FBI	2023	8	8
 Agentes do Mistério		8	15
 Agents of Mystery		8	6
 Agents of the Four Seasons Dance of Spring		8	28
@@ -1749,10 +1757,10 @@ All of Us Are Dead		8	12
 All or Nothing: The Michigan Wolverines		8	8
 All the Liquors		8	8
 All the Queen's Men		8	11
-Allen contra Farrow	2021	8	4
-Allen v. Farrow		8	4
-Alma		8	9
-Alma Gêmea		8	8
+Allen contra Farrow	2021	9	4
+Allen v. Farrow		9	4
+Alma		9	9
+Alma Gêmea		9	8
 Alma Gêmea	2026	9	8
 Alma Gêmea [16120]		9	227
 Alma chan Wants to Be a Family		9	22
@@ -1869,7 +1877,3 @@ Amor Comum - Adı Sevgi		9	11
 Amor Contra o Tempo		9	2
 Amor Disfarçado	2026	9	11
 Amor Disfarçado (2026)		9	12
-Amor Doce Amor		9	3
-Amor Entre Estranhos		9	52
-Amor Entre Linhas	2026	9	62
-Amor Entre Línguas	2024	9	13

@@ -203,7 +203,7 @@ Ela Disse	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785267.mp
 Ela Disse (2022)	dub=20:150985	leg=20:154832
 Ela Disse Talvez (2025)	dub=18:1509871,20:272733,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785302.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/55697.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781995.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/41894.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788404.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71004.mp4
 Ela Escolhe Perdoar (2025)	dub=18:1587195,20:298945,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797169.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799278.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301377.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/306307.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797066.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301085.mp4
-Ela Luta Sumô (2018)	dub=18:587385,20:42662	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788554.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71028.mp4
+Ela Luta Sumô (2018)	dub=18:587385	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788554.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71028.mp4
 Ela Morre Amanhã (2020)	dub=18:664297,20:65470,20:42574	leg=20:154836
 Ela Perdeu o Controle	leg=18:253282.mp4?lang=leg
 Ela Vai Ter um Bebê	leg=18:12714.mp4?lang=leg
@@ -394,6 +394,7 @@ Em Nome do Pai (2020)	dub=18:770428	leg=20:154861,20:154852
 Em Nome do Rei (2007)	dub=18:2312,20:303796
 Em Nome do Rei 2 Entre Dois Mundos	dub=18:80410,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804611.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253409.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795514.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253425.mp4
 Em Nome do Rei: A Última Missão (2014)	dub=18:252360,20:303797
+Em Orbita	dub=18:1653339
 Em Outra Vida (2014)	dub=18:302036,20:284600,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782107.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/41913.mp4
 Em Outras Dimensões	dub=18:1124509,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085597.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085612.mp4
 Em Outros Tempos (2023)	dub=18:958340,20:157953,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785152.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/55730.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778669.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25668.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788412.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71226.mp4
@@ -570,7 +571,7 @@ Enjaulada [353979]	dub=18:353979
 Enjaulado	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783655.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/48643.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788446.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71459.mp4
 Enjaulado (1997)	dub=20:152925	leg=18:265569.mp4?lang=leg
 Enjaulado (2022)	dub=20:128722
-Enola Holmes (2020)	dub=18:497582,20:239343,20:65086,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778452.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25725.mp4
+Enola Holmes (2020)	dub=18:497582,20:65086,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778452.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/25725.mp4
 Enola Holmes 2 (2022)	dub=18:829280,20:145438,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775769.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/14898.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788476.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71465.mp4
 Enola Holmes 3 (2026)	dub=18:1202033,20:301180,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799828.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799859.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/308086.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/308087.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799987.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805156.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/308092.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/308158.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800179.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/308119.mp4
 Enquanto Ela Dorme (2019)	dub=18:655426,20:249103,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783676.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/48644.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788510.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71469.mp4
@@ -789,7 +790,7 @@ Escola Base: Um Repórter Enfrenta o Passado (2022)	dub=18:1045533,20:145757
 Escola Os Piores Anos da Minha Vida	dub=18:369883,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085041.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085006.mp4
 Escola da Fraude O Escândalo da Bishop Sycamore	leg=18:1070807.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788535.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71763.mp4
 Escola da Morte (2018)	dub=18:457943,20:152931,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783491.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/48677.mp4
-Escola da Máfia (2021)	dub=18:751862,20:261499,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775571.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/14963.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775591.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/14968.mp4
+Escola da Máfia (2021)	dub=18:751862,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775571.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/14963.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775591.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/14968.mp4
 Escola da Vida	dub=18:35320,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784471.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52975.mp4
 Escola de Aeromoças	dub=18:51743
 Escola de Espiões (2015)	dub=18:248574,20:280444,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775552.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/14959.mp4
@@ -1021,6 +1022,7 @@ Eu Aceito (2021)	dub=18:835385,20:248590
 Eu Acidentalmente Roubei O Primeiro Beijo Do Badboy	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798984.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/303211.mp4
 Eu Acredito (2017)	dub=18:499338,20:2292,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805360.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/40798.mp4
 Eu Acredito em Conto de Fadas (2022)	dub=18:932288,20:125283,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775860.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15059.mp4
+Eu Ainda Existo	dub=18:1428282
 Eu Ainda Sei o Que Vocês Fizeram no Verão Passado	dub=18:3600,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783760.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/48753.mp4
 Eu Ainda Sei o Que Vocês Fizeram no Verão Passado (1998)	dub=20:152941
 Eu Antes de Mim (2026)	dub=18:1616674,20:302937,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800202.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800303.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/309047.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/309057.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800381.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/309050.mp4
@@ -1094,6 +1096,7 @@ Eu Te Amo é no Sol (2022)	dub=18:931521,20:284644,http://encontreaquix.org:80/m
 Eu Te Chutaria	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794163.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/97246.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794271.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/97263.mp4
 Eu Tenho A Aura De Uma Rainha	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799394.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/303424.mp4
 Eu Traidor (2022)	dub=18:790226,20:143429
+Eu Vi Azul	dub=18:1412891
 Eu Vi Três Luzes Negras	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801003.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/314112.mp4
 Eu Vi o Brilho da TV (2024)	dub=18:858017,20:246277,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785321.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/55812.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783903.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/48768.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788658.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/72046.mp4
 Eu Vi o Diabo	leg=18:49797.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788680.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/72048.mp4

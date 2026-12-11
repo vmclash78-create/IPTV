@@ -359,7 +359,7 @@ Lendas dos Heróis do Condor: Os Valentes (2025)	dub=18:1185528,20:273982,http:/
 Lendo Lolita em Teerã (2024)	dub=18:1096846,20:274528
 Lendo o Mundo	dub=18:1515487,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806774.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806808.mp4
 Leningrad	dub=18:2325
-Lenita	dub=18:1188596,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/53576.mp4
+Lenita	dub=18:1188596
 Leo	dub=18:1075794,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774420.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9854.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789733.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/76862.mp4
 Leo (2023)	dub=20:173060
 Leo Da Vinci Missão Mona Lisa	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774327.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9845.mp4
@@ -442,7 +442,7 @@ Liga da Justiça x RWBY: Super-Heróis e Caçadores - Parte 2 (2023)	dub=20:1602
 Liga da Justiça: Crise nas Infinitas Terras - Parte 1 (2024)	dub=18:1155089,20:217762,20:236536	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789800.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/76928.mp4
 Liga da Justiça: Crise nas Infinitas Terras - Parte Dois (2024)	dub=20:239647
 Liga da Justiça: Crise nas Infinitas Terras - Parte Três (2024)	dub=20:242621
-Liga da Justiça: Mundo Bélico (2023)	dub=18:1003581,20:239358,20:154676,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774045.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9868.mp4	leg=20:155962,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789622.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/76972.mp4
+Liga da Justiça: Mundo Bélico (2023)	dub=18:1003581,20:154676,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774045.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9868.mp4	leg=20:155962,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789622.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/76972.mp4
 Liga da Justiça: Os Cinco Fatais (2019)	dub=20:936
 Liga da Justiça: Trono de Atlantis (2015)	dub=18:297556,20:307875,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784507.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52823.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789731.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/76989.mp4
 Liga dos Deuses	dub=18:406429,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803769.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4683.mp4
@@ -823,7 +823,7 @@ Lupin III: O Primeiro	dub=18:614587,http://dbonline.tech-cdn.top:80/movie/ke-vin
 Lupin III: O Primeiro (2019)	dub=18:614587,20:40869,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4758.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803957.mp4
 Lupin III: O Segredo de Mamo	dub=18:30143
 Luta Pela Fé	dub=18:616464,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778699.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/27465.mp4
-Luta Pela Fé: A História do Padre Stu (2022)	dub=18:809140,20:239344,20:238640,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785542.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56707.mp4,20:126667,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778722.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/27470.mp4	leg=20:155999
+Luta Pela Fé: A História do Padre Stu (2022)	dub=18:809140,20:238640,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785542.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56707.mp4,20:126667,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778722.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/27470.mp4	leg=20:155999
 Luta Por Sobrevivência (2021)	dub=18:924763,20:232887,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803558.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4765.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790011.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/77436.mp4
 Luta Satânica (2024)	dub=18:1062276,20:272272
 Luta Solitária	dub=18:226739

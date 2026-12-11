@@ -937,6 +937,10 @@
 14	19	dub	19:17610/14/19,21:291803,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2823907.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/107127.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/107448.mp4
 14	20	dub	19:17610/14/20,21:291804,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2823908.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/107128.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/107449.mp4
 14	21	dub	19:17610/14/21,21:291805,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2823909.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/107129.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/107450.mp4
+@NCIS: New York	2026
+1	1	dub	21:310446
+1	2	dub	21:310447
+1	3	dub	21:310448
 @NCIS: Nova Orleans	2014
 1	1	dub	19:61387/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2925119.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/230004.mp4
 1	2	dub	19:61387/1/2,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2925120.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/230005.mp4
@@ -5812,15 +5816,6 @@
 1	6	dub	19:194756/1/6,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2874925.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/14705.mp4
 1	7	dub	19:194756/1/7,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2874926.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/14706.mp4
 1	8	dub	19:194756/1/8,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2874927.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/14708.mp4
-@Negociador	2023
-1	1	dub	21:153564
-1	2	dub	21:153565
-1	3	dub	21:153566
-1	4	dub	21:153567
-1	5	dub	21:153568
-1	6	dub	21:153569
-1	7	dub	21:153570
-1	8	dub	21:153571
 @Noble Reincarnation Born Blessed So I ll Obtain Ultimate Power
 1	1	leg	https://saimo-tv.pages.dev/api/stream?tipo=series&id=281161&s=1&e=1&versao=leg
 1	2	leg	https://saimo-tv.pages.dev/api/stream?tipo=series&id=281161&s=1&e=2&versao=leg

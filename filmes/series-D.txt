@@ -5,6 +5,7 @@ D.P.A. - Detetives do Prédio Azul		0	476
 D1ÁR10S		0	29
 D4DJ		0	24
 DAN DA DAN	2024	0	72
+DARK MACHINE THE ANIMATION		0	2
 DARK MOON: THE BLOOD ALTAR	2026	0	12
 DARLING in the FRANXX	2018	0	48
 DAVE		0	20
@@ -117,9 +118,9 @@ De Férias com o Ex: EUA	2018	0	51
 De Férias com o Ex: UK		0	27
 De Férias com o Ex: VIPS		0	27
 De Férias com o Ex: VIPS	2020	0	27
-De Geracao Em Geracao		0	37
 Delicious Party Pretty Cure		0	45
 Doce Reencarnação		0	12
+De Geracao Em Geracao		1	37
 De La Calle		1	8
 De La Calle	2023	1	8
 De Mal a Pior	2026	1	6
@@ -144,7 +145,7 @@ De Volta à Terra		1	8
 De Volta às Raízes		1	16
 De Volta às Raízes	2023	1	16
 De volta para você		1	12
-Dead Account		1	23
+Dead Account		1	24
 Dead Mount Death Play		1	35
 Dead like me: a morte lhe cai bem		1	29
 Dead like me: a morte lhe cai bem	2003	1	29
@@ -238,7 +239,7 @@ Deputy: O Novo Xerife		1	13
 Der Pass		1	16
 Der Scheich		1	8
 Derretendo Pouco a Pouco		1	32
-Desafio Selvagem: 100 Dias no Alasca		1	7
+Desafio Selvagem: 100 Dias no Alasca		2	7
 Desafio Sob Fogo: America Latina		2	16
 Desafio dos Cookies de Escoteiras		2	2
 Desafio dos Corretores		2	6
@@ -358,7 +359,7 @@ Deus me Adicionou		2	42
 Deuses Americanos		2	26
 Deuses Egípcios		2	3
 Devil May Cry	2025	2	28
-Devil May Cry [12577]		2	12
+Devil May Cry [12577]		3	12
 Devil Survivor 2 The Animation		3	13
 Devil in Disguise: John Wayne Gacy	2025	3	8
 Devilman Crybaby		3	7
@@ -478,13 +479,13 @@ Diário de uma Garota que Coleciona Foras	2025	3	7
 Diário do Futuro		3	26
 Diários de Andy Warhol		3	6
 Diários de Armário: Descendentes		3	10
-Diários de Armário: Zombies		3	11
+Diários de Armário: Zombies		4	11
 Diários de Guerra		4	5
 Diários de Quarto: Lentes Que Revelam		4	6
 Diários de Quarto: Lentes Que Revelam	2022	4	6
 Diários de um Robô-Assassino	2025	4	10
 Diários de um Vampiro	2009	4	344
-Diários de uma Apotecária	2023	4	51
+Diários de uma Apotecária	2023	4	56
 Do Alto Do Seu Conhecimento		4	8
 Do Caos ao Sonho com a Família Holmes		4	21
 Do Caos ao Sonho com a Família Holmes	2021	4	21
@@ -596,7 +597,7 @@ Doutor Advogado	2022	4	16
 Doutor Castor		4	4
 Doutor Clímax		4	8
 Doutor Clímax	2024	4	8
-Doutor Shin		4	13
+Doutor Shin		5	13
 Doutor a Beira do Amor	2026	5	24
 Doutor da Vila		5	28
 Doutora Brinquedos		5	136
@@ -684,7 +685,7 @@ Duas Caras		5	210
 Duas Caras	2007	5	168
 Duas Covas		5	3
 Duas Covas	2025	5	3
-Duas Garotas Em Apuros Dublado		5	137
+Duas Garotas Em Apuros Dublado		5	138
 Duas Garotas em Apuros		5	137
 Duas Mulheres Duas Vidas		5	255
 Duas Semanas		5	16
@@ -716,7 +717,7 @@ Duran		5	9
 Durarara!!		5	25
 Durians Affair		5	16
 Duster	2025	5	8
-Duvida		5	10
+Duvida		6	10
 Dynamic Chord		6	10
 Dystopia		6	5
 Dá Cá		6	91

@@ -1,3 +1,11 @@
+@O Falsificador Mórmon
+1	1	dub	19:119337/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2941961.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216153.mp4,21:124777
+1	2	dub	19:119337/1/2,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2941962.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216154.mp4,21:124778
+1	3	dub	19:119337/1/3,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2941963.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216155.mp4,21:124779
+@O Falso Sheik	2023
+1	1	dub	21:226984
+1	2	dub	21:226983
+1	3	dub	21:226988
 @O Famoso Alfaiate
 1	1	dub	19:214079/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2974740.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/242234.mp4
 1	1	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/275380.mp4
@@ -3942,23 +3950,3 @@
 1	15	dub	19:119772/1/15
 1	15	leg	19:119772/1/15.mp4?lang=leg
 1	16	dub	19:119772/1/16
-@O Julgamento
-1	1	dub	19:260249/1/1
-1	2	dub	19:260249/1/2
-1	3	dub	19:260249/1/3
-1	4	dub	19:260249/1/4
-1	5	dub	19:260249/1/5
-1	6	dub	19:260249/1/6
-1	7	dub	19:260249/1/7
-1	8	dub	19:260249/1/8
-@O Lab da Emily
-1	1	dub	19:106753/1/1
-1	2	dub	19:106753/1/2
-1	3	dub	19:106753/1/3
-1	4	dub	19:106753/1/4
-1	5	dub	19:106753/1/5
-1	6	dub	19:106753/1/6
-1	7	dub	19:106753/1/7
-1	8	dub	19:106753/1/8
-1	9	dub	19:106753/1/9
-1	10	dub	19:106753/1/10

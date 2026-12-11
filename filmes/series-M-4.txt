@@ -3088,8 +3088,11 @@
 5	21	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2941135.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/214594.mp4
 @Michael Jackson: A História
 1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3033331.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/308017.mp4
+1	1	leg	19:317555/1/1.mp4?lang=leg
 1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3033332.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/308018.mp4
+1	2	leg	19:317555/1/2.mp4?lang=leg
 1	3	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3033333.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/308019.mp4
+1	3	leg	19:317555/1/3.mp4?lang=leg
 @Michael Jackson: A História	2026
 1	1	dub	21:302107
 1	2	dub	21:302108

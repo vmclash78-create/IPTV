@@ -43,6 +43,7 @@ O Assalto		0	3
 O Assassinato Não Solucionado de Beverly Lynn Smith		0	4
 O Assassinato de Jill Dando		0	3
 O Assassinato de Jill Dando	2023	0	3
+O Assassinato de JonBenét Ramsey		0	6
 O Assassinato de Yara Gambirasio		0	5
 O Assassinato de Yara Gambirasio	2024	0	5
 O Assassinato do Ator Rafael Miguel		0	3
@@ -117,13 +118,13 @@ O Cavalo Amarelo		0	3
 O Cerco de Waco		0	3
 O Chefe da Casa		0	69
 O Chefinho: De Volta ao Berço	2022	0	28
-O Chefinho: De Volta aos Negócios	2018	0	37
 O Príncipe Pervertido e o Gato Inexpressivo		0	12
 OKITSURA: Fell in Love with an Okinawan Girl, but I Just Wish I Know What She's Saying		0	11
 Once Upon a Witch's Death		0	11
 Ore wa Subete o		0	1
 Ore,Twin Tail Ni Narimasu.		0	12
 Outbreak Company		0	5
+O Chefinho: De Volta aos Negócios	2018	1	37
 O Ciclo Pendragon: A Ascensão de Merlin		1	14
 O Circo da Paixão		1	8
 O Circulo		1	87
@@ -221,6 +222,7 @@ O Escândalo de Chunhwa		1	10
 O Espantalho		1	12
 O Espantalho	2026	1	12
 O Espetacular Homem-Aranha	2008	1	26
+O Espetáculo Vai Começar		1	8
 O Espião		1	6
 O Estado de Leyla - O Jeito de Leyla - Leyla Hali		1	1
 O Estrangulador de HillsideO Estrangulador de Hillside		1	4
@@ -242,8 +244,8 @@ O Exército Esquecido		1	5
 O Exótico Dr. Ole		1	8
 O Falcão do Golfe	2026	1	10
 O Falsificador - Kalpazan		1	8
-O Falsificador Mórmon		1	3
-O Falso Sheik	2023	1	3
+Ou Tudo ou Nada de Novo		10	8
+Our Dating Sim		10	8
 Our Dating Story: The Experienced You and The Inexperienced Me		10	12
 Our Kind of People		10	12
 Our Kind of People	2021	10	12
@@ -292,6 +294,8 @@ o Pimentinha		10	13
 Óvnis: Investigação Secreta		10	14
 Ōoku: Por Dentro do Castelo		10	10
 【OSHI NO KO】	2023	10	72
+O Falsificador Mórmon		2	3
+O Falso Sheik	2023	2	3
 O Famoso Alfaiate		2	46
 O Famoso Alfaiate	2023	2	23
 O Fantasma Do Metrô		2	16
@@ -410,8 +414,8 @@ O Jogo do Diabo	2023	2	24
 O Jovem Papa		2	10
 O Jovem Wallander		2	12
 O Juiz do Diabo		2	31
-O Julgamento		2	8
-O Lab da Emily		2	10
+O Julgamento		3	8
+O Lab da Emily		3	10
 O Laboratório de Dexter		3	50
 O Lado Obscuro da Fama		3	22
 O Lado Obscuro da Fama	2023	3	6
@@ -530,8 +534,8 @@ O Novo Experimento de Aprisionamento de Stanford	2026	3	6
 O Novo Papa		3	9
 O Novo Pica-Pau	1999	3	112
 O Novo Show do Pica-Pau		3	112
-O Novo Show do Scooby-Doo e Scooby-Loo		3	16
-O Otomano	2019	3	207
+O Novo Show do Scooby-Doo e Scooby-Loo		4	16
+O Otomano	2019	4	207
 O Otomano - Kurulus Osman		4	415
 O Ouro		4	6
 O Outro	1987	4	161
@@ -650,8 +654,8 @@ O Reino Perdido dos Piratas		4	6
 O Reino das Sete Magilâminas		4	15
 O Reino do Lobo-Branco	2019	4	3
 O Relogio da Aventura		4	5
-O Renovador		4	8
-O Renovador	2022	4	8
+O Renovador		5	8
+O Renovador	2022	5	8
 O Repatriado		5	10
 O Repórter do Poder		5	4
 O Resgate na Caverna Tailandesa		5	6
@@ -770,8 +774,8 @@ O Ultimato: Queer Love	2023	5	10
 O Ultimo Guardiao - The Protector - Hakan Muhafiz		5	32
 O Ultimo Reino	2015	5	46
 O Ultimo Verao - Daai Crazy Somer - Son Yaz		5	26
-O Universo		5	10
-O Universo Misterios Revelados		5	4
+O Universo		6	10
+O Universo Misterios Revelados		6	4
 O Universo de Stranger Things		6	7
 O Urso	2022	6	47
 O Valor Absoluto do Amor		6	16
@@ -890,8 +894,8 @@ Olhos da Lei		6	32
 Olhos da Lei	2023	6	15
 Olhos de Wakanda	2025	6	4
 Olhos do Mar Negro - Gozleri Karadeniz		6	16
-Olhos que Condenam		6	4
-Ololade		6	6
+Olhos que Condenam		7	4
+Ololade		7	6
 Olympo		7	8
 Olympo	2025	7	7
 Olá, Amanhã!		7	10
@@ -1009,8 +1013,8 @@ Os 100	2014	7	100
 Os 12 Jogos de Natal de Salish		7	4
 Os 12 Macacos		7	47
 Os 12 Signos de Valentina		7	8
-Os 12 Signos de Valentina	2026	7	8
-Os 13 Fantasmas do Scooby-Doo		7	13
+Os 12 Signos de Valentina	2026	8	8
+Os 13 Fantasmas do Scooby-Doo		8	13
 Os 20 Dias de Lázaro	2022	8	6
 Os 20 dias de Lazaro		8	6
 Os 3 Lá Embaixo: Contos da Arcadia		8	26
@@ -1129,8 +1133,8 @@ Os Irmãos Grimm e as Facetas do Horror		8	5
 Os Irmãos Kaulitz		8	24
 Os Irmãos Tagusari		8	5
 Os Irregulares de Baker Street		8	8
-Os Irregulares de Baker Street	2021	8	8
-Os Jetsons	1962	8	75
+Os Irregulares de Baker Street	2021	9	8
+Os Jetsons	1962	9	75
 Os Jovens Titãs	2013	9	65
 Os Jovens Titãs em Ação!	2013	9	428
 Os Julgamentos de Karen Read		9	3
@@ -1249,5 +1253,3 @@ Ossan’s Love		9	1
 Oswaldo		9	52
 Otome Yokai Zakuro		9	13
 Otona no Bouguya-san		9	12
-Ou Tudo ou Nada de Novo		9	8
-Our Dating Sim		9	8

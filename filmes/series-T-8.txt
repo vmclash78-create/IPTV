@@ -1,3 +1,17 @@
+@Tudo Por Um Like
+1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2881366.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/24915.mp4
+1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2881367.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/24917.mp4
+1	3	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2881368.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/24918.mp4
+1	4	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2881369.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/24919.mp4
+1	5	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2881370.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/24920.mp4
+1	6	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2881371.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/24922.mp4
+1	7	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2881372.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/24923.mp4
+1	8	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2881373.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/24924.mp4
+@Tudo Sob Controle
+1	1	dub	19:299843/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2979063.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/91038.mp4
+1	2	dub	19:299843/1/2,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2979064.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/91040.mp4
+1	3	dub	19:299843/1/3,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2979065.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/91041.mp4
+1	4	dub	19:299843/1/4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2979066.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/91042.mp4
 @Tudo Sobre os Washingtons
 1	1	dub	19:80309/1/1
 1	2	dub	19:80309/1/2
@@ -303,6 +317,9 @@
 4	3	dub	19:153312/4/3,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2927187.mp4
 4	4	dub	19:153312/4/4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2927188.mp4
 4	5	dub	19:153312/4/5,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2927189.mp4
+4	7	dub	19:153312/4/7
+4	8	dub	19:153312/4/8
+4	9	dub	19:153312/4/9
 @Tunnel
 1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2864524.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/159239.mp4
 1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2864525.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/159240.mp4
