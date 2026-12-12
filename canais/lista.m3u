@@ -426,7 +426,7 @@ https://live.lixe.net/hls/g3/Record%20TV%20Cidade%20Fortaleza%20HD%20TV/index.m3
 #EXTINF:-1 tvg-name="Record TV Tropical RN" tvg-logo="https://pixcdn.cfd/stella/img/SSMf2e/logo.png" group-title="TV Aberta",Record TV Tropical RN
 https://live.lixe.net/hls/g3/TV%20TROPICAL%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-name="Rede Brasil" tvg-logo="https://i.imgur.com/TXJKwzZ.png" group-title="TV Aberta",Rede Brasil
-https://redebrasil.nuvemplay.live/hls/stream.m3u8
+https://grupoa.satlabscloud.com.br/REDE_BRASIL_HD/index.m3u8?token=WdS7zWq3VkMZEiAMjl4J4FqMFjkNjpkV
 #EXTINF:-1 tvg-name="Rede Família" tvg-logo="https://pixcdn.cfd/stella/img/fB5W58/logo.png" group-title="TV Aberta",Rede Família
 https://live.lixe.net/hls/g3/REDE%20FAMILIA%20TV/index.m3u8
 #EXTINF:-1 tvg-name="Rede Gospel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/rede-gospel-br.png" group-title="Variedades",Rede Gospel
@@ -645,6 +645,8 @@ http://170.83.16.50/AXN/index.m3u8
 http://170.83.16.50/BAND_SPORTS/index.m3u8
 #EXTINF:-1 tvg-name="BandNews (720p)" tvg-logo="" group-title="TV Aberta",BandNews (720p)
 http://170.83.16.50/BAND_NEWS/index.m3u8
+#EXTINF:-1 tvg-name="Boas Novas (1080p)" tvg-logo="" group-title="TV Aberta",Boas Novas (1080p)
+https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
 #EXTINF:-1 tvg-name="Canal 25 Jundiaí (404p) [Not 24/7]" tvg-logo="" group-title="TV Aberta",Canal 25 Jundiaí (404p) [Not 24/7]
 https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8
 #EXTINF:-1 tvg-name="Canal 38 (720p)" tvg-logo="" group-title="TV Aberta",Canal 38 (720p)
@@ -773,12 +775,12 @@ https://strv.painelvox.top/plenitude/plenitude/playlist.m3u8
 http://200.194.238.229:8383/live/primer/playlist.m3u8
 #EXTINF:-1 tvg-name="RBATV (720p)" tvg-logo="" group-title="TV Aberta",RBATV (720p)
 https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
+#EXTINF:-1 tvg-name="Record News (720p)" tvg-logo="" group-title="TV Aberta",Record News (720p)
+http://170.83.16.50/RECORD_NEWS/index.m3u8
 #EXTINF:-1 tvg-name="RecordTV" tvg-logo="" group-title="TV Aberta",RecordTV
 https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8
 #EXTINF:-1 tvg-name="RecordTV Interior SP" tvg-logo="" group-title="TV Aberta",RecordTV Interior SP
 http://200.77.176.130:8000/udp/224.0.0.4:49152
-#EXTINF:-1 tvg-name="Rede Brasil (1080p)" tvg-logo="" group-title="TV Aberta",Rede Brasil (1080p)
-https://redebrasil.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-name="Rede CNT Rio de Janeiro (720p)" tvg-logo="" group-title="TV Aberta",Rede CNT Rio de Janeiro (720p)
 http://186.219.52.187/cnt/index.m3u8
 #EXTINF:-1 tvg-name="Rede Familia (720p)" tvg-logo="" group-title="TV Aberta",Rede Familia (720p)
@@ -807,10 +809,10 @@ http://46.151.196.223:14244
 https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8
 #EXTINF:-1 tvg-name="RIT TV (1080p)" tvg-logo="" group-title="TV Aberta",RIT TV (1080p)
 https://acesso.ecast.site:3648/live/ritlive.m3u8
-#EXTINF:-1 tvg-name="SBT Interior (720p)" tvg-logo="" group-title="TV Aberta",SBT Interior (720p)
-https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8
 #EXTINF:-1 tvg-name="SBT Nacional (1080p)" tvg-logo="" group-title="TV Aberta",SBT Nacional (1080p)
 https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8
+#EXTINF:-1 tvg-name="SBT Nacional (720p)" tvg-logo="" group-title="TV Aberta",SBT Nacional (720p)
+https://6836041ea1117.streamlock.net/cverde/cverde/playlist.m3u8
 #EXTINF:-1 tvg-name="SBT News (720p)" tvg-logo="" group-title="TV Aberta",SBT News (720p)
 https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8
 #EXTINF:-1 tvg-name="SBT Nova Mutum (818p)" tvg-logo="" group-title="TV Aberta",SBT Nova Mutum (818p)
@@ -921,8 +923,6 @@ https://streamer1.streamhost.org/salive/GMI3anjoh/playlist.m3u8
 https://app.tvufop.com.br/hls/tvufop.m3u8
 #EXTINF:-1 tvg-name="TV Universal (480p)" tvg-logo="" group-title="TV Aberta",TV Universal (480p)
 https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8
-#EXTINF:-1 tvg-name="TV Viçosa (480p)" tvg-logo="" group-title="TV Aberta",TV Viçosa (480p)
-http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Vila Real (720p)" tvg-logo="" group-title="TV Aberta",TV Vila Real (720p)
 https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Zoom (720p)" tvg-logo="" group-title="TV Aberta",TV Zoom (720p)
@@ -937,6 +937,8 @@ https://srv5.zcast.com.br/tvcommaceio/tvcommaceio/playlist.m3u8
 http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8
 #EXTINF:-1 tvg-name="TVídeoNews (720p) [Not 24/7]" tvg-logo="" group-title="TV Aberta",TVídeoNews (720p) [Not 24/7]
 https://video01.logicahost.com.br/tvideonews/tvideonews/playlist.m3u8
+#EXTINF:-1 tvg-name="TVitapé (720p)" tvg-logo="" group-title="TV Aberta",TVitapé (720p)
+https://stream01.msolutionbrasil.com.br/hls/tvitape/live.m3u8
 #EXTINF:-1 tvg-name="TVLatinaSat (720p)" tvg-logo="" group-title="TV Aberta",TVLatinaSat (720p)
 https://www.latinasat.com.br/hls/live/stream/index.m3u8
 #EXTINF:-1 tvg-name="TVNBN (720p)" tvg-logo="" group-title="TV Aberta",TVNBN (720p)
@@ -1071,10 +1073,10 @@ https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8
 https://streamer1.streamhost.org/salive/GMI3anjoh/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Universal" tvg-logo="https://i.imgur.com/TIsk5zN.png" group-title="Brazil",TV Universal
 https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8
-#EXTINF:-1 tvg-name="TV Vicosa" tvg-logo="https://i.imgur.com/TZF55f9.png" group-title="Brazil",TV Vicosa
-http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-name="TVCOM Maceio" tvg-logo="https://i.imgur.com/IE7IZzi.png" group-title="Brazil",TVCOM Maceio
 https://srv5.zcast.com.br/tvcommaceio/tvcommaceio/playlist.m3u8
+#EXTINF:-1 tvg-name="TVitape" tvg-logo="https://i.imgur.com/XeqcwKe.png" group-title="Brazil",TVitape
+https://stream01.msolutionbrasil.com.br/hls/tvitape/live.m3u8
 #EXTINF:-1 tvg-name="VEJA+ TV" tvg-logo="https://i.imgur.com/n0pxHo4.png" group-title="Brazil",VEJA+ TV
 https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8
 #EXTINF:-1 tvg-name="Tooncast Brasil" tvg-logo="https://static.wikia.nocookie.net/bravopedia/images/c/c7/Tooncast_%28green%29.png/revision/latest?cb=20230520025058" group-title="Brazil",Tooncast Brasil
@@ -1179,6 +1181,8 @@ https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8
 http://200.189.113.201/hls/tve.m3u8
 #EXTINF:-1 tvg-name="AWTV (1080p)" tvg-logo="" group-title="TV Aberta",AWTV (1080p)
 https://awtv.nuvemplay.live/hls/stream.m3u8
+#EXTINF:-1 tvg-name="Boas Novas" tvg-logo="" group-title="TV Aberta",Boas Novas
+https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
 #EXTINF:-1 tvg-name="Canal 25 Jundiaí (404p)" tvg-logo="" group-title="TV Aberta",Canal 25 Jundiaí (404p)
 https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8
 #EXTINF:-1 tvg-name="Catve FM (720p)" tvg-logo="" group-title="TV Aberta",Catve FM (720p)

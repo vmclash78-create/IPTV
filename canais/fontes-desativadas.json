@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-12T01:21:22.727921+00:00",
+  "ultima_atualizacao": "2026-12-12T21:00:02.600617+00:00",
   "total_dominios_desativados": 66,
   "desativados": [
     "146.0.32.89",
@@ -79,6 +79,22 @@
       "origem": "catalogo/manuais"
     },
     {
+      "canal": "Rede Brasil",
+      "url": "https://redebrasil.nuvemplay.live/hls/stream.m3u8",
+      "motivo": "HTTP 500",
+      "status_http": 500,
+      "data_verificacao": "2026-12-12",
+      "origem": "catalogo/manuais"
+    },
+    {
+      "canal": "SBT Interior",
+      "url": "https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8",
+      "motivo": "HTTP 404 (Não encontrado)",
+      "status_http": 404,
+      "data_verificacao": "2026-12-12",
+      "origem": "catalogo/manuais"
+    },
+    {
       "canal": "TV Pai Eterno",
       "url": "https://video09.logicahost.com.br/paieterno/paieterno/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
@@ -119,14 +135,6 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Boas Novas (1080p)",
-      "url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
-      "data_verificacao": "2026-12-12",
-      "origem": "catalogo/manuais"
-    },
-    {
       "canal": "Canal Libras (720p)",
       "url": "https://canallibras-stream.ebc.com.br/mux_video_ts/index-1.m3u8",
       "motivo": "HTTP 400",
@@ -159,6 +167,14 @@
       "origem": "catalogo/manuais"
     },
     {
+      "canal": "O Dia TV (450p)",
+      "url": "https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8",
+      "motivo": "HTTP 404 (Não encontrado)",
+      "status_http": 404,
+      "data_verificacao": "2026-12-12",
+      "origem": "catalogo/manuais"
+    },
+    {
       "canal": "Record (576p)",
       "url": "https://media.cdntvms.com.br/record_nacional_sat/index.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
@@ -183,18 +199,18 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "SBT Nacional (576p)",
-      "url": "https://media.cdntvms.com.br/sbt_sat/index.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
-      "data_verificacao": "2026-12-12",
-      "origem": "catalogo/manuais"
-    },
-    {
       "canal": "SESC TV (1080p)",
       "url": "https://slbps-ml-sambatech.akamaized.net/samba-live/2472/7424/8a00fe7cc36ac263b2c3e9324497d5ff/video/93a9920d-1b24-4c5e-a7d2-63d5489f59b5_index.m3u8",
       "motivo": "HTTP 400",
       "status_http": 400,
+      "data_verificacao": "2026-12-12",
+      "origem": "catalogo/manuais"
+    },
+    {
+      "canal": "SBT Nacional (576p)",
+      "url": "https://media.cdntvms.com.br/sbt_sat/index.m3u8",
+      "motivo": "HTTP 404 (Não encontrado)",
+      "status_http": 404,
       "data_verificacao": "2026-12-12",
       "origem": "catalogo/manuais"
     },
@@ -303,16 +319,16 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "TV Sul de Minas (720p)",
-      "url": "https://5cf4a2c2512a2.streamlock.net/tvsuldeminas/tvsuldeminas/playlist.m3u8",
+      "canal": "TV Sol Comunidade (480p) [Not 24/7]",
+      "url": "http://streaming03.zas.media:1935/tvsol/tvsol/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-12",
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "TV Sol Comunidade (480p) [Not 24/7]",
-      "url": "http://streaming03.zas.media:1935/tvsol/tvsol/playlist.m3u8",
+      "canal": "TV Sul de Minas (720p)",
+      "url": "https://5cf4a2c2512a2.streamlock.net/tvsuldeminas/tvsuldeminas/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-12",
@@ -327,16 +343,16 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "TVC-Rio",
-      "url": "https://video05.logicahost.com.br/comunitariario/comunitariario/playlist.m3u8",
+      "canal": "TV Viçosa (480p)",
+      "url": "http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-12",
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "TVitapé (720p)",
-      "url": "https://stream01.msolutionbrasil.com.br/hls/tvitape/live.m3u8",
+      "canal": "TVC-Rio",
+      "url": "https://video05.logicahost.com.br/comunitariario/comunitariario/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-12",
@@ -359,16 +375,16 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Band Sports (1080p)",
-      "url": "https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8",
+      "canal": "BandNews (1080p)",
+      "url": "https://cdn-5.nxplay.com.br/BAND_NEWS/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-12",
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "BandNews (1080p)",
-      "url": "https://cdn-5.nxplay.com.br/BAND_NEWS/index.m3u8",
+      "canal": "Band Sports (1080p)",
+      "url": "https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-12",
