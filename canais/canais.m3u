@@ -1441,9 +1441,9 @@ https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w12245116
 http://flash.softhost.com.br:1935/fonte/fontetv/live.m3u8
 #EXTINF:-1 tvg-id="Futura (720p)" tvg-name="Futura (720p)" tvg-logo="" group-title="TV Aberta",Futura (720p)
 http://170.83.49.66:8083/FUTURAHD/index.m3u8
-#EXTINF:-1 tvg-id="ge Fast (1080p)" tvg-name="ge Fast (1080p)" tvg-logo="" group-title="TV Aberta",ge Fast (1080p)
+#EXTINF:-1 tvg-id="ge Fast (1080p)" tvg-name="ge Fast (1080p)" tvg-logo="" group-title="Esportes",ge Fast (1080p)
 https://amg00716-globo-amg00716c1-tcl-br-9495.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="ge Fast (1080p)" tvg-name="ge Fast (1080p) (Fonte 2) [HEVC]" tvg-logo="" group-title="TV Aberta",ge Fast (1080p) (Fonte 2) [HEVC]
+#EXTINF:-1 tvg-id="ge Fast (1080p)" tvg-name="ge Fast (1080p) (Fonte 2) [HEVC]" tvg-logo="" group-title="Esportes",ge Fast (1080p) (Fonte 2) [HEVC]
 https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Globo/GE_Fast_BR/GE_Fast.m3u8
 #EXTINF:-1 tvg-id="Geekdot (720p)" tvg-name="Geekdot (720p)" tvg-logo="" group-title="TV Aberta",Geekdot (720p)
 https://stream.ichibantv.com:3764/hybrid/play.m3u8
