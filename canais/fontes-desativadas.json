@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-12T21:52:52.109473+00:00",
+  "ultima_atualizacao": "2026-12-12T23:54:43.181457+00:00",
   "total_dominios_desativados": 66,
   "desativados": [
     "146.0.32.89",
@@ -87,6 +87,14 @@
       "origem": "catalogo/manuais"
     },
     {
+      "canal": "TV Pai Eterno",
+      "url": "https://video09.logicahost.com.br/paieterno/paieterno/playlist.m3u8",
+      "motivo": "HTTP 404 (Não encontrado)",
+      "status_http": 404,
+      "data_verificacao": "2026-12-12",
+      "origem": "catalogo/manuais"
+    },
+    {
       "canal": "1001 Noites (720p) [Not 24/7]",
       "url": "https://cdn.jmvstream.com/w/LVW-8155/ngrp:LVW8155_41E1ciuCvO_all/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
@@ -159,16 +167,16 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Rede Brasil (720p)",
-      "url": "http://170.84.165.204/REDEBRASIL/index.m3u8",
+      "canal": "Record (576p)",
+      "url": "https://media.cdntvms.com.br/record_nacional_sat/index.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-12",
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Record (576p)",
-      "url": "https://media.cdntvms.com.br/record_nacional_sat/index.m3u8",
+      "canal": "Rede Brasil (720p)",
+      "url": "http://170.84.165.204/REDEBRASIL/index.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-12",
@@ -311,22 +319,6 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "TV Sul de Minas (720p)",
-      "url": "https://5cf4a2c2512a2.streamlock.net/tvsuldeminas/tvsuldeminas/playlist.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
-      "data_verificacao": "2026-12-12",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "TV Viçosa (480p)",
-      "url": "http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
-      "data_verificacao": "2026-12-12",
-      "origem": "catalogo/manuais"
-    },
-    {
       "canal": "TV Sol Comunidade (480p) [Not 24/7]",
       "url": "http://streaming03.zas.media:1935/tvsol/tvsol/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
@@ -335,8 +327,24 @@
       "origem": "catalogo/manuais"
     },
     {
+      "canal": "TV Sul de Minas (720p)",
+      "url": "https://5cf4a2c2512a2.streamlock.net/tvsuldeminas/tvsuldeminas/playlist.m3u8",
+      "motivo": "HTTP 404 (Não encontrado)",
+      "status_http": 404,
+      "data_verificacao": "2026-12-12",
+      "origem": "catalogo/manuais"
+    },
+    {
       "canal": "TV UFG (720p) [Not 24/7]",
       "url": "http://flash.softhost.com.br:1935/ufg/tvufgweb/playlist.m3u8",
+      "motivo": "HTTP 404 (Não encontrado)",
+      "status_http": 404,
+      "data_verificacao": "2026-12-12",
+      "origem": "catalogo/manuais"
+    },
+    {
+      "canal": "TV Viçosa (480p)",
+      "url": "http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-12",
@@ -455,6 +463,14 @@
       "origem": "catalogo/manuais"
     },
     {
+      "canal": "Rede Vida (576p)",
+      "url": "https://cdn-5.nxplay.com.br/REDE_VIDA/index.m3u8",
+      "motivo": "HTTP 403 (Autenticação/Proibido)",
+      "status_http": 403,
+      "data_verificacao": "2026-12-12",
+      "origem": "catalogo/manuais"
+    },
+    {
       "canal": "RIT TV (720p)",
       "url": "http://170.84.165.204/RIT_TV/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
@@ -473,6 +489,14 @@
     {
       "canal": "SBT Rondonopolis (720p)",
       "url": "https://video09.logicahost.com.br/sbtroo/sbtroo/playlist.m3u8",
+      "motivo": "HTTP 403 (Autenticação/Proibido)",
+      "status_http": 403,
+      "data_verificacao": "2026-12-12",
+      "origem": "catalogo/manuais"
+    },
+    {
+      "canal": "Sony Channel (720p)",
+      "url": "https://cdn-5.nxplay.com.br/SONY_CHANNEL/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-12",
@@ -527,6 +551,14 @@
       "origem": "catalogo/manuais"
     },
     {
+      "canal": "TV Cultura (480p)",
+      "url": "https://cdn-5.nxplay.com.br/TV_CULTURA/index.m3u8",
+      "motivo": "HTTP 403 (Autenticação/Proibido)",
+      "status_http": 403,
+      "data_verificacao": "2026-12-12",
+      "origem": "catalogo/manuais"
+    },
+    {
       "canal": "TV Diário Macapá (1080p) [Not 24/7]",
       "url": "https://5ad482a77183d.streamlock.net/marliomelohotmail.com/marliomelohotmail.com/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
@@ -553,14 +585,6 @@
     {
       "canal": "TV Globo Sao Paulo (720p)",
       "url": "https://cdn-5.nxplay.com.br/GLOBO_SP_TK/index.m3u8",
-      "motivo": "HTTP 403 (Autenticação/Proibido)",
-      "status_http": 403,
-      "data_verificacao": "2026-12-12",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "TV Cultura (480p)",
-      "url": "https://cdn-5.nxplay.com.br/TV_CULTURA/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-12",
