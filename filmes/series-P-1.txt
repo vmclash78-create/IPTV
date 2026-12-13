@@ -1553,8 +1553,8 @@
 1	5	leg	https://nsrv.classotaku.app/file/classtaku/00_lanc/220880.mp4
 1	6	leg	https://nsrv.classotaku.app/file/classtaku/00_lanc/221048.mp4
 @Payback
-1	1	leg	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3015113.mp4,21:300319
-1	2	leg	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3015114.mp4,21:301033
+1	1	leg	21:300319
+1	2	leg	21:301033
 @Peach Girl
 1	1	leg	https://nsrv.classotaku.app/file/classgg/3582/1.mp4
 1	2	leg	https://nsrv.classotaku.app/file/classgg/3582/2.mp4
@@ -1656,8 +1656,8 @@
 6	5	dub	19:60574/6/5
 6	6	dub	19:60574/6/6
 @Pearl Harbor: Minuto a Minuto
-1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3034928.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/309970.mp4
-1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3034929.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/309971.mp4
+1	1	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/309970.mp4
+1	2	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/309971.mp4
 @Pearson
 1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2918566.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/31989.mp4
 1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2918567.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/31990.mp4

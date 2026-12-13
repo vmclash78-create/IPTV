@@ -1428,8 +1428,8 @@
 5	19	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/72285.mp4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2911173.mp4
 5	20	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/72287.mp4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2911174.mp4
 @Phoenix Rising: Renascendo das Cinzas
-1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2968002.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/126999.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/127001.mp4
-1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2968003.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/127000.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/127002.mp4
+1	1	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/126999.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/127001.mp4
+1	2	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/127000.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/127002.mp4
 @Photographer
 1	1	dub	19:157207/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2910735.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/72289.mp4
 1	2	dub	19:157207/1/2,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2910736.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/72290.mp4
@@ -2504,6 +2504,8 @@
 1	21	leg	19:307585/1/21.mp4?lang=leg
 1	22	dub	19:307585/1/22
 1	22	leg	19:307585/1/22.mp4?lang=leg
+1	23	dub	19:307585/1/23
+1	23	leg	19:307585/1/23.mp4?lang=leg
 @Plein
 1	1	dub	19:342696/1/1
 1	2	dub	19:342696/1/2

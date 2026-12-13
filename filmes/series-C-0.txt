@@ -1751,7 +1751,7 @@
 2	66	dub	21:187571
 2	67	dub	21:187572
 @Caca Tempestades
-1	1	dub	19:305326/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2989629.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/48719.mp4
+1	1	dub	19:305326/1/1,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/48719.mp4
 @Cacador de Marajas
 1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2988056.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/97080.mp4
 1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2988057.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/97081.mp4
@@ -2811,7 +2811,7 @@
 1	9	dub	19:77722/1/9
 1	11	dub	19:77722/1/11
 @Call DiCaprio
-1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2932459.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/205865.mp4
+1	1	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/205865.mp4
 @Call Me Alpha
 1	1	leg	21:296025
 1	2	leg	21:296026

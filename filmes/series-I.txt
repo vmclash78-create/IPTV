@@ -8,6 +8,7 @@ I Can Hear Your Voice	2013	0	18
 I Hate You Juliet		0	18
 I Have a Crush at Work		0	12
 I Have a Lover		0	50
+I Hear The Sunspot		0	24
 I Know This Much Is True		0	6
 I Love LA		0	8
 I Love LA	2025	0	8
@@ -124,7 +125,7 @@ In the Land of Leadale		0	24
 In the Long Run		0	19
 In/Spectre		0	14
 Inacreditável		0	8
-Inacreditável com Dan Aykroyd		0	10
+Inacreditável com Dan Aykroyd		1	10
 Inacreditável com Dan Aykroyd	2023	1	10
 Inapropriados Para O Trabalho		1	9
 Inapropriados Para O Trabalho	2026	1	9
@@ -244,7 +245,7 @@ Irma Vep		1	8
 Irmandade		1	14
 Irmandade Ariana: Terror Nos Estados Unidos		1	4
 Irmandade Ariana: Terror nos Estados Unidos	2025	1	4
-Irmã ao Quadrado		1	118
+Irmã ao Quadrado		2	118
 Irmão do Jorel		2	126
 Irmãos Construtores e a Fábrica de Sonhos		2	15
 Irmãos Construtores e a Fábrica de Sonhos	2023	2	15

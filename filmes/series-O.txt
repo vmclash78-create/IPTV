@@ -8,7 +8,7 @@ O Agente Noturno	2023	0	30
 O Agente de Futebol	2024	0	6
 O Alienista	2018	0	18
 O Amanhã e Eu		0	4
-O Amante do Ceifador		0	4
+O Amante do Ceifador		0	6
 O Amor Comeca no Mundo do E Se		0	6
 O Amor Invencível		0	80
 O Amor Invencível	2023	0	79
@@ -244,6 +244,7 @@ O Exército Esquecido		1	5
 O Exótico Dr. Ole		1	8
 O Falcão do Golfe	2026	1	10
 O Falsificador - Kalpazan		1	8
+Otona no Bouguya-san		10	12
 Ou Tudo ou Nada de Novo		10	8
 Our Dating Sim		10	8
 Our Dating Story: The Experienced You and The Inexperienced Me		10	12
@@ -385,7 +386,7 @@ O Inferno São as Pessoas		2	9
 O Inferno São as Pessoas	2019	2	10
 O Inferno das Mulheres		2	5
 O Inocente		2	8
-O Instituto	2025	2	13
+O Instituto	2025	2	14
 O Internato: Las Cumbres	2021	2	22
 O Isqueiro e o vestido da Princesa		2	41
 O Jardim Secreto - Gizli Bahce		2	6
@@ -926,6 +927,7 @@ Onde quer que voce esteja - Her Yerde Sen		7	23
 One Dollar	2018	7	10
 One Piece	1999	7	5296
 One Punch Man	2015	7	72
+One Room		7	36
 One Room Angel		7	6
 One Strange Rock		7	10
 One the Woman		7	16
@@ -1083,7 +1085,7 @@ Os Defeituosos		8	8
 Os Desafios de Hailey		8	21
 Os Desajustados de Seul		8	20
 Os Desaparecidos		8	16
-Os Dez Bravos de Sanada	2026	8	6
+Os Dez Bravos de Sanada	2026	8	7
 Os Dez Mandamentos		8	318
 Os Dias Eram Assim		8	88
 Os Dias Eram Assim	2017	8	88
@@ -1132,7 +1134,8 @@ Os Irmãos Esquizofrênicos	2024	8	4
 Os Irmãos Grimm e as Facetas do Horror		8	5
 Os Irmãos Kaulitz		8	24
 Os Irmãos Tagusari		8	5
-Os Irregulares de Baker Street		8	8
+Os Irmãos Tate: Império Tóxico		8	2
+Os Irregulares de Baker Street		9	8
 Os Irregulares de Baker Street	2021	9	8
 Os Jetsons	1962	9	75
 Os Jovens Titãs	2013	9	65
@@ -1252,4 +1255,3 @@ Ossans Love Returns		9	9
 Ossan’s Love		9	1
 Oswaldo		9	52
 Otome Yokai Zakuro		9	13
-Otona no Bouguya-san		9	12

@@ -216,6 +216,8 @@
 1	1	leg	19:312580/1/1.mp4?lang=leg
 1	2	dub	19:312580/1/2
 1	2	leg	19:312580/1/2.mp4?lang=leg
+1	3	dub	19:312580/1/3
+1	3	leg	19:312580/1/3.mp4?lang=leg
 @O Amor Comeca no Mundo do E Se
 1	1	leg	19:304256/1/1.mp4?lang=leg,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/245693.mp4
 1	2	leg	19:304256/1/2.mp4?lang=leg,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/245694.mp4
@@ -1006,8 +1008,8 @@
 1	3	dub	19:240216/1/3,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2941764.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/215846.mp4
 1	4	dub	19:240216/1/4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2941765.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/215847.mp4
 @O Assassino do TikTok
-1	1	dub	19:313338/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3024615.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/248953.mp4
-1	2	dub	19:313338/1/2,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3024616.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/248954.mp4
+1	1	dub	19:313338/1/1,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/248953.mp4
+1	2	dub	19:313338/1/2,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/248954.mp4
 @O Astro
 1	1	dub	19:64284/1/1
 1	2	dub	19:64284/1/2

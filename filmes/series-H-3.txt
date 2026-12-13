@@ -107,8 +107,8 @@
 2	5	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2963226.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122102.mp4
 2	6	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2963227.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122103.mp4
 @Houdini
-1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2938041.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/211745.mp4
-1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2938042.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/211746.mp4
+1	1	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/211745.mp4
+1	2	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/211746.mp4
 @House of Cards	2013
 1	1	dub	19:1425/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2848727.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/142857.mp4,21:62495
 1	2	dub	19:1425/1/2,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2848728.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/142858.mp4,21:62496

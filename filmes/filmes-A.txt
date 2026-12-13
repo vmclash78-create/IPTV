@@ -241,6 +241,7 @@ A Caixa de Pandora	dub=18:905,http://encontreaquix.org:80/movie/3llohwk4g9/kwf09
 A Caixa de Pandora (1999)	dub=18:82401
 A Caixa de Pandora (2020)	dub=18:626020,20:42172
 A Caixa do Demônio	dub=18:1500890	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802466.mp4
+A Caixa do Demônio (2026)	dub=20:310514
 A Caixa dos Prazeres	dub=18:728144
 A Caminho De Casa	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777824.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777854.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/22280.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786101.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/60249.mp4
 A Caminho De Casa (2019)	dub=18:508763,20:877,20:153537	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799410.mp4
@@ -474,7 +475,7 @@ A Conquista da Honra (2006)	dub=18:3683,20:682,http://encontreaquix.org:80/movie
 A Conquista da Sibéria	dub=18:520552
 A Conquista do Planeta dos Macacos	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780675.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35394.mp4
 A Conquista do Planeta dos Macacos (1972)	dub=20:239250
-A Conspiração	dub=18:133369
+A Conspiração	leg=18:133369.mp4?lang=leg
 A Conspiração Antivacina (2021)	dub=20:126402
 A Conspiração Condor (2026)	dub=18:1540987,20:306936,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801689.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801893.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801921.mp4
 A Conspiração Consumista	dub=18:1376704
@@ -3564,6 +3565,7 @@ Along with the Gods: The Two Worlds (2017)	dub=18:397567,20:305061,http://encont
 Alpha (2013)	dub=20:1894
 Alpha (2025)	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799506.mp4
 Alpha Dog (2006)	dub=18:7457,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777744.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/23484.mp4
+Alpha [1122030]	leg=18:1122030.mp4?lang=leg
 Alpha.	leg=18:1284460.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786734.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796932.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/63490.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301004.mp4
 AlphaGo	dub=18:455008	leg=18:455008.mp4?lang=leg
 Alpinistas - Desastre No Everest	dub=18:601493,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803084.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/1948.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786760.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/63495.mp4

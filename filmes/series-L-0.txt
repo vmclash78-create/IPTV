@@ -165,8 +165,8 @@
 @LEGO Ninjago Legends Monstrosity
 1	1	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/12330.mp4
 @LEGO ONE PIECE: A Série	2026
-1	1	dub	19:318918/1/1,https://comprarebom.xyz/cdn/down/b8e61f628650a899227346c9/index.m3u8,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2807529.mp4
-1	2	dub	19:318918/1/2,https://comprarebom.xyz/cdn/down/7b783e919d9733c37fbdc8eb/index.m3u8,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2807530.mp4
+1	1	dub	19:318918/1/1,https://comprarebom.xyz/cdn/down/b8e61f628650a899227346c9/index.m3u8
+1	2	dub	19:318918/1/2,https://comprarebom.xyz/cdn/down/7b783e919d9733c37fbdc8eb/index.m3u8
 @LEGO Pixar BrickToons
 1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2907519.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/66870.mp4
 1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2907520.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/66871.mp4
@@ -232,6 +232,8 @@
 1	6	leg	19:329490/1/6.mp4?lang=leg
 1	7	dub	19:329490/1/7
 1	7	leg	19:329490/1/7.mp4?lang=leg
+1	8	dub	19:329490/1/8
+1	8	leg	19:329490/1/8.mp4?lang=leg
 @LOVE - A História de Lisey
 1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2938715.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/213262.mp4
 1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2938716.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/213263.mp4
@@ -1758,7 +1760,7 @@
 9	16	dub	21:274296
 9	17	dub	21:274297
 @Laetitia
-1	1	dub	19:93831/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2939286.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/212843.mp4
+1	1	dub	19:93831/1/1,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/212843.mp4
 1	2	dub	19:93831/1/2
 1	3	dub	19:93831/1/3
 1	4	dub	19:93831/1/4
@@ -3305,6 +3307,19 @@
 2	6	dub	19:118876/2/6
 2	7	dub	19:118876/2/7
 2	8	dub	19:118876/2/8
+@Last Exile
+1	1	dub	19:31679/1/1.m3u8,19:31679/1/1
+1	2	dub	19:31679/1/2.m3u8,19:31679/1/2
+1	3	dub	19:31679/1/3.m3u8,19:31679/1/3
+1	4	dub	19:31679/1/4.m3u8,19:31679/1/4
+1	5	dub	19:31679/1/5.m3u8,19:31679/1/5
+1	6	dub	19:31679/1/6.m3u8,19:31679/1/6
+1	8	dub	19:31679/1/8.m3u8,19:31679/1/8
+1	9	dub	19:31679/1/9.m3u8,19:31679/1/9
+1	10	dub	19:31679/1/10.m3u8,19:31679/1/10
+1	11	dub	19:31679/1/11.m3u8,19:31679/1/11
+1	12	dub	19:31679/1/12.m3u8,19:31679/1/12
+1	13	dub	19:31679/1/13.m3u8,19:31679/1/13
 @Last Light
 1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2813329.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/35294.mp4
 1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2813330.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/35296.mp4

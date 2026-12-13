@@ -2087,7 +2087,7 @@
 3	14	dub	https://nsrv.classotaku.app/file/classtaku/00_lanc/220985.mp4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2886299.mp4
 3	14	leg	https://nsrv.classotaku.app/file/classtaku/00_lanc/220616.mp4
 @Music Box
-1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2941306.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/215136.mp4
+1	1	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/215136.mp4
 @Mutante Rex	2010
 1	1	dub	19:32118/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3025253.mp4
 1	2	dub	19:32118/1/2,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3025254.mp4
@@ -2450,8 +2450,8 @@
 1	11	leg	19:278635/1/11.mp4?lang=leg
 1	12	leg	19:278635/1/12.mp4?lang=leg
 @My Happy End
-1	1	leg	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3012312.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/85764.mp4
-1	2	leg	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3012313.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/85765.mp4
+1	1	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/85764.mp4
+1	2	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/85765.mp4
 @My Hero Academia
 1	1	dub	19:65930/1/1,https://nsrv.classotaku.app/file/classgg/81/1.mp4
 1	1	leg	19:65930/1/1.mp4?lang=leg,https://nsrv.classotaku.app/file/classgg/80/1.mp4
@@ -3415,7 +3415,7 @@
 1	7	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/308854.mp4
 1	8	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/252432.mp4
 @My Ribdiculous Reincarnation
-1	1	leg	https://nsrv.classotaku.app/file/classtaku/00_lanc/217660.mp4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027154.mp4
+1	1	leg	https://nsrv.classotaku.app/file/classtaku/00_lanc/217660.mp4
 @My Rival and Me
 1	1	leg	19:321231/1/1.mp4?lang=leg
 1	2	leg	19:321231/1/2.mp4?lang=leg
@@ -3426,6 +3426,8 @@
 1	8	leg	19:321231/1/8.mp4?lang=leg
 1	9	dub	19:321231/1/9
 1	9	leg	19:321231/1/9.mp4?lang=leg
+1	10	dub	19:321231/1/10
+1	10	leg	19:321231/1/10.mp4?lang=leg
 @My Royal Nemesis
 1	1	dub	19:303143/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3028678.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/254178.mp4
 1	2	dub	19:303143/1/2,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3028679.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/254446.mp4

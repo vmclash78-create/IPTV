@@ -395,8 +395,8 @@
 3	7	dub	19:71391/3/7,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2873246.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/11331.mp4
 3	8	dub	19:71391/3/8,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2873247.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/11332.mp4
 @Jamie Vs Britney: O Julgamento da Família Spears
-1	1	dub	19:216629/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2963824.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122399.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122401.mp4
-1	2	dub	19:216629/1/2,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2963825.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122400.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122402.mp4
+1	1	dub	19:216629/1/1,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122399.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122401.mp4
+1	2	dub	19:216629/1/2,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122400.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122402.mp4
 @Jane	2023
 1	1	dub	19:118534/1/1,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/30786.mp4,21:229868,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2917719.mp4
 1	2	dub	19:118534/1/2,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/30787.mp4,21:229864,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2917720.mp4
@@ -1024,8 +1024,8 @@
 1	7	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2849739.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/144228.mp4
 1	8	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2849740.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/144229.mp4
 @Jerry Springer: Brigas, Câmera, Ação
-1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2849741.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/144230.mp4
-1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2849742.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/144231.mp4
+1	1	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/144230.mp4
+1	2	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/144231.mp4
 @Jerusalém: Cidade de Fé e Guerra	2021
 1	1	dub	21:277681
 1	2	dub	21:277682
@@ -3818,6 +3818,8 @@
 2	73	dub	21:256718
 @Joia Sagrada
 1	1	dub	19:258862/1/1
+1	2	dub	19:258862/1/2
+1	3	dub	19:258862/1/3
 @Joia da Coroa
 1	1	leg	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2894020.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/83699.mp4
 1	2	leg	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2894021.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/83700.mp4

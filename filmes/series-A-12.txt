@@ -1,3 +1,21 @@
+@Antes de Você - Senden Önce
+1	1	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/261477.mp4
+1	2	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/261478.mp4
+1	3	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/261479.mp4
+@Antes que Matem de Novo
+1	1	dub	19:275587/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2867305.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/2393.mp4
+1	2	dub	19:275587/1/2,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2867306.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/2394.mp4
+1	3	dub	19:275587/1/3,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2867307.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/2396.mp4
+1	4	dub	19:275587/1/4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2867308.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/2397.mp4
+1	5	dub	19:275587/1/5,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2867309.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/2398.mp4
+1	6	dub	19:275587/1/6,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2867310.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/2400.mp4
+@Antes que Matem de Novo	2024
+1	1	dub	21:255160
+1	2	dub	21:255176
+1	3	dub	21:255166
+1	4	dub	21:255158
+1	5	dub	21:255171
+1	6	dub	21:255173
 @Anti Reset
 1	1	leg	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2890965.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/79546.mp4
 1	2	leg	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2890966.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/79547.mp4
@@ -114,6 +132,13 @@
 1	10	leg	https://nsrv.classotaku.app/file/classgg/214/10.mp4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2999865.mp4
 1	11	leg	https://nsrv.classotaku.app/file/classgg/214/11.mp4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2999866.mp4
 1	12	leg	https://nsrv.classotaku.app/file/classgg/214/12.mp4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2999867.mp4
+@Aníkúlápó: A Ascensão do Espírito
+1	1	dub	19:247569/1/1
+1	2	dub	19:247569/1/2
+1	3	dub	19:247569/1/3
+1	4	dub	19:247569/1/4
+1	5	dub	19:247569/1/5
+1	6	dub	19:247569/1/6
 @Aníkúlápó: A Ascensão do Espírito	2024
 1	1	dub	21:223245
 1	2	dub	21:223249
@@ -1834,8 +1859,8 @@
 2	54	dub	21:174202
 2	55	dub	21:174194
 @Apocalipse Neandertal
-1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2840102.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/133377.mp4
-1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2840103.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/133378.mp4
+1	1	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/133377.mp4
+1	2	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/133378.mp4
 @Apocalipse V
 1	1	dub	19:81559/1/1
 1	2	dub	19:81559/1/2
@@ -1883,7 +1908,7 @@
 1	12	leg	https://animesfhd.net/api/v/s6?source=2616614778224208&playlist=.m3u8,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2999902.mp4
 @Apollo: Reconstruindo a Jornada Espacial
 1	1	dub	19:91850/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2867311.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/2402.mp4
-1	2	dub	19:91850/1/2,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2867312.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/2404.mp4
+1	2	dub	19:91850/1/2,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/2404.mp4
 @Apollos Song
 1	1	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/245319.mp4
 1	2	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/245320.mp4
@@ -4261,57 +4286,3 @@
 1	4	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2930391.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/204429.mp4
 1	5	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2930392.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/204430.mp4
 1	6	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2930393.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/204431.mp4
-@Arqueologias, em Busca dos Primeiros Brasileiros	2017
-1	1	dub	21:245559
-1	2	dub	21:245577
-1	3	dub	21:245566
-1	4	dub	21:245564
-1	5	dub	21:245562
-1	6	dub	21:245557
-@Arquivando o Amor
-1	1	dub	19:297640/1/1
-1	1	leg	19:297640/1/1.mp4?lang=leg,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027889.mp4,21:300214
-1	2	dub	19:297640/1/2
-1	2	leg	19:297640/1/2.mp4?lang=leg,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027890.mp4,21:300215
-1	3	dub	19:297640/1/3
-1	3	leg	21:300216
-1	4	dub	19:297640/1/4
-1	4	leg	21:300217
-1	5	dub	19:297640/1/5
-1	5	leg	21:300218
-1	6	dub	19:297640/1/6
-1	6	leg	21:300219
-1	7	dub	19:297640/1/7
-1	7	leg	21:300220
-1	8	dub	19:297640/1/8
-1	8	leg	21:300221
-1	9	dub	19:297640/1/9
-1	9	leg	21:300222
-1	10	dub	19:297640/1/10
-1	10	leg	21:300223
-1	11	dub	19:297640/1/11
-1	11	leg	21:300224
-1	12	dub	19:297640/1/12
-1	12	leg	21:300225
-@Arquivando o Amor	2026
-1	1	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/253091.mp4
-1	2	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/253092.mp4
-1	3	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/254020.mp4
-1	4	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/254021.mp4
-1	5	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/254418.mp4
-1	6	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/254419.mp4
-1	7	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/290187.mp4
-1	8	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/290188.mp4
-1	9	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/290189.mp4
-1	10	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/290190.mp4
-1	11	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/290191.mp4
-1	12	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/290192.mp4
-@Arquivo 81
-1	1	dub	19:112314/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2840208.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/133570.mp4
-1	2	dub	19:112314/1/2,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2840209.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/133571.mp4
-1	3	dub	19:112314/1/3,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2840210.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/133572.mp4
-1	4	dub	19:112314/1/4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2840211.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/133573.mp4
-1	5	dub	19:112314/1/5,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2840212.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/133574.mp4
-1	6	dub	19:112314/1/6,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2840213.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/133575.mp4
-1	7	dub	19:112314/1/7,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2840214.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/133576.mp4
-1	8	dub	19:112314/1/8,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2840215.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/133577.mp4

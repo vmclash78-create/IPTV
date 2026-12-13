@@ -1058,8 +1058,8 @@
 1	32	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/262928.mp4
 1	33	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/262929.mp4
 @Ben Hur
-1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2868332.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/3832.mp4
-1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2868333.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/3834.mp4
+1	1	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/3832.mp4
+1	2	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/3834.mp4
 @Ben Leman
 1	1	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/262930.mp4
 1	2	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/262931.mp4
@@ -2767,7 +2767,7 @@
 1	33	dub	21:296730
 1	34	dub	21:296731
 @Biduzidos
-1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2868347.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/3934.mp4
+1	1	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/3934.mp4
 @Big Bang: A Teoria
 1	1	dub	19:1418/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2960277.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/117930.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/118209.mp4,21:143583
 1	1	leg	19:1418/1/1.mp4?lang=leg
@@ -4243,8 +4243,8 @@
 1	3	dub	19:156802/1/3
 1	4	dub	19:156802/1/4
 @Bill Russell: Lenda da NBA
-1	1	dub	19:220030/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2841557.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/135093.mp4
-1	2	dub	19:220030/1/2,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2841558.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/135094.mp4
+1	1	dub	19:220030/1/1,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/135093.mp4
+1	2	dub	19:220030/1/2,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/135094.mp4
 @Bill Russell: Lenda da NBA	2023
 1	1	dub	21:246137
 1	2	dub	21:246138

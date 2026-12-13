@@ -93,6 +93,7 @@
 @Devils&#039; Crest
 1	5	dub	19:328010/1/5
 1	6	dub	19:328010/1/6
+1	7	dub	19:328010/1/7
 @Devolva-me a Vida
 1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2844881.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/138598.mp4
 1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2844882.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/138599.mp4
@@ -318,6 +319,7 @@
 2	4	dub	19:259909/2/4,21:309793,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2870738.mp4
 2	5	dub	19:259909/2/5,21:310059,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3085113.mp4
 2	6	dub	19:259909/2/6,21:310324
+2	7	dub	19:259909/2/7,21:310488
 @Dexter: Sangue Novo
 1	1	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/208555.mp4
 1	2	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/208556.mp4
@@ -3456,8 +3458,8 @@
 1	11	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2935414.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/209200.mp4
 1	12	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2935415.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/209201.mp4
 @Diversão Animal
-1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2870749.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/7789.mp4
-1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2870750.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/7791.mp4
+1	1	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/7789.mp4
+1	2	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/7791.mp4
 @Divida de Vida - Can Borcu
 1	1	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/265382.mp4
 1	2	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/265383.mp4
@@ -3603,7 +3605,7 @@
 7	20	dub	19:1450/7/20
 7	21	dub	19:1450/7/21
 @Divisão Palermo
-1	1	dub	19:219066/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2845013.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/138963.mp4,https://passing-melinda-onomed1-d0cbec40.koyeb.app/stream/1148?hash=c6f3fcf43076c4a3603bbf72
+1	1	dub	19:219066/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2845013.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/138963.mp4
 1	2	dub	19:219066/1/2,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2845014.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/138964.mp4
 1	3	dub	19:219066/1/3,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2845015.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/138965.mp4
 1	4	dub	19:219066/1/4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2845016.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/138966.mp4

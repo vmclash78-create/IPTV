@@ -1968,8 +1968,8 @@
 1	5	leg	21:295175
 1	6	leg	21:295873
 @The Queen Who Crowns Before Sunrise
-1	1	leg	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2899101.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/90745.mp4
-1	2	leg	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2899102.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/90746.mp4
+1	1	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/90745.mp4
+1	2	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/90746.mp4
 @The Queens Classroom
 1	1	leg	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2899119.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/90759.mp4
 1	2	leg	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2899120.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/90760.mp4

@@ -1,3 +1,11 @@
+@Confissões de um Serial Killer	2022
+1	1	dub	21:257801
+1	2	dub	21:257804
+1	3	dub	21:257802
+1	4	dub	21:257806
+@Confissões do Assassino da Times Square
+1	1	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/207568.mp4
+1	2	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/207569.mp4
 @Confrontando um Serial Killer
 1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2817644.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/100100.mp4
 1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2817645.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/100101.mp4
@@ -293,7 +301,7 @@
 1	2	dub	21:259777
 1	3	dub	21:259776
 @Congresso Bitcoin
-1	1	dub	19:315654/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3024801.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/248838.mp4
+1	1	dub	19:315654/1/1,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/248838.mp4
 @Congresso Bitcoin	2026
 1	1	dub	21:289640
 @Congresso Brasil Paralelo	2016
@@ -778,7 +786,7 @@
 1	9	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/264164.mp4
 1	10	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/264165.mp4
 @Contos
-1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3025505.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/249955.mp4,https://passing-melinda-onomed1-d0cbec40.koyeb.app/stream/1126?hash=d3cda883c2927547c8fd5c20
+1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3025505.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/249955.mp4
 1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3025506.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/249956.mp4
 1	3	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3025507.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/249957.mp4
 1	4	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3025508.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/249958.mp4
@@ -3879,19 +3887,3 @@
 1	73	dub	21:188857
 1	74	dub	21:188853
 1	75	dub	21:188856
-@Corpo Humano: Nosso Mundo Interior
-1	1	dub	19:125027/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843658.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/137536.mp4
-1	2	dub	19:125027/1/2,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843659.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/137537.mp4
-1	3	dub	19:125027/1/3,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843660.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/137538.mp4
-1	4	dub	19:125027/1/4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843661.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/137539.mp4
-1	5	dub	19:125027/1/5,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843662.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/137540.mp4
-1	6	dub	19:125027/1/6,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843663.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/137541.mp4
-@Corpo em Chamas
-1	1	dub	19:229962/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843650.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/137542.mp4
-1	2	dub	19:229962/1/2,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843651.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/137543.mp4
-1	3	dub	19:229962/1/3,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843652.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/137544.mp4
-1	4	dub	19:229962/1/4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843653.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/137545.mp4
-1	5	dub	19:229962/1/5,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843654.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/137546.mp4
-1	6	dub	19:229962/1/6,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843655.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/137547.mp4
-1	7	dub	19:229962/1/7,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843656.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/137548.mp4
-1	8	dub	19:229962/1/8,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843657.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/137549.mp4

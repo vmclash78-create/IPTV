@@ -1217,6 +1217,8 @@
 1	2	dub	21:306576
 1	11	dub	19:318445/1/11
 1	12	dub	19:318445/1/12
+1	13	dub	19:318445/1/13
+1	14	dub	19:318445/1/14
 @Kamen Rider ZEZTZ
 1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2986463.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/212630.mp4
 1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2986464.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/212631.mp4
@@ -2326,8 +2328,8 @@
 2	23	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2812514.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/44743.mp4
 2	24	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2812515.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/44745.mp4
 @Kevin Spacey: A História Não Contada
-1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2964071.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122811.mp4
-1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2964072.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122812.mp4
+1	1	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122811.mp4
+1	2	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122812.mp4
 @Kevin Spacey: A História Não Contada	2024
 1	1	dub	21:238585
 1	2	dub	21:238586

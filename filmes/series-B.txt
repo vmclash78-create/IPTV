@@ -77,6 +77,7 @@ Bakugan 3.1	2023	0	13
 Bakuman		0	1
 Bakumatsu Kikansetsu Irohanihoheto		0	3
 Bakuretsu Hunters		0	26
+Bakuten!!		0	12
 Balacobaco		0	163
 Balaraw: A Ilha de Sangue		0	6
 Ballard: Crimes Sem Resposta	2025	0	10
@@ -363,9 +364,8 @@ Black Box		2	13
 Black Bullet		2	11
 Black Butler	2008	3	106
 Black Cat	2024	3	40
-Black Clover	2017	3	474
+Black Clover	2017	3	476
 Black Doves	2024	3	12
-Black Dynamite		3	10
 Black Dynamite	2012	3	10
 Black Earth Rising		3	8
 Black Kamen Rider		3	51
@@ -407,7 +407,7 @@ Blinky Bill		3	50
 Blippi Wonders		3	52
 Blippi e As Profissões		3	12
 Blockbuster		3	10
-Blogueirinha Entrevista	2026	3	8
+Blogueirinha Entrevista	2026	3	10
 Blood		3	40
 Blood Blockade Battlefront		3	48
 Blood Lad		3	10
@@ -481,7 +481,7 @@ Boogiepop and Others		3	15
 Boogiepop wa Warawanai		3	18
 Boogye		3	13
 Bookie		3	16
-Boom Box: Música e Traição		4	2
+Boom Box: Música e Traição		3	2
 Boondocks	2005	4	55
 Boots		4	8
 Borboletas Negras		4	6
@@ -601,7 +601,7 @@ Busca Imediata: Pessoas Desaparecidas		4	4
 Busca Imediata: Pessoas Desaparecidas	2023	4	4
 Busca Implacável		4	26
 Busca de Jade		4	40
-Buscando Buskers		5	6
+Buscando Buskers		4	6
 Buscando a Frida		5	84
 Buscando a Frida	2021	5	83
 Buscando a Lua Cheia		5	26

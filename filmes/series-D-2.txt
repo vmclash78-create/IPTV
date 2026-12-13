@@ -24,8 +24,8 @@
 2	7	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2870403.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/7230.mp4
 2	8	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2870404.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/7231.mp4
 @Desafio dos Cookies de Escoteiras
-1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2833249.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/49684.mp4
-1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2833250.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/49685.mp4
+1	1	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/49684.mp4
+1	2	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/49685.mp4
 @Desafio dos Corretores
 1	1	dub	19:207504/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2832635.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/49687.mp4
 1	2	dub	19:207504/1/2,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2832636.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/49688.mp4
@@ -200,8 +200,8 @@
 2	9	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2818531.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/101556.mp4
 2	10	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2818532.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/101557.mp4
 @Desastre Total: Storm Area 51
-1	1	dub	19:297010/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2844593.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/138439.mp4
-1	2	dub	19:297010/1/2,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2844594.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/138440.mp4
+1	1	dub	19:297010/1/1,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/138439.mp4
+1	2	dub	19:297010/1/2,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/138440.mp4
 @Desastre Total: Storm Area 51	2025
 1	1	dub	21:267951
 1	2	dub	21:267952
@@ -278,8 +278,8 @@
 4	6	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2904449.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/62111.mp4
 4	7	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2904450.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/62112.mp4
 @Descobrindo o Egito
-1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2904548.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/62078.mp4
-1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2904549.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/62079.mp4
+1	1	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/62078.mp4
+1	2	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/62079.mp4
 @Desculpas Pelo Incômodo
 1	1	dub	19:128613/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2961405.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/119622.mp4
 1	2	dub	19:128613/1/2,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2961406.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/119623.mp4
@@ -1545,8 +1545,8 @@
 1	5	dub	21:151521
 1	6	dub	21:151518
 @Despertar Mortal
-1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2870747.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/7286.mp4
-1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2870748.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/7287.mp4
+1	1	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/7286.mp4
+1	2	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/7287.mp4
 @Desplugados
 1	1	dub	19:94625/1/1
 1	2	dub	19:94625/1/2

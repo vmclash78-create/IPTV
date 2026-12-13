@@ -210,8 +210,8 @@
 1	5	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2912180.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/72870.mp4
 1	6	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2912181.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/72871.mp4
 @Segredos Sordidos Dean Corll e John Wayne Gacy
-1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2837645.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/55476.mp4
-1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2837646.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/55477.mp4
+1	1	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/55476.mp4
+1	2	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/55477.mp4
 @Segredos da Bruxinha Sabrina
 1	1	dub	19:4900/1/1
 1	2	dub	19:4900/1/2
@@ -383,8 +383,8 @@
 1	10	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/281513.mp4
 1	11	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/281514.mp4
 @Segredos das Abelhas
-1	1	dub	19:218274/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3025848.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/251057.mp4
-1	2	dub	19:218274/1/2,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3025849.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/251058.mp4
+1	1	dub	19:218274/1/1,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/251057.mp4
+1	2	dub	19:218274/1/2,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/251058.mp4
 @Segredos das Bases Nazistas
 1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2837342.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/55448.mp4
 1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2837343.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/55449.mp4
@@ -502,8 +502,8 @@
 1	2	dub	19:289123/1/2,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2860190.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/154821.mp4
 1	3	dub	19:289123/1/3,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2860191.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/154822.mp4
 @Segredos e Crimes de Jimmy Savile
-1	1	dub	19:196122/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2860322.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/154832.mp4
-1	2	dub	19:196122/1/2,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2860323.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/154833.mp4
+1	1	dub	19:196122/1/1,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/154832.mp4
+1	2	dub	19:196122/1/2,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/154833.mp4
 @Segredos em Sulphur Springs	2021
 1	1	dub	19:114547/1/1,21:225006,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2912297.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/72959.mp4
 1	2	dub	19:114547/1/2,21:225030,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2912298.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/72960.mp4
@@ -877,6 +877,8 @@
 1	3	dub	19:287450/1/3
 @Segurança Nacional	2026
 1	1	dub	21:309903
+1	2	dub	21:310483
+1	3	dub	21:310484
 @Segurança em Jogo
 1	1	dub	19:80307/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2860343.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/154854.mp4
 1	2	dub	19:80307/1/2,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2860344.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/154855.mp4
@@ -1492,8 +1494,8 @@
 1	5	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2837560.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/55490.mp4
 1	6	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2837561.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/55492.mp4
 @Selena e Yolanda: Os Segredos Entre Elas
-1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2878593.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/20281.mp4
-1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2878594.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/20282.mp4
+1	1	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/20281.mp4
+1	2	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/20282.mp4
 @Selena: A Série
 1	1	dub	19:97180/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2860365.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/155045.mp4,21:117595
 1	2	dub	19:97180/1/2,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2860366.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/155046.mp4,21:117596

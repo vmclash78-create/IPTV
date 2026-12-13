@@ -926,7 +926,7 @@
 1	17	leg	19:280916/1/17.mp4?lang=leg
 1	18	leg	19:280916/1/18.mp4?lang=leg
 @Minha Querida Jornada
-1	1	leg	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2895186.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/85405.mp4
+1	1	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/85405.mp4
 @Minha Receita
 1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2940974.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/214752.mp4
 1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2940975.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/214753.mp4
@@ -1925,7 +1925,7 @@
 2	11	dub	19:69291/2/11,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2985520.mp4
 2	12	dub	19:69291/2/12,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2985521.mp4
 @Miss Monochrome
-1	1	leg	https://nsrv.classotaku.app/file/classgg/7400/1.mp4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3011814.mp4
+1	1	leg	https://nsrv.classotaku.app/file/classgg/7400/1.mp4
 @Miss Shachiku and the Little Baby Ghost
 1	1	leg	19:127327/1/1.mp4?lang=leg
 1	2	leg	19:127327/1/2.mp4?lang=leg
@@ -2157,7 +2157,7 @@
 1	5	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2992342.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/13542.mp4
 1	6	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2992343.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/13544.mp4
 @Mistress Kanan is Devilishly Easy
-1	1	leg	19:285818/1/1.mp4?lang=leg,https://nsrv.classotaku.app/file/classtaku/00_lanc/217517.mp4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027155.mp4
+1	1	leg	19:285818/1/1.mp4?lang=leg,https://nsrv.classotaku.app/file/classtaku/00_lanc/217517.mp4
 1	2	leg	19:285818/1/2.mp4?lang=leg,https://nsrv.classotaku.app/file/classtaku/00_lanc/217781.mp4
 1	3	leg	19:285818/1/3.mp4?lang=leg,https://nsrv.classotaku.app/file/classtaku/00_lanc/217907.mp4
 1	4	leg	19:285818/1/4.mp4?lang=leg,https://nsrv.classotaku.app/file/classtaku/00_lanc/218019.mp4

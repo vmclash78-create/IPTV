@@ -491,8 +491,8 @@
 1	11	leg	19:231462/1/11.mp4?lang=leg,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3021980.mp4
 @Vida Interrompida: O Caso Natalee Holloway
 1	1	dub	19:338684/1/1
-1	2	dub	19:338684/1/2,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3037156.mp4
-1	3	dub	19:338684/1/3,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3037157.mp4
+1	2	dub	19:338684/1/2
+1	3	dub	19:338684/1/3
 @Vida Perfeita
 1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2970983.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/130909.mp4,21:110317
 1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2970984.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/130910.mp4,21:110318

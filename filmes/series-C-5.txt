@@ -1,3 +1,49 @@
+@Code Geass
+1	1	leg	19:31724/1/1.mp4?lang=leg
+1	2	leg	19:31724/1/2.mp4?lang=leg
+1	3	leg	19:31724/1/3.mp4?lang=leg
+1	4	leg	19:31724/1/4.mp4?lang=leg
+1	5	leg	19:31724/1/5.mp4?lang=leg
+1	6	leg	19:31724/1/6.mp4?lang=leg
+1	7	leg	19:31724/1/7.mp4?lang=leg
+1	8	leg	19:31724/1/8.mp4?lang=leg
+1	9	leg	19:31724/1/9.mp4?lang=leg
+1	10	leg	19:31724/1/10.mp4?lang=leg
+1	12	leg	19:31724/1/12.mp4?lang=leg
+1	13	leg	19:31724/1/13.mp4?lang=leg
+1	14	leg	19:31724/1/14.mp4?lang=leg
+1	15	leg	19:31724/1/15.mp4?lang=leg
+1	16	leg	19:31724/1/16.mp4?lang=leg
+1	17	leg	19:31724/1/17.mp4?lang=leg
+1	18	leg	19:31724/1/18.mp4?lang=leg
+1	19	leg	19:31724/1/19.mp4?lang=leg
+1	20	leg	19:31724/1/20.mp4?lang=leg
+1	21	leg	19:31724/1/21.mp4?lang=leg
+1	22	leg	19:31724/1/22.mp4?lang=leg
+1	23	leg	19:31724/1/23.mp4?lang=leg
+1	24	leg	19:31724/1/24.mp4?lang=leg
+1	25	leg	19:31724/1/25.mp4?lang=leg
+2	1	leg	19:31724/2/1.mp4?lang=leg
+2	3	leg	19:31724/2/3.mp4?lang=leg
+2	4	leg	19:31724/2/4.mp4?lang=leg
+2	5	leg	19:31724/2/5.mp4?lang=leg
+2	6	leg	19:31724/2/6.mp4?lang=leg
+2	7	leg	19:31724/2/7.mp4?lang=leg
+2	8	leg	19:31724/2/8.mp4?lang=leg
+2	9	leg	19:31724/2/9.mp4?lang=leg
+2	11	leg	19:31724/2/11.mp4?lang=leg
+2	12	leg	19:31724/2/12.mp4?lang=leg
+2	13	leg	19:31724/2/13.mp4?lang=leg
+2	14	leg	19:31724/2/14.mp4?lang=leg
+2	15	leg	19:31724/2/15.mp4?lang=leg
+2	17	leg	19:31724/2/17.mp4?lang=leg
+2	18	leg	19:31724/2/18.mp4?lang=leg
+2	19	leg	19:31724/2/19.mp4?lang=leg
+2	20	leg	19:31724/2/20.mp4?lang=leg
+2	21	leg	19:31724/2/21.mp4?lang=leg
+2	22	leg	19:31724/2/22.mp4?lang=leg
+2	23	leg	19:31724/2/23.mp4?lang=leg
+2	25	leg	19:31724/2/25.mp4?lang=leg
 @Code:Breaker
 1	1	leg	19:57287/1/1.mp4?lang=leg
 1	2	leg	19:57287/1/2.mp4?lang=leg
@@ -526,7 +572,7 @@
 1	7	dub	21:257793
 1	8	dub	21:257797
 @Com Amor, Victor
-1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2882560.mp4,https://husky-denny-fenixflixaddon-ec8e842b.koyeb.app/stream/52648?hash=14202b328623657f13452c44
+1	1	dub	https://husky-denny-fenixflixaddon-ec8e842b.koyeb.app/stream/52648?hash=14202b328623657f13452c44
 @Com Carinho, Kitty
 1	1	dub	19:195670/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2892105.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/80921.mp4
 1	2	dub	19:195670/1/2,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2892106.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/80922.mp4
@@ -2638,13 +2684,22 @@
 2	2	dub	21:273246
 2	3	dub	21:273247
 2	4	dub	21:273248
+@Confie em Mim [73199]
+1	1	dub	19:73199/1/1
+1	2	dub	19:73199/1/2
+1	3	dub	19:73199/1/3
+1	4	dub	19:73199/1/4
+2	1	dub	19:73199/2/1
+2	2	dub	19:73199/2/2
+2	3	dub	19:73199/2/3
+2	4	dub	19:73199/2/4
 @Confie em Mim: O Falso Profeta
 1	1	dub	19:316898/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3026035.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/252015.mp4
 1	2	dub	19:316898/1/2,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3026036.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/252016.mp4
 1	3	dub	19:316898/1/3,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3026037.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/252017.mp4
 1	4	dub	19:316898/1/4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3026038.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/252018.mp4
 @Confinada
-1	1	dub	19:333631/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2809544.mp4
+1	1	dub	19:333631/1/1
 @Confinada	2026
 1	1	dub	21:307622
 1	2	dub	21:307623
@@ -2712,11 +2767,3 @@
 1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2934008.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/207555.mp4
 1	3	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2934009.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/207556.mp4
 1	4	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2934010.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/207557.mp4
-@Confissões de um Serial Killer	2022
-1	1	dub	21:257801
-1	2	dub	21:257804
-1	3	dub	21:257802
-1	4	dub	21:257806
-@Confissões do Assassino da Times Square
-1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2933961.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/207568.mp4
-1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2933962.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/207569.mp4

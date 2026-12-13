@@ -3295,8 +3295,9 @@
 2	1	dub	19:253372/2/1,21:309730,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2875812.mp4
 2	2	dub	19:253372/2/2,21:309731,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2875813.mp4
 2	3	dub	19:253372/2/3,21:310197,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3084692.mp4
-2	4	dub	19:253372/2/4
-2	5	dub	19:253372/2/5
+2	4	dub	19:253372/2/4,21:310489
+2	5	dub	19:253372/2/5,21:310490
+2	6	dub	19:253372/2/6
 @O Internato: Las Cumbres	2021
 1	1	dub	19:97513/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2875825.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/15382.mp4,21:103949
 1	2	dub	19:97513/1/2,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2875826.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/15384.mp4,21:103950

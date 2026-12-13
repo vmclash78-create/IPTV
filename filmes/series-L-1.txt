@@ -5170,8 +5170,8 @@
 5	5	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2964353.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/123175.mp4
 5	6	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2964354.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/123176.mp4
 @Line of Fire
-1	1	dub	19:321958/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3037201.mp4
-1	2	dub	19:321958/1/2,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3037202.mp4
+1	1	dub	19:321958/1/1
+1	2	dub	19:321958/1/2
 @Line of Fire	2026
 1	1	dub	21:308937
 1	2	dub	21:309453

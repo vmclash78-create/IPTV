@@ -2203,7 +2203,7 @@
 1	9	dub	19:113246/1/9,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2942383.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216548.mp4,21:122571
 1	10	dub	19:113246/1/10,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2942384.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/216549.mp4,21:122572
 @O Preço do Silêncio
-1	1	leg	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2896316.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/87120.mp4
+1	1	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/87120.mp4
 @O Primo Basilio
 1	1	dub	19:85707/1/1,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/256382.mp4
 1	2	dub	19:85707/1/2,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/256383.mp4

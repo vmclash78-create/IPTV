@@ -113,6 +113,7 @@
 3	4	dub	19:243875/3/4,21:309706,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2962433.mp4
 3	5	dub	19:243875/3/5,21:310247,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2962434.mp4
 3	6	dub	19:243875/3/6,21:310248,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3085142.mp4
+3	7	dub	21:310491
 @Geração 30 e Poucos
 1	1	dub	19:126304/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2937367.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/210926.mp4
 1	2	dub	19:126304/1/2,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2937368.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/210927.mp4
@@ -2152,8 +2153,8 @@
 1	10	dub	https://nsrv.classotaku.app/file/classgg/3158/10.mp4
 1	10	leg	https://nsrv.classotaku.app/file/classgg/2166/10.mp4
 @Gladiadores da Natureza
-1	1	dub	19:260644/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2993761.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/9936.mp4
-1	2	dub	19:260644/1/2,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2993762.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/9938.mp4
+1	1	dub	19:260644/1/1,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/9936.mp4
+1	2	dub	19:260644/1/2,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/9938.mp4
 1	3	dub	19:260644/1/3
 1	4	dub	19:260644/1/4
 @Glamorous
@@ -3172,7 +3173,7 @@
 1	1	dub	19:281984/1/1
 1	2	dub	19:281984/1/2
 @Gone
-1	1	dub	19:306603/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2937477.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/211040.mp4
+1	1	dub	19:306603/1/1,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/211040.mp4
 @Good Bye, Dragon Life
 1	1	leg	19:259786/1/1.mp4?lang=leg
 1	2	leg	19:259786/1/2.mp4?lang=leg

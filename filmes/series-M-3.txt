@@ -771,6 +771,12 @@
 1	2	leg	19:314131/1/2.mp4?lang=leg
 @Melania Rea
 1	1	dub	19:339697/1/1
+1	2	dub	19:339697/1/2
+1	2	leg	19:339697/1/2.mp4?lang=leg
+1	3	dub	19:339697/1/3
+1	3	leg	19:339697/1/3.mp4?lang=leg
+1	4	dub	19:339697/1/4
+1	4	leg	19:339697/1/4.mp4?lang=leg
 @Melhor!
 1	1	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/184711.mp4
 1	2	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/184712.mp4
@@ -2757,8 +2763,8 @@
 2	4	leg	19:154743/2/4.mp4?lang=leg
 2	5	leg	19:154743/2/5.mp4?lang=leg
 @Meu Ayrton, por Adriane Galisteu	2025
-1	1	dub	19:304309/1/1,21:277515,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2989193.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/124238.mp4
-1	2	dub	19:304309/1/2,21:277517,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2989194.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/124239.mp4
+1	1	dub	19:304309/1/1,21:277515,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/124238.mp4
+1	2	dub	19:304309/1/2,21:277517,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/124239.mp4
 @Meu Bem, Meu Mal	1990
 1	1	dub	21:90915
 1	2	dub	21:90916

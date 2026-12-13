@@ -543,8 +543,8 @@
 1	2	dub	21:153558
 1	3	dub	21:153559
 @Massacre of the Mormons
-1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2964984.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/123936.mp4
-1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2964985.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/123937.mp4
+1	1	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/123936.mp4
+1	2	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/123937.mp4
 @Master Keaton
 1	1	leg	https://animesfhd.net/api/v/s5?source=4503591148962366,https://animesfhd.net/api/v/s13?source=8956021314239533
 1	2	leg	https://animesfhd.net/api/v/s5?source=4503591148962367,https://animesfhd.net/api/v/s13?source=8956021314239534
@@ -1660,8 +1660,8 @@
 1	11	leg	19:139060/1/11.mp4?lang=leg
 1	12	leg	19:139060/1/12.mp4?lang=leg
 @Matori e Kyoken Homens do Submundo
-1	1	leg	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3023363.mp4,21:285943
-1	2	leg	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3023364.mp4,21:285944
+1	1	leg	21:285943
+1	2	leg	21:285944
 @Matéria Escura	2024
 1	1	dub	19:196322/1/1,21:237564,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2918082.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/31110.mp4
 1	2	dub	19:196322/1/2,21:237565,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2918083.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/31111.mp4
@@ -2824,6 +2824,30 @@
 2	37	dub	19:11235/2/37,https://nsrv.classotaku.app/file/classgg/6249/37.mp4
 2	38	dub	19:11235/2/38,https://nsrv.classotaku.app/file/classgg/6249/38.mp4
 2	39	dub	19:11235/2/39,https://nsrv.classotaku.app/file/classgg/6249/39.mp4
+@Medaka Box
+1	1	dub	19:45858/1/1.m3u8,19:45858/1/1
+1	2	dub	19:45858/1/2.m3u8,19:45858/1/2
+1	3	dub	19:45858/1/3.m3u8,19:45858/1/3
+1	4	dub	19:45858/1/4.m3u8,19:45858/1/4
+1	5	dub	19:45858/1/5.m3u8,19:45858/1/5
+1	6	dub	19:45858/1/6.m3u8,19:45858/1/6
+1	7	dub	19:45858/1/7.m3u8,19:45858/1/7
+1	8	dub	19:45858/1/8.m3u8,19:45858/1/8
+1	9	dub	19:45858/1/9.m3u8,19:45858/1/9
+1	10	dub	19:45858/1/10.m3u8,19:45858/1/10
+1	11	dub	19:45858/1/11.m3u8,19:45858/1/11
+1	12	dub	19:45858/1/12.m3u8,19:45858/1/12
+2	1	dub	19:45858/2/1
+2	2	dub	19:45858/2/2
+2	3	dub	19:45858/2/3
+2	4	dub	19:45858/2/4
+2	5	dub	19:45858/2/5
+2	7	dub	19:45858/2/7
+2	8	dub	19:45858/2/8
+2	9	dub	19:45858/2/9
+2	10	dub	19:45858/2/10
+2	11	dub	19:45858/2/11
+2	12	dub	19:45858/2/12
 @Medalha de Honra
 1	1	dub	19:83109/1/1
 1	2	dub	19:83109/1/2

@@ -1450,7 +1450,7 @@
 1	6	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2841220.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/134616.mp4
 1	7	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2841221.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/134617.mp4
 @Batalha de Massas
-1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2992241.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/205263.mp4
+1	1	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/205263.mp4
 @Batalha de Massas	2025
 1	1	dub	21:280925
 @Batalha do Churrasco
@@ -1583,8 +1583,8 @@
 1	16	dub	19:218099/1/16
 1	16	leg	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2891491.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/80144.mp4
 @Bate Papo BBB
-1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2816375.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/96341.mp4
-1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2816376.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/96342.mp4
+1	1	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/96341.mp4
+1	2	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/96342.mp4
 26	1	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/96343.mp4
 26	2	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/96345.mp4
 26	3	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/96346.mp4
