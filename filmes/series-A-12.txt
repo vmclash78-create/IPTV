@@ -1907,7 +1907,7 @@
 1	11	leg	https://animesfhd.net/api/v/s6?source=515071361153149&playlist=.m3u8,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2999901.mp4
 1	12	leg	https://animesfhd.net/api/v/s6?source=2616614778224208&playlist=.m3u8,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2999902.mp4
 @Apollo: Reconstruindo a Jornada Espacial
-1	1	dub	19:91850/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2867311.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/2402.mp4
+1	1	dub	19:91850/1/1,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/2402.mp4
 1	2	dub	19:91850/1/2,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/2404.mp4
 @Apollos Song
 1	1	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/245319.mp4
