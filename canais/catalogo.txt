@@ -1,5 +1,5 @@
 # PRISMA TV — LISTA DE CANAIS
-# Atualizado em: 2026-12-16 01:28:08 UTC
+# Atualizado em: 2026-12-16 16:26:54 UTC
 # Auditoria completa: sem /error.txt, sem links mortos, failover ordenado
 # ──────────────────────────────────────────────────────────
 
@@ -180,6 +180,8 @@ logo: https://img.faz-o-eli.online/animalplanet.png
 categoria: Documentários
 fonte: https://live.lixe.net/hls/g3/Animal%20Planet%20HD%2B%20TV/index.m3u8
 qualidade: FHD
+fonte: https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8
+qualidade: Backup (CatTV Brasil (abertos testados))
 
 canal: Apple TV 01
 logo: https://1.embedcanaisdetv.com/images/appletv1.png
@@ -746,6 +748,8 @@ fonte: https://live.lixe.net/hls/g3/FISH%20TV%20TV/index.m3u8
 qualidade: HD
 fonte: http://170.83.16.50/FISH_TV/index.m3u8
 qualidade: Backup (CatTV Brasil (abertos testados))
+fonte: https://streaming.sattvgo.com.br/FISH_TV_HD/playlist.m3u8
+qualidade: Backup (IPTV-BR Updater (estáveis e blocklist))
 
 canal: Food Network
 logo: https://img.faz-o-eli.online/foodnetwork.png
@@ -2443,6 +2447,8 @@ fonte: https://live.lixe.net/hls/g7/Ra%20Tim%20Bum%20TV/index.m3u8
 qualidade: HD
 fonte: http://186.219.52.187/ratimbum/index.m3u8
 qualidade: Backup (CatTV Brasil (abertos testados))
+fonte: https://streaming.sattvgo.com.br/RATIMBUM/playlist.m3u8
+qualidade: Backup (IPTV-BR Updater (estáveis e blocklist))
 
 canal: TV Senado
 logo: https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/tv-senado-br.png
@@ -4153,6 +4159,8 @@ logo: https://i.imgur.com/CJ9SPsZ.png
 categoria: Brazil
 fonte: https://5a57bda70564a.streamlock.net/conexaotv/conexaotv.sdp/playlist.m3u8
 qualidade: Fonte pública · Nexonic Verified BR
+fonte: https://5ffab78b24f94.streamlock.net/conexaotv/conexaotv/playlist.m3u8
+qualidade: Backup (IPTV-BR Updater (estáveis e blocklist))
 
 canal: Demais TV
 logo: https://i.imgur.com/Md3xibE.png
@@ -4935,4 +4943,27 @@ qualidade: Fonte pública · IPTV-BR Updater (estáveis e blocklist)
 canal: ESPN HD
 categoria: TV Aberta
 fonte: https://streaming.sattvgo.com.br/ESPN_HD/playlist.m3u8
+qualidade: Fonte pública · IPTV-BR Updater (estáveis e blocklist)
+
+canal: Urban Docs
+logo: https://i.imgur.com/hOSHO1T.png
+categoria: Documentários
+fonte: https://streaming.sattvgo.com.br/URBAN_DOCS/playlist.m3u8
+qualidade: Fonte pública · CatTV Brasil (abertos testados)
+
+canal: TV Escola
+logo: https://i.imgur.com/OF6aGQj.png
+categoria: TV Aberta
+fonte: https://streaming.sattvgo.com.br/TV_ESCOLA/playlist.m3u8
+qualidade: Fonte pública · CatTV Brasil (abertos testados)
+
+canal: Urban Kids
+logo: https://i.imgur.com/bDIeiIH.png
+categoria: Infantil
+fonte: https://streaming.sattvgo.com.br/URBAN_KIDS/playlist.m3u8
+qualidade: Fonte pública · CatTV Brasil (abertos testados)
+
+canal: Animal Planet HD
+categoria: TV Aberta
+fonte: https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8
 qualidade: Fonte pública · IPTV-BR Updater (estáveis e blocklist)
