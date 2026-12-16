@@ -1,8 +1,8 @@
-WALL-E (2008)	dub=18:10681,20:21123,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774530.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11782.mp4
+WALL-E (2008)	dub=18:10681,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774530.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11782.mp4,20:21123
 WCCW Christmas Star Wars '85	dub=18:778832
 WCW Greed	dub=18:227138
 WHAM! Last Christmas - Uma Canção de Natal	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794087.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96006.mp4
-WWE Wrestlepalooza (2025)	dub=18:1533300,20:273025,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804967.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8193.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794068.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96195.mp4
+WWE Wrestlepalooza (2025)	dub=18:1533300,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804967.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8193.mp4,20:273025	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794068.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96195.mp4
 Waiting For Anya	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793772.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95883.mp4
 Waiting For Anya (2020)	leg=20:28984
 Waiting For The Barbarians	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793804.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95888.mp4
@@ -11,25 +11,25 @@ Waking Life	dub=18:9081
 Waktu Maghrib	leg=18:1064312.mp4?lang=leg
 Wall Street Poder e Cobiça	dub=18:10673,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780021.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33233.mp4
 Wall Street: O Dinheiro Nunca Dorme (2010)	dub=20:266970
-Wallace & Gromit - Avengança (2024)	dub=18:929204,20:253015,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774595.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11791.mp4	leg=20:261274,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793835.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95894.mp4
+Wallace & Gromit - Avengança (2024)	dub=18:929204,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774595.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11791.mp4,20:253015	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793835.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95894.mp4,20:261274
 Wallace & Gromit A Batalha dos Vegetais	dub=18:533,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774562.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11787.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799981.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/308839.mp4
 Wallace & Gromit: As Calças Erradas	dub=18:531
 Wallace & Gromit: Tosa Completa	dub=18:532
 Wallbanger	dub=18:1217048	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793868.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95899.mp4
 Walt Antes do Mickey	dub=18:278247,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780080.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33243.mp4
-Walt nos Bastidores de Mary Poppins (2013)	dub=18:140823,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797045.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/300949.mp4,20:287203,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777270.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20946.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795908.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254280.mp4
+Walt nos Bastidores de Mary Poppins (2013)	dub=18:140823,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797045.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/300949.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777270.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20946.mp4,20:287203	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795908.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254280.mp4
 Waltzing with Brando	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793928.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95910.mp4
 Wanda Sykes: Meu Negócio É Entreter	leg=18:1118425.mp4?lang=leg
 Wander	dub=18:840892,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783483.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/46470.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793905.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95905.mp4
 Wander (2020)	dub=18:540023,20:65524	leg=20:28986
 Wander to Wonder	dub=18:1156605	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793968.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95915.mp4
 Wanted Man	dub=18:1550004
-Wanted Man: Marcado Para Morrer (2024)	dub=18:666035,20:239682,20:237600,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785911.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59301.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804774.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8164.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793950.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95920.mp4
+Wanted Man: Marcado Para Morrer (2024)	dub=18:666035,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785911.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59301.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804774.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8164.mp4,20:239682,20:237600	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793950.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95920.mp4
 Wanted: O Procurado	dub=18:112570
 War	dub=18:585268
 War in the USA	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794012.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95931.mp4
 WarHunt	leg=18:697799.mp4?lang=leg
-Warcraft - O Primeiro Encontro de Dois Mundos (2016)	dub=18:68735,20:2227,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804835.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8172.mp4
+Warcraft - O Primeiro Encontro de Dois Mundos (2016)	dub=18:68735,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804835.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8172.mp4,20:2227
 Warden	dub=18:1441567
 Wardriver	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801992.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802049.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801718.mp4
 Warfighter	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793986.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95926.mp4
@@ -38,7 +38,7 @@ Warlock 2: O Armageddon	dub=18:24126
 Warlock 3: O Fim da Inocência	dub=18:26042
 Warlock: O Demônio	dub=18:11342
 Warlord (2025)	leg=20:261433
-Warning (2021)	dub=18:583081,20:99729,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781051.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36714.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794037.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95937.mp4
+Warning (2021)	dub=18:583081,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781051.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36714.mp4,20:99729	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794037.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95937.mp4
 Warpath	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794065.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95940.mp4
 Warpath (2020)	dub=20:218837	leg=20:28988
 Warriors - Os Selvagens da Noite	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804806.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8168.mp4
@@ -48,16 +48,16 @@ Wasp Network	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794092
 Wasp Network Rede de Espiões	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780050.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33238.mp4
 Wasp Network: Rede de Espiões (2019)	dub=18:451184,20:42014
 Wasp Network: Rede de Espiões (2020)	leg=20:28989,20:158567
-Wastelander - Guerreiros do Deserto (2018)	dub=18:497985,20:282405,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781127.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36726.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793797.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95960.mp4
+Wastelander - Guerreiros do Deserto (2018)	dub=18:497985,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781127.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36726.mp4,20:282405	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793797.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95960.mp4
 Wasteman	leg=18:1307373.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801471.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/314606.mp4
 Watchmen Capítulo 1	dub=18:1155058,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785942.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59306.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774628.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11795.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793734.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95949.mp4
 Watchmen Capítulo 2	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785975.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59307.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774662.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11799.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793766.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95954.mp4
 Watchmen: Capitulo II (2024)	dub=18:1299652
 Watchmen: Capítulo 2 (2024)	dub=20:258656	leg=20:261400
-Watchmen: O Filme (2009)	dub=18:13183,20:239595,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781105.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36723.mp4
+Watchmen: O Filme (2009)	dub=18:13183,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781105.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36723.mp4,20:239595
 Waterloo	leg=18:33157.mp4?lang=leg
-Waterworld: O Segredo das Águas (1995)	dub=18:9804,20:282371,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781151.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36729.mp4
-Waves (2019)	dub=18:533444	leg=20:28990,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793864.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95965.mp4
+Waterworld: O Segredo das Águas (1995)	dub=18:9804,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781151.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36729.mp4,20:282371
+Waves (2019)	dub=18:533444	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793864.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95965.mp4,20:28990
 Way Down	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793830.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95970.mp4
 Way Down (2021)	leg=20:28991
 Wayward	leg=18:987434.mp4?lang=leg
@@ -72,8 +72,8 @@ We are Greenland: Football Is Freedom	dub=18:1578083
 We the Power	dub=18:819122
 Weak Layers	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793923.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95977.mp4
 Weird: The Al Yankovic Story	leg=18:928344.mp4?lang=leg
-Wendell & Wild (2022)	dub=18:511817,20:145404,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774697.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11803.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793896.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95973.mp4
-Wendy (2020)	dub=18:39345	leg=20:158566,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793941.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95988.mp4
+Wendell & Wild (2022)	dub=18:511817,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774697.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11803.mp4,20:145404	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793896.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95973.mp4
+Wendy (2020)	dub=18:39345	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793941.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95988.mp4,20:158566
 Wendy Wu A Garota Kung-Fu	dub=18:61717,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777241.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20941.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793961.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95983.mp4
 Went Up the Hill	leg=18:1037352.mp4?lang=leg
 Were Broke My Lord	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793980.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/95989.mp4
@@ -100,21 +100,21 @@ When Love Strikes	dub=18:1355945	leg=http://encontreaquix.org:80/movie/3llohwk4g
 When Time Got Louder (2023)	leg=20:158568
 When a Witness Recants	leg=18:1596270.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806976.mp4
 Where the Heck Is My Period	leg=18:1306973.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806387.mp4
-Which Brings Me to You (2023)	dub=18:975043,20:236816,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786004.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59312.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782413.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/43392.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793921.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96042.mp4
+Which Brings Me to You (2023)	dub=18:975043,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786004.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59312.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782413.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/43392.mp4,20:236816	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793921.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96042.mp4
 Which Way Is The Front Line From Here? The Life and Time of Tim Hetherington	dub=18:159166
 Whindersson Nunes: Adulto (2019)	dub=18:623392,20:64991
 Whindersson Nunes: Isso não é um culto (2023)	dub=18:1086351,20:150867
 Whindersson Nunes: Proparoxítona	dub=18:495026
-Whindersson Nunes: É de Mim Mesmo (2022)	dub=18:934861,20:113117,20:272792,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781649.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/39624.mp4
+Whindersson Nunes: É de Mim Mesmo (2022)	dub=18:934861,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781649.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/39624.mp4,20:113117,20:272792
 Whiplash: Em Busca da Perfeicao (2014)	dub=18:244786,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780107.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33245.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795288.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/250506.mp4
-White Boy Rick (2018)	dub=18:438808,20:41915,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786037.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59315.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780137.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33248.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800658.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/311900.mp4
+White Boy Rick (2018)	dub=18:438808,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786037.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59315.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780137.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33248.mp4,20:41915	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800658.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/311900.mp4
 White Lie	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793866.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96031.mp4
 White Lie (1991)	leg=20:28996
 White Trash (2022)	dub=20:272678
 Whitney	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783453.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/46466.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793895.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96036.mp4
 Who Are You Charlie Brown	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793940.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96047.mp4
 Why	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774827.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11816.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793960.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96053.mp4
-WiFi Ralph: Quebrando a Internet (2018)	dub=18:404368,20:41916,20:2894,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786098.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59323.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774797.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11813.mp4
+WiFi Ralph: Quebrando a Internet (2018)	dub=18:404368,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786098.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59323.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774797.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11813.mp4,20:41916,20:2894
 Wicked	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/40620.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780539.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/34841.mp4	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/40625.mp4
 Wicked (2021)	dub=18:402431	leg=20:261271
 Wicked (2024)	dub=20:257761,20:252972,20:254919
@@ -141,9 +141,9 @@ William Tell: O Guerreiro (2025)	dub=20:301178	leg=18:1195631.mp4?lang=leg
 William, el nuevo maestro del judo (2016)	dub=20:41989
 Willow - Na Terra da Magia (1988)	dub=18:847,20:257277
 Willow Nos Bastidores da Magia	leg=18:1076366.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793727.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96090.mp4
-Willy's Wonderland: Parque Maldito (2021)	dub=18:643586,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784478.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52729.mp4	leg=20:28997,20:158569,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794243.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96079.mp4
+Willy's Wonderland: Parque Maldito (2021)	dub=18:643586,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784478.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/52729.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794243.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96079.mp4,20:28997,20:158569
 Willys Wonderland	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794272.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96085.mp4
-Wimbledon - O Jogo do Amor (2004)	dub=18:11823,20:74568,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782469.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/43401.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793758.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96095.mp4
+Wimbledon - O Jogo do Amor (2004)	dub=18:11823,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782469.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/43401.mp4,20:74568	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793758.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96095.mp4
 Winchester 73	dub=18:320919,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780708.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35344.mp4
 Wind & Fire (To Be Celestial vs. That's the Weight of the World)	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799837.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/308137.mp4
 Wings Over Everest	dub=18:233669
@@ -157,7 +157,7 @@ Wintertide	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793885.m
 Winx Club O Mistério do Abismo	dub=18:290841
 Winx Club O Segredo do Reino Perdido	dub=18:80797
 Wish You Were Here	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793853.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96110.mp4
-Wish: O Poder dos Desejos (2023)	dub=18:1022796,20:239624,20:227990,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786130.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59328.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774766.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11811.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793821.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96105.mp4
+Wish: O Poder dos Desejos (2023)	dub=18:1022796,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786130.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59328.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774766.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/11811.mp4,20:239624,20:227990	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793821.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96105.mp4
 Wishcraft - Feitiço Macabro	dub=18:24649
 Witch (2024)	dub=18:978040
 Witchblade - O Filme	dub=18:174797
@@ -166,16 +166,16 @@ Witches In The Woods	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o
 Witches in the Woods (2019)	leg=20:28998
 With Difficulty Comes Ease	leg=18:1323763.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806398.mp4
 Witness Unprotected	dub=18:513180
-Wizkid: De Lagos Para o Mundo (2025)	dub=18:1465743,20:282791,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/53493.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793938.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96117.mp4
+Wizkid: De Lagos Para o Mundo (2025)	dub=18:1465743,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/53493.mp4,20:282791	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793938.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96117.mp4
 Wolf	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782885.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/46480.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794017.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96144.mp4
 Wolf (2022)	dub=20:127086
 Wolf Creek: Viagem ao Inferno	dub=18:9885	leg=18:9885.mp4?lang=leg
 Wolf Hound	leg=18:542196.mp4?lang=leg
 Wolf King	dub=18:844596
-Wolf Pack: Unidade de Combate (2019)	dub=18:662894,20:272787,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804886.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8180.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793995.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96139.mp4
+Wolf Pack: Unidade de Combate (2019)	dub=18:662894,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804886.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8180.mp4,20:272787	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793995.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96139.mp4
 Wolfgang: O Chef Celebridade	dub=18:674419
 Wolfwalkers (2020)	dub=18:441130,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804914.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8184.mp4
-Wolverine: Imortal (2013)	dub=18:76170,20:41917,20:2228,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785749.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59333.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804942.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8188.mp4
+Wolverine: Imortal (2013)	dub=18:76170,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785749.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59333.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804942.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8188.mp4,20:41917,20:2228
 Wolves	dub=18:1527451,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780170.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33253.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793958.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96128.mp4
 Wolves [345909]	dub=18:345909
 Wolves of War (2022)	leg=18:843399.mp4?lang=leg,20:158571
@@ -184,11 +184,11 @@ Woman at War Legendado	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q3
 Woman in Car	leg=18:811894.mp4?lang=leg
 Woman in the Maze	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794045.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96160.mp4
 Women & the Wind	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797363.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301284.mp4
-Women Is Losers (2021)	dub=18:623273,20:159819,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780230.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33258.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794072.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96149.mp4
+Women Is Losers (2021)	dub=18:623273,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780230.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33258.mp4,20:159819	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794072.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96149.mp4
 Wonder Woman (1984)	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794299.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96154.mp4
-Wonderland (2024)	dub=18:635996,20:245001,20:282385,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780827.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36738.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793765.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96162.mp4
+Wonderland (2024)	dub=18:635996,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780827.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36738.mp4,20:245001,20:282385	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793765.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96162.mp4
 Wonderland Recoil (2023)	dub=20:148693
-Wonka (2023)	dub=18:787699,20:218818,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785781.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59338.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777297.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20948.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793796.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96167.mp4
+Wonka (2023)	dub=18:787699,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785781.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59338.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777297.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20948.mp4,20:218818	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793796.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96167.mp4
 Working Girls	dub=18:39271	leg=18:39271.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794095.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96200.mp4
 Working Girls (2010)	leg=20:29001
 Wormtown	leg=18:1235192.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795419.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253598.mp4
@@ -200,6 +200,6 @@ Wrong Turn	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794040.m
 Wskrzeszenie	dub=18:1000842
 Wu Kong Contra a Ira dos Deuses	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804553.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805158.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8197.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/306292.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796615.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/256228.mp4
 Wu Kong Contra a Ira dos Deuses (2017)	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805019.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/300852.mp4
-Wyatt Earp (1994)	dub=18:12160,20:153452,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780737.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35349.mp4
+Wyatt Earp (1994)	dub=18:12160,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780737.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35349.mp4,20:153452
 Wynonna Earp: Vengeance	dub=18:1242765
 Wyrmwood: Road of the Dead	leg=18:290999.mp4?lang=leg

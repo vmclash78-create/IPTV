@@ -42,10 +42,10 @@
 4	9	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2811203.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/45475.mp4
 4	10	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2811204.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/45476.mp4
 @Pssica	2025
-1	1	dub	19:258897/1/1,21:269413,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858529.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/153212.mp4
-1	2	dub	19:258897/1/2,21:269414,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858530.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/153213.mp4
-1	3	dub	19:258897/1/3,21:269415,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858531.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/153214.mp4
-1	4	dub	19:258897/1/4,21:269416,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858532.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/153215.mp4
+1	1	dub	19:258897/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858529.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/153212.mp4,21:269413
+1	2	dub	19:258897/1/2,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858530.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/153213.mp4,21:269414
+1	3	dub	19:258897/1/3,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858531.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/153214.mp4,21:269415
+1	4	dub	19:258897/1/4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858532.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/153215.mp4,21:269416
 @Psych: Agentes Especiais
 1	1	dub	19:1447/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2944569.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/219362.mp4,21:214279
 1	2	dub	19:1447/1/2,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2944570.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/219363.mp4,21:214217
@@ -488,16 +488,16 @@
 1	38	dub	21:273613
 1	39	dub	21:273614
 @Pulso	2025
-1	1	dub	19:247784/1/1,21:258612,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858559.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/153220.mp4
-1	2	dub	19:247784/1/2,21:258613,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858560.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/153221.mp4
-1	3	dub	19:247784/1/3,21:258614,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858561.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/153222.mp4
-1	4	dub	19:247784/1/4,21:258615,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858562.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/153223.mp4
-1	5	dub	19:247784/1/5,21:258616,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858563.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/153224.mp4
-1	6	dub	19:247784/1/6,21:258617,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858564.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/153225.mp4
-1	7	dub	19:247784/1/7,21:258618,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858565.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/153226.mp4
-1	8	dub	19:247784/1/8,21:258619,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858566.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/153227.mp4
-1	9	dub	19:247784/1/9,21:258620,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858567.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/153228.mp4
-1	10	dub	19:247784/1/10,21:258621,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858568.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/153229.mp4
+1	1	dub	19:247784/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858559.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/153220.mp4,21:258612
+1	2	dub	19:247784/1/2,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858560.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/153221.mp4,21:258613
+1	3	dub	19:247784/1/3,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858561.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/153222.mp4,21:258614
+1	4	dub	19:247784/1/4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858562.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/153223.mp4,21:258615
+1	5	dub	19:247784/1/5,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858563.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/153224.mp4,21:258616
+1	6	dub	19:247784/1/6,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858564.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/153225.mp4,21:258617
+1	7	dub	19:247784/1/7,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858565.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/153226.mp4,21:258618
+1	8	dub	19:247784/1/8,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858566.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/153227.mp4,21:258619
+1	9	dub	19:247784/1/9,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858567.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/153228.mp4,21:258620
+1	10	dub	19:247784/1/10,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2858568.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/153229.mp4,21:258621
 @Punho da Estrela do Norte
 1	1	dub	19:56387/1/1
 1	2	dub	19:56387/1/2
