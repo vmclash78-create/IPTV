@@ -91,10 +91,14 @@ https://eitvplay.appmembers.com.br/event59/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0
 https://live.lixe.net/hls/g3/AXN%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="AXN" tvg-name="AXN (Fonte 7)" tvg-logo="https://img.faz-o-eli.online/axn.png" group-title="Filmes e Séries",AXN (Fonte 7)
 http://170.83.16.50/AXN/index.m3u8
+#EXTINF:-1 tvg-id="AXN" tvg-name="AXN (Fonte 8)" tvg-logo="https://img.faz-o-eli.online/axn.png" group-title="Filmes e Séries",AXN (Fonte 8)
+https://streaming.sattvgo.com.br/AXN_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="Band" tvg-name="Band" tvg-logo="https://mondrian.claro.com.br/channels/inverse/band.png" group-title="TV Aberta",Band
 https://vipwaytvcdn.multtv.tv.br:5444/TVThathi_Band/index.m3u8
 #EXTINF:-1 tvg-id="Band" tvg-name="Band (Fonte 2)" tvg-logo="https://mondrian.claro.com.br/channels/inverse/band.png" group-title="TV Aberta",Band (Fonte 2)
 https://vipwaytvcdn.multtv.tv.br:5444/TVThathi_Band/720p/index.m3u8
+#EXTINF:-1 tvg-id="Band" tvg-name="Band (Fonte 3)" tvg-logo="https://mondrian.claro.com.br/channels/inverse/band.png" group-title="TV Aberta",Band (Fonte 3)
+https://streaming.sattvgo.com.br/BAND_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="Band Amazonas" tvg-name="Band Amazonas" tvg-logo="https://pixcdn.cfd/stella/img/LvET95/logo.png" group-title="TV Aberta",Band Amazonas
 https://live.lixe.net/hls/g3/BAND%20MANAUS%20TV/index.m3u8
 #EXTINF:-1 tvg-id="Band Bahia" tvg-name="Band Bahia" tvg-logo="https://pixcdn.cfd/stella/img/twbyWc/logo.webp" group-title="TV Aberta",Band Bahia
@@ -225,6 +229,8 @@ https://stmv2.samcast.com.br/carla7379/carla7379/playlist.m3u8
 https://live.lixe.net/hls/g3/CineMax%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="Cinemax" tvg-name="Cinemax (Fonte 2)" tvg-logo="https://img.faz-o-eli.online/cinemax.png" group-title="Filmes e Séries",Cinemax (Fonte 2)
 https://live.lixe.net/hls/g5/CineMax%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Cinemax" tvg-name="Cinemax (Fonte 3)" tvg-logo="https://img.faz-o-eli.online/cinemax.png" group-title="Filmes e Séries",Cinemax (Fonte 3)
+https://streaming.sattvgo.com.br/CINEMAX/playlist.m3u8
 #EXTINF:-1 tvg-id="CNBC Brasil" tvg-name="CNBC Brasil" tvg-logo="https://pixcdn.cfd/stella/img/Ef9jxX/logo.png" group-title="Notícias",CNBC Brasil
 https://live.lixe.net/hls/g3/CNBC%20Brasil%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="CNBC Brasil" tvg-name="CNBC Brasil (Fonte 2)" tvg-logo="https://pixcdn.cfd/stella/img/Ef9jxX/logo.png" group-title="Notícias",CNBC Brasil (Fonte 2)
@@ -237,6 +243,8 @@ https://live.lixe.net/hls/g3/CNN%20BRASIL%20UHD%20TV/index.m3u8
 https://live.lixe.net/hls/g3/CNN%20BRASIL%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-id="CNN Brasil" tvg-name="CNN Brasil (Fonte 4) [HEVC]" tvg-logo="https://img.faz-o-eli.online/cnnbrasil.png" group-title="Notícias",CNN Brasil (Fonte 4) [HEVC]
 https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8
+#EXTINF:-1 tvg-id="CNN Brasil" tvg-name="CNN Brasil (Fonte 5)" tvg-logo="https://img.faz-o-eli.online/cnnbrasil.png" group-title="Notícias",CNN Brasil (Fonte 5)
+https://cdn-aovivo-atualplay.nxtv.com.br/CNN_BRASIL/index.m3u8
 #EXTINF:-1 tvg-id="CNN International" tvg-name="CNN International" tvg-logo="https://pixcdn.cfd/stella/img/xmvDhP/logo.png" group-title="Notícias",CNN International
 https://live.lixe.net/hls/g3/CNN%20INTERNATIONAL%20TV/index.m3u8
 #EXTINF:-1 tvg-id="Com Brasil" tvg-name="Com Brasil" tvg-logo="https://i.imgur.com/GrjGwKM.png" group-title="Variedades",Com Brasil
@@ -287,6 +295,8 @@ https://eitvplay.appmembers.com.br/event40/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0
 https://live.lixe.net/hls/g3/DISCOVERY%20THEATER%20HD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="Discovery Theater" tvg-name="Discovery Theater (Fonte 5)" tvg-logo="https://img.faz-o-eli.online/discoverytheater.png" group-title="Documentários",Discovery Theater (Fonte 5)
 https://live.lixe.net/hls/g3/DISCOVERY%20THEATER%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Discovery Theater" tvg-name="Discovery Theater (Fonte 6)" tvg-logo="https://img.faz-o-eli.online/discoverytheater.png" group-title="Documentários",Discovery Theater (Fonte 6)
+https://streaming.sattvgo.com.br/DISCOVERY_THEATER_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="Discovery Turbo" tvg-name="Discovery Turbo" tvg-logo="https://img.faz-o-eli.online/discoveryturbo.png" group-title="Documentários",Discovery Turbo
 https://grupoa.satlabscloud.com.br/DISCOVERY_TURBO_HD/index.m3u8?token=hxsEyiyJrF4goGNLlASmNrZHl3h0BVsGPcR8
 #EXTINF:-1 tvg-id="Discovery Turbo" tvg-name="Discovery Turbo (Fonte 2)" tvg-logo="https://img.faz-o-eli.online/discoveryturbo.png" group-title="Documentários",Discovery Turbo (Fonte 2)
@@ -533,6 +543,10 @@ https://live.lixe.net/hls/g3/HBO%20DUB.%20UHD%20TV/index.m3u8
 https://live.lixe.net/hls/g3/HBO%20DUB.%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-id="HBO" tvg-name="HBO (Fonte 3)" tvg-logo="https://img.faz-o-eli.online/hbo.png" group-title="Filmes e Séries",HBO (Fonte 3)
 https://live.lixe.net/hls/g3/HBO%20DUB.%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="HBO" tvg-name="HBO (Fonte 4)" tvg-logo="https://img.faz-o-eli.online/hbo.png" group-title="Filmes e Séries",HBO (Fonte 4)
+https://streaming.sattvgo.com.br/HBO/playlist.m3u8
+#EXTINF:-1 tvg-id="HBO" tvg-name="HBO (Fonte 5)" tvg-logo="https://img.faz-o-eli.online/hbo.png" group-title="Filmes e Séries",HBO (Fonte 5)
+https://streaming.sattvgo.com.br/HBO_PLUS/playlist.m3u8
 #EXTINF:-1 tvg-id="HBO Family" tvg-name="HBO Family" tvg-logo="https://img.faz-o-eli.online/hbofamily.png" group-title="Filmes e Séries",HBO Family
 https://live.lixe.net/hls/g8/HBO%20FAMILY%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="HBO Family" tvg-name="HBO Family (Fonte 2)" tvg-logo="https://img.faz-o-eli.online/hbofamily.png" group-title="Filmes e Séries",HBO Family (Fonte 2)
@@ -545,6 +559,8 @@ https://grupoa.satlabscloud.com.br/HBO_FAMILY/index.m3u8?token=RGnYBgq1dxRk5Eur6
 https://live.lixe.net/hls/g3/HBO%20FAMILY%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-id="HBO Family" tvg-name="HBO Family (Fonte 6)" tvg-logo="https://img.faz-o-eli.online/hbofamily.png" group-title="Filmes e Séries",HBO Family (Fonte 6)
 https://live.lixe.net/hls/g3/HBO%20FAMILY%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="HBO Family" tvg-name="HBO Family (Fonte 7)" tvg-logo="https://img.faz-o-eli.online/hbofamily.png" group-title="Filmes e Séries",HBO Family (Fonte 7)
+https://streaming.sattvgo.com.br/HBO_FAMILY/playlist.m3u8
 #EXTINF:-1 tvg-id="HBO Mundi" tvg-name="HBO Mundi" tvg-logo="https://img.faz-o-eli.online/hbomundi.png" group-title="Filmes e Séries",HBO Mundi
 https://live.lixe.net/hls/g3/HBO%20MUNDI%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="HBO Mundi" tvg-name="HBO Mundi (Fonte 2)" tvg-logo="https://img.faz-o-eli.online/hbomundi.png" group-title="Filmes e Séries",HBO Mundi (Fonte 2)
@@ -553,6 +569,8 @@ https://cdn-rs1.satlabscloud.com.br/HBO_MUNDI_HD/index.m3u8?token=RGnYBgq1dxRk5E
 https://live.lixe.net/hls/g3/HBO%20MUNDI%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-id="HBO Mundi" tvg-name="HBO Mundi (Fonte 4)" tvg-logo="https://img.faz-o-eli.online/hbomundi.png" group-title="Filmes e Séries",HBO Mundi (Fonte 4)
 https://live.lixe.net/hls/g3/HBO%20MUNDI%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="HBO Mundi" tvg-name="HBO Mundi (Fonte 5)" tvg-logo="https://img.faz-o-eli.online/hbomundi.png" group-title="Filmes e Séries",HBO Mundi (Fonte 5)
+https://streaming.sattvgo.com.br/HBO_MUNDI_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="HBO Plus" tvg-name="HBO Plus" tvg-logo="https://img.faz-o-eli.online/hboplus.png" group-title="Filmes e Séries",HBO Plus
 https://live.lixe.net/hls/g3/HBO%20PLUS%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="HBO Plus" tvg-name="HBO Plus (Fonte 2)" tvg-logo="https://img.faz-o-eli.online/hboplus.png" group-title="Filmes e Séries",HBO Plus (Fonte 2)
@@ -569,6 +587,8 @@ https://live.lixe.net/hls/g3/HBO%20POP%20HD%2B%20TV/index.m3u8
 https://gvtelecom.satlabscloud.com.br/HBO_POP_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 #EXTINF:-1 tvg-id="HBO Pop" tvg-name="HBO Pop (Fonte 4)" tvg-logo="https://img.faz-o-eli.online/hbopop.png" group-title="Filmes e Séries",HBO Pop (Fonte 4)
 https://live.lixe.net/hls/g3/HBO%20POP%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="HBO Pop" tvg-name="HBO Pop (Fonte 5)" tvg-logo="https://img.faz-o-eli.online/hbopop.png" group-title="Filmes e Séries",HBO Pop (Fonte 5)
+https://streaming.sattvgo.com.br/HBO_POP_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="HBO Signature" tvg-name="HBO Signature" tvg-logo="https://mondrian.claro.com.br/channels/inverse/hbo-signature.png" group-title="Filmes e Séries",HBO Signature
 https://live.lixe.net/hls/g3/HBO%20SIGNATURE%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="HBO Signature" tvg-name="HBO Signature (Fonte 2)" tvg-logo="https://mondrian.claro.com.br/channels/inverse/hbo-signature.png" group-title="Filmes e Séries",HBO Signature (Fonte 2)
@@ -583,6 +603,8 @@ https://live.lixe.net/hls/g3/HBO%20SIGNATURE%20HD%2B%20TV/index.m3u8
 https://net11.sattvgo.com.br/HBO_SIGNATURE/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 #EXTINF:-1 tvg-id="HBO Signature" tvg-name="HBO Signature (Fonte 7)" tvg-logo="https://mondrian.claro.com.br/channels/inverse/hbo-signature.png" group-title="Filmes e Séries",HBO Signature (Fonte 7)
 https://eitvplay.appmembers.com.br/event91/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-id="HBO Signature" tvg-name="HBO Signature (Fonte 8)" tvg-logo="https://mondrian.claro.com.br/channels/inverse/hbo-signature.png" group-title="Filmes e Séries",HBO Signature (Fonte 8)
+https://streaming.sattvgo.com.br/HBO_SIGNATURE/playlist.m3u8
 #EXTINF:-1 tvg-id="HBO Xtreme" tvg-name="HBO Xtreme" tvg-logo="https://mondrian.claro.com.br/channels/inverse/hbo-xtreme.png" group-title="Filmes e Séries",HBO Xtreme
 https://live.lixe.net/hls/g3/HBO%20XTREME%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="HBO Xtreme" tvg-name="HBO Xtreme (Fonte 2)" tvg-logo="https://mondrian.claro.com.br/channels/inverse/hbo-xtreme.png" group-title="Filmes e Séries",HBO Xtreme (Fonte 2)
@@ -601,6 +623,8 @@ https://live.lixe.net/hls/g3/HBO%202%20UHD%20TV/index.m3u8
 https://gigalinks.sattvgo.com.br/HBO2/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 #EXTINF:-1 tvg-id="HBO2" tvg-name="HBO2 (Fonte 5)" tvg-logo="https://img.faz-o-eli.online/hbo2.png" group-title="Filmes e Séries",HBO2 (Fonte 5)
 https://live.lixe.net/hls/g3/HBO%202%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-id="HBO2" tvg-name="HBO2 (Fonte 6)" tvg-logo="https://img.faz-o-eli.online/hbo2.png" group-title="Filmes e Séries",HBO2 (Fonte 6)
+https://streaming.sattvgo.com.br/HBO2/playlist.m3u8
 #EXTINF:-1 tvg-id="HGTV" tvg-name="HGTV" tvg-logo="https://img.faz-o-eli.online/hgtv.png" group-title="Variedades",HGTV
 https://live.lixe.net/hls/g3/HGTV%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="HGTV" tvg-name="HGTV (Fonte 2)" tvg-logo="https://img.faz-o-eli.online/hgtv.png" group-title="Variedades",HGTV (Fonte 2)
@@ -617,6 +641,8 @@ https://grupoa.satlabscloud.com.br/HISTORY_HD/index.m3u8?token=WdS7zWq3VkMZEiAMj
 https://live.lixe.net/hls/g3/History%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-id="History" tvg-name="History (Fonte 5)" tvg-logo="https://img.faz-o-eli.online/history.png" group-title="Documentários",History (Fonte 5)
 http://170.83.16.50/HISTORY/index.m3u8
+#EXTINF:-1 tvg-id="History" tvg-name="History (Fonte 6)" tvg-logo="https://img.faz-o-eli.online/history.png" group-title="Documentários",History (Fonte 6)
+https://streaming.sattvgo.com.br/HISTORY_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="History 2" tvg-name="History 2" tvg-logo="https://img.faz-o-eli.online/history2.png" group-title="Documentários",History 2
 https://live.lixe.net/hls/g3/H2%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="History 2" tvg-name="History 2 (Fonte 2)" tvg-logo="https://img.faz-o-eli.online/history2.png" group-title="Documentários",History 2 (Fonte 2)
@@ -783,6 +809,8 @@ https://live.lixe.net/hls/g3/RBI%20TV/index.m3u8
 https://eitvplay.appmembers.com.br/event96/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
 #EXTINF:-1 tvg-id="Record" tvg-name="Record (Fonte 2)" tvg-logo="https://mondrian.claro.com.br/channels/inverse/record-tv.png" group-title="TV Aberta",Record (Fonte 2)
 https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8
+#EXTINF:-1 tvg-id="Record" tvg-name="Record (Fonte 3)" tvg-logo="https://mondrian.claro.com.br/channels/inverse/record-tv.png" group-title="TV Aberta",Record (Fonte 3)
+https://streaming.sattvgo.com.br/RECORD/playlist.m3u8
 #EXTINF:-1 tvg-id="Record BA Itapoan" tvg-name="Record BA Itapoan" tvg-logo="http://jaetv.live/uploads/logo_69ff807b5254b0.29136190.png" group-title="TV Aberta",Record BA Itapoan
 https://live.lixe.net/hls/g3/Record%20TV%20ITAPOAN%20TV/index.m3u8
 #EXTINF:-1 tvg-id="Record BA Itapoan" tvg-name="Record BA Itapoan (Fonte 2)" tvg-logo="http://jaetv.live/uploads/logo_69ff807b5254b0.29136190.png" group-title="TV Aberta",Record BA Itapoan (Fonte 2)
@@ -887,6 +915,8 @@ https://live.lixe.net/hls/g3/Rede%20TV!%20HD%20TV/index.m3u8
 https://live.lixe.net/hls/g3/Rede%20TV!%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-id="RedeTV!" tvg-name="RedeTV! (Fonte 4)" tvg-logo="https://www.tvlogo.org/brazil/rede-tv-br.png" group-title="TV Aberta",RedeTV! (Fonte 4)
 http://170.83.16.50/REDE_TV/index.m3u8
+#EXTINF:-1 tvg-id="RedeTV!" tvg-name="RedeTV! (Fonte 5)" tvg-logo="https://www.tvlogo.org/brazil/rede-tv-br.png" group-title="TV Aberta",RedeTV! (Fonte 5)
+https://streaming.sattvgo.com.br/REDE_TV_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="RIT" tvg-name="RIT" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/rit-br.png" group-title="Variedades",RIT
 https://stream.ecast.com.br/rit-tv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="RIT" tvg-name="RIT (Fonte 2)" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/rit-br.png" group-title="Variedades",RIT (Fonte 2)
@@ -1721,8 +1751,6 @@ http://170.83.49.66:8083/EVANGELIZARHD/index.m3u8
 http://186.219.52.187/tv_evangelizar/index.m3u8
 #EXTINF:-1 tvg-id="TV Evangelizar (480p)" tvg-name="TV Evangelizar (480p)" tvg-logo="" group-title="TV Aberta",TV Evangelizar (480p)
 https://5f593df7851db.streamlock.net/evangelizar/tv/playlist.m3u8
-#EXTINF:-1 tvg-id="TV Fronteira (480i)" tvg-name="TV Fronteira (480i)" tvg-logo="" group-title="TV Aberta",TV Fronteira (480i)
-https://tvfronteira.brasilstream.com.br/hls/tvfronteira/index.m3u8
 #EXTINF:-1 tvg-id="TV Futuro (1080p)" tvg-name="TV Futuro (1080p)" tvg-logo="" group-title="TV Aberta",TV Futuro (1080p)
 https://tv02.zas.media:1936/tvfuturo/tvfuturo/playlist.m3u8
 #EXTINF:-1 tvg-id="TV Gazeta (720p)" tvg-name="TV Gazeta (720p)" tvg-logo="" group-title="TV Aberta",TV Gazeta (720p)
@@ -1865,6 +1893,8 @@ https://stmv7.voxtvhd.com.br/fabio4925/fabio4925/playlist.m3u8
 https://awtv.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="Bem Mais TV" tvg-name="Bem Mais TV" tvg-logo="https://bemmaistv.com.br/wp-content/uploads/2025/08/0LASAmOtt4-150x150.jpg" group-title="Cultura",Bem Mais TV
 https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8
+#EXTINF:-1 tvg-id="ESPN 3" tvg-name="ESPN 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" group-title="Esportes",ESPN 3
+https://streaming.sattvgo.com.br/ESPN3_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="TV BRICS Portuguese" tvg-name="TV BRICS Portuguese" tvg-logo="https://i.imgur.com/vLpm8tN.png" group-title="TV Aberta",TV BRICS Portuguese
 https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8
 #EXTINF:-1 tvg-id="TV Bahia" tvg-name="TV Bahia" tvg-logo="https://i.imgur.com/sJOrvHg.png" group-title="TV Aberta",TV Bahia
@@ -1883,3 +1913,11 @@ https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8
 https://igrejamundial.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="TV CAJUI WEB" tvg-name="TV CAJUI WEB" tvg-logo="https://github.com/user-attachments/assets/e7af691d-0d31-4576-a1eb-bcf85507c891" group-title="Brazil",TV CAJUI WEB
 https://stmv2.srvif.com/tvcajui/tvcajui/playlist.m3u8
+#EXTINF:-1 tvg-id="Investigation Discovery" tvg-name="Investigation Discovery" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" group-title="Documentários",Investigation Discovery
+https://streaming.sattvgo.com.br/ID_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="TV Globo Sao Paulo" tvg-name="TV Globo Sao Paulo" tvg-logo="https://i.imgur.com/OoSUg78.png" group-title="TV Aberta",TV Globo Sao Paulo
+https://streaming.sattvgo.com.br/GLOBO_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="ESPN 4 HD" tvg-name="ESPN 4 HD" tvg-logo="" group-title="TV Aberta",ESPN 4 HD
+https://streaming.sattvgo.com.br/ESPN4_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="ESPN HD" tvg-name="ESPN HD" tvg-logo="" group-title="TV Aberta",ESPN HD
+https://streaming.sattvgo.com.br/ESPN_HD/playlist.m3u8

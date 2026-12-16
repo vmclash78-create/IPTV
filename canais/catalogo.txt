@@ -1,5 +1,5 @@
 # PRISMA TV — LISTA DE CANAIS
-# Atualizado em: 2026-12-14 23:16:27 UTC
+# Atualizado em: 2026-12-16 01:28:08 UTC
 # Auditoria completa: sem /error.txt, sem links mortos, failover ordenado
 # ──────────────────────────────────────────────────────────
 
@@ -214,6 +214,8 @@ fonte: https://live.lixe.net/hls/g3/AXN%20UHD%20TV/index.m3u8
 qualidade: FHD
 fonte: http://170.83.16.50/AXN/index.m3u8
 qualidade: Backup (CatTV Brasil (abertos testados))
+fonte: https://streaming.sattvgo.com.br/AXN_HD/playlist.m3u8
+qualidade: Backup (IPTV-BR Updater (estáveis e blocklist))
 
 canal: Band
 logo: https://mondrian.claro.com.br/channels/inverse/band.png
@@ -222,6 +224,8 @@ fonte: https://vipwaytvcdn.multtv.tv.br:5444/TVThathi_Band/index.m3u8
 qualidade: FHD · Stream Direto Oficial
 fonte: https://vipwaytvcdn.multtv.tv.br:5444/TVThathi_Band/720p/index.m3u8
 qualidade: FHD
+fonte: https://streaming.sattvgo.com.br/BAND_HD/playlist.m3u8
+qualidade: Backup (CatTV Brasil (abertos testados))
 
 canal: Band Amazonas
 logo: https://pixcdn.cfd/stella/img/LvET95/logo.png
@@ -488,6 +492,8 @@ fonte: https://live.lixe.net/hls/g3/CineMax%20UHD%20TV/index.m3u8
 qualidade: FHD
 fonte: https://live.lixe.net/hls/g5/CineMax%20UHD%20TV/index.m3u8
 qualidade: HD
+fonte: https://streaming.sattvgo.com.br/CINEMAX/playlist.m3u8
+qualidade: Backup (CatTV Brasil (abertos testados))
 
 canal: CNBC Brasil
 logo: https://pixcdn.cfd/stella/img/Ef9jxX/logo.png
@@ -507,6 +513,8 @@ qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/CNN%20BRASIL%20HD%2B%20TV/index.m3u8
 qualidade: FHD
 fonte: https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8
+qualidade: Backup (Nexonic Verified BR)
+fonte: https://cdn-aovivo-atualplay.nxtv.com.br/CNN_BRASIL/index.m3u8
 qualidade: Backup (Nexonic Verified BR)
 
 canal: CNN International
@@ -602,6 +610,8 @@ fonte: https://live.lixe.net/hls/g3/DISCOVERY%20THEATER%20HD%20TV/index.m3u8
 qualidade: HD
 fonte: https://live.lixe.net/hls/g3/DISCOVERY%20THEATER%20HD%2B%20TV/index.m3u8
 qualidade: FHD
+fonte: https://streaming.sattvgo.com.br/DISCOVERY_THEATER_HD/playlist.m3u8
+qualidade: Backup (CatTV Brasil (abertos testados))
 
 canal: Discovery Turbo
 logo: https://img.faz-o-eli.online/discoveryturbo.png
@@ -1124,6 +1134,10 @@ fonte: https://live.lixe.net/hls/g3/HBO%20DUB.%20HD%2B%20TV/index.m3u8
 qualidade: HD
 fonte: https://live.lixe.net/hls/g3/HBO%20DUB.%20HD%20TV/index.m3u8
 qualidade: HD · 1280x720
+fonte: https://streaming.sattvgo.com.br/HBO/playlist.m3u8
+qualidade: Backup (CatTV Brasil (abertos testados))
+fonte: https://streaming.sattvgo.com.br/HBO_PLUS/playlist.m3u8
+qualidade: Backup (CatTV Brasil (abertos testados))
 
 canal: HBO Family
 logo: https://img.faz-o-eli.online/hbofamily.png
@@ -1140,6 +1154,8 @@ fonte: https://live.lixe.net/hls/g3/HBO%20FAMILY%20HD%2B%20TV/index.m3u8
 qualidade: HD · 1280x720
 fonte: https://live.lixe.net/hls/g3/HBO%20FAMILY%20HD%20TV/index.m3u8
 qualidade: HD
+fonte: https://streaming.sattvgo.com.br/HBO_FAMILY/playlist.m3u8
+qualidade: Backup (CatTV Brasil (abertos testados))
 
 canal: HBO Mundi
 logo: https://img.faz-o-eli.online/hbomundi.png
@@ -1152,6 +1168,8 @@ fonte: https://live.lixe.net/hls/g3/HBO%20MUNDI%20HD%2B%20TV/index.m3u8
 qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/HBO%20MUNDI%20HD%20TV/index.m3u8
 qualidade: HD · 1280x720
+fonte: https://streaming.sattvgo.com.br/HBO_MUNDI_HD/playlist.m3u8
+qualidade: Backup (CatTV Brasil (abertos testados))
 
 canal: HBO Plus
 logo: https://img.faz-o-eli.online/hboplus.png
@@ -1176,6 +1194,8 @@ fonte: https://gvtelecom.satlabscloud.com.br/HBO_POP_HD/index.m3u8?token=RGnYBgq
 qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/HBO%20POP%20HD%20TV/index.m3u8
 qualidade: HD · 1280x720
+fonte: https://streaming.sattvgo.com.br/HBO_POP_HD/playlist.m3u8
+qualidade: Backup (CatTV Brasil (abertos testados))
 
 canal: HBO Signature
 logo: https://mondrian.claro.com.br/channels/inverse/hbo-signature.png
@@ -1194,6 +1214,8 @@ fonte: https://net11.sattvgo.com.br/HBO_SIGNATURE/index.m3u8?token=RGnYBgq1dxRk5
 qualidade: FHD
 fonte: https://eitvplay.appmembers.com.br/event91/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
 qualidade: HD · 1280x720
+fonte: https://streaming.sattvgo.com.br/HBO_SIGNATURE/playlist.m3u8
+qualidade: Backup (CatTV Brasil (abertos testados))
 
 canal: HBO Xtreme
 logo: https://mondrian.claro.com.br/channels/inverse/hbo-xtreme.png
@@ -1220,6 +1242,8 @@ fonte: https://gigalinks.sattvgo.com.br/HBO2/index.m3u8?token=RGnYBgq1dxRk5Eur69
 qualidade: FHD
 fonte: https://live.lixe.net/hls/g3/HBO%202%20HD%2B%20TV/index.m3u8
 qualidade: HD · 1280x720
+fonte: https://streaming.sattvgo.com.br/HBO2/playlist.m3u8
+qualidade: Backup (CatTV Brasil (abertos testados))
 
 canal: HGTV
 logo: https://img.faz-o-eli.online/hgtv.png
@@ -1244,6 +1268,8 @@ fonte: https://live.lixe.net/hls/g3/History%20HD%2B%20TV/index.m3u8
 qualidade: HD · 1280x720
 fonte: http://170.83.16.50/HISTORY/index.m3u8
 qualidade: Backup (CatTV Brasil (abertos testados))
+fonte: https://streaming.sattvgo.com.br/HISTORY_HD/playlist.m3u8
+qualidade: Backup (IPTV-BR Updater (estáveis e blocklist))
 
 canal: History 2
 logo: https://img.faz-o-eli.online/history2.png
@@ -1582,6 +1608,8 @@ fonte: https://eitvplay.appmembers.com.br/event96/index.m3u8?token=jzFQQe9OVYP1y
 qualidade: HD · 1280x720
 fonte: https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8
 qualidade: Backup (CatTV Brasil (abertos testados))
+fonte: https://streaming.sattvgo.com.br/RECORD/playlist.m3u8
+qualidade: Backup (CatTV Brasil (abertos testados))
 
 canal: Record BA Itapoan
 logo: http://jaetv.live/uploads/logo_69ff807b5254b0.29136190.png
@@ -1775,6 +1803,8 @@ qualidade: HD · 1280x720
 fonte: https://live.lixe.net/hls/g3/Rede%20TV!%20HD%2B%20TV/index.m3u8
 qualidade: FHD
 fonte: http://170.83.16.50/REDE_TV/index.m3u8
+qualidade: Backup (CatTV Brasil (abertos testados))
+fonte: https://streaming.sattvgo.com.br/REDE_TV_HD/playlist.m3u8
 qualidade: Backup (CatTV Brasil (abertos testados))
 
 canal: RIT
@@ -3692,11 +3722,6 @@ categoria: TV Aberta
 fonte: https://5f593df7851db.streamlock.net/evangelizar/tv/playlist.m3u8
 qualidade: HD · iptv-org
 
-canal: TV Fronteira (480i)
-categoria: TV Aberta
-fonte: https://tvfronteira.brasilstream.com.br/hls/tvfronteira/index.m3u8
-qualidade: HD · iptv-org
-
 canal: TV Futuro (1080p)
 categoria: TV Aberta
 fonte: https://tv02.zas.media:1936/tvfuturo/tvfuturo/playlist.m3u8
@@ -4497,6 +4522,8 @@ logo: https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/9
 categoria: Esportes
 fonte: http://181.78.197.59:8000/play/a081/index.m3u8
 qualidade: Fonte pública · CatTV Brasil (abertos testados)
+fonte: https://streaming.sattvgo.com.br/ESPN3_HD/playlist.m3u8
+qualidade: Backup (CatTV Brasil (abertos testados))
 
 canal: ESPN 4
 logo: https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png
@@ -4882,3 +4909,30 @@ logo: https://i.ibb.co/F0Tm2WP/2103f4c07b851d64b4c96955765a9a95.png
 categoria: TV Aberta
 fonte: https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8
 qualidade: Fonte pública · CatTV Brasil (abertos testados)
+
+canal: Investigation Discovery
+logo: https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png
+categoria: Documentários
+fonte: https://streaming.sattvgo.com.br/ID_HD/playlist.m3u8
+qualidade: Fonte pública · CatTV Brasil (abertos testados)
+
+canal: TV Globo Sao Paulo
+logo: https://i.imgur.com/OoSUg78.png
+categoria: TV Aberta
+fonte: https://streaming.sattvgo.com.br/GLOBO_HD/playlist.m3u8
+qualidade: Fonte pública · CatTV Brasil (abertos testados)
+
+canal: ESPN 3 HD
+categoria: TV Aberta
+fonte: https://streaming.sattvgo.com.br/ESPN3_HD/playlist.m3u8
+qualidade: Fonte pública · IPTV-BR Updater (estáveis e blocklist)
+
+canal: ESPN 4 HD
+categoria: TV Aberta
+fonte: https://streaming.sattvgo.com.br/ESPN4_HD/playlist.m3u8
+qualidade: Fonte pública · IPTV-BR Updater (estáveis e blocklist)
+
+canal: ESPN HD
+categoria: TV Aberta
+fonte: https://streaming.sattvgo.com.br/ESPN_HD/playlist.m3u8
+qualidade: Fonte pública · IPTV-BR Updater (estáveis e blocklist)
