@@ -821,14 +821,6 @@
 1	12	leg	https://nsrv.classotaku.app/file/classtaku/00_lanc/217287.mp4,21:292861
 1	13	dub	19:253476/1/13
 1	13	leg	https://nsrv.classotaku.app/file/classtaku/00_lanc/217374.mp4
-@Journey With You
-1	1	leg	21:297742
-1	2	leg	21:297743
-1	3	leg	21:298792
-1	4	leg	21:300115
-1	5	leg	21:300116
-1	6	leg	21:300900
-1	7	leg	21:301604
 @Journey With You	2026
 1	1	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/254487.mp4
 1	2	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/254488.mp4
@@ -838,6 +830,14 @@
 1	6	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/303870.mp4
 1	7	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/306522.mp4
 1	8	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/307470.mp4
+@Journey With You
+1	1	leg	21:297742
+1	2	leg	21:297743
+1	3	leg	21:298792
+1	4	leg	21:300115
+1	5	leg	21:300116
+1	6	leg	21:300900
+1	7	leg	21:301604
 @Jovem Davi
 1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2989582.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/212507.mp4
 1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2989583.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/212508.mp4
@@ -2045,8 +2045,8 @@
 1	27	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2821367.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/103939.mp4
 1	28	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2821368.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/103940.mp4
 @Justica Tardia
-1	1	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/247364.mp4
-1	2	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/247365.mp4
+1	1	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/247364.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/316363.mp4
+1	2	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/316364.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/247365.mp4
 1	3	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/247366.mp4
 1	4	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/247367.mp4
 1	5	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/247368.mp4
