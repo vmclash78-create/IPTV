@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-17T11:53:09.121361+00:00",
+  "ultima_atualizacao": "2026-12-17T14:59:59.115921+00:00",
   "total_dominios_desativados": 67,
   "desativados": [
     "146.0.32.89",
@@ -144,8 +144,8 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Plena TV (720p)",
-      "url": "https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8",
+      "canal": "Rede Brasil (720p)",
+      "url": "http://170.84.165.204/REDEBRASIL/index.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-17",
@@ -160,14 +160,6 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Rede Brasil (720p)",
-      "url": "http://170.84.165.204/REDEBRASIL/index.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
-      "data_verificacao": "2026-12-17",
-      "origem": "catalogo/manuais"
-    },
-    {
       "canal": "SBT Kids (1080p) [Geo-blocked]",
       "url": "https://8994803e454548319ffc0775bc04e0c1.mediatailor.us-east-1.amazonaws.com/v1/master/215c0da80606fed29372070168106400a6ca7e1a/SSAI-TVZyn/index.m3u8",
       "motivo": "HTTP 504",
@@ -176,18 +168,18 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "SBT Nacional (576p)",
-      "url": "https://media.cdntvms.com.br/sbt_sat/index.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
-      "data_verificacao": "2026-12-17",
-      "origem": "catalogo/manuais"
-    },
-    {
       "canal": "SESC TV (1080p)",
       "url": "https://slbps-ml-sambatech.akamaized.net/samba-live/2472/7424/8a00fe7cc36ac263b2c3e9324497d5ff/video/93a9920d-1b24-4c5e-a7d2-63d5489f59b5_index.m3u8",
       "motivo": "HTTP 400",
       "status_http": 400,
+      "data_verificacao": "2026-12-17",
+      "origem": "catalogo/manuais"
+    },
+    {
+      "canal": "SBT Nacional (576p)",
+      "url": "https://media.cdntvms.com.br/sbt_sat/index.m3u8",
+      "motivo": "HTTP 404 (Não encontrado)",
+      "status_http": 404,
       "data_verificacao": "2026-12-17",
       "origem": "catalogo/manuais"
     },
@@ -208,8 +200,8 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "TV Arapuan (720p)",
-      "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8",
+      "canal": "TV Brasil (720p)",
+      "url": "http://170.84.165.204/TVBRASIL/index.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-17",
@@ -220,22 +212,6 @@
       "url": "https://jjn5dkk9bd.zoeweb.tv/z404-live/stream/playlist.m3u8",
       "motivo": "HTTP 503",
       "status_http": 503,
-      "data_verificacao": "2026-12-17",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "TV Brasil (720p)",
-      "url": "http://170.84.165.204/TVBRASIL/index.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
-      "data_verificacao": "2026-12-17",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "TV Câmara 2 (1080p) [Not 24/7]",
-      "url": "https://stream3.camara.gov.br/tv2/manifest.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
       "data_verificacao": "2026-12-17",
       "origem": "catalogo/manuais"
     },
@@ -288,16 +264,16 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "TV Sim São Mateus (720p)",
-      "url": "https://5cf4a2c2512a2.streamlock.net/8236/8236/playlist.m3u8",
+      "canal": "TV Sol Comunidade (480p) [Not 24/7]",
+      "url": "http://streaming03.zas.media:1935/tvsol/tvsol/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-17",
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "TV Sol Comunidade (480p) [Not 24/7]",
-      "url": "http://streaming03.zas.media:1935/tvsol/tvsol/playlist.m3u8",
+      "canal": "TV Sim São Mateus (720p)",
+      "url": "https://5cf4a2c2512a2.streamlock.net/8236/8236/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-17",
@@ -440,6 +416,14 @@
       "origem": "catalogo/manuais"
     },
     {
+      "canal": "Rede Vida (576p)",
+      "url": "https://cdn-5.nxplay.com.br/REDE_VIDA/index.m3u8",
+      "motivo": "HTTP 403 (Autenticação/Proibido)",
+      "status_http": 403,
+      "data_verificacao": "2026-12-17",
+      "origem": "catalogo/manuais"
+    },
+    {
       "canal": "RIT TV (720p)",
       "url": "http://170.84.165.204/RIT_TV/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
@@ -488,14 +472,6 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "TV Assembleia Piaui",
-      "url": "https://stmv1.srvstm.com/piaui8071/piaui8071/playlist.m3u8",
-      "motivo": "HTTP 403 (Autenticação/Proibido)",
-      "status_http": 403,
-      "data_verificacao": "2026-12-17",
-      "origem": "catalogo/manuais"
-    },
-    {
       "canal": "Sony Channel (720p)",
       "url": "https://cdn-5.nxplay.com.br/SONY_CHANNEL/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
@@ -504,8 +480,8 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Rede Vida (576p)",
-      "url": "https://cdn-5.nxplay.com.br/REDE_VIDA/index.m3u8",
+      "canal": "TV Assembleia Piaui",
+      "url": "https://stmv1.srvstm.com/piaui8071/piaui8071/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-17",
