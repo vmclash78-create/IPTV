@@ -1,5 +1,5 @@
 # PRISMA TV — LISTA DE CANAIS
-# Atualizado em: 2026-12-17 11:51:39 UTC
+# Atualizado em: 2026-12-18 11:34:05 UTC
 # Auditoria completa: sem /error.txt, sem links mortos, failover ordenado
 # ──────────────────────────────────────────────────────────
 
@@ -298,6 +298,8 @@ logo: https://pixcdn.cfd/stella/img/7CRrBB/logo.webp
 categoria: TV Aberta
 fonte: https://live.lixe.net/hls/g3/BAND%20PORTO%20ALEGRE%20TV/index.m3u8
 qualidade: HD
+fonte: https://streaming.sattvgo.com.br/BAND_RS_HD/playlist.m3u8
+qualidade: Backup (CatTV Brasil (abertos testados))
 
 canal: Band SP
 logo: https://img.faz-o-eli.online/band.png
@@ -518,6 +520,8 @@ fonte: https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8
 qualidade: Backup (Nexonic Verified BR)
 fonte: https://cdn-aovivo-atualplay.nxtv.com.br/CNN_BRASIL/index.m3u8
 qualidade: Backup (Nexonic Verified BR)
+fonte: https://cdn-6.nxplay.com.br/CNN_BRASIL/index.m3u8
+qualidade: Backup (CatTV Brasil (abertos testados))
 
 canal: CNN International
 logo: https://pixcdn.cfd/stella/img/xmvDhP/logo.png
@@ -732,6 +736,8 @@ fonte: https://live.lixe.net/hls/g6/Fashion%20TV%20TV/index.m3u8
 qualidade: HD
 fonte: https://eitvplay.appmembers.com.br/event52/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
 qualidade: HD · 1280x720
+fonte: https://streaming.sattvgo.com.br/FASHION_TV_HD/playlist.m3u8
+qualidade: Backup (CatTV Brasil (abertos testados))
 
 canal: Film & Arts
 logo: https://pixcdn.cfd/stella/img/S3wHZE/logo.png
@@ -4480,6 +4486,8 @@ logo: https://static.wikia.nocookie.net/bravopedia/images/c/c7/Tooncast_%28green
 categoria: Brazil
 fonte: https://stmv7.voxtvhd.com.br/fabio4925/fabio4925/playlist.m3u8
 qualidade: Fonte pública · Nexonic Verified BR
+fonte: https://srv2.zcast.com.br/guilherme3439/guilherme3439/playlist.m3u8
+qualidade: Backup (Nexonic Verified BR)
 
 canal: AWTV
 logo: https://i.imgur.com/2tdMyef.png
@@ -4652,6 +4660,8 @@ logo: https://i.imgur.com/OaM9hkH.png
 categoria: TV Aberta
 fonte: http://170.83.16.50/CANCAO_NOVA/index.m3u8
 qualidade: Fonte pública · CatTV Brasil (abertos testados)
+fonte: https://streaming.sattvgo.com.br/CANCAO_NOVA_HD/playlist.m3u8
+qualidade: Backup (IPTV-BR Updater (estáveis e blocklist))
 
 canal: TV Cidade Verde Cuiaba
 logo: https://i.imgur.com/e67h04h.png
@@ -4967,3 +4977,9 @@ canal: Animal Planet HD
 categoria: TV Aberta
 fonte: https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8
 qualidade: Fonte pública · IPTV-BR Updater (estáveis e blocklist)
+
+canal: RecordTV Sao Paulo
+logo: https://upload.wikimedia.org/wikipedia/pt/thumb/1/10/Logotipo_da_Record.png/960px-Logotipo_da_Record.png
+categoria: Brazil
+fonte: https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
