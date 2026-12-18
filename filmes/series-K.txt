@@ -2,7 +2,6 @@ K-Everything: A CNN Original Series		0	4
 K-ON!		0	32
 KAIJU GIRL CARAMELISE	2026	0	24
 KAMITSUBAKI CITY UNDER CONSTRUCTION		0	7
-KAOS		0	8
 KAOS	2024	0	8
 KAWAGOE BOYS SING -Now or Never-		0	11
 KEVIN CAN FK HIMSELF		0	8
@@ -25,12 +24,10 @@ Kaguya-sama: Love Is War		0	24
 Kaiba		0	12
 Kaibutsu Oujo		0	25
 Kaiji		0	26
-Kaiju No. 8		0	69
-Kaiju No. 8	2024	0	23
+Kaiju No. 8	2024	0	69
 Kaina of the Great Snow Sea		0	11
 Kakegurui		0	40
 Kakegurui Twin		0	12
-Kakegurui: Bet		0	10
 Kakegurui: Bet	2025	0	10
 Kakkou no Iinazuke		0	24
 Kakumeiki Valvrave		0	12
@@ -55,7 +52,7 @@ Kamisama no Memochou		0	12
 Kamp Koral: Bob Esponja, Primeiros Anos!		0	6
 Kampfer		0	11
 Kanojo ga Flag o Oraretara		0	13
-Kanojo, Okarishimasu		0	56
+Kanojo, Okarishimasu		0	102
 Kanokon		0	12
 Kanon		0	24
 Kantai Collection: KanColle		0	9
@@ -68,7 +65,6 @@ Katana Maidens ~ Toji No Miko		0	24
 Katanagatari		0	10
 Katekyo Hitman REBORN!		0	50
 Katla	2021	0	8
-Katrina: Depois da Tempestade		0	3
 Katrina: Depois da Tempestade	2025	0	3
 Katsugeki TOUKEN RANBU		0	11
 Katy Keene		0	13
@@ -77,7 +73,6 @@ Kawaii dake ja Nai Shikimori-san		0	24
 Kaya chan Isnt Scary		0	5
 Kaze No Stigma		0	24
 Kaçış: Fuga Terrorista	2022	0	8
-Kaçış: Fuga Terrorista		0	8
 Kdabra	2009	0	33
 Keep Your Hands Off Eizouken!		0	12
 Keijo!!!!!!!!		0	12
@@ -86,7 +81,6 @@ Kelp: o Unicórnio-do-Mar	2023	0	39
 Kemono Jihen		0	12
 Kemono Michi: Rise Up		0	8
 Ken e Barbie: O Casal Assassino		0	4
-Kenan		0	10
 Kenan	2021	0	23
 Kenan e Kel		0	61
 Kengan Ashura	2019	0	87
@@ -96,11 +90,9 @@ Kentaro Hiyama: O Homem que Engravidou		0	8
 Kenzo Kitakata SUIKODEN	2026	0	6
 Kevin		0	8
 Kevin Pode Esperar		0	48
-Kevin Spacey: A História Não Contada		0	2
 Kevin Spacey: A História Não Contada	2024	0	2
 Key & Peele	2012	0	18
-Khemjira	2025	0	12
-Khemjira		0	12
+Khemjira	2025	0	24
 Kiba		0	51
 Kick Buttowski: Um Projeto de Dublê		0	52
 Kick Kick Kick Kick		0	12
@@ -109,6 +101,8 @@ Kid vs. Kat		0	26
 Kiddie Kai: O Universo das Artes Marciais		0	6
 Kidding	2018	0	20
 Kidou Senshi Gundam AGE		0	97
+Kidou Senshi Zeta Gundam		0	26
+Kids on the Slope		0	12
 Kiff		0	58
 KiiYii	2017	0	4
 Kill Jackie: Acerto de Contas	2026	0	8
@@ -121,22 +115,19 @@ Killjoys	2015	0	20
 Kim Possible	2002	0	86
 Kimberley: O Oeste Selvagem da Austrália		0	3
 Kimi Ga Aruji De Shitsuji Ga Ore De		0	13
+Kimi wa Houkago Insomnia		0	13
+KimiKiss Pure Rouge		0	23
+Kin		0	16
+Kindaichi: O Jovem Detetive	2022	0	10
+Kindred: Segredos e Raízes	2022	0	8
+King of Boys- The Return of the King		0	7
 Kinokoinu Mushroom Pup		0	11
 Kirakira Precure A La Mode		0	19
 Kochouki: Wakaki Nobunaga		0	8
 Koro Sensei Quest!		0	12
 Kusunokis Garden of Gods		0	2
-Kimi wa Houkago Insomnia		1	13
-KimiKiss Pure Rouge		1	23
-Kin		1	16
-Kindaichi: O Jovem Detetive		1	10
-Kindaichi: O Jovem Detetive	2022	1	10
-Kindred: Segredos e Raízes		1	8
-Kindred: Segredos e Raízes	2022	1	8
-King of Boys- The Return of the King		1	7
 King's Raid: Ishi wo Tsugumono-tachi		1	26
-Kingdom		1	167
-Kingdom	2007	1	12
+Kingdom	2007	1	167
 KinnPorsche		1	14
 Kino's Journey		1	12
 Kipo e os Animonstros	2020	1	10
@@ -162,7 +153,6 @@ Knightfall: A Guerra do Santo Graal		1	18
 Knights of Sidonia		1	18
 Knot	2026	1	7
 Knuckles	2024	1	6
-Koala Man		1	8
 Koala Man	2023	1	8
 Kobato.		1	24
 Kodomo No Jikan		1	12
@@ -176,7 +166,7 @@ Komi Can't Communicate		1	47
 Komi San Wa Comyushou Desu		1	60
 Komori-san Wa Kotowarenai!		1	12
 Kono Minikuku Mo Utsukushii Sekai		1	12
-Konosuba As Bencaos De Deus Neste Mundo Maravilhoso Dublado		1	37
+Konosuba As Bencaos De Deus Neste Mundo Maravilhoso Dublado		1	33
 Konosuba As Bencaos de Deus Neste Mundo Maravilhoso		1	33
 Konosuba Uma Explosao Neste Mundo Maravilhoso		1	12
 Kore wa Zombie Desu ka?		1	12
@@ -189,7 +179,6 @@ Krypto, o Supercão		1	26
 Krypton	2018	1	30
 Kubanacan		1	354
 Kubo Won't Let Me Be Invisible		1	11
-Kubra		1	16
 Kujima Why Sing When You Can Warble		1	1
 Kujira no Kora - Filhos das Baleias		1	9
 Kulipari: O Exército de Sapos		1	13
@@ -197,8 +186,7 @@ Kuma - A Segunda Esposa		1	199
 Kuma Kuma Kuma Bear		1	13
 Kuma Miko		1	12
 Kun por Agüero		1	4
-Kung Fu		1	36
-Kung Fu	1972	1	15
+Kung Fu	1972	1	36
 Kung Fu Panda: Lendas do Dragão Guerreiro	2011	1	80
 Kung Fu Panda: O Cavaleiro Dragão		1	42
 Kung Fu Wa!		1	49
@@ -210,9 +198,8 @@ Kurokami the Animation		1	23
 Kuroko's Basketball		1	88
 Kuromukuro		1	18
 Kurt Seyit ve Şura		1	20
-Kurukshetra A Grande Guerra de Mahabharata		1	18
-Kurukshetra: A Grande Guerra de Mahabharata	2025	1	9
-Kurulus Orhan		1	25
+Kurukshetra: A Grande Guerra de Mahabharata	2025	1	18
+Kurulus Orhan		1	24
 Kuruluş Osman	2019	1	55
 Kururi Whos in Love with me		1	11
 Kusunoki's Garden of Gods		1	2
@@ -225,4 +212,5 @@ Kyoukai no Rinne		1	25
 Kyouryuu Shoujo Gauko	2019	1	39
 Kyousou Giga		1	5
 Kyuukyoku Shinka Shita Full Dive RPG ga Genjitsu yori mo Kusogee Dattara		1	12
-Kübra	2024	1	8
+Kübra	2024	1	16
+パパとKISS IN THE DARK		1	4

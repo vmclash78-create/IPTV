@@ -1,97 +1,78 @@
 C. B. Strike		0	21
 C.H.U.E.C.O		0	25
-CIA	2026	0	16
+CIA	2026	0	18
 CITY THE ANIMATION	2025	0	26
-COBRA		0	12
 CODE GEASS: Rozé da Reconquista		0	10
 CONMEBOL Libertadores 2026: A Glória Eterna	2026	0	4
-CSI Cyber		0	31
 CSI Miami: Casos Reais		0	10
 CSI: Cyber	2015	0	31
 CSI: Investigação Criminal	2000	0	377
 CSI: Miami	2002	0	232
-CSI: Nova York		0	197
-CSI: Nova York	2004	0	196
+CSI: Nova York	2004	0	197
 CSI: Vegas	2021	0	82
 Cabanas: Histórias Especiais		0	21
-Cabeça Quente		0	8
 Cabeça Quente	2022	0	8
 Cabo do Medo	2026	0	10
 Cabo: Amor e Desejo		0	85
-Cabocla		0	167
-Cabocla	2004	0	167
-Caca Tempestades		0	4
+Cabocla	2004	0	234
 Cacador de Marajas		0	7
 Cacadores de Dinossauros		0	14
 Cacau - Cacau		0	142
 Cachorrinhos do Outro Mundo		0	10
 Cachorro. Vai!		0	26
 Cachorros Grandes		0	8
-Cada Minuto Conta		0	10
 Cada Minuto Conta	2024	0	10
 Cadê Meu Avião		0	4
 Cafe com Chef		0	5
 Café Minamdang		0	18
-Café com Aroma de Mulher		0	170
-Café com Aroma de Mulher	1994	0	90
+Café com Aroma de Mulher	1994	0	170
 Café do Príncipe		0	17
 Café, Almoço e Jantar	2019	0	4
 Caillou		0	13
-Cair Em Tentação		0	103
-Cair em Tentação	2017	0	103
+Cair em Tentação	2017	0	106
 Caixa de Jogos		0	39
 Cake Boss		0	89
 Cala a Boca e Assiste Isso		0	3
 Calabasas Confidential		0	16
-Caleidoscópio		0	9
 Caleidoscópio	2023	0	9
 Califado		0	8
 Californication	2007	0	84
-Califórnia em Chamas		0	6
-Califórnia em Chamas	2021	0	6
+Califórnia em Chamas	2021	0	12
 Caligula		0	8
 Call DiCaprio		0	1
 Call Me Alpha		0	77
 Call Me By No Name		0	7
 Call Me Kat	2021	0	66
 Calls	2021	0	9
-Cama de Gato		0	161
-Cama de Gato	2009	0	161
+Cama de Gato	2009	0	222
 Camaleoes		0	135
 Cambalacho	1986	0	178
 Camden		0	4
-Camera Entre Balas		0	8
 Camila	1998	0	90
 Caminantes: A Trilha do Medo		0	7
 Caminhando Sobre Gelo Fino		0	12
 Caminho das Índias		0	283
 Caminhos dos Orixas		0	16
-Campeões do Barbecue	2020	0	16
-Campeões do Barbecue		0	24
+Campeões do Barbecue	2020	0	24
 Campeões do Sendokai		0	52
 Campfire Cooking in Another World with My Absurd Skill		0	72
 Campione! Matsurowanu Kamigami to Kamigoroshi no Maou		0	11
-Campus Drivers		0	6
 Campus Drivers	2026	0	6
 Can You Hear My Heart		0	16
 Can a Boy-Girl Friendship Survive?	2025	0	12
-Canaan		0	27
-Canadá Shore		0	10
-Canadá Shore	2026	0	8
-Canavial de Paixões		0	116
-Canavial de Paixões	1996	0	96
+Canaan		0	13
+Canadá Shore	2026	0	10
+Canavial de Paixões	1996	0	116
 Cancao de Verao - Yaz Sarkisi		0	9
 Cancoes da Noite		0	13
 Cancoes de Halloween do Mickey e da Minnie		0	3
 Candice Renoir		0	89
-Candy		0	8
-Candy	2026	0	8
+Candy	2026	0	16
 Candy Caries		0	2
 Candy Color Paradox		0	8
 Candy Cruz		0	10
 Candy: Uma História de Paixão e Crime		0	5
 Canevim		0	14
-Cangaço Novo		0	15
 Cangaço Novo	2023	0	15
 Canibal	2022	0	15
 Canis familiaris		0	30
@@ -102,7 +83,6 @@ Canto ao Tempo		0	5
 Canção de Amor no Inverno	2024	0	36
 Capadocia		0	39
 Capitao Tsubasa		0	52
-Capitães		0	8
 Capitães	2022	0	8
 Capitães da América		0	8
 Capitães do Mundo		0	6
@@ -110,60 +90,49 @@ Capitão Fall	2023	0	10
 Capitão Harlock		0	38
 Capitão Laserhawk: Remix Blood Dragon		0	6
 Capitão Planeta	1990	0	30
-Capoeiras		0	6
 Capoeiras	2025	0	6
 Caprica		0	18
 Captain Fantastic		0	3
 Captain Tsubasa	2018	0	182
 Captivated		0	4
-Captive: Histórias sobre Reféns		0	8
 Captive: Histórias sobre Reféns	2016	0	8
+Capture Lover		0	10
+Cara & Coroa	1995	0	144
+Cara E Coroa		0	210
+Cara Gente Branca		0	40
+Cara a Cara - Yuz Yuze		0	9
+Cara e Coragem		0	294
+Carandiru: Outras Histórias	2005	0	9
+Carangas Absurdas		0	6
+Carangas x Carrões		0	8
+Caras	2023	0	18
+Caras & Bocas	2009	0	362
+Caravana das Drags	2023	0	9
+Carcereiros	2017	0	33
+Cardcaptor Sakura		0	105
+Cardcaptor Sakura / Sakura Card Captors: Clear Card	1998	0	105
+Cardfight Vanguard overDress		0	98
+Cardinal		0	24
+Careta e Mutreta	1977	0	7
+Carga Explosiva: A Série	2013	0	24
+Carga Pesada	2003	0	64
+Carinha de Anjo	2016	0	705
+Carlinhos Brown em Meia Lua Inteira		0	4
 Chuuzenji-sensei Mononoke Kougiroku: Sensei ga Nazo wo Hodoite Shimau kara.		0	11
 Com Pocoes Eu Me Garanto		0	12
 Cronicas da Deusa Gato		0	13
 Cutie Honey		0	9
-Capture Lover		1	10
-Cara & Coroa	1995	1	144
-Cara E Coroa		1	210
-Cara Gente Branca		1	40
-Cara a Cara - Yuz Yuze		1	9
-Cara e Coragem		1	294
-Carandiru: Outras Histórias	2005	1	9
-Carangas Absurdas		1	6
-Carangas x Carrões		1	8
-Caras		1	18
-Caras	2023	1	12
-Caras & Bocas		1	230
-Caras & Bocas	2009	1	232
-Caravana das Drags		1	9
-Caravana das Drags	2023	1	9
-Carcereiros	2017	1	33
-Cardcaptor Sakura		1	105
-Cardcaptor Sakura / Sakura Card Captors: Clear Card	1998	1	105
-Cardfight Vanguard overDress		1	98
-Cardinal		1	24
-Careta e Mutreta	1977	1	7
-Carga Explosiva: A Série		1	24
-Carga Explosiva: A Série	2013	1	24
-Carga Pesada		1	64
-Carga Pesada	2003	1	64
-Carinha de Anjo		1	403
-Carinha de Anjo	2016	1	402
-Carissima		1	10
-Carlinhos Brown em Meia Lua Inteira		1	4
 Carlo		1	13
 Carlos Alcaraz: Do Meu Jeito		1	3
 Carma		1	6
 Carmen Sandiego	2019	1	32
 Carnaval RJ		1	12
-Carnaval SP		1	14
+Carnaval SP	2023	1	14
 Carnaval da Sabrina		1	26
-Carniceiros		1	5
 Carniceiros	2024	1	5
-Carnival Phantasm		1	13
+Carnival Phantasm		1	12
 Carnival Row	2019	1	18
 Carnivàle		1	24
-Carol e o Fim do Mundo		1	10
 Carol e o Fim do Mundo	2023	1	10
 Carole e Tuesday		1	19
 Caroline Flack A Busca Pela Verdade		1	2
@@ -177,13 +146,10 @@ Carros na Estrada	2022	1	9
 Carros Únicos		1	12
 Carrossel		1	520
 Carrossel [139400]		1	26
-Carrossel [46150]		1	310
 Carta ao Rei		1	6
 Cartas Para Eva		1	5
-Cartas do Passado		1	8
 Cartas do Passado	2025	1	8
 Cartas na Manga: A Série		1	4
-Cartel Crew		1	10
 Cartel Crew	2019	1	10
 Carter		1	20
 Cartões-postais	2024	1	6
@@ -193,7 +159,7 @@ Casa Fantasma Hospedeiro Fantasma		1	8
 Casa Feia Nunca Mais!		1	11
 Casa Kalimann		1	13
 Casa das Facas: A Batalha		1	8
-Casa de Davi	2025	1	32
+Casa de Davi	2025	1	16
 Casa de Estudante - Ogrenci Evi - Student House		1	10
 Casa de Mentiras		1	12
 Casa de Papel - Kağıt Ev		1	8
@@ -201,128 +167,99 @@ Casa do Patrão		1	80
 Casa em Obra: Do Pesadelo ao Sonho		1	8
 Casa em Ordem com Cas Aarssen		1	4
 Casada, mas		1	12
-Casadas e Caçadoras		1	16
 Casadas e Caçadoras	2025	1	16
 Casados		1	24
-Casados com o Inimigo		1	12
-Casados com o Inimigo	2023	1	6
-Casais em Terapia		1	8
+Casados com o Inimigo	2023	1	12
 Casais em Terapia	2026	1	8
 Casamento Arranjado		1	10
 Casamento Impossível		1	12
-Casamento as Cegas Franca		1	10
-Casamento as Cegas Italia		1	10
-Casamento as Cegas Polonia		1	5
-Casamento as Cegas Suecia		1	32
 Casamento e Divórcio		1	32
-Casamento sem Filtro		1	6
 Casamento sem Filtro	2021	1	6
 Casamento à Indiana	2020	1	24
 Casamento à Moda Judaica		1	8
-Casamento às Cegas		1	129
-Casamento às Cegas	2020	1	141
-Casamento às Cegas: Alemanha		1	20
-Casamento às Cegas: Alemanha	2025	1	10
-Casamento às Cegas: Argentina		1	15
-Casamento às Cegas: Argentina	2024	1	11
+Casamento às Cegas	2020	1	133
+Casamento às Cegas: Alemanha	2025	1	20
+Casamento às Cegas: Argentina	2024	1	15
 Casamento às Cegas: Brasil	2021	1	56
 Casamento às Cegas: França	2025	1	10
-Casamento às Cegas: Habibi		1	10
-Casamento às Cegas: Habibi	2024	1	19
+Casamento às Cegas: Habibi	2024	1	10
 Casamento às Cegas: Itália	2025	1	10
 Casamento às Cegas: Japão	2022	1	11
 Casamento às Cegas: México	2024	1	11
-Casamento às Cegas: Países Baixos		1	9
 Casamento às Cegas: Países Baixos	2026	1	10
 Casamento às Cegas: Polônia	2026	1	11
 Casamento às Cegas: Reino Unido	2024	1	36
-Casamento às Cegas: Suécia	2024	1	20
-Casamento às Cegas: África do Sul	2026	1	6
-Casamento às Cegas: África do Sul		1	8
+Casamento às Cegas: Suécia	2024	1	32
+Casamento às Cegas: África do Sul	2026	1	8
 Casar com VOCÊ		1	10
-Casar com um Assassino		1	3
 Casar com um Assassino	2026	1	3
-Casas Estranhas		2	20
-Casas Muito Loucas		2	9
-Casas Sobre Rodas		2	8
-Casas na Árvore		2	93
-Case		2	80
-Case X Decoded	2026	2	7
-Case-se com Ele no Lugar Dela		2	24
-Casey Anthony Where the Truth Lies		2	3
-Cashero		2	8
-Caso Arquivado: Os Assassinatos do Tylenol		2	3
-Caso Arquivado: Os Assassinatos do Tylenol	2025	2	3
-Caso Arquivado: Quem Matou JonBenét Ramsey		2	3
-Caso Arquivado: Quem Matou JonBenét Ramsey	2024	2	3
-Caso Henry Borel: A Marca da Maldade	2026	2	4
-Caso Jean Charles: Um Brasileiro Morto por Engano		2	4
-Caso Jean Charles: Um Brasileiro Morto por Engano	2025	2	4
-Caso Roswell: O Veredito Final		2	6
-Casos Arquivados Mortes no Velho Oeste		2	6
-Casos Arquivados: Os Assassinatos de Rifkin		2	2
-Casos Bizarros		2	9
-Casos Chocantes da História		2	8
-Cassandra	2025	2	6
-Casseta & Planeta, Urgente!		2	1
-Casshern Sins		2	25
-Castelo Ra Tim Bum		2	91
-Castle		2	173
-Castle Rock	2018	2	20
-Castlevania	2017	2	64
-Castlevania: Noturno		2	16
-Castlevania: Noturno	2023	2	16
-Casual		2	10
-Casão- Num Jogo Sem Regras		2	4
-Cat e Keet		2	78
-Cat's Eye	2025	2	24
-CatDog	1998	2	41
-Catalendas		2	86
-Catarina A Grande		2	4
-Catch Me at the Ballpark!		2	12
-Catedrais		2	6
-Catfish Brasil		2	22
-Catfish Brasil	2016	2	22
-Catfish UK		2	4
-Catfish UK	2021	2	4
-Catherine the Great		2	4
-Cats Eye		2	12
-Cats Eyes		2	8
-Catálogo		2	8
-Catástrofes da Engenharia		2	6
-Catástrofes da Engenharia	2021	2	5
-Cautiva por amor		2	70
-Cavaleiro da Lua		2	6
-Cavalos e Carrascos		2	4
-Caverna do Dragão	1983	2	53
-Cazalbe O Herdeiro da Graca		2	5
-Caça aos Famosos com Bear Grylls		2	8
-Caça aos Famosos com Bear Grylls	2025	2	8
-Caça às Nozes com Tico e Teco	2017	2	18
-Caça-Tempestades	2025	2	4
+Casas Estranhas		1	20
+Casas Muito Loucas		1	9
+Casas Sobre Rodas		1	8
+Casas na Árvore		1	93
+Case		1	80
+Case X Decoded	2026	1	7
+Case-se com Ele no Lugar Dela		1	24
+Casey Anthony Where the Truth Lies		1	3
+Cashero		1	8
+Caso Arquivado: Os Assassinatos do Tylenol	2025	1	3
+Caso Arquivado: Quem Matou JonBenét Ramsey	2024	1	3
+Caso Henry Borel: A Marca da Maldade	2026	1	4
+Caso Jean Charles: Um Brasileiro Morto por Engano	2025	1	4
+Caso Roswell: O Veredito Final		1	6
+Casos Arquivados Mortes no Velho Oeste		1	6
+Casos Arquivados: Os Assassinatos de Rifkin		1	2
+Casos Bizarros		1	9
+Casos Chocantes da História		1	8
+Cassandra	2025	1	6
+Casshern Sins		1	24
+Castelo Ra Tim Bum		1	91
+Castle		1	173
+Castle Rock	2018	1	20
+Castlevania	2017	1	64
+Castlevania: Noturno	2023	1	16
+Casual		1	10
+Casão- Num Jogo Sem Regras		1	4
+Cat e Keet		1	78
+Cat's Eye	2025	1	24
+CatDog	1998	1	41
+Catalendas		1	86
+Catarina A Grande		1	4
+Catch Me at the Ballpark!		1	12
+Catedrais		1	6
+Catfish Brasil	2016	1	22
+Catfish UK	2021	1	4
+Catherine the Great		1	4
+Cats Eye	2025	1	12
+Cats Eyes		1	8
+Catálogo		1	8
+Catástrofes da Engenharia	2021	1	6
+Cautiva por amor		1	70
+Cavaleiro da Lua		1	6
+Cavalos e Carrascos		1	4
+Caverna do Dragão	1983	1	53
+Cazalbe O Herdeiro da Graca		1	5
+Caça aos Famosos com Bear Grylls	2025	1	8
+Caça às Nozes com Tico e Teco	2017	1	18
+Caça-Tempestades	2025	1	1
 Caçador de Demônios	2025	2	8
 Caçadora de Relíquias		2	66
 Caçadoras de Recompensas		2	10
-Caçadores		2	19
-Caçadores	2020	2	17
+Caçadores	2020	2	19
 Caçadores da Verdade		2	2
 Caçadores de Bugs	2020	2	19
-Caçadores de Demônios		2	44
-Caçadores de Demônios	2020	2	28
+Caçadores de Demônios	2020	2	44
 Caçadores de Ditadores		2	6
 Caçadores de Fantasmas		2	29
-Caçadores de Fugitivos		2	9
-Caçadores de Fugitivos	2025	2	8
+Caçadores de Fugitivos	2025	2	9
 Caçadores de Naufrágios Austrália		2	6
-Caçadores de Pítons		2	14
-Caçadores de Pítons	2019	2	14
+Caçadores de Pítons	2019	2	22
 Caçadores de Relíquias	2010	2	38
 Caçadores de Tempestades		2	5
 Caçadores de Trolls	2016	2	77
 Caçadores de Veneno		2	6
 Caçando Hitler	2015	2	9
 Cecilia		2	8
-Cela 211		2	6
 Cela 211	2025	2	6
 Celebridade		2	341
 Celebridades à Prova de Tudo		2	13
@@ -333,674 +270,558 @@ Cells at Work!		2	13
 Celtics City		2	9
 Cem Anos de Solidão	2024	2	16
 Cemiterio - Mezarlik		2	12
-Cemitério		2	20
 Cemitério	2022	2	20
 Cemitério de Animais: Assassinatos e Assombração		2	1
 Cena do Crime – Assassinatos na Alemanha	2024	2	6
-Cena do Crime: Arquivos Confidenciais		2	14
-Cena do Crime: Arquivos Confidenciais	2022	2	10
+Cena do Crime: Arquivos Confidenciais	2022	2	14
 Cena do Crime: Mistério e Morte no Hotel Cecil		2	4
 Cena do Crime: O Campo da Morte no Texas		2	3
-Cenas de Amor		2	9
+Cenas de Amor		2	8
 Cenas de um Casamento		2	5
-Cenas de um Crime		2	8
-Cenas de um Crime	2025	2	2
+Cenas de um Crime	2025	2	8
 Central Park		2	39
 Central de Bicos		2	40
 Cerberus		2	11
 Cerco ao Palácio		2	8
 Cesar Millan: Melhores Humanos, Melhores Cachorros	2021	2	22
-Cestvs: The Roman Fighter		2	12
+Cestvs: The Roman Fighter		2	11
 Chacrinha - A Minissérie		2	4
 Chad		2	8
 Chad Powers: O Quarterback	2025	2	12
 Chai Chai		2	78
-Chaika -The Coffin Princess-		2	1
 Chainsaw Man	2022	2	24
 Chainsmoker Cat	2026	2	24
 Challenger: Voo Final		2	4
-Chamadas Criminosas		2	16
 Chamadas Criminosas	2021	2	16
-Chamas da Vida		2	253
-Chamas da Vida	2008	3	253
-Chamas do Desejo - Cancao da Vida - Hayat Sarkisi		3	57
-Chamas do Destino		3	118
-Chame a Parteira		3	51
-Chame a Parteira	2012	3	43
-Champignon Witch		3	16
-Champion		3	8
-Champions		3	10
-Chana e nadini - Chana e nadini		3	42
-Channel Zero	2016	3	18
-Chantel e Pedro em Família		3	18
-Chaos Dragon		3	24
-Chaos;Head		3	12
-Chaotic	2006	3	74
-Chapolin Colorado		3	251
-Chapolin Colorado	1973	3	249
-Chapolin e Os Colorados	2026	3	10
-Charles: O Novo Rei		3	2
-Charles: O Novo Rei	2022	3	2
-Charlie Brown - Os Viajantes Mayflower		3	6
-Charlie e Lola		3	12
-Charlotte	2015	3	13
-Charmed: Jovens Bruxas		3	178
-Charmed: Nova Geração	2018	3	72
-Chaves		3	280
-Chaves	1973	3	221
-Chaves Em Desenho Animado	2006	3	135
-Cheaters: Amor e Traição		3	6
-Cheating Craft		3	24
-Check In to You	2026	3	6
-Cheers Aquele Bar		3	46
-Cheese In the Trap		3	16
-Chef 5 Estrelas		3	6
-Chef Alex Contra Todos		3	13
-Chef Kath Fang: Legado de Família		3	6
-Chef Kath Fang: Legado de Família	2022	3	6
-Chef de Alto Nível		3	34
-Chef de Alto Nível	2025	3	12
-Chef's Table		3	34
-Chef's Table- Pizza		3	6
-Chefe da Casa		3	7
-Chefe da Casa	2024	3	7
-Chefe de Guerra	2025	3	13
-Chefs - A Nova Geração	2025	3	8
-Chefs Em Treinamento		3	14
-Chefs Sob Pressão		3	8
-Chefs Sob Pressão	2023	3	8
-Chefs Table		3	30
-Chefs Table Lendas		3	4
-Chefs Table Macarrao		3	4
-Chefs de Alto Nível com Gordon Ramsay		3	63
-Chefs de Alto Nível com Gordon Ramsay	2022	3	11
-Chefs de Alto Nível com Gordon Ramsay: Reino Unido		3	8
-Chefs invasores o combate		3	4
-Chega Mais		3	6
-Chega de Bagunca com Stacey Solomon		3	7
-Chegou a Hora da Verdade!		3	50
-Cheias de Charme		3	143
-Cheias de Charme	2012	3	143
-Chernobyl	2019	3	5
-Cherry Blossoms After Winter		3	8
-Cherry Magic! Thirty Years of Virginity Can Make You a Wizard?!		3	11
-Chesapeake Shores		3	56
-Chespirito: Sem Querer Querendo	2025	3	8
-Cheyenne		3	19
-ChiaroScuro		3	8
-ChiaroScuro	2026	3	8
-Chibi Tiny Tales	2020	3	16
-Chibiverso		3	4
-Chica Vampiro		3	140
-Chicago Fire: Heróis Contra o Fogo		3	298
-Chicago Fire: Heróis Contra o Fogo	2012	3	298
-Chicago Justice: A Serviço da Lei		3	13
-Chicago Justice: A Serviço da Lei	2017	3	13
-Chicago Med: Atendimento de Emergência		3	222
-Chicago Med: Atendimento de Emergência	2015	3	221
-Chicago P.D.: Distrito 21	2014	3	270
-Chicken Nugget		3	10
-Chicken Nugget	2024	3	10
-Chico Anysio Um Homem a Procura de Um Personagem		3	5
-Chico Xavier- A Série		3	6
-Chihayafuru		3	71
-Chihayafuru: Ciclo Completo		3	3
-Chilean Mine Rescue: Race Against Time		3	3
+Chamas da Vida	2008	2	406
+Chamas do Desejo - Cancao da Vida - Hayat Sarkisi		2	57
+Chamas do Destino		2	36
+Chame a Parteira	2012	2	51
+Champignon Witch		2	16
+Champion		2	8
+Champions		2	10
+Chana e nadini - Chana e nadini		2	42
+Channel Zero	2016	2	18
+Chantel e Pedro em Família		2	18
+Chaos Dragon		2	12
+Chaos;Head		2	12
+Chaotic	2006	2	74
+Chapolin Colorado	1973	2	251
+Chapolin e Os Colorados	2026	2	10
+Charles: O Novo Rei	2022	2	2
+Charlie Brown - Os Viajantes Mayflower		2	6
+Charlie e Lola		2	12
+Charlotte	2015	2	13
+Charmed: Jovens Bruxas		2	178
+Charmed: Nova Geração	2018	2	72
+Chaves	1973	2	280
+Chaves Em Desenho Animado	2006	2	135
+Cheaters: Amor e Traição		2	6
+Cheating Craft		2	12
+Check In to You	2026	2	6
+Cheers Aquele Bar		2	46
+Cheese In the Trap		2	16
+Chef 5 Estrelas		2	6
+Chef Alex Contra Todos		2	13
+Chef Kath Fang: Legado de Família	2022	2	6
+Chef de Alto Nível	2025	2	26
+Chef's Table		2	34
+Chef's Table- Pizza		2	6
+Chefe da Casa	2024	2	7
+Chefe de Guerra	2025	2	13
+Chefs - A Nova Geração	2025	2	8
+Chefs Em Treinamento		2	14
+Chefs Sob Pressão	2023	2	8
+Chefs Table		2	30
+Chefs Table Lendas		2	4
+Chefs Table Macarrao		2	4
+Chefs de Alto Nível com Gordon Ramsay	2022	2	63
+Chefs de Alto Nível com Gordon Ramsay: Reino Unido		2	8
+Chefs invasores o combate		2	4
+Chega Mais		2	6
+Chega de Bagunca com Stacey Solomon		2	7
+Chegou a Hora da Verdade!		2	50
+Cheias de Charme	2012	2	186
+Chernobyl	2019	2	5
+Cherry Blossoms After Winter		2	8
+Cherry Magic! Thirty Years of Virginity Can Make You a Wizard?!		2	11
+Chesapeake Shores		2	56
+Chespirito: Sem Querer Querendo	2025	2	8
+Cheyenne		2	19
+ChiaroScuro	2026	2	8
+Chibi Tiny Tales	2020	2	16
+Chibiverso		2	4
+Chica Vampiro		2	140
+Chicago Fire: Heróis Contra o Fogo	2012	2	296
+Chicago Justice: A Serviço da Lei	2017	2	13
+Chicago Med: Atendimento de Emergência	2015	2	220
+Chicago P.D.: Distrito 21	2014	2	270
+Chicken Nugget	2024	2	10
+Chico Anysio Um Homem a Procura de Um Personagem		2	5
+Chico Xavier- A Série		2	6
+Chihayafuru		2	71
+Chihayafuru: Ciclo Completo		2	3
+Chilean Mine Rescue: Race Against Time		2	3
 Chillin in Another World with Level 2 Super Cheat Powers		3	24
 Chillin' in My 30s after Getting Fired from the Demon King's Army		3	11
 Chimp Crazy		3	4
-Chios School Road		3	12
 Chip & Joanna: No Caminho do Sucesso		3	13
-Chip e Potato		3	10
 Chip e Potato	2018	3	10
 Chiquinha Gonzaga		3	38
-Chiquititas		3	545
-Chiquititas	2013	3	545
-Chiquititas [26440]		3	655
+Chiquititas	2013	3	990
 Chiruran Shinsengumi Requiem		3	1
 Chitaozinho e Xororo Uma Historia de Sucesso		3	5
-Chitose Is in the Ramune Bottle		3	14
+Chitose Is in the Ramune Bottle		3	13
 Chivalry of a Failed Knight		3	24
 Chloe		3	6
-Chobits		3	49
+Chobits		3	25
 Choboraunyopomi Gekijou Ai Mai Mii		3	37
-Chocolate com Pimenta		3	209
-Chocolate com Pimenta	2003	3	209
+Chocolate com Pimenta	2003	3	318
 Chopped Junior		3	65
 Chopped: Doce Desafio		3	26
-Chopped: Nova Geração		3	5
 Chopped: Nova Geração	2021	3	5
 Choque de Cultura		3	34
-Choque de Cultura A Serie		3	4
-Choque de Cultura: A Série	2025	3	1
+Choque de Cultura: A Série	2025	3	4
 Chosen		3	18
-Choujigen Game Neptune: The Animation		3	24
+Choujigen Game Neptune: The Animation		3	12
 Chowder		3	49
 Chrissy e Dave Jantam Fora	2024	3	5
 Christina Boyer No Corredor da Morte		3	3
-Chrno Crusade		3	48
-Chronos Ruler		3	26
+Chrno Crusade		3	24
+Chronos Ruler		3	13
 Chuck	2007	3	91
 Chuck Norris: O Homem da Lei		3	195
-Chucky	2021	4	28
-Chucky A Série		4	24
-Churchill em Guerra		4	4
-Churrasqueiros do Texas		4	8
-Chuteira Preta		4	13
-Chuva Negra		4	10
-Ciao House: A Competição		4	18
-Cidade Cruel		4	70
-Cidade Cruel	2019	4	140
-Cidade Cruel - Cruel Istambul - Zalim Istanbul		4	140
-Cidade Cruel - Zalim Istanbul		4	39
-Cidade Distante - Uzak Sehir		4	62
-Cidade Em Uma Colina		4	26
-Cidade Fantasma: Terror em Montana		4	6
-Cidade Fantasma: Terror em Montana	2022	4	6
-Cidade Invisível	2021	4	12
-Cidade Pacata, Crime Cruel	2017	4	54
-Cidade Proibida		4	12
-Cidade Proibida - Bu Sehir Arkandan Gelecek		4	20
-Cidade Secreta		4	6
-Cidade Subterrânea	2026	4	6
-Cidade Turca - Zembilli		4	13
-Cidade Tóxica		4	4
-Cidade Tóxica	2025	4	4
-Cidade das Esmeraldas		4	10
-Cidade das Estrelas	2026	4	8
-Cidade de Deus: A Luta Não Para	2024	4	12
-Cidade de Fantasmas	2021	4	6
-Cidade de Sangue		4	8
-Cidade de Sangue	2026	4	8
-Cidade de Sombras		4	6
-Cidade do Caos		4	6
-Cidade dos Campeões	2021	4	8
-Cidade dos Homens		4	4
-Cidade dos Mortos		4	8
-Cidade dos Pinguins	None	4	8
-Cidade em Chamas		4	8
-Cidade em Chamas	2023	4	8
-Cidades Assombradas		4	8
-Cidades Desvendadas com Albert Lin		4	6
-Cilada		4	20
-Cinco Dias		4	5
-Cinco Dias no Hospital Memorial		4	8
-Cinco Quartos		4	16
-Cinco e Meia		4	30
-Cinderella Chef		4	36
-Cinderella Chef [79574]		4	13
-Cinderella Closet		4	12
-Cinderella Game		4	101
-Cinderella e os Quatro Cavaleiros		4	16
-Cindy La Regia: Adolescência		4	7
-Cine Holliúdy		4	33
-Cine Holliúdy: A Série		4	33
-Cine Holliúdy: A Série	2019	4	33
-Cinquentinha		4	8
-Cinquentões de Elite		4	12
-Ciranda De Pedra		4	162
-Cirurgia Plástica: Vai Encarar?		4	6
-Cirurgias e Artimanhas	2023	4	16
-Cirurgião do Mal		4	3
-Cirurgiões no Limite da Vida		4	25
-Cisne Vermelho		4	20
-Cisne Vermelho	2024	4	10
-Citadel	2023	4	13
-Citadel Diana		4	6
-Citadel Honey Bunny		4	6
-Citadel Honey Bunny	2024	4	6
-Citadel: Diana	2024	4	6
-Citrus		4	9
-City On a Hill	2019	4	26
-City on a Hill		4	26
-Ciume - Inveja - Kiskanmak		4	31
-Ciência de Tudo com Stephen Hawking		4	6
-ClaireBell		4	16
-Clangold: Roubo em Berlim		4	4
-Clannad		4	20
-Clara e o Chuveiro do Tempo		4	4
-Clarice	2021	4	13
-Clark		4	6
-Clarêncio, O Otimista	2014	4	138
-Class		4	8
-Class Crush Crisis	2026	4	9
-Classe Mortal		4	10
-Classe dos Heróis Fracos	2022	4	24
-Classes		4	8
-Classic Stars		4	13
-Classroom of the Elite		4	108
-Claws		4	40
-Claymore		4	26
-Claymore	2007	4	52
-Cleo & Cuquin		4	78
-Clevatess		4	50
-Click BBB		4	320
-Clickbait		4	8
-Clima do Amor		4	16
-Clique		4	12
-Club 57		4	120
-Clube Spelunca		4	10
-Clube Spelunca	2025	4	2
-Clube Winx: A Magia está de volta		4	19
-Clube da Aventura		4	6
-Clube da Aventura	2022	4	6
-Clube das Mães		4	16
-Clube do Medo		4	20
-Clube do Medo	2021	4	20
-Clube do Terror		4	26
+Chucky	2021	3	28
+Chucky A Série		3	24
+Churchill em Guerra		3	4
+Churrasqueiros do Texas		3	8
+Chuteira Preta		3	13
+Chuva Negra		3	10
+Ciao House: A Competição		3	18
+Cidade Cruel	2019	3	95
+Cidade Cruel - Cruel Istambul - Zalim Istanbul		3	140
+Cidade Cruel - Zalim Istanbul		3	39
+Cidade Distante - Uzak Sehir		3	62
+Cidade Em Uma Colina		3	26
+Cidade Fantasma: Terror em Montana	2022	3	6
+Cidade Invisível	2021	3	12
+Cidade Pacata, Crime Cruel	2017	3	6
+Cidade Proibida		3	12
+Cidade Proibida - Bu Sehir Arkandan Gelecek		3	20
+Cidade Secreta		3	6
+Cidade Subterrânea	2026	3	6
+Cidade Turca - Zembilli		3	13
+Cidade Tóxica	2025	3	4
+Cidade das Esmeraldas		3	10
+Cidade das Estrelas	2026	3	8
+Cidade de Deus: A Luta Não Para	2024	3	12
+Cidade de Fantasmas	2021	3	6
+Cidade de Sangue	2026	3	8
+Cidade de Sombras		3	6
+Cidade do Caos		3	6
+Cidade dos Campeões	2021	3	8
+Cidade dos Homens		3	4
+Cidade dos Mortos		3	8
+Cidade dos Pinguins	None	3	8
+Cidade em Chamas	2023	3	8
+Cidades Assombradas		3	8
+Cidades Desvendadas com Albert Lin		3	6
+Cilada	2025	3	6
+Cinco Dias		3	5
+Cinco Dias no Hospital Memorial		3	8
+Cinco Quartos		3	16
+Cinco e Meia		3	30
+Cinderella Chef [79574]		3	13
+Cinderella Closet		3	10
+Cinderella Game		3	101
+Cinderella e os Quatro Cavaleiros		3	16
+Cindy La Regia: Adolescência		3	7
+Cine Holliúdy		3	33
+Cine Holliúdy: A Série	2019	3	33
+Cinquentinha		3	8
+Cinquentões de Elite		3	12
+Ciranda De Pedra		3	162
+Cirurgia Plástica: Vai Encarar?		3	6
+Cirurgias e Artimanhas	2023	3	16
+Cirurgião do Mal		3	3
+Cirurgiões no Limite da Vida		3	25
+Cisne Vermelho	2024	3	20
+Citadel	2023	3	13
+Citadel Honey Bunny	2024	3	6
+Citadel: Diana	2024	3	6
+Citrus		3	9
+City On a Hill	2019	3	26
+Ciume - Inveja - Kiskanmak		3	31
+Ciência de Tudo com Stephen Hawking		3	6
+ClaireBell		3	8
+Clangold: Roubo em Berlim		3	4
+Clannad		3	20
+Clara e o Chuveiro do Tempo		3	4
+Clarice	2021	3	13
+Clark		3	6
+Clarêncio, O Otimista	2014	3	138
+Class		3	8
+Class Crush Crisis	2026	3	8
+Classe Mortal		3	10
+Classe dos Heróis Fracos	2022	3	24
+Classes		3	8
+Classic Stars		3	13
+Classroom of the Elite		3	108
+Claws		3	40
+Claymore	2007	3	52
+Cleo & Cuquin		3	78
+Clevatess		3	50
+Click BBB		3	320
+Clickbait		3	8
+Clima do Amor		3	16
+Clique		3	12
+Club 57		3	120
+Clube Spelunca	2025	3	10
+Clube Winx: A Magia está de volta		3	19
+Clube da Aventura	2022	3	6
+Clube das Mães		3	16
+Clube do Medo	2021	3	20
+Clube do Terror	1992	3	26
 Clubinho Pikwik		4	52
 Clássico Americano	2026	4	8
 Clãs: Sangue e Poder		4	3
 Clímax		4	17
 Clínica Animal com Dr. Pol		4	66
 CoComelon: The Melon Patch		4	10
-Cobra	2024	4	18
+Cobra	2024	4	6
 Cobra Kai	2018	4	95
 Cobra Negra -Karayılan		4	18
-Cobras & Lagartos		4	179
-Cobras & Lagartos	2006	4	130
-Cobras e Escadas		4	8
+Cobras & Lagartos	2006	4	209
 Cobras e Escadas	2025	4	8
 Cocaine Cowboys- The Kings of Miami		4	6
-Cocaine Island		5	10
-Cocoricó		5	233
-Code 404		5	12
-Code Black		5	47
-Code Geass		5	45
-Code:Breaker		5	12
-Codex 632		5	6
-Coffee Melody		5	12
-Coffee, do me a favor		5	12
-Coiote, Herói e Fera		5	8
-Coiote, Herói e Fera	2025	5	2
-Coisa Mais Linda		5	13
-Coisa de Menino		5	5
-Colapso		5	6
-Colapso	2025	5	6
-Coletivo Terror		5	6
-Colin em Preto e Branco		5	6
-Colin from Accounts		5	15
-Colina Ventosa - Ruzgarli Tepe		5	217
-Colina do Falcao - Sahin Tepes - Falcon Hill		5	6
-Coliseu		5	8
-Colisão	2026	5	38
-Collateral	2018	5	4
-Collateral		5	4
-Colony		5	36
-Color Rush		5	16
-Colosio: Assassinato Político		5	6
-Columbo		5	30
-Colônia		5	10
-Colônia Dignidade: Uma Seita Nazista no Chile		5	6
-Com Amor		5	11
-Com Amor	2021	5	11
-Com Amor, Meghan		5	8
-Com Amor, Meghan	2025	5	8
-Com Amor, Victor		5	1
-Com Carinho, Kitty		5	26
-Com Carinho, Kitty	2023	5	25
-Com a Permissão do Tribunal		5	12
-Com Água até o Pescoço		5	149
-Comando Estelar Flashman		5	50
-Comando das Criaturas	2024	5	7
-Combatants Will Be Dispatched!		5	23
-Come Back Mister		5	16
-Comedy Revenge		5	6
-Comer, Correr, Amar		5	28
-Cometerra		5	7
-Cometerra	2025	5	7
-Começar de Novo	2004	5	196
-Comidas Cheias de História		5	20
-Community		5	110
-Como (Não) Se Livrar de Um Corpo		5	6
-Como Acabar Com o Natal: O Casamento		5	8
-Como Acabar com o Amor		5	4
-Como Acabar com o Amor	2024	5	4
-Como Acabar com o Diwali		5	3
-Como Criar um Escândalo Sexual		5	3
-Como Criar um Quarto do Sexo		5	4
-Como Defender um Assassino	2014	5	90
-Como Eu Conheci Sua Mãe	2005	5	208
-Como Ficar Rico		5	8
-Como Funciona o Universo		5	30
-Como Ganhar na Loteria		5	6
-Como Mudar sua Mente		5	4
-Como Raeliana Foi Parar na Mansão do Duque		5	12
-Como Se Livrar de Um Corpo		5	6
-Como Se Não Houvesse Amanhã		5	4
-Como Se Tornar Uma Divindade na Flórida		5	10
-Como Se Tornar um Chefe do Crime		5	6
-Como Se Tornar um Líder de Seita		5	6
-Como Se Tornar um Tirano		5	6
-Como Se Tornar um Tirano	2021	5	6
-Como Sobreviver Entre Irmãos		5	33
-Como Sobreviver Entre Irmãos	2021	5	29
-Como Sobreviver Solteiro		5	26
-Como Treinar Seu Dragao As Lendas		5	3
-Como Virar um Cowboy		5	6
-Como Virar um Cowboy	2021	5	6
-Como Viver até os 100: Os Segredos das Zonas Azuis		5	4
-Como Voce Pode		5	32
-Como Walt Disney Mudou o Mundo		5	6
-Como um Relampago		5	4
-Como um Relâmpago	2025	5	4
-Como um Sonho - Ruya Gibi		5	13
-Como uma Onda	2004	5	179
-Como uma Onda		5	179
-Como vender drogas online		5	24
-Como vender drogas online (rápido)		5	24
-Como Água para Chocolate		5	12
-Como é Possível?		5	18
-Companheiros de Viagem	2023	5	8
-Complexo de Salvador		5	3
-Complexo de Salvador [233600]		5	3
-Compro Likes		5	5
-Compro Likes	2023	5	5
-Compulsion		5	4
-Comédia do Caos	2024	5	10
-Conan O'Brien Vai Nessa		5	9
-Conan: O Menino do Futuro		5	26
-Conan: O Menino do Futuro	1978	5	26
-Conception		5	2
-Concrete Revolutio		5	13
-Condenado ao Amor - Aşka Mahkum		5	81
-Condenados pela Mídia		5	6
-Condor	2018	5	20
-Conexão: Comer, Amar e Matar		5	16
-Conexão: Comer, Amar e Matar	2022	5	16
-Conexões		5	8
-Conexões	2023	5	6
-Conexões Traiçoeiras		5	14
-Confeiteiros em Acao Desafios de Pascoa		5	5
-Confess		5	7
-Confidencial - Gizli Sakli		5	8
-Confie em Mim		5	6
-Confie em Mim	2022	5	8
-Confie em Mim [73199]		5	8
-Confie em Mim: O Falso Profeta		5	4
-Confinada		5	1
-Confinada	2026	5	6
-Confissões Diabólicas		5	12
-Confissões de Assassinos: Verdades Perturbadoras		5	8
-Confissões de Assassinos: Verdades Perturbadoras	2026	6	8
-Confissões de Mulheres de 50		6	10
-Confissões de um Crime	2024	6	12
-Confissões de um Serial Killer		6	4
-Confissões de um Serial Killer	2022	6	4
-Confissões do Assassino da Times Square		6	2
-Confrontando um Serial Killer		6	5
-Confronto Entre Potências		6	7
-Confronto dos Deuses		6	10
-Confronto dos Deuses	2009	6	10
-Confusões de Leslie		6	125
-Confusões de Leslie	2009	6	123
-Congonhas: Tragédia Anunciada		6	3
-Congonhas: Tragédia Anunciada	2025	6	3
-Congresso Bitcoin		6	3
-Congresso Bitcoin	2026	6	3
-Congresso Brasil Paralelo	2016	6	6
-Congresso S01		6	6
-Conhecendo as Esculturas e Modelagens dos Filmes Disney		6	8
-Conheça Homem de Ferro e seus Amigos Incríveis		6	10
-Conheço Você		6	8
-Conor McGregor: Além do Octógono		6	4
-Conor McGregor: Além do Octógono	2023	6	4
-Conquistando o Shopping		6	8
-Conquistando o Shopping	2026	6	8
-Consciencia		6	5
-Consciência³		6	5
-Conspiracao do Amor	2025	6	24
-Conspiração Americana: Os Crimes da Octopus		6	4
-Conspiração do Amor		6	24
-Constantine	2014	6	13
-Constelação	2024	6	8
-Construindo a Justiça		6	33
-Construindo no Alasca		6	99
-Construções Remotas		6	7
-Construções que Mudaram o Mundo		6	8
-Consumidas pelo Fogo		6	8
-Contagem Regressiva		6	13
-Contagem Regressiva	2025	6	13
-Contagem Regressiva: Jake Paul vs. Mike Tyson		6	3
-Contatos Imediatos Oceania		6	6
-Conte Tudo Para Mim		6	6
-Continuum		6	42
-Continuum	2012	6	42
-Conto da Cidade Distante - Uzak Sehrin Masali		6	5
-Conto da Rosa - Gül Masalı		6	17
-Conto de Cinzas - Kül Masalı		6	10
-Contos		6	123
-Contos	2026	6	4
-Contos Assustadores da Masha		6	6
-Contos Futurísticos		6	7
-Contos da Noite		6	40
-Contos de The Walking Dead	2022	6	12
-Contos de Verão		6	15
-Contos do Loop		6	8
-Contos do Loop	2020	6	8
-Contra a Correnteza		6	80
-Contra o Destino - Kadere Karsi		6	29
-Contracapa		6	13
-Contraste	2026	6	8
-Contraste		6	14
-Contratempos		6	8
-Contratempos	1989	6	8
-Contrato de Casamento		6	16
-Control Z	2020	6	24
-Conversa com Bial		6	189
-Conversando com um Serial Killer: O Canibal de Milwaukee		6	3
-Conversando com um serial killer A Mente de Charles Manson		6	3
-Conversando com um serial killer: O Filho de Sam		6	3
-Conversando com um serial killer: o Palhaço Assassino		6	3
-Conversas Entre Amigos		6	12
-Conversas Entre Amigos	2022	6	11
-Convidada - Misafir		6	5
-Cook Island- Ilha do Sabor		6	10
-Cookies de Natal - O Desafio		6	36
-Cookies de Natal - O Desafio	2017	6	36
-Cooking Crush		6	8
-Cooper & Fry		6	1
-Cop Craft		6	2
-Copa Rio Vira Latas E O Supermundial		6	3
-Copa Rio, Vira-latas e o Supermundial	2025	6	3
-Copan		6	10
-Copenhagen Cowboy		6	6
-Coppelion		6	13
-Coppers: Justiça Implacável		6	13
-Coracao Alado		6	6
-Coracao Negro - Siyah Kalp		6	140
-Coracao de Mae - O cheiro do Bau - Sandik Kokusu		6	117
-Coracao de Ruzgar - Ruzgarin Kalbi		6	9
-Coracao que Mente - Corazon que Miente		6	51
-Coracoes Solitarios - Yalniz Kalpler		6	100
-Coragem, Irmão!	2024	6	6
-Coragem, o Cão Covarde	1999	6	62
-Coraçao de Mãe	2023	6	130
-Coração Acelerado		6	177
-Coração Acelerado	2026	6	176
-Coração Ferido		6	139
-Coração Indomável		6	224
-Coração Inimigo		6	16
-Coração Marcado	2022	6	24
-Coração Negro		6	73
-Coração Negro	2024	6	107
-Coração Parasita	2026	6	3
-Coração Parasita		6	56
-Coração Que Mente		6	71
-Coração Selvagem		6	42
-Coração Selvagem - Corazón salvaje		6	42
-Coração Sombrio		6	5
-Coração Sombrio	2022	6	5
-Coração Suburbano		6	6
-Coração de Estudante		6	185
-Coração de Estudante	2002	6	100
-Coração de Ferro	2025	6	6
-Coração de Vidro		6	10
-Coração de Vidro	2025	6	10
-Corações Destinados		6	38
-Corações Feridos		6	93
-Corações Feridos	2012	6	17
-Cordel Encantado		6	186
-Cordélicos		6	26
-Cordélicos	2022	7	26
-Coroas em Crise		7	8
-Coroner		7	38
-Corpo Dourado		7	12
-Corpo Dourado	1998	7	75
-Corpo Humano: Nosso Mundo Interior		7	6
-Corpo em Chamas		7	8
-Corpos	2023	7	8
-Corpos Extraordinários		7	4
-Corpos no Porão		7	4
-Corpse Party: Tortured Souls		7	2
-Corre, Compra e Cozinha		7	39
-Corre, Compra e Cozinha	2019	7	39
-Corregidora: A Noite Mais Negra do Futebol Mexicano		7	3
-Corrente Implacável		7	9
-Corrente Implacável	2025	7	9
-Corretores de Luxo em Marbella		7	6
-Corrida Maluca	1968	7	34
-Corrida ao Redor da Terra		7	7
-Corrida ao Redor da Terra	2021	7	7
-Corrida na Lama		7	6
-Corrida na Lama	2024	7	6
-Corridas Proibidas: Memphis	2018	7	72
-Corridas Proibidas: Os Melhores da América		7	28
-Corridas Proibidas: Reis das Pistas: G-8		7	14
-Corridas Proibidas: Tudo ou Nada		7	12
-Cortina de Fumaça	2025	7	9
-Corvo - Kuzgun		7	21
-Cosme & Damião: Quase Santos	2024	7	10
-Cosme e Damiao Quase Santos		7	10
-Cosmo O Cosmonauta		7	13
-Cosmos		7	13
-Cosmos Mundos Possiveis		7	13
-Costume Quest	2019	7	14
-Council of Dads: Lembranças do Meu Pai		7	1
-Counterpart: Mundo Paralelo		7	20
-Coven Academy	2026	7	21
-Covert Affairs: Assuntos Confidenciais		7	83
-Covert Affairs: Assuntos Confidenciais	2010	7	75
-Cowboy Bebop		7	52
-Cowboy Bebop [30991]		7	17
-Coyote		7	6
-Coyotes		7	6
-Cozinha Selvagem: O Duelo		7	8
-Cozinha de Alto Nível	2025	7	6
-Cozinha em Conta		7	8
-Cozinhando com Paris Hilton		7	6
-Cozinhando em 420		7	12
-Cozinhando em 4:20		7	12
-Cozinhando o Impossível		7	8
-Cracked		7	21
-Craftopia		7	12
-Crash Landing On You		7	16
-Crashing		7	16
-Crazy Delicious	2020	7	6
-Crazy Ex-Girlfriend	2015	7	18
-Crazy Love		7	16
-Crazy Love	2022	7	2
-Creepshow		7	25
-Crepúsculo de Um Crime		7	6
-Crepúsculo de Um Crime	2019	7	6
-Crepúsculo dos Deuses	2024	7	8
-Crescendo		7	10
-Criadas Malignas - Hizmetçiler		7	3
-Criadas e Malvadas		7	12
-Criadores de Diversão		7	8
-Criadores de Supercarros		7	10
-Criadores de Supercarros	2016	7	18
-Criadores do Futuro		7	3
-Criadores do Futuro	2017	7	3
-Criando Dion		7	17
-Criança		7	79
-Criaturas Estranhas		7	13
-Criaturas Misteriosas com Forrest Galante		7	6
-Criaturas Misteriosas com Forrest Galante	2021	7	6
-Criaturinhas		7	39
-Crime Cruel		7	69
-Crime Scene Zero		7	10
-Crime de uma Dinastia: O Caso Murdaugh	2025	7	8
-Crime em Tempo Real		7	6
-Crime em Tempo Real	2022	7	6
-Crimes Graves		7	105
-Crimes Graves	2012	7	105
-Crimes Misteriosos: Quem Matou Jeffrey Epstein	2020	7	3
-Crimes da Humanidade - İnsanlık Suçu		7	7
-Crimes do Colarinho Branco	2009	7	81
-Crimes na Cabana		7	6
-Crimes na Cabana	2024	7	6
-Crimes no Vale do Silício		7	6
-Crimes que Abalaram o Mundo		7	8
-Crimes que Viralizaram		7	61
-Criminal	2026	7	7
-Criminal - Alemanha		7	3
-Criminal - Espanha		7	3
-Criminal - França		7	3
-Criminal Minds		7	362
-Criminal Minds: Beyond Borders	2016	7	26
-Criminal- UK		7	7
-Criminosos		7	14
-Criminosos	2024	7	14
-Crise em Seis Cenas		7	6
-Crisálida		7	4
-Critter Fixers: Hospital Veterinário		7	20
-Cromañon: A Noite do Incêndio		7	8
-Cromañon: A Noite do Incêndio	2024	7	8
-Croods,o Início	2015	7	52
-Cross Game		7	39
-Crossing Lines		7	34
-Crossing Swords		7	20
-Crossover		7	8
-Crossover	2023	7	8
-Cruel Summer		7	20
-Cruel Summer	2021	7	19
-Crushology 101		7	12
-Crutch		7	8
-Crutch	2025	7	8
-Crystal Lake	2026	7	8
-Crystal Lake (2026)	2026	7	8
-Crônicas de Arthdal		7	18
-Crônicas de Metal Hurlant		7	12
-Crônicas de São Francisco		8	10
-Crônicas de um Aristocrata em Outro Mundo		8	24
-Cuba Libre		8	6
-Cube x Cursed x Curious (C³)		8	12
-Cucumber		8	8
-Cuidado com o Anjo		8	288
-Culpado da Humanidade - İnsanlık Suçu		8	8
-Cultural Exchange with a Game Centre Girl		8	10
-Cumbia Ninja	2013	8	29
-Cumbia Ninja		8	45
-Cupertino		8	2
-Cuphead: A Série		8	36
-Cupom Mania	2011	8	8
-Curon		8	7
-Cursed - A Lenda do Lago		8	10
-Cursed Films		8	5
-Curta Essa com Zac Efron		8	16
-Curto Circuito		8	20
-Cuspirei Em Seus Túmulos		8	60
-Cuspirei Em Seus Túmulos	2024	8	60
-Custe o que Custar	2026	8	8
-Cute High Earth Defense Club LOVE!		8	30
-Cyberchase: A Corrida do Espaço	2002	8	46
-Cyberpunk: Mercenários	2022	8	20
-Cycle of Sin		8	10
-Cyclops Shoujo Saipuu		8	12
-Câmera Entre Balas	2025	8	8
-Cães de Berlim		8	9
-Cães de Caça	2023	8	15
-Cãezinhos no Passeio	2025	8	8
-Céu Selvagem		8	2
-Círculo Fechado		8	6
-Círculo Fechado	2023	8	6
-Círculo de Fogo: The Black	2021	8	21
-Código Negro		8	47
-Código do Silêncio		8	9
-Cúmplices de um Resgate		8	357
-Cúmplices de um Resgate	2002	8	132
-Cúmplices de um Resgate [12727]		8	3
-cientista		8	20
-com Papa Francisco		8	4
-Çirkin		8	8
+Cocaine Island		4	10
+Cocoricó		4	233
+Code 404		4	12
+Code Black		4	47
+Code Geass		4	45
+Code:Breaker		4	12
+Codex 632		4	6
+Coffee Melody		4	12
+Coffee, do me a favor		4	12
+Coiote, Herói e Fera	2025	4	8
+Coisa Mais Linda		4	13
+Coisa de Menino		4	5
+Colapso	2025	4	6
+Coletivo Terror		4	6
+Colin em Preto e Branco		4	6
+Colin from Accounts		4	15
+Colina Ventosa - Ruzgarli Tepe		4	217
+Colina do Falcao - Sahin Tepes - Falcon Hill		4	6
+Coliseu		4	8
+Colisão	2026	4	8
+Collateral	2018	4	4
+Colony		4	36
+Color Rush		4	16
+Colosio: Assassinato Político		4	6
+Columbo		4	30
+Colônia		4	10
+Colônia Dignidade: Uma Seita Nazista no Chile		4	6
+Com Amor	2021	4	11
+Com Amor, Meghan	2025	4	8
+Com Amor, Victor		4	1
+Com Carinho, Kitty	2023	4	26
+Com a Permissão do Tribunal		4	12
+Com Água até o Pescoço		4	149
+Comando Estelar Flashman		4	50
+Comando das Criaturas	2024	4	7
+Combatants Will Be Dispatched!		4	23
+Come Back Mister		4	16
+Comedy Revenge		4	6
+Comer, Correr, Amar		4	28
+Cometerra	2025	4	7
+Começar de Novo	2004	4	196
+Comidas Cheias de História		4	20
+Community		4	110
+Como (Não) Se Livrar de Um Corpo		4	6
+Como Acabar Com o Natal: O Casamento		4	8
+Como Acabar com o Amor	2024	4	4
+Como Acabar com o Diwali		4	3
+Como Criar um Escândalo Sexual		4	3
+Como Criar um Quarto do Sexo		4	4
+Como Defender um Assassino	2014	4	90
+Como Eu Conheci Sua Mãe	2005	4	208
+Como Ficar Rico		4	8
+Como Funciona o Universo		4	30
+Como Ganhar na Loteria		4	6
+Como Mudar sua Mente		4	4
+Como Raeliana Foi Parar na Mansão do Duque		4	12
+Como Se Livrar de Um Corpo		4	6
+Como Se Não Houvesse Amanhã		4	4
+Como Se Tornar Uma Divindade na Flórida		4	10
+Como Se Tornar um Chefe do Crime		4	6
+Como Se Tornar um Líder de Seita		4	6
+Como Se Tornar um Tirano	2021	4	6
+Como Sobreviver Entre Irmãos	2021	4	33
+Como Sobreviver Solteiro		4	26
+Como Treinar Seu Dragao As Lendas		4	3
+Como Virar um Cowboy	2021	4	6
+Como Viver até os 100: Os Segredos das Zonas Azuis		4	4
+Como Voce Pode		4	32
+Como Walt Disney Mudou o Mundo		4	6
+Como um Relâmpago	2025	4	4
+Como um Sonho - Ruya Gibi		4	13
+Como uma Onda	2004	4	258
+Como vender drogas online		4	24
+Como vender drogas online (rápido)		4	24
+Como Água para Chocolate		4	12
+Como é Possível?		4	18
+Companheiros de Viagem	2023	4	8
+Complexo de Salvador		4	3
+Compro Likes	2023	4	5
+Compulsion		4	4
+Comédia do Caos	2024	4	10
+Conan O'Brien Vai Nessa		4	9
+Conan: O Menino do Futuro	1978	4	26
+Conception		4	1
+Concrete Revolutio		4	13
+Condenado ao Amor - Aşka Mahkum		4	81
+Condenados pela Mídia		4	6
+Condor	2018	4	20
+Conexão: Comer, Amar e Matar	2022	4	16
+Conexões	2023	4	8
+Conexões Traiçoeiras		4	14
+Confeiteiros em Acao Desafios de Pascoa		4	5
+Confess		4	7
+Confidencial - Gizli Sakli		4	8
+Confie em Mim	2022	4	10
+Confie em Mim: O Falso Profeta		4	4
+Confinada	2026	4	6
+Confissões Diabólicas		4	12
+Confissões de Assassinos: Verdades Perturbadoras	2026	4	8
+Confissões de Mulheres de 50		4	10
+Confissões de um Crime	2024	4	12
+Confissões de um Serial Killer	2022	4	4
+Confissões do Assassino da Times Square		4	2
+Confrontando um Serial Killer		4	5
+Confronto Entre Potências		4	7
+Confronto dos Deuses	2009	4	10
+Confusões de Leslie	2009	4	125
+Congonhas: Tragédia Anunciada	2025	4	3
+Congresso Bitcoin	2026	5	1
+Congresso Brasil Paralelo	2016	5	6
+Congresso S01		5	6
+Conhecendo as Esculturas e Modelagens dos Filmes Disney		5	8
+Conheça Homem de Ferro e seus Amigos Incríveis		5	10
+Conheço Você		5	8
+Conor McGregor: Além do Octógono	2023	5	4
+Conquistando o Shopping	2026	5	8
+Consciencia		5	5
+Consciência³		5	5
+Conspiracao do Amor	2025	5	24
+Conspiração Americana: Os Crimes da Octopus		5	4
+Constantine	2014	5	13
+Constelação	2024	5	8
+Construindo a Justiça		5	33
+Construindo no Alasca		5	99
+Construções Remotas		5	7
+Construções que Mudaram o Mundo		5	8
+Consumidas pelo Fogo		5	8
+Contagem Regressiva	2018	5	13
+Contagem Regressiva	2025	5	6
+Contagem Regressiva: Jake Paul vs. Mike Tyson		5	3
+Contatos Imediatos Oceania		5	6
+Conte Tudo Para Mim		5	6
+Continuum	2012	5	42
+Conto da Cidade Distante - Uzak Sehrin Masali		5	5
+Conto da Rosa - Gül Masalı		5	17
+Conto de Cinzas - Kül Masalı		5	10
+Contos	2026	5	4
+Contos Assustadores da Masha		5	6
+Contos Futurísticos		5	7
+Contos da Noite		5	40
+Contos de The Walking Dead	2022	5	12
+Contos de Verão		5	15
+Contos do Loop	2020	5	8
+Contra a Correnteza		5	80
+Contra o Destino - Kadere Karsi		5	29
+Contracapa		5	13
+Contraste	2026	5	14
+Contratempos	1989	5	9
+Contrato de Casamento		5	16
+Control Z	2020	5	24
+Conversa com Bial		5	189
+Conversando com um Serial Killer: O Canibal de Milwaukee		5	3
+Conversando com um serial killer A Mente de Charles Manson		5	3
+Conversando com um serial killer: O Filho de Sam		5	3
+Conversando com um serial killer: o Palhaço Assassino		5	3
+Conversas Entre Amigos	2022	5	12
+Convidada - Misafir		5	5
+Cook Island- Ilha do Sabor		5	10
+Cookies de Natal - O Desafio	2017	5	36
+Cooking Crush		5	8
+Cooper & Fry		5	1
+Cop Craft		5	1
+Copa Rio, Vira-latas e o Supermundial	2025	5	3
+Copan		5	10
+Copenhagen Cowboy		5	6
+Coppelion		5	13
+Coppers: Justiça Implacável		5	13
+Coracao Alado		5	6
+Coracao Negro - Siyah Kalp		5	68
+Coracao de Mae - O cheiro do Bau - Sandik Kokusu		5	117
+Coracao de Ruzgar - Ruzgarin Kalbi		5	9
+Coracao que Mente - Corazon que Miente		5	51
+Coracoes Solitarios - Yalniz Kalpler		5	100
+Coragem, Irmão!	2024	5	6
+Coragem, o Cão Covarde	1999	5	62
+Coraçao de Mãe	2023	5	130
+Coração Acelerado	2026	5	177
+Coração Ferido		5	139
+Coração Indomável		5	224
+Coração Inimigo		5	16
+Coração Marcado	2022	5	24
+Coração Negro	2024	5	34
+Coração Parasita	2026	5	56
+Coração Que Mente		5	71
+Coração Selvagem		5	42
+Coração Selvagem - Corazón salvaje		5	13
+Coração Sombrio	2022	5	5
+Coração Suburbano		5	6
+Coração de Estudante	2002	5	185
+Coração de Ferro	2025	5	6
+Coração de Vidro	2025	5	10
+Corações Destinados		5	38
+Corações Feridos	2012	5	93
+Cordel Encantado		5	186
+Cordélicos	2022	5	26
+Coroas em Crise		5	8
+Coroner		5	38
+Corpo Dourado	1998	5	75
+Corpo Humano: Nosso Mundo Interior		5	6
+Corpo em Chamas		5	8
+Corpos	2023	5	8
+Corpos Extraordinários		5	4
+Corpos no Porão		5	3
+Corpse Party: Tortured Souls		5	2
+Corre, Compra e Cozinha	2019	5	39
+Corregidora: A Noite Mais Negra do Futebol Mexicano		5	3
+Corrente Implacável	2025	5	9
+Corretores de Luxo em Marbella		5	6
+Corrida Maluca	1968	5	34
+Corrida ao Redor da Terra	2021	5	7
+Corrida na Lama	2024	5	6
+Corridas Proibidas: Memphis	2018	5	72
+Corridas Proibidas: Os Melhores da América		5	28
+Corridas Proibidas: Reis das Pistas: G-8		5	14
+Corridas Proibidas: Tudo ou Nada		5	12
+Cortina de Fumaça	2025	5	9
+Corvo - Kuzgun		5	21
+Cosme & Damião: Quase Santos	2024	5	10
+Cosme e Damiao Quase Santos		5	10
+Cosmo O Cosmonauta		5	13
+Cosmos		5	13
+Cosmos Mundos Possiveis		5	13
+Costume Quest	2019	5	14
+Council of Dads: Lembranças do Meu Pai		5	1
+Counterpart: Mundo Paralelo		5	20
+Coven Academy	2026	5	10
+Covert Affairs: Assuntos Confidenciais	2010	5	83
+Cowboy Bebop		5	52
+Coyote		6	6
+Coyotes		6	6
+Cozinha Selvagem: O Duelo		6	8
+Cozinha de Alto Nível	2025	6	6
+Cozinha em Conta		6	8
+Cozinhando com Paris Hilton		6	6
+Cozinhando em 420		6	12
+Cozinhando em 4:20		6	12
+Cozinhando o Impossível		6	8
+Cracked		6	21
+Craftopia		6	12
+Crash Landing On You		6	16
+Crashing		6	16
+Crazy Delicious	2020	6	6
+Crazy Ex-Girlfriend	2015	6	18
+Crazy Love	2022	6	16
+Creepshow		6	25
+Crepúsculo de Um Crime	2019	6	6
+Crepúsculo dos Deuses	2024	6	8
+Crescendo		6	10
+Criadas Malignas - Hizmetçiler		6	3
+Criadas e Malvadas		6	12
+Criadores de Diversão		6	8
+Criadores de Supercarros	2016	6	18
+Criadores do Futuro	2017	6	3
+Criando Dion		6	17
+Criança		6	79
+Criaturas Estranhas		6	13
+Criaturas Misteriosas com Forrest Galante	2021	6	6
+Criaturinhas		6	39
+Crime Cruel		6	69
+Crime Scene Zero		6	10
+Crime de uma Dinastia: O Caso Murdaugh	2025	6	8
+Crime em Tempo Real	2022	6	6
+Crimes Graves	2012	6	105
+Crimes Misteriosos: Quem Matou Jeffrey Epstein	2020	6	3
+Crimes da Humanidade - İnsanlık Suçu		6	7
+Crimes do Colarinho Branco	2009	6	81
+Crimes na Cabana	2024	6	6
+Crimes no Vale do Silício		6	6
+Crimes que Abalaram o Mundo		6	8
+Crimes que Viralizaram		6	61
+Criminal	2026	6	7
+Criminal - Alemanha		6	3
+Criminal - Espanha		6	3
+Criminal - França		6	3
+Criminal Minds		6	362
+Criminal Minds: Beyond Borders	2016	6	26
+Criminal- UK		6	7
+Criminosos	2024	6	8
+Crise em Seis Cenas		6	6
+Crisálida		6	4
+Critter Fixers: Hospital Veterinário		6	20
+Cromañon: A Noite do Incêndio	2024	6	8
+Croods,o Início	2015	6	52
+Cross Game		6	39
+Crossing Lines		6	34
+Crossing Swords		6	20
+Crossover	2023	6	8
+Cruel Summer	2021	6	20
+Crushology 101		6	12
+Crutch	2025	6	8
+Crystal Lake	2026	6	8
+Crystal Lake (2026)	2026	6	8
+Crônicas de Arthdal		6	18
+Crônicas de Metal Hurlant		6	12
+Crônicas de São Francisco		6	10
+Crônicas de um Aristocrata em Outro Mundo		6	24
+Cuba Libre		6	6
+Cube x Cursed x Curious (C³)		6	11
+Cucumber		6	8
+Cuidado com o Anjo		6	288
+Culpado da Humanidade - İnsanlık Suçu		6	8
+Cultural Exchange with a Game Centre Girl		6	10
+Cumbia Ninja	2013	6	45
+Cupertino		6	2
+Cuphead: A Série		6	36
+Cupom Mania	2011	6	8
+Curon		6	7
+Cursed - A Lenda do Lago		6	10
+Cursed Films		6	5
+Curta Essa com Zac Efron		6	16
+Curto Circuito		6	20
+Cuspirei Em Seus Túmulos	2024	6	60
+Custe o que Custar	2026	6	8
+Cute High Earth Defense Club LOVE!		6	30
+Cyberchase: A Corrida do Espaço	2002	6	46
+Cyberpunk: Mercenários	2022	6	20
+Cycle of Sin		6	10
+Cyclops Shoujo Saipuu		6	12
+Câmera Entre Balas	2025	6	8
+Cães de Berlim		6	9
+Cães de Caça	2023	6	15
+Cãezinhos no Passeio	2025	6	8
+Céu Selvagem		6	2
+Círculo Fechado	2023	6	6
+Círculo de Fogo: The Black	2021	6	21
+Código Negro		6	47
+Código do Silêncio		6	3
+Cúmplices de um Resgate	2002	6	389
+cientista		6	20
+com Papa Francisco		6	4
+Çirkin		6	8

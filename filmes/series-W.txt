@@ -2,11 +2,9 @@ W - Dois Mundos	2016	0	16
 W: Wish		0	13
 WANDANCE	2025	0	24
 WIND BREAKER	2024	0	74
-WITCH WATCH		0	50
-WITCH WATCH	2025	0	25
+WITCH WATCH	2025	0	50
 WIXOSS DIVA(A)LIVE		0	12
 WONDER EGG PRIORITY		0	25
-WWE: Surreal		0	5
 WWE: Surreal	2025	0	9
 WWII: Corrida para a Vitória		0	6
 WWW.WAGNARIA!!		0	13
@@ -35,11 +33,10 @@ Washington Black	2025	0	8
 Watashi no Ashinaga Ojisan		0	40
 Watashi no Yuri wa Oshigoto desu		0	12
 Watchmen		0	9
-Way Back Love		0	6
+Way Back Love		0	4
 Wayne		0	10
 Wayward Pines		0	19
-We Are		0	16
-We Are	2024	0	16
+We Are	2024	0	32
 We Are Who We Are		0	8
 We Call It Imagineering		0	8
 We Never Learn: BOKUBEN		0	16
@@ -47,8 +44,7 @@ We're Here	2020	0	20
 WeCrashed	2022	0	8
 Weak Hero Class 1	2022	0	8
 Wedding Peach		0	41
-Weeds	2005	0	24
-Weeds		0	102
+Weeds	2005	0	104
 Welcome to Demon School! Iruma-kun	2019	0	178
 Welcome to Flatch		0	27
 Welcome to Utmark		0	8
@@ -77,56 +73,46 @@ Why Does Nobody Remember Me in This World?		0	12
 Why R U-		0	17
 Why the hell are you here,Teacher!?		0	12
 Wild Cards		0	23
-Wild Wild Country		0	6
 Wild Wild Country	2018	0	6
 Wildcard Kitchen		0	7
 Wilfred		0	49
 Will Trent: Agente Especial	2023	0	59
 Will You Be My Manager		0	6
-Willow		0	8
 Willow	2022	0	8
 Wintertime		0	12
 Wise Man&#039;s Grandchild		0	6
 Wish You Sua Melodia Em Meu Coracao		0	8
-Wishing Upon the Shooting Stars	2026	0	11
-Wishing Upon the Shooting Stars		0	11
+Wishing Upon the Shooting Stars	2026	0	12
 Wisting		0	8
-Wistoria Wand and Sword		0	48
 Wistoria: Varinhas e Espadas		0	31
-Wistoria: Wand and Sword	2024	0	17
+Wistoria: Wand and Sword	2024	0	48
 Witch Hat Atelier	2026	0	26
 Witch Hunter Robin		0	26
-With You Our Love Will Make It Through		0	24
 With You and the Rain		0	12
-With You, Our Love Will Make It Through	2025	0	12
-Without Sin- Sem Pecado		0	4
+With You, Our Love Will Make It Through	2025	0	24
 Without Sin: Sem Pecado	2022	0	4
 Wizard Barristers: Benmashi Cecil		0	12
 Wolf	2011	0	6
 Wolf Creek		0	6
-Wolf Pack		0	8
 Wolf Pack	2023	0	8
 Wolf's Rain	2003	0	30
 Wolfblood		0	62
 Wolfblood: Família Lobo		0	13
 Wolverine e os X-Men		0	26
 Woman of 9.9 Billion		0	32
-WondLa - A Trilogia		0	20
-WondLa - A Trilogia	2024	0	7
+WondLa - A Trilogia	2024	0	20
 Wonderful Precure!		0	15
 Wonderful World	2024	0	14
-Wonka: O Bilhete Dourado		0	9
 Wonka: O Bilhete Dourado	2026	0	9
 Work Later Drink Now		0	12
 Workin Moms		0	26
-World Dice Tour		1	14
-World Trigger		1	45
-Wotakoi: O Amor é Difícil para Otaku		1	8
-Wreck		1	6
-Wreck	2022	1	6
-Wrecked	2016	1	30
-Wu Assassins		1	10
-Wu-Tang: An American Saga	2019	1	30
-Wylde Pak	2025	1	13
-Wynonna Earp		1	37
-Wynonna Earp: A Maldição dos Renascidos		1	61
+World Dice Tour		0	14
+World Trigger		0	45
+Wotakoi: O Amor é Difícil para Otaku		0	8
+Wreck	2022	0	6
+Wrecked	2016	0	30
+Wu Assassins		0	10
+Wu-Tang: An American Saga	2019	0	30
+Wylde Pak	2025	0	13
+Wynonna Earp		0	37
+Wynonna Earp: A Maldição dos Renascidos		0	61
