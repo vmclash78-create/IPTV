@@ -124,7 +124,6 @@ After War Gundam X		0	39
 Akuma no Riddle		0	25
 Ame-iro Cocoa		0	12
 Ameku M.D.: Doctor Detective		0	12
-And you thought there is never a girl online?		0	12
 Asobi ni Iku yo!		0	12
 A Cozinha de Eduardo Garcia		1	6
 A Cozinha de Fermat		1	10
@@ -246,6 +245,9 @@ A Gaiola Dourada - Altın Kafes		1	4
 A Gangue da Luva Verde		1	16
 A Gangue de Bogotá	2023	1	8
 A Garota Desaparecida do Vaticano	2022	1	4
+Apenas Sinta		10	13
+Apenas um Olhar	2025	10	6
+Apenas um Show	2010	10	247
 Apenas um Show / Regular Show	2010	10	247
 Apenas um Show: As Fitas Perdidas	2026	10	12
 Apesar de Tudo, Amor	2021	10	10
@@ -306,7 +308,7 @@ Armas e Amores		10	7
 Armazém 13		10	64
 Armação ou Amor		10	40
 Armorsaurs		10	13
-Arnold	1978	10	208
+Arnold	1978	10	178
 Arnold	2023	10	3
 Aroma de Morango		10	46
 Arqueiro		10	170
@@ -363,9 +365,9 @@ As Aventuras do Batman		10	17
 As Aventuras do Gato de Botas	2015	10	77
 As Brasileiras		10	22
 As Bruxas Mayfair de Anne Rice	2023	10	24
-As Bruxas de East End		10	23
-As Canalhas	2013	10	13
-As Cheerleaders do Dallas Cowboys		10	21
+As Bruxas de East End		11	23
+As Canalhas	2013	11	13
+As Cheerleaders do Dallas Cowboys		11	21
 As Confissões de Gypsy Rose	2024	11	6
 As Criancas Que Amamos		11	13
 As Criancas do Paraiso - Cennetin Cocuklari		11	34
@@ -483,12 +485,12 @@ Assassinos Indianos: O Monstro de Bangalore	2022	11	3
 Assassinos WU		11	10
 Assassímio da Marvel		11	20
 Assim Como a Gente		11	10
-Assim Falava Kishibe Rohan	2017	11	8
-Assumindo as Redeas		11	10
-Assustadoramente Apaixonados	2026	11	12
+Assim Falava Kishibe Rohan	2017	12	8
+Assumindo as Redeas		12	10
+Assustadoramente Apaixonados	2026	12	12
 Assédio		12	10
 Asterix e Obelix: O Combate dos Chefes	2025	12	5
-Astra Lost in Space		12	10
+Astra Lost in Space		12	14
 Astro Boy [23022]		12	7
 Astro Note		12	12
 Astronauta	2024	12	6
@@ -693,6 +695,7 @@ A Lenda de Vox Machina	2022	2	48
 A Lenda de Zhuohua		2	40
 A Lenda do Soldado Cozinheiro (2026)		2	12
 A Lenda do Tesouro Perdido: No Limiar da História	2022	2	10
+A Lenda do Zorro		2	32
 A Leste do Palácio	2026	2	16
 A Leste do Éden	2026	2	7
 A Linha Invisível	2020	2	6
@@ -704,7 +707,7 @@ A Little Thing Called First Love	2019	2	36
 A Livid Lady's Guide to Getting Even: How I Crushed My Homeland with My Mighty Grimoires	2026	2	15
 A Lição	2022	2	16
 A Loja de Plantas Retrô da Mikey e da Joanna		2	5
-A Louva-a-deus		2	6
+A Louva-a-deus		3	6
 A Love So Beautiful	2020	3	24
 A Lua Abraça o Sol		3	20
 A Lua Me Disse	2005	3	175
@@ -824,12 +827,12 @@ A Primeira Noite Com o Duque		3	24
 A Primeira Vez		3	45
 A Primeira-dama		3	10
 A Princesa Assassina		3	8
-A Princesa Espanhola	2019	3	16
+A Princesa Espanhola	2019	4	16
 A Princesa Guerreira	2021	4	28
 A Princesa Guerreira - Destan		4	119
 A Princesa Real		4	40
 A Prisioneira da Beleza		4	36
-A Produtora	2026	4	10
+A Produtora	2026	4	9
 A Promessa	2023	4	654
 A Promessa - La Promesa		4	446
 A Promessa Mais Longa		4	25
@@ -926,7 +929,7 @@ A Turma do Zé Colméia		4	15
 A Ultima Transmissao O Sequestro de Jodi Huisentruit		4	3
 A Unidade	2020	4	18
 A Usurpadora		4	114
-A Vaca e o Frango	1997	4	79
+A Vaca e o Frango	1997	4	52
 A Verdade Por Tras do Homem Na Lua		4	6
 A Verdade Sobre o Caso Harry Quebert		4	10
 A Verdade da Mentira Uma Nova Missão		4	13
@@ -944,7 +947,7 @@ A Vida Moderna de Rocko		4	51
 A Vida Pela Frente		4	10
 A Vida Privada Dela		4	16
 A Vida Secreta Dos Casais		4	22
-A Vida Secreta da Minha Secretária		4	16
+A Vida Secreta da Minha Secretária		5	16
 A Vida Secreta dos Animais		5	10
 A Vida Secreta dos Chimpanzés		5	6
 A Vida Segundo Ella	2022	5	10
@@ -1064,7 +1067,7 @@ Action	2024	5	6
 Action Heroine Cheer Fruits		5	12
 Actors: Songs Connection		5	2
 Acumuladores		5	1
-Acumuladores Compulsivos	2009	5	99
+Acumuladores Compulsivos	2009	6	99
 Acumuladores de Carros	2014	6	12
 Acusado		6	23
 Ad Vitam		6	6
@@ -1175,6 +1178,7 @@ Alasca: Sabedoria Nativa		6	8
 Alba		6	13
 Alcatraz		6	13
 Aldatmak		6	8
+Alderamin on the Sky		6	26
 Alegorias do Brasil	2018	6	13
 Alegrifes e Rabujos		6	135
 Alemão: Os Dois Lados do Complexo		6	4
@@ -1183,8 +1187,8 @@ Alerta Reforma! Lucro em Risco		6	13
 Alex Cooper A voz por tras de Call Her Daddy		6	2
 Alex Rider	2020	6	32
 Alex vs ARod		6	3
-Alexa e Katie		6	39
-Alexandre: O Nascimento de um Deus	2024	6	6
+Alexa e Katie		7	39
+Alexandre: O Nascimento de um Deus	2024	7	6
 Algo Horrível Vai Acontecer	2026	7	8
 Algo não está certo		7	8
 Algum Dia, Eu Serei o Amor de Alguém	2022	7	12
@@ -1303,8 +1307,8 @@ Amigos Sexo e Jogos	2026	7	8
 Amigos Sexo e Jogos (2026)	2026	7	8
 Amigos Sorridentes		7	27
 Amigos da Faculdade	2017	7	16
-Amizade Dolorida		7	15
-Among Us	2026	7	10
+Amizade Dolorida		8	15
+Among Us	2026	8	10
 Amor 101 - Çati Kati Ask		8	16
 Amor Acidental - Kazara Aşk		8	13
 Amor Alem do Tumulo	2026	8	40
@@ -1423,8 +1427,8 @@ Amores Inacabados - Yarim Kalan Asklar		8	7
 Amores Mortais		8	6
 Amores Roubados		8	10
 Amores Tóxicos	2025	8	3
-Amores Verdadeiros		8	683
-Amores com Trapacas - Amores con Trampa		8	123
+Amores Verdadeiros		9	683
+Amores com Trapacas - Amores con Trampa		9	123
 Amores que Enganam	2022	9	10
 Amorteamo		9	5
 Amphibia	2019	9	58
@@ -1448,6 +1452,7 @@ Anatomia de um Escândalo		9	6
 Anatomia do Caos - Kaosun Anatomisi		9	8
 Anatomia do Crime		9	30
 And Just Like That... Um Novo Capítulo de Sex and the City	2021	9	33
+And you thought there is never a girl online?		9	12
 Andar na Pedra: A História do Raimundos	2026	9	5
 Anderson Spider Silva	2023	9	5
 Andes Extremo		9	6
@@ -1455,7 +1460,7 @@ Andor	2022	9	24
 Andropausa	2022	9	6
 Andrômeda	2000	9	110
 Andy Panda	1939	9	26
-Andy e Seu Esquilo	2006	9	39
+Andy e Seu Esquilo	2006	9	26
 Anestesia	2026	9	8
 Ange Vierge		9	10
 Angel Beats!		9	12
@@ -1542,6 +1547,3 @@ Aparente Maldade		9	6
 Apartamento 404	2024	9	8
 Apartamento 69		9	6
 Apenas Amigos - Sadece Arkadasiz		9	20
-Apenas Sinta		9	13
-Apenas um Olhar	2025	9	6
-Apenas um Show	2010	9	247

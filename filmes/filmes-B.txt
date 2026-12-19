@@ -274,8 +274,8 @@ Batem à Porta (2023)	dub=18:631842,20:148809,20:151372,20:152803,http://encontr
 Batendo de Frente	dub=18:102059
 Bater ou Correr (2000)	dub=18:8584,20:2537,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775225.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/13463.mp4
 Bater ou Correr em Londres (2003)	dub=18:6038,20:2538
-Batismo de Sangue (2007)	dub=18:35967,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782703.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/44020.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787565.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/65829.mp4
-Batismo de Sangue (2022)	dub=18:740952,20:154679
+Batismo de Sangue (2007)	dub=18:35967
+Batismo de Sangue (2022)	dub=18:740952,20:154679,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782703.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/44020.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787565.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/65829.mp4
 Batman & Mr. Freeze: Abaixo de Zero (1998)	dub=20:2763,18:15805
 Batman & Robin (1997)	dub=18:415,20:239413
 Batman (1989)	dub=18:268,20:239412
@@ -420,8 +420,9 @@ Beleza Negra	dub=18:14522
 Beleza Negra: Uma Amizade Verdadeira (2020)	dub=18:526702,20:42251,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777842.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/24209.mp4
 Beleza Oculta (2016)	dub=20:2267.mkv,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777871.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/24214.mp4
 Beleza [750466]	dub=18:750466
+Belfast	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777900.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/24215.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787578.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/66026.mp4
 Belfast (2021)	dub=18:777270	leg=20:154449
-Belfast (2022)	dub=20:126141,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777900.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/24215.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787578.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/66026.mp4
+Belfast (2022)	dub=20:126141
 Believer	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800755.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/310016.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800379.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/310025.mp4
 Believer 2 (2023)	dub=18:958263,20:169614,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800942.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/312528.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777075.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/21197.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787461.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/66006.mp4
 Belinda	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777929.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/24218.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787490.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/66011.mp4
@@ -1040,6 +1041,7 @@ Bullying - Provocações Sem Limites	dub=18:73911
 Bumblebee (2018)	dub=18:424783,20:2942,20:41763,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804979.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/300807.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785188.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/55033.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803132.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/2547.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787406.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/66794.mp4
 Bungo Stray Dogs: DEAD APPLE	dub=18:483455
 Bunker (2023)	dub=20:252853,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783336.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/48059.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787884.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/66784.mp4
+Bunker [1405248]	dub=18:1405248
 Bunny Lake Desapareceu	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797117.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301349.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796811.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301031.mp4
 Bunnylovr	dub=18:1364297
 Bunyan e Babe: Os Amigos da Floresta	dub=18:435995

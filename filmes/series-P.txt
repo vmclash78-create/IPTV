@@ -73,6 +73,7 @@ Paradise Police	2018	0	40
 Paradox Live THE ANIMATION		0	12
 Parallel Me	2025	0	8
 Parallel World Pharmacy		0	12
+Paranoia Agent		0	26
 Paranoid	2016	0	8
 Paranormal	2005	0	6
 Paranormal 911		0	6
@@ -119,11 +120,11 @@ Paw & Palaces	2025	0	6
 Payback		0	2
 Peach Girl		0	25
 Peaky Blinders		0	36
-Peaky Blinders: Sangue, Apostas e Navalhas		0	36
 Photo Kano		0	13
 Pilotos de Dragão - Hisone to Masotan		0	12
 Private Tutor to the Duke's Daughter		0	12
 Puniru is a Kawaii Slime		0	23
+Peaky Blinders: Sangue, Apostas e Navalhas		1	36
 Pearl Harbor: Minuto a Minuto		1	2
 Pearson	2019	1	10
 Pecado Capital	1975	1	167
@@ -177,7 +178,7 @@ Pequeno Nicolás: A Surreal História de um Cara-de-pau	2024	1	3
 Pequeno Problema	2022	1	26
 Pequeno Príncipe e Seus Amigos		1	39
 Pequenos Desastres	2025	1	6
-Pequenos Gigantes da Natureza	2019	1	34
+Pequenos Gigantes da Natureza	2019	1	20
 Pequenos Grandes Lutadores		1	6
 Pequenos Incêndios por Toda Parte		1	8
 Pequenos Profetas	2026	1	3
@@ -243,7 +244,7 @@ Phantasy Star Online 2: Episode Oracle		1	25
 Phantom in the Twilight		1	12
 Phantom: Requiem for the Phantom		1	26
 Phi Brain: Kami no Puzzle		1	25
-Phineas e Ferb	2007	1	156
+Phineas e Ferb	2007	2	156
 Phoenix Rising: Renascendo das Cinzas		2	2
 Photographer	2024	2	6
 Physical		2	30
@@ -278,6 +279,7 @@ Pit Stop		2	10
 Pit Stop do Coração		2	25
 Pitch	2016	2	10
 Pivoting: Rodando Na Vida		2	10
+Planet Survival		2	104
 Planet With		2	12
 Planeta Azul		2	7
 Planeta Bizarro		2	12
@@ -362,8 +364,8 @@ Por Que Matei Minha Familia?		2	4
 Por Que Voce		2	8
 Por Que Você É Assim?		2	6
 Por Que as Mulheres Matam		2	20
-Por Tras das Cameras		2	10
-Por Trás da Diversão		2	10
+Por Tras das Cameras		3	10
+Por Trás da Diversão		3	10
 Por Trás da Névoa		3	12
 Por Trás de Seus Olhos		3	6
 Por Um Respiro		3	6
@@ -482,8 +484,8 @@ Produção de Sonhos	2024	3	4
 Profecia do Inferno		3	12
 Professor T	2021	3	6
 Professor de Pesadelos	2016	3	12
-Professora Sem Querer		3	10
-Profundamente Apaixonado -Tasacak Bu Deniz - Deep in Love		3	29
+Professora Sem Querer		4	10
+Profundamente Apaixonado -Tasacak Bu Deniz - Deep in Love		4	29
 Profundezas	2026	4	6
 Programa de Talentos		4	55
 Prohibida Obsesión		4	7

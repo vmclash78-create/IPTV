@@ -1,3 +1,7 @@
+@Sangue & Realeza
+1	1	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/154574.mp4
+1	2	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/154575.mp4
+1	3	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/154576.mp4
 @Sangue Azul	2010
 1	1	dub	19:32692/1/1,21:276550,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2828081.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/110975.mp4
 1	2	dub	19:32692/1/2,21:276401,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2828082.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/110976.mp4
@@ -3452,16 +3456,3 @@
 2	4	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2827546.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/111294.mp4
 2	5	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2827547.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/111295.mp4
 2	6	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2827548.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/111296.mp4
-@Segunda Chance no Amor
-1	1	leg	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2898062.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/89288.mp4,21:264153
-1	2	leg	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2898063.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/89289.mp4,21:264154
-1	3	leg	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2898064.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/89291.mp4,21:264155
-1	4	leg	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2898065.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/89292.mp4,21:264156
-1	5	leg	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2898066.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/89293.mp4,21:264157
-1	6	leg	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2898067.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/89294.mp4,21:264158
-1	7	leg	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2898068.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/89296.mp4,21:264159
-1	8	leg	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2898069.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/89297.mp4,21:264160
-1	9	leg	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2898070.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/89298.mp4,21:264161
-1	10	leg	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2898071.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/89299.mp4,21:264162
-1	11	leg	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2898072.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/89300.mp4,21:264163
-1	12	leg	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2898073.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/89302.mp4,21:264164

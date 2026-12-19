@@ -202,7 +202,7 @@ Ela Perdeu o Controle	leg=18:253282.mp4?lang=leg
 Ela Vai Ter um Bebê	leg=18:12714.mp4?lang=leg
 Ela e Demais para Mim (2010)	dub=18:34016,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782023.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/41899.mp4
 Ela e Eu (2021)	dub=18:884579,20:283645,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781406.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/38179.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788584.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71033.mp4
-Ela e a Cura	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799020.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/303078.mp4
+Ela e a Cura	dub=18:37735	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799020.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/303078.mp4
 Ela e os Caras	dub=18:10760,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775872.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/14795.mp4
 Ela me Ensinou a Amar	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788641.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71043.mp4
 Ela é Demais (1999)	dub=18:10314,20:252019,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775842.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/14791.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788615.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71038.mp4
@@ -589,8 +589,8 @@ Entre Amores e Descobertas	dub=18:84312
 Entre Amores e Vinhos (2023)	leg=18:1189733.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788547.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71545.mp4
 Entre Armas e Brinquedos (2020)	dub=18:602211,20:42307,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803867.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3529.mp4
 Entre Chegadas e Despedidas (2025)	dub=18:1325958,20:280493,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795975.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/476.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788606.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71555.mp4
-Entre Dois Amores (1985)	dub=18:606,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781992.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/41952.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788671.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71566.mp4
-Entre Dois Amores (2020)	dub=18:741110,20:238628
+Entre Dois Amores (1985)	dub=18:606
+Entre Dois Amores (2020)	dub=18:741110,20:238628,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781992.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/41952.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788671.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71566.mp4
 Entre Duas Mulheres	leg=18:1073588.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788694.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71571.mp4
 Entre Duas Águas	dub=18:536808
 Entre Estrelas e Destinos (1952)	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799341.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/303437.mp4
@@ -763,6 +763,7 @@ Escuridão (2022)	dub=20:220863,http://encontreaquix.org:80/movie/3llohwk4g9/kwf
 Escuridão Mortal	dub=18:15039
 Escuridão Profunda	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805899.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805969.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802813.mp4
 Escuridão [17]	dub=18:17
+Escuridão [734081]	dub=18:734081
 Escuto Sua Voz	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799550.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/303442.mp4
 Escândalo Municipal	dub=18:576682,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800318.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/310657.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800304.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/310671.mp4
 Escândalos na Igreja A Luz Do Mundo (2023)	dub=18:1168814	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788781.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/71799.mp4

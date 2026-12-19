@@ -229,7 +229,7 @@ O Gambito da Rainha		1	7
 O Garoto Que Roubou Bilhões?		1	3
 O Garoto de Cada Dia		1	7
 O Gato Félix		1	98
-O Gato Prendado está Deprimido Hoje de Novo		1	13
+O Gato Prendado está Deprimido Hoje de Novo		1	14
 O Genio - Deha		1	96
 O Gerente Noturno		1	6
 O Gerente da Noite	2016	1	12
@@ -578,7 +578,7 @@ O Terráqueo		4	16
 O Testamento: O Segredo de Anita Harley	2026	4	5
 O Tick	2016	4	22
 O Tigre Verón	2019	4	12
-O Tio de Outro Mundo	2022	4	13
+O Tio de Outro Mundo	2022	4	20
 O Toque de Um Anjo		4	210
 O Toque do Silêncio		4	6
 O Tormento	2026	4	6
@@ -654,7 +654,7 @@ Obsess	2026	5	4
 Ocean Likes Me		5	8
 Ocean Wreck Investigation		5	10
 OceanXplorers		5	6
-Ochikobore Fruit Tart		5	12
+Ochikobore Fruit Tart		5	24
 October Faction		5	10
 Octonautas		5	27
 Oda Cinnamon Nobunaga	2020	5	12
@@ -684,6 +684,7 @@ Oi Tonbo		5	11
 Ojamajo Doremi		5	55
 Ok KO Vamos Ser Herois		5	49
 Ok, K.O.! Vamos Ser Heróis	2017	5	103
+Okamikakushi		5	24
 Oktoberfest: Sangue e Cerveja		5	6
 Okura: Casos Esquecidos		5	10
 Okusama wa Mahou Shoujo		5	13
@@ -723,10 +724,10 @@ Onde Está a Wanda?	2024	5	15
 Onde Nascem os Fortes		5	53
 Onde Seus Olhos se Prolongam		5	9
 Onde quer que voce esteja - Her Yerde Sen		5	23
-One Dollar	2018	5	10
+One Dollar	2018	6	10
 One Piece	1999	6	5296
 One Punch Man	2015	6	72
-One Room		6	36
+One Room		6	38
 One Room Angel		6	6
 One Strange Rock		6	10
 One the Woman		6	16
@@ -843,7 +844,7 @@ Os Cavaleiros do Zodiaco	1986	6	228
 Os Cavaleiros do Zodiaco Alma de Ouro	2015	6	13
 Os Cavaleiros do Zodiaco Omega	2012	6	194
 Os Cavaleiros do Zodíaco - Saga do Santuário		6	114
-Os Cavaleiros do Zodíaco: A Saga de Hades	2002	6	59
+Os Cavaleiros do Zodíaco: A Saga de Hades	2002	7	59
 Os Cavaleiros do Zodíaco: Saint Seiya	2019	7	30
 Os Cavaleiros do Zodíaco: The Lost Canvas	2009	7	49
 Os Caça-Fantasmas	1986	7	99
@@ -963,13 +964,13 @@ Os SUPERtontos	2026	7	8
 Os Segredos da Bíblia		7	6
 Os Segredos das Piramides		7	12
 Os Segredos de Anna		7	12
-Os Segredos de Manscheid		7	24
+Os Segredos de Manscheid		8	24
 Os Segredos de Tutancamon		8	3
 Os Segredos do Everest		8	2
 Os Segredos do Zoológico		8	6
 Os Sem Nome	2025	8	6
 Os Sete Monstrinhos		8	93
-Os Sete Pecados Capitais	2014	8	96
+Os Sete Pecados Capitais	2014	8	192
 Os Sete Pecados Capitais - Nanatsu no Taizai		8	82
 Os Sete Relógios de Agatha Christie	2026	8	3
 Os Simpsons	1989	8	824
@@ -1012,9 +1013,10 @@ Our Last Crusade or the Rise of a New World		8	48
 Our Movie		8	12
 Our Skyy		8	5
 Our Skyy 2		8	16
+Our love has always been 10 centimeters apart.		8	12
 Ouran High School Host Club		8	26
 Ourika: Cidade em Chamas	2024	8	7
-Ouro Verde	2017	8	372
+Ouro Verde	2017	8	272
 Ouro e Sangue		8	24
 Ousama Ranking		8	50
 Ousama Ranking Yuuki no Takarabako		8	10

@@ -690,6 +690,7 @@ The Memory Keeper	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/28
 The Mill Killers (2024)	dub=18:1263763
 The Mimic	dub=18:680885
 The Mission (2023)	dub=18:1117644,20:216771,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786120.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/58773.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792991.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/91696.mp4
+The Mission [1583374]	dub=18:1583374
 The Mistletoe Secret	dub=18:631420,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782232.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/43030.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793013.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/91699.mp4
 The Moment (2026)	dub=20:293681,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795295.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796316.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/251208.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254838.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795161.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/251245.mp4
 The Moogai	leg=18:730780.mp4?lang=leg
@@ -702,6 +703,7 @@ The Muppet Show	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794
 The Mustang (2019)	dub=20:2363,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780008.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/32108.mp4	leg=20:28900
 The Mustang Legendado	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793080.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/91710.mp4
 The Narcissist's Playbook	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801058.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/313959.mp4
+The Negotiator (2025)	dub=20:310614
 The New Boy (2023)	dub=18:937161
 The New Mutants (2020)	leg=20:28901,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793154.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/91725.mp4
 The New Yorker at 100	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793127.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/91721.mp4
@@ -867,7 +869,8 @@ The Walking Dead: The Journey So Far (2016)	dub=18:720998	leg=20:158450
 The Wandering Earth (2019)	leg=20:28939,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793093.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/92043.mp4
 The War With Grandpa	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793229.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/92067.mp4
 The Warriors - Os Selvagens da Noite (1979)	dub=20:2170
-The Wave (2008)	leg=20:28941,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793205.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/92061.mp4
+The Wave	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793205.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/92061.mp4
+The Wave (2008)	leg=20:28941
 The Wave (2019)	leg=20:158451
 The Way Back (2020)	dub=18:49009	leg=20:28942,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793145.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/92054.mp4
 The Wedding Guest Legendado	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793171.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/92057.mp4
@@ -1326,7 +1329,7 @@ Trinta Anos Esta Noite	leg=18:2593.mp4?lang=leg
 Trip, O Elfo Construtor (2023)	dub=20:179989
 Tripla Ameaça (2019)	dub=18:449985,20:991.mkv,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804880.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/7706.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793098.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/92705.mp4
 Triple 9: Polícia em Poder da Máfia (2016)	dub=18:146198,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804927.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/255359.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796221.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/255396.mp4
-Triplo X (2002)	dub=18:7451.mkv,18:7451,20:2182,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804905.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/7710.mp4
+Triplo X (2002)	dub=18:7451,18:7451.mkv,20:2182,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804905.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/7710.mp4
 Triplo X 2	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804932.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/7714.mp4
 Triplo X 3	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804522.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/7719.mp4
 Tripped Up (2023)	dub=18:1180799,20:220523,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776904.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/20040.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793148.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/92715.mp4
@@ -1421,7 +1424,7 @@ Três Histórias, Um Destino (2012)	dub=18:183538
 Três Homens e um Destino (2023)	dub=18:1032660,20:281283,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795838.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/1203.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793187.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/92855.mp4
 Três Homens em Conflito (1966)	dub=18:429,20:153442,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780993.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35310.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793216.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/92866.mp4
 Três Homens em Fuga	dub=18:1113951
-Três Horas Para Viver (2026)	dub=18:1377237,20:307400	leg=20:307702,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802403.mp4
+Três Horas Para Viver (2026)	dub=18:1377237,20:307400,20:310622	leg=20:307702,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802403.mp4
 Três Mulheres, Três Amores (1988)	dub=18:11191
 Três Mulheres: Uma Esperança (2022)	dub=18:915892,20:154428,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780895.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/37192.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793248.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/92871.mp4
 Três Pessoas Sem Destino (2023)	dub=18:1202178,20:292964,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795762.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796369.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/250603.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254840.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794944.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/250595.mp4

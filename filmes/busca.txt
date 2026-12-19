@@ -847,6 +847,7 @@ A Carta (2012)	f	A
 A Carta de Natal (2024)	f	A
 A Cartada Final	f	A
 A Cartomante	f	A
+A Casa	f	A
 A casa (2020)	f	A
 A Casa (2021)	f	A
 A Casa (2021) (2022)	f	A
@@ -938,6 +939,7 @@ A Catedral do Mar	s	A
 A CATIVA DO LEAO	f	A
 A Catástrofe do Biscoito de Natal (2022)	f	A
 A Cauda do Diabo (2024)	f	A
+A Caverna	f	A
 A Caverna (2005)	f	A
 A Caverna (2015)	f	A
 A Caverna (2017)	f	A
@@ -1834,6 +1836,7 @@ A Guide to Second Date Sex	f	A
 A Guinada	f	A
 A Gêmea do Mal (2021)	f	A
 A Górgona	f	A
+A Herança	f	A
 A Herança	s	A
 A Herança (2020)	f	A
 A Herança (2024)	f	A
@@ -2210,6 +2213,7 @@ A Lenda do Submundo (2021) (2021)	f	A
 A Lenda do Tesouro Perdido (2004)	f	A
 A Lenda do Tesouro Perdido - Livro dos Segredos (2007)	f	A
 A Lenda do Tesouro Perdido: No Limiar da História	s	A	2022
+A Lenda do Zorro	s	A
 A Lenda do Zorro (2005)	f	A
 A Lenda dos 108	f	A
 A Lenda dos Cavaleiros da Água	f	A
@@ -2689,11 +2693,9 @@ A Noite que Mudou o Pop (2024)	f	A
 A NOITE QUE SALVOU A ALCATEIA	f	A
 A Noite Sempre Chega (2025)	f	A
 A Noite é Delas (2017)	f	A
+A Noiva	f	A
 A Noiva (2017)	f	A
 A Noiva - Gelin	s	A
-A Noiva [176935]	f	A
-A Noiva [422715]	f	A
-A Noiva [517603]	f	A
 A Noiva Cadaver (2005)	f	A
 A Noiva da Presilha Dourada	s	A	2026
 A Noiva de Beirute - Bride of Beirut	s	A
@@ -2992,6 +2994,7 @@ A Prisioneira da Beleza	s	A
 A Prisioneira De Bordeaux	f	A
 A Procura de Martina	f	A
 A Produtora	s	A	2026
+A Profecia	f	A
 A Profecia (1976)	f	A
 A Profecia (2006)	f	A
 A Profecia 3 (1981)	f	A
@@ -3030,6 +3033,7 @@ A Próxima	f	A
 A Próxima Aposta	s	A	2022
 A Próxima Vítima	s	A
 A Próxima Vítima (2021)	f	A
+A Próxima Vítima [317894]	f	A
 A Pura Verdade	f	A
 A PUREZA DA PELE DE GELO	f	A
 A PUSHOVER DO ESCRITORIO E A VERDADEIRA HERDEIRA	f	A
@@ -3399,6 +3403,7 @@ A Turma do Zé Colméia	s	A
 A Turma dos Geeks	f	A
 A Tática do Guepardo	f	A
 A Ultima Casa (2026)	f	A
+A Ultima Ceia	f	A
 A Ultima Jornada	f	A
 A Ultima Jornada (2019)	f	A
 A Ultima Transmissao O Sequestro de Jodi Huisentruit	s	A
@@ -3704,8 +3709,6 @@ A Última Casa da Rua	f	A
 A Última Caçada (2022)	f	A
 A Última Ceia (2001)	f	A
 A Última Ceia (2025)	f	A
-A Última Ceia [1365]	f	A
-A Última Ceia [1380415]	f	A
 A Última Cena (2023)	f	A
 A Última Chamada	f	A
 A Última Chamada (2020) (2020)	f	A
@@ -4355,6 +4358,7 @@ Aldatmak	s	A
 Aldeia dos Sussurros (2022)	f	A
 Aldeia Maldita (2022)	f	A
 Aldeotas (2022)	f	A
+Alderamin on the Sky	s	A
 ALDNOAH.ZERO	s	A
 Alec Baldwin: Unscripted	f	A
 Alec Baldwin: Unscripted (2021) (2021)	f	A
@@ -4938,6 +4942,7 @@ Amizade Tóxica (2025)	f	A
 Amizades Improváveis	f	A
 Ammonite	f	A
 Amnesia (2000)	f	A
+Amnesia [241839]	f	A
 Among the Willows (2023)	f	A
 Among Us	s	A	2026
 Amonite	f	A
@@ -4984,6 +4989,7 @@ Amor Atrás das Grades	s	A
 Amor até o Fim	s	A	2025
 Amor Bandido (2021) (2021)	f	A
 Amor Bandido (2025)	f	A
+Amor Bandido [103731]	f	A
 Amor Cativo do Chefe da Mafia	f	A
 Amor Certo, Hora Errada (2013)	f	A
 Amor com Amor se Paga	s	A
@@ -5445,6 +5451,7 @@ Animais Unidos Jamais Serao Vencidos (2010)	f	A
 Animal	s	A	2016
 Animal (2001)	f	A
 Animal Kingdom	s	A
+Animal Within (2025)	f	A
 Animales	f	A
 Animalia	f	A
 Animals.	f	A
@@ -5729,7 +5736,7 @@ Apenas um Show / Regular Show	s	A	2010
 Apenas um Show: As Fitas Perdidas	s	A	2026
 Apenas um Show: O Filme (2015)	f	A
 Apenas uma Chance	f	A
-Apenas uma Noite	f	A
+Apenas uma Noite (2010)	f	A
 Apenas Uma Vez	f	A
 Aperte o Play Simone e Simaria	f	A
 Apertem os Cintos, o Piloto Sumiu	f	A
@@ -6830,6 +6837,7 @@ Até o Fim! (2021)	f	A
 Até o Final (2020)	f	A
 Até o Final (2020) (2020)	f	A
 Até O Fundo	f	A
+Até o Limite	f	A
 Até o Limite (2019)	f	A
 Até o Limite (2022)	f	A
 Até o Limite (2022) (2022)	f	A
@@ -7585,6 +7593,7 @@ Beleza Plástica	s	B
 Beleza Pura	s	B	2008
 Beleza Sombrias	s	B
 Beleza Verdadeira	s	B	2020
+Belfast	f	B
 Belfast (2021)	f	B
 Belfast (2022)	f	B
 Belgravia	s	B	2020
@@ -7966,6 +7975,7 @@ Blade Runner 2049 (2017)	f	B
 Blade Runner 2099	s	B	2099
 Blade Runner: O Caçador de Andróides (1982)	f	B
 Blade Trinity (2004)	f	B
+Blade – A Lâmina do Imortal	s	B
 Blade: A Série	s	B
 Bladedance of Elementalers	s	B
 Blades	f	B
@@ -8536,6 +8546,7 @@ Bungo Stray Dogs	s	B	2016
 Bungo Stray Dogs WAN!	s	B
 Bungo Stray Dogs: DEAD APPLE	f	B
 Bunker (2023)	f	B
+Bunker [1405248]	f	B
 Bunnicula, O Vampiro Coelho	s	B
 Bunny Lake Desapareceu	f	B
 Bunnylovr	f	B
@@ -9026,6 +9037,7 @@ Carona Aterrorizante (2023)	f	C
 Caros Camaradas! Trabalhadores em Luta (2020)	f	C
 Carrasco Americano (2019)	f	C
 CARREGANDO SEUS BEBES, ROUBANDO SEU CORACAO	f	C
+Carrie A Estranha	f	C
 Carrie, a Estranha	s	C	2026
 Carrie: A Estranha (2002)	f	C
 Carrie: A Estranha (2013)	f	C
@@ -11947,6 +11959,7 @@ Depois da Chuva	s	D
 Depois da Chuva (1999)	f	D
 Depois Da Dor Eu Floresci	f	D
 Depois da Escuridão (2019)	f	D
+Depois da Escuridão (2026)	f	D
 Depois da Festa	s	D	2022
 Depois da Morte	f	D
 Depois da Tempestade	f	D
@@ -12039,6 +12052,7 @@ Desaparecidas: Caça ao Assassino de Long Island	s	D
 Desaparecido Para Sempre	s	D
 Desaparecidos	s	D	2002
 Desaparecidos (2022)	f	D
+Desaparecidos [776720]	f	D
 Desaparecidos na Noite (2024)	f	D
 Desaparecimento	f	D
 Desaparecimento em Clifton Hill	f	D
@@ -12362,6 +12376,7 @@ Devil May Cry	s	D	2025
 Devil Survivor 2 The Animation	s	D
 Devil's Peak (2023)	f	D
 Devilman Crybaby	s	D
+Devilman Lady	s	D
 Devils	s	D	2020
 Devils Line	s	D
 Devils&#039; Crest	s	D
@@ -12536,6 +12551,7 @@ Dinastias	s	D	2018
 DING! MEU MARIDO BILIONARIO JA ESTA ONLINE!	f	D
 Dinheiro e Rituais	f	D
 Dinheiro em Jogo	f	D
+Dinheiro Fácil	f	D
 Dinheiro Fácil (2019)	f	D
 Dinheiro Fácil (2023)	f	D
 Dinheiro Fácil: A Série	s	D
@@ -14319,6 +14335,7 @@ Esculturas da Vida (2022)	f	E
 ESCURIDAO ANTES DO AMANHECER	f	E
 Escuridão (2022)	f	E
 Escuridão [17]	f	E
+Escuridão [734081]	f	E
 Escuridão Mortal	f	E
 Escuridão Profunda	f	E
 Escuto Sua Voz	f	E
@@ -15089,6 +15106,7 @@ Fantasmas na Casa Branca	f	F
 Fantasy Bishoujo Juniku Ojisan to	s	F
 Fantasy Football (2022)	f	F
 Fantasy Football (2023)	f	F
+Fantasy Homes by the Sea	s	F
 Fantástica - Uma Aventura no Mundo Boonie Bears (2017)	f	F
 Fanático	s	F
 Fanático (2019)	f	F
@@ -15123,6 +15141,7 @@ Fast Money	f	F
 Faster: No Limite da Velocidade (2025)	f	F
 Fastest Car	s	F
 Fastest Cars in the Dirty South	s	F
+Fastest Finger First	s	F
 Fastlane: Vivendo no Limite	s	F	2002
 Fatal Crossing As Garotas da Balsa	s	F
 Fatal Following (2021)	f	F
@@ -15654,6 +15673,7 @@ Fora da Trilha	f	F
 Fora de Alcance (2004)	f	F
 Fora de Alcance (2014)	f	F
 Fora de Combate (2018)	f	F
+Fora de Controle	f	F
 Fora de Controle	s	F
 Fora de Controle (2008)	f	F
 Fora de Controle (2023)	f	F
@@ -15819,6 +15839,7 @@ FreeKs	s	F	2023
 Freelance (2023)	f	F
 Freeridge	s	F
 Freestyle (2023)	f	F
+Frei Galvão, o Arquiteto da Luz (2013)	f	F
 Freiras em Fuga	f	F
 Fremont	f	F
 French Girl	f	F
@@ -18103,9 +18124,9 @@ Impacto Mortal	f	I
 Impacto Mortal: A Vingança	f	I
 Impacto Profundo (1998)	f	I
 Imparável (2024)	f	I
+Impasse	f	I
 Impasse (2021)	f	I
 Impasse (2022)	f	I
-Impasse [978479]	f	I
 Imperador	f	I
 IMPERATRIZ COM SISTEMA DE COMPRAS	f	I
 Imperatriz das Chamas	s	I
@@ -18500,6 +18521,7 @@ Invejosa	s	I	2024
 Invencivel : Eve Atômica	f	I
 INVENCIVEL DESDE A CELA	f	I
 Invencíveis	f	I
+Invencível	f	I
 INVENCÍVEL	s	I	2021
 Invencível (2006)	f	I
 Invencível (2014)	f	I
@@ -19274,6 +19296,7 @@ Jumanji The Next Level	f	J
 Jumanji: Bem-Vindo à Selva (2017)	f	J
 Jumanji: Próxima Fase (2019)	f	J
 Jumbo (2019)	f	J
+Jumbo [510631]	f	J
 Jumbo: Um Coração Gigante (2025)	f	J
 Jump In!	f	J
 Jumper (2008)	f	J
@@ -19557,6 +19580,7 @@ Kelly & Cal	f	K
 Kelp: o Unicórnio-do-Mar	s	K	2023
 Kemono Jihen	s	K
 Kemono Michi: Rise Up	s	K
+Kemurikusa (TV)	s	K
 Ken e Barbie: O Casal Assassino	s	K
 Kenan	s	K	2021
 Kenan e Kel	s	K
@@ -19656,6 +19680,7 @@ Kim Possible: Um Passeio pelo Tempo	f	K
 Kimberley: O Oeste Selvagem da Austrália	s	K
 Kimetsu No Yaiba Mugen Ressha Hen	f	K
 Kimi Ga Aruji De Shitsuji Ga Ore De	s	K
+Kimi to Boku. S2	s	K
 Kimi wa Houkago Insomnia	s	K
 Kimi: Alguém Está Escutando (2022)	f	K
 KimiKiss Pure Rouge	s	K
@@ -19687,11 +19712,13 @@ Kingdom: Ashin of the North (2021)	f	K
 Kings: Los Angeles em Chamas (2017)	f	K
 Kingsglaive Final Fantasy XV (2016)	f	K
 Kingsman O Círculo Dourado	f	K
+Kingsman Serviço Secreto	f	K
 Kingsman: Servico Secreto (2015)	f	K
 Kingsman: Serviço Secreto (2014)	f	K
 KinnPorsche	s	K
 Kino's Journey	s	K
 Kinokoinu Mushroom Pup	s	K
+Kino’s Journey -the Beautiful World- the Animated Series	s	K
 Kipchoge - Correndo Rumo à História	f	K
 Kipchoge: The Last Milestone (2021)	f	K
 Kipo e os Animonstros	s	K	2020
@@ -19749,6 +19776,7 @@ Koi Kaze	s	K
 Koi To Uso	s	K
 Koi wa Sekai Seifuku no Ato de	s	K
 Koibito Miman	s	K
+Koisuru Boukun	s	K
 KOKKOKU	s	K
 Koko Di Koko Da	f	K
 Kokoro Connect	s	K
@@ -19810,6 +19838,7 @@ Kuma Kuma Kuma Bear	s	K
 Kuma Miko	s	K
 Kun por Agüero	s	K
 Kung Fu	s	K	1972
+Kung Fu (2026)	f	K
 Kung Fu Futebol Clube (2001)	f	K
 Kung Fu Magoo	f	K
 Kung Fu Mortal (2014)	f	K
@@ -20135,6 +20164,7 @@ Laços	f	L
 Laços de Afeto (2022)	f	L
 Laços de Família	s	L
 Laços de Sangue (2022)	f	L
+Laços de Sangue [741135]	f	L
 Laços de Ternura	f	L
 Laços de um Crime	f	L
 Laços do Amor - Kader Bağları	s	L
@@ -21113,7 +21143,7 @@ Madre Teresa & Eu (2022)	f	M
 Madres: Mães de Ninguém (2021)	f	M
 Madrinha (2017)	f	M
 Madrinhas de Casamento Brutais (2020)	f	M
-Madrugada dos Mortos	f	M
+Madrugada dos Mortos (2004)	f	M
 Madrugada Muito Louca (2004)	f	M
 Madrugada Muito Louca 1	f	M
 Madrugada Muito Louca 2	f	M
@@ -21950,12 +21980,13 @@ Medico em Outra Vida - Doktor Baska Hayatta	s	M
 Medida Provisória (2022)	f	M
 Medidas Desesperadas	f	M
 Medidas Desesperadas (1998)	f	M
+Medidas Extremas	f	M
 Medidas Extremas (1996)	f	M
 Medidas Extremas (2022)	f	M
 Medidas Radicais	s	M
 Medieval (2022)	f	M
 Medium	s	M
-Medley	f	M
+Medley (2026)	f	M
 Medo	f	M
 Medo (1996)	f	M
 Medo (2023)	f	M
@@ -22739,6 +22770,7 @@ Minha Escola Esquisita (2025)	f	M
 MINHA ESPOSA ACABOU POR SER UM HOMEM	f	M
 MINHA ESPOSA ESPECIAL	f	M
 MINHA ESPOSA REJEITADA E UMA GENERAL ANTIGA	f	M
+Minha Esposa é Uma Estudante	s	M
 Minha Estranha Família (2021)	f	M
 Minha Estranha Obsessão	s	M
 Minha Estranha Obsessão: Como Eles Estão Agora?	s	M
@@ -23070,6 +23102,7 @@ Moana (2026)	f	M
 Moana 2 (2024)	f	M
 Moana: Um Mar de Aventuras (2016)	f	M
 Mob Psycho 100	s	M	2016
+Mobile Suit Gundam	s	M
 Mobile Suit Gundam GQuuuuuuX	s	M	2025
 Mobile Suit Gundam Hathaway: The Sorcery of Nymph Circe	f	M
 Mobile Suit Gundam SEED	s	M
@@ -23570,6 +23603,7 @@ Mushoku Tensei Jobless Reincarnation Dublado	s	M
 Mushoku Tensei: Jobless Reincarnation	s	M	2021
 Music (2021)	f	M
 Music Box	s	M
+Music Girls	s	M
 MUSICA DO PECADO	f	M
 Musk	f	M
 Mussum - Um Filme do Cacildis (2019)	f	M
@@ -23656,6 +23690,7 @@ My Runway	s	M
 My Safe Zone	s	M
 My Salinger Year	f	M
 My Secret, Terrius	s	M
+My Sister, My Writer	s	M
 My Son (2022)	f	M
 My Son Jeffrey The Dahmer Family Tapes	s	M
 My Special One	f	M
@@ -23670,6 +23705,7 @@ My True Fairytale	f	M
 My Way - Prisioneiros de Guerra (2011)	f	M
 My Weird School	f	M
 My Wife Has No Emotion	s	M
+My Wife is the Student Council President! S2	s	M
 Mya Go	s	M
 Myriad Colors Phantom World	s	M
 MYSTERIA Friends	s	M
@@ -23717,6 +23753,7 @@ Mátria	f	M
 Máxima	s	M
 Máxima Precisão	f	M
 Mãe	s	M	2016
+Mãe [1193084]	f	M
 Mãe de Aluguel (2021)	f	M
 Mãe do Filho de Deus	f	M
 Mãe e Filha (2021)	f	M
@@ -23858,6 +23895,7 @@ Na Trilha da Vingança (2012)	f	N
 Na Trilha do Assassino	f	N
 Na Trilha do Perigo (2023)	f	N
 Na Trilha dos Elefantes	s	N
+Na verdade, eu sou…	s	N
 Na Zona Cinzenta (2026)	f	N
 Nabari no Ou	s	N
 Nacho	s	N	2023
@@ -23921,6 +23959,7 @@ Namoro no Sigilo	s	N
 Namoro ou Liberdade (2014)	f	N
 Namoro à Distância	f	N
 Namoro,Amizade... Ou Adeus?	s	N
+NAMUAMIDABUTSU! -UTENA	s	N
 Nana	s	N
 Nanana's Buried Treasure	s	N
 Nanatsu no Taizai	s	N	2014
@@ -24196,6 +24235,7 @@ Nem Areia	f	N
 Nem por Cima do Meu Cadáver (2008)	f	N
 Nem Que a Vaca Tussa (2004)	f	N
 Nem Tchum Maiara e Maraisa	f	N
+Nem Toda História De Amor Acaba Em Morte (2026)	f	N
 Nem Tudo se Desfaz	f	N
 Nem Tudo é Negociável (2024)	f	N
 Nem Tudo é o Que Parece	f	N
@@ -24498,6 +24538,7 @@ Noel Frankenstein (2024)	f	N
 Noel Rosa, um Espírito Circulante	f	N
 Noelle (2019)	f	N
 Nogizaka Haruka No Himitsu	s	N
+Nogizaka Haruka No Himitsu S2	s	N
 Nois na Firma	s	N
 Noite Adentro	s	N
 Noite Ainda Mais Infeliz	f	N
@@ -24582,6 +24623,7 @@ Normal	s	N
 Normal (2026)	f	N
 Normal People	s	N
 Norman	f	N
+Norn9: Norn+Nonet	s	N
 Noroi A Lenda de Kagutaba (2005)	f	N
 Norte Sul - Kuzey Guney	s	N
 North Hollywood (2021)	f	N
@@ -24749,6 +24791,7 @@ Nua e Crua	s	N
 Nua e Crua - Ciplak	s	N
 Nua na Rede: A Verdade Sobre Rose Leonel	s	N
 Nude Area	f	N
+Null & Peta	s	N
 Numero 309	s	N
 Nunca	s	N
 Nunca Beije um Homem em um Suéter de Natal	f	N
@@ -24776,6 +24819,7 @@ Nunca é Tarde para Recomeçar (2020)	f	N
 Nunca é Tarde para Viver	f	N
 Nuovo Olimpo (2023)	f	N
 NUPCIAS ERRADAS COMBINACOES PERFEITAS	f	N
+Nurarihyon no Mago S2	s	N
 Nuremberg (2025)	f	N
 Nuremberg: As Fitas Perdidas (2022)	f	N
 Nureyev (2018)	f	N
@@ -25135,6 +25179,7 @@ O Aquário	s	O	2019
 O Ar Que Ele Respira	f	O
 O Aristocrata Decadente	s	O
 O Armario (2020)	f	O
+O Armário [540957]	f	O
 O Armário do Diabo	f	O
 O Armário Mágico (2024)	f	O
 O Aroma do Tempo	s	O	2023
@@ -25162,6 +25207,7 @@ O Assassinato de Yara Gambirasio	s	O	2024
 O Assassinato do Ator Rafael Miguel	s	O	2025
 O Assassinato do Galo do Ouro	s	O
 O Assassinato Não Solucionado de Beverly Lynn Smith	s	O
+O Assassino	f	O
 o Assassino (2001)	f	O
 O Assassino (2023)	f	O
 O Assassino Americano (2021)	f	O
@@ -25241,6 +25287,7 @@ O Aviador	f	O
 O Aviso	f	O
 O Azar é Todo Seu (2023)	f	O
 O Açougueiro (2018)	f	O
+O Açougueiro [10250]	f	O
 O Babadook (2014)	f	O
 O Babá	s	O	2023
 O Babá (2011)	f	O
@@ -25672,6 +25719,7 @@ O Contrato (2006)	f	O
 O CONTRATO DO NOSSO DESTINO	f	O
 O Convento (2023)	f	O
 O Convidado (2019)	f	O
+O Convite	f	O
 O Convite (2016)	f	O
 O Convite (2026)	f	O
 O Convite ao Prazer	f	O
@@ -25696,6 +25744,7 @@ O Corredor Fantasma	f	O
 O Corretor de Imóveis Errado (2021)	f	O
 O Corruptor	f	O
 O Corte	f	O
+O Corvo	f	O
 O Corvo (1994)	f	O
 O Corvo (2012)	f	O
 O Corvo (2024)	f	O
@@ -25860,6 +25909,7 @@ O Destino de Sikandar (2024)	f	O
 O Destino de uma Nacao	f	O
 O Destino do Amor	s	O	2026
 O Destino Indomável (2018)	f	O
+O Destruidor	f	O
 o Destruidor (1984)	f	O
 O Destruidor (2025)	f	O
 O Desvio	f	O
@@ -26624,6 +26674,7 @@ O Implacavel (2000)	f	O
 O Impossível (2012)	f	O
 O Impostor	s	O
 O Impostor (2022)	f	O
+O Impostor [14583]	f	O
 O Impostor Mascarado (2022)	f	O
 o Impulso e a Razão	f	O
 O Império (do Besteirol) Contra-Ataca	f	O
@@ -26802,6 +26853,7 @@ O Lance do Crime	f	O
 O LANCE ERRADO	f	O
 O Lar das Crianças Peculiares (2016)	f	O
 O Lar Sinistro (2025)	f	O
+O Legado	f	O
 O Legado (2020)	f	O
 O Legado (2023)	f	O
 O Legado - Emanet	s	O
@@ -28070,6 +28122,7 @@ O Segredo do Meu Sucesso (1987)	f	O
 O Segredo do Ourives (2025)	f	O
 O Segredo do Papai Noel (2025)	f	O
 O Segredo do Poder Maldito	f	O
+O Segredo do Porão (2023)	f	O
 O Segredo do Rancho Skinwalker	s	O
 O Segredo do Rio	s	O	2024
 O Segredo do Sucesso (2001)	f	O
@@ -28261,6 +28314,7 @@ O Surfista Prateado	s	O	1998
 O Suspeito (2007)	f	O
 O Suspeito (2024)	f	O
 O Suspeito da Rua Arlington	f	O
+O Sussurro	f	O
 O Sussurro (2022)	f	O
 O Sussurro (2026)	f	O
 O Sussurro da Bruxa	f	O
@@ -28386,6 +28440,7 @@ O Turista	s	O
 O Turista (2010)	f	O
 O Turista Acidental	f	O
 O Tutor (2023)	f	O
+O Túmulo dos Vagalumes	f	O
 O Túmulo dos Vagalumes (1988)	f	O
 O Túmulo dos Vagalumes (2005)	f	O
 O Túnel (2019)	f	O
@@ -28603,6 +28658,7 @@ O Último Passageiro	f	O
 O Último Pedido	f	O
 O Último Portal	f	O
 O Último Pôr-Do-Sol	f	O
+O Último Refúgio	f	O
 O Último Refúgio (2018)	f	O
 O Último Refúgio (2024)	f	O
 O Último Refúgio (2025)	f	O
@@ -28761,6 +28817,7 @@ Oito Noites de Loucura de Adam Sandler (2002)	f	O
 Ojamajo Doremi	s	O
 Ok KO Vamos Ser Herois	s	O
 Ok, K.O.! Vamos Ser Heróis	s	O	2017
+Okamikakushi	s	O
 OKITSURA: Fell in Love with an Okinawan Girl, but I Just Wish I Know What She's Saying	s	O
 Okja	f	O
 Okko e Os Espíritos (2018)	f	O
@@ -29255,6 +29312,7 @@ OS CINCO TESOUROS DO GERVASIO	f	O
 Os Colonos (2023)	f	O
 Os Condenados (2007)	f	O
 Os Condenados 2 (2015)	f	O
+Os Condenados [14636]	f	O
 Os Conflitos na Irlanda (2022)	f	O
 Os Contatinhos de Lauren	s	O	2021
 Os Coroas da Goldie	s	O	2021
@@ -29262,7 +29320,7 @@ Os Corretores de Beverly Hills	s	O	2022
 Os Corretores de Londres	s	O	2024
 Os Corruptos	f	O
 Os Cosmonautas	f	O
-Os Crentes	f	O
+Os Crentes (2026)	f	O
 Os Crimes da Nossa Mãe	s	O
 Os Crimes de Limehouse (2016)	f	O
 Os Croods (2013)	f	O
@@ -29278,6 +29336,7 @@ Os Dementes	f	O
 Os Demônios da Noite	f	O
 Os Desafios de Hailey	s	O
 Os Desajustados (2018)	f	O
+Os Desajustados [11536]	f	O
 Os Desajustados de Seul	s	O
 Os Desaparecidos	f	O
 Os Desaparecidos	s	O
@@ -29650,7 +29709,7 @@ Os Renegados (2012)	f	O
 Os Renegados (2021)	f	O
 Os Ricos Também Choram	s	O	2022
 Os Rifles da Desforra	f	O
-Os Rivais de Amziah King	f	O
+Os Rivais de Amziah King (2026)	f	O
 Os Roni	s	O
 Os Roses: Até Que a Morte Os Separe (2025)	f	O
 Os Rugrats e os Thornberrys Vão Aprontar	f	O
@@ -29841,6 +29900,7 @@ Our Father (2021)	f	O
 Our Holiday Story	f	O
 Our Kind of People	s	O	2021
 Our Last Crusade or the Rise of a New World	s	O
+Our love has always been 10 centimeters apart.	s	O
 Our Man in L.A. (2024)	f	O
 Our Movie	s	O
 Our Skyy	s	O
@@ -29886,6 +29946,7 @@ Outras Versões do Amor	f	O
 Outro Amor - Bambaşka Biri	s	O
 Outro Amor Fora do Tempo (2025)	f	O
 Outro Conto da Nova Cinderela (2008)	f	O
+Outro Fiasco de Férias (2026)	f	O
 Outro Mundo	f	O
 Outro Pequeno Favor (2025)	f	O
 Outsiders	f	O
@@ -30093,6 +30154,7 @@ Paolo	s	P
 Papa Francisco - Conquistando Corações	f	P
 Papa Francisco: Um Homem de Palavra (2018)	f	P
 Papa no Iukoto wo Kikinasai!	s	P
+Papagaios (2026)	f	P
 Papai	s	P
 Papai (2024)	f	P
 Papai Bate um Bolão (2005)	f	P
@@ -30193,6 +30255,7 @@ Paranoia [1417820]	f	P
 Paranoia [446707]	f	P
 Paranoia [453054]	f	P
 Paranoia [514943]	f	P
+Paranoia Agent	s	P
 Paranoid	s	P	2016
 Paranoid Park	f	P
 PARANORIAS The Lost Files of Dr Romanoski (2025)	f	P
@@ -30209,6 +30272,8 @@ Parasyte -the maxim-	s	P	2014
 Parasyte: The Grey	s	P	2024
 Paraíso	s	P	2009
 Paraíso (2023)	f	P
+Paraíso [1140066]	f	P
+Paraíso [1148926]	f	P
 Paraíso Distante	f	P
 Paraíso Perdido	f	P
 Paraíso Perdido: O Caminho para Eternidade 2	f	P
@@ -30559,6 +30624,9 @@ Perdi Meu Corpo (2019)	f	P
 PERDI VOCE NO MEU JOGO	f	P
 Perdida	s	P
 Perdida (2023)	f	P
+Perdida [258518]	f	P
+Perdida [638943]	f	P
+Perdida [757759]	f	P
 Perdida no Deserto (2023)	f	P
 Perdida no Tempo	s	P
 Perdida no Ártico (2026)	f	P
@@ -30833,6 +30901,8 @@ Pink: Um Amor de Verão	s	P
 Pinky (2022)	f	P
 Pinky e o Cérebro	s	P	1995
 Pinocchio (2002)	f	P
+Pinocchio [1340721]	f	P
+Pinocchio [134434]	f	P
 Pinocchio O Menino de Madeira	f	P
 Pintando Amor No Natal (2023)	f	P
 Pintando com John	s	P
@@ -30903,6 +30973,7 @@ Placa de Acero	f	P
 Placa-mãe	f	P
 Placar A Revista Militante	f	P
 Plan contraplan	f	P
+Planet Survival	s	P
 Planet With	s	P
 Planeta 51 (2009)	f	P
 Planeta Azul	s	P
@@ -32218,6 +32289,7 @@ Querido Evan Hansen (2021)	f	Q
 Querido Hongrang	s	Q	2025
 Querido Inimigo	s	Q
 QUERIDO IRMAO SEU AMOR VEIO TARDE DEMAIS	f	Q
+Querido Irmão…	s	Q
 Querido John (1964)	f	Q
 Querido John (2010)	f	Q
 QUERIDO MARIDO VAMOS NOS DIVORCIAR	f	Q
@@ -32596,6 +32668,7 @@ Redemoinho	f	R
 Redemption Day	f	R
 Redencao Destinada	f	R
 Redentor	f	R
+Redenção	f	R
 Redenção (2011)	f	R
 Redenção (2016)	f	R
 Redenção - Lutando Pela Fé	f	R
@@ -32672,6 +32745,7 @@ Reféns do Desconhecido	f	R
 Reféns em Saratov	f	R
 Reféns na Noite (2024)	f	R
 Reféns na Ponte (2024)	f	R
+Refúgio	f	R
 Refúgio	s	R
 Refúgio (2021)	f	R
 Refúgio de Inverno (2026)	f	R
@@ -32776,6 +32850,7 @@ ReMastered: Massacre no Estádio	f	R
 ReMastered: Quem matou Jam Master Jay?	f	R
 Remedy	s	R
 Remember (2022)	f	R
+Remember [600138]	f	R
 Remember Me (2019)	f	R
 Remp-It 2	f	R
 Remy & Boo	s	R
@@ -32974,6 +33049,7 @@ Retrospectiva 2021: Edição Globoplay	s	R
 Retrospectiva 2022_ Edição S01	s	R
 Retrospectiva 2023 Edicao S01	s	R
 Return to Reason	f	R
+Return to Santa (2026)	f	R
 Reuniao ao Luar	s	R
 Reunidos no Natal (2018)	f	R
 Reunion	f	R
@@ -32982,6 +33058,7 @@ Reunião de Família: Natal Especial (2019)	f	R
 REV: Adrenalina Total (2020)	f	R
 Revelação	f	R
 Revelação Fatal (2023)	f	R
+Revelações	f	R
 Revelações (2003)	f	R
 Revelações (2022)	f	R
 Revelações (2025)	f	R
@@ -33364,6 +33441,7 @@ Roubo Entre Ladrões (2022)	f	R
 Roubo nas Alturas (2011)	f	R
 Roubo no Subúrbio	f	R
 Roubo pelos Ares (2023)	f	R
+Roubo pelos Mares 2 (2026)	f	R
 Roubos Inacreditáveis	s	R
 Rougo ni Sonaete Isekai de 8-manmai no Kinka wo Tamemasu	s	R
 Round 6	s	R	2021
@@ -33664,6 +33742,7 @@ Samsara	f	S
 Samurai 7	s	S
 Samurai Champloo	s	S	2004
 Samurai de Olhos Azuis	s	S	2023
+Samurai Girl Ran	s	S
 Samurai Girls	s	S
 Samurai Jack	s	S
 Samurai Warriors	s	S	1988
@@ -33757,6 +33836,7 @@ Santos Imigrantes	f	S
 Santos Justiceiros (1999)	f	S
 Santos Justiceiros II O Retorno	f	S
 Santosh: Vozes da Hierarquia (2024)	f	S
+Santuário	f	S
 Santuário (2011)	f	S
 Santuário (2023)	f	S
 Santuário do Sumô	s	S
@@ -34474,6 +34554,7 @@ Setembro 5 (2024)	f	S
 Setembro em Shiraz (2015)	f	S
 Setenta	f	S
 Seto no Hanayome	s	S
+Seton Academy: Join the Pack!	s	S
 Setor 36 (2024)	f	S
 Seu Amigão da Vizinhança: Homem-Aranha	s	S	2025
 Seu Filho	f	S
@@ -34708,6 +34789,7 @@ Shockingly Evil and Vile Legendado	f	S
 Shogun's Ninja (2025)	f	S
 SHOGUN'S NINJA-将軍乃忍者-	f	S
 Shokei Shoujo no Virgin Road	s	S
+Shomin Sample	s	S
 Shootfighter 2	f	S
 Shootfighter O Combate Mortal	f	S
 Shooting Heroin	f	S
@@ -34815,6 +34897,7 @@ Silvio Santos: Especial 40 Anos SBT	f	S
 Silvio Santos: Vale Mais do que Dinheiro!	s	S	2024
 Silêncio	s	S
 Silêncio (2016)	f	S
+Silêncio [526703]	f	S
 Silêncio da Primavera	f	S
 Silêncio Mortal	s	S
 Silêncio na Floresta	s	S
@@ -35443,6 +35526,7 @@ Spawn - O Soldado do Inferno	s	S	1997
 Spawn: O Soldado do Inferno (1997)	f	S
 Speak No Evil (2022)	f	S
 Special	s	S
+Special 7: Special Crime Investigation Unit	s	S
 Special A	s	S
 SPECIAL EDITED VERSION『ONE PIECE』魚人島編	s	S
 Special Labor Inspector Mr Jo	s	S
@@ -36273,6 +36357,7 @@ Team Hot Wheels Acelerar para Detonar (2015)	f	T
 Team Hot Wheels: Mandando Bem	f	T
 Team Umizoomi	s	T
 Tearmoon Empire	s	T
+Teasing Master Takagi-san S3	s	T
 Teatro dos Contos de Fada	s	T
 Tebusan Dosa	f	T
 Teca e Tuti Uma Noite na Biblioteca	f	T
@@ -36850,6 +36935,7 @@ The Diplomat	f	T
 The Dirt: Confissões do Mötley Crüe (2019)	f	T
 The Dirty South (2023)	f	T
 The Disappearance	s	T
+The Disappearance of Nagato Yuki-Chan	s	T
 The Do-Over Damsel Conquers the Dragon Emperor	s	T
 The Dollmaker	f	T
 The Donor Party (2023)	f	T
@@ -37190,6 +37276,7 @@ The Mindy Project	s	T
 The Misfit of Demon King Academy	s	T	2020
 The Missing Piece	s	T	2026
 The Mission (2023)	f	T
+The Mission [1583374]	f	T
 The Mistletoe Secret	f	T
 The Moment (2026)	f	T
 The Moogai	f	T
@@ -37207,6 +37294,7 @@ The Mustang (2019)	f	T
 The Mustang Legendado	f	T
 The Nanny	s	T
 The Narcissist's Playbook	f	T
+The Negotiator (2025)	f	T
 The Nevers	s	T
 The New Boy (2023)	f	T
 The New Employee	s	T
@@ -37392,6 +37480,7 @@ The Servant Prince	s	T	2026
 The Seven Deadly Sins Fúria de Edimburgo – Parte 2	f	T
 The Seven Deadly Sins: Fúria de Edimburgo – Parte 1	f	T
 The Seven Deadly Sins: Os Quatro Cavaleiros do Apocalipse	s	T	2023
+The Seven Heavenly Virtues	s	T
 The Severed Sun (2025)	f	T
 The Shamrock Spitfire (2024)	f	T
 The Sheikh	s	T
@@ -37513,6 +37602,7 @@ The Warrior Princess and the Barbaric King	s	T
 The Warriors - Os Selvagens da Noite (1979)	f	T
 The Watch	s	T
 The Water Magician	s	T
+The Wave	f	T
 The Wave (2008)	f	T
 The Wave (2019)	f	T
 The Way Back (2020)	f	T
@@ -37545,6 +37635,7 @@ The Wolf of Snow Hollow (2020)	f	T
 The Wonderful Stories from the Space Station	f	T
 The Wonders: O Sonho Não Acabou (1996)	f	T
 The World Ends With You The Animation	s	T
+The World God Only Knows S3	s	T
 The World Is Dancing	s	T
 The World of GOLDEN EGGS	s	T
 The World Will Tremble (2025)	f	T
@@ -37751,6 +37842,7 @@ To Love & Cherish	s	T	2026
 To My Beloved Thief	s	T
 To My Star	s	T
 To Nessa	s	T
+To the Abandoned Sacred Beasts	s	T
 To The Ends Of The Earth	f	T
 To Your Eternity	s	T	2021
 Toada para José Siqueira	f	T
@@ -38925,6 +39017,7 @@ Um Encontro com o Destino (2020)	f	U
 Um Encontro Com Seu Ídolo!	f	U
 Um Encontro Predestinado	f	U
 Um Encontro às Cegas com o meu destino (2025)	f	U
+Um Envolvimento Fatal: A História de Pamela Smart (2026)	f	U
 Um Erro Encantador	f	U
 Um Escravo das Arábias em Roma	f	U
 Um Espetáculo de Natal (2022)	f	U
@@ -39692,6 +39785,7 @@ Uma Patricinha de Outro Mundo	f	U
 Uma Pistola Para Djeca (1969)	f	U
 Uma Pistola Para Ringo (1965)	f	U
 Uma Pitada de Amor (2019)	f	U
+Uma Pitada de Açúcar (2026)	f	U
 Uma Pitada de Magia	s	U
 Uma Pitada de Magia: Cidade Misteriosa	s	U
 Uma Pitada de Sorte (2022)	f	U
@@ -41186,6 +41280,7 @@ Wyrmwood: Road of the Dead	f	W
 X-Men	s	X	1992
 X-Men '97	s	X	2024
 X-Men 2 (2003)	f	X
+X-Men Origens Wolverine	f	X
 X-Men Origens: Wolverine (2009)	f	X
 X-Men Origens: Wolverine (2013)	f	X
 X-Men Serie Animada	s	X
@@ -41719,6 +41814,7 @@ Zé do Periquito (1960)	f	Z
 木兰之巾帼英豪	f	#
 木兰：横空出世 (2020)	f	#
 焚城	f	#
+無敵超人ザンボット3	s	#
 燃冬	f	#
 百日成王	s	#	2026
 维和防暴队	f	#

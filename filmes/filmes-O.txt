@@ -172,6 +172,7 @@ O Aquário	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802670.m
 O Ar Que Ele Respira	dub=18:1291932	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790617.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/81060.mp4
 O Armario (2020)	dub=18:571625,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783914.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/50126.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790649.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/81061.mp4
 O Armário Mágico (2024)	dub=20:249514,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781287.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/38702.mp4
+O Armário [540957]	dub=18:540957
 O Armário do Diabo	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799505.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/307344.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799842.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/307296.mp4
 O Arrebatamento	dub=18:1268823,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780132.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/34259.mp4
 O Arrebatamento 2	dub=18:51138,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780164.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/34263.mp4
@@ -187,7 +188,8 @@ O Assalto de Nossas Vidas (2022)	dub=18:1035057,20:270716,http://encontreaquix.o
 O Assassinato de Jesse James Pelo Covarde Robert Ford (2007)	dub=18:4512,20:63965,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780391.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35075.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796947.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301168.mp4
 O Assassinato de Nicole Brown Simpson	dub=18:527534,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783110.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/45108.mp4
 O Assassinato de Rachel Nickell (2026)	dub=18:1693002,20:299005,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797208.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301391.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796970.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301169.mp4
-O Assassino (2023)	dub=18:800158,20:166191,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785669.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/57298.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777351.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/21608.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790752.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/81078.mp4
+O Assassino	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785669.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/57298.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777351.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/21608.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790752.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/81078.mp4
+O Assassino (2023)	dub=18:800158,20:166191
 O Assassino Americano (2021)	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804052.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/5355.mp4	leg=20:158096,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790730.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/81076.mp4
 O Assassino Happy Face: A Mente de um Monstro (2021)	dub=20:126365
 O Assassino Mora ao Lado (2022)	dub=18:985335,20:254100,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784059.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/50153.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790869.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/81097.mp4
@@ -251,6 +253,7 @@ O Aviador	dub=18:2567,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/27
 O Aviso	dub=18:508018
 O Azar é Todo Seu (2023)	dub=20:255149,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782255.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/42393.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790719.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/81139.mp4
 O Açougueiro (2018)	dub=18:539549,20:226703,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783926.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/50196.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790836.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/81155.mp4
+O Açougueiro [10250]	dub=18:10250
 O BEBE NAO E SEU	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798652.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302630.mp4
 O BILIONARIO FUGITIVO SE TORNOU MEU NOIVO	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797372.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301561.mp4
 O BILIONARIO SECRETO RETORNA NO NATAL	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798043.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302307.mp4
@@ -583,8 +586,8 @@ O Computador de Tênis	dub=18:29228,http://encontreaquix.org:80/movie/3llohwk4g9
 O Concerto Maldito, Sinfonia do Mal (2023)	dub=18:845643,20:238353
 O Concurso (2013)	dub=18:210802,20:1854
 O Conde (2023)	dub=18:991708,20:159388,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785607.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/57350.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783984.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/50270.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790669.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/81516.mp4
-O Conde de Monte Cristo (2002)	dub=18:11362,20:1983,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785658.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/57356.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804231.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/5485.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790637.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/81521.mp4
-O Conde de Monte Cristo (2024)	dub=18:1084736,20:254542
+O Conde de Monte Cristo (2002)	dub=18:11362,20:1983
+O Conde de Monte Cristo (2024)	dub=18:1084736,20:254542,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785658.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/57356.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804231.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/5485.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790637.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/81521.mp4
 O Confessionário (2019)	dub=20:286716,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776362.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/17485.mp4
 O Confidente da Rainha	dub=18:423899,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779033.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/28733.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790718.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/81532.mp4
 O Confronto (2001)	dub=18:10796,20:1984,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804376.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/5497.mp4
@@ -606,8 +609,9 @@ O Contra-Ataque	dub=18:797271,http://encontreaquix.org:80/movie/3llohwk4g9/kwf09
 O Contrato (2006)	dub=18:1441,20:248090
 O Convento (2023)	dub=18:884184,20:159316,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784159.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/50272.mp4	leg=20:158115,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790889.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/81562.mp4
 O Convidado (2019)	dub=18:500899,20:42415,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803975.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/5508.mp4	leg=20:28943,20:158116
+O Convite	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801019.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/313700.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801104.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801413.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/313705.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/313741.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800909.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/311969.mp4
 O Convite (2016)	dub=18:306947
-O Convite (2026)	dub=18:950028,20:305233,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801019.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/313700.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801104.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801413.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/313705.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/313741.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800909.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/311969.mp4
+O Convite (2026)	dub=18:950028,20:305233
 O Convite ao Prazer	dub=18:195484,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795493.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253671.mp4
 O Coração de Clara	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779168.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/28742.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790857.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/81557.mp4
 O Coração do Homem	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799597.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/307299.mp4
@@ -626,9 +630,10 @@ O Corredor Fantasma	dub=18:33326
 O Corretor de Imóveis Errado (2021)	dub=20:73878
 O Corruptor	dub=18:9455,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804002.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/5512.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790625.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/81586.mp4
 O Corte	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795243.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/250815.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795070.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/250489.mp4
+O Corvo	dub=18:957452,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785290.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785323.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/57367.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/57371.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784217.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/50277.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790984.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/81582.mp4
 O Corvo (1994)	dub=18:9495
 O Corvo (2012)	dub=18:70436,20:280439
-O Corvo (2024)	dub=20:249061,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785290.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785323.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/57367.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/57371.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784217.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/50277.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790984.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/81582.mp4
+O Corvo (2024)	dub=20:249061
 O Corvo Branco	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779236.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/28754.mp4
 O Corvo: A Cidade dos Anjos	dub=18:10546
 O Corvo: A Salvação (2000)	dub=18:9456
@@ -763,6 +768,7 @@ O Destino de Maja (2024)	dub=18:1028769,20:262546,http://encontreaquix.org:80/mo
 O Destino de Mister e Pete	dub=18:158908,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795416.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253422.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795614.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253429.mp4
 O Destino de Sikandar (2024)	dub=18:1252470,20:251507,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782840.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/45156.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791029.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/81767.mp4
 O Destino de uma Nacao	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779146.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/28810.mp4
+O Destruidor	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804291.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2807023.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/5544.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2807015.mp4
 O Destruidor (2025)	dub=20:309831
 O Desvio	dub=18:99758
 O Detonador (2006)	dub=18:24624
@@ -1165,7 +1171,7 @@ O Garoto do Futuro	dub=18:11824,http://encontreaquix.org:80/movie/3llohwk4g9/kwf
 O Garoto do Futuro 2	dub=18:15582,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776636.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/17635.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790913.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/82273.mp4
 O Garoto do Leito 6	dub=18:653258,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784104.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/50462.mp4
 O Gato	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780262.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/34342.mp4
-O Gato de Botas: Os Três Diabos	dub=18:83201.m3u8,18:83201
+O Gato de Botas: Os Três Diabos	dub=18:83201,18:83201.m3u8
 O Gato de Madame (1957)	dub=18:232516,20:62625
 O Genro (2026)	dub=18:1651233,20:296359,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800764.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/311738.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795755.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796269.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253713.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254792.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795466.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253718.mp4
 O Genro Da Minha Vida (2018)	dub=18:498247,20:286698,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776115.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/17640.mp4
@@ -1399,6 +1405,7 @@ O Implacavel (2000)	dub=18:10461,http://encontreaquix.org:80/movie/3llohwk4g9/kw
 O Impossível (2012)	dub=18:80278,20:2323,20:275938,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779046.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/29100.mp4
 O Impostor (2022)	dub=18:928725,20:240081,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779070.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/29104.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791046.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/82545.mp4
 O Impostor Mascarado (2022)	dub=18:1046529,20:145913	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791076.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/82548.mp4
+O Impostor [14583]	dub=18:14583
 O Império (do Besteirol) Contra-Ataca	dub=18:2294
 O Império Contra-Ataca: Reboot (2019)	dub=20:65158,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776235.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/17726.mp4
 O Império do Desejo	dub=18:163252
@@ -1492,8 +1499,8 @@ O Jovem Messias (2016)	dub=18:318850,20:6079,http://encontreaquix.org:80/movie/3
 O Jovem Mestre do Kung Fu	dub=18:11563
 O Jovem Viking (2018)	leg=20:158144
 O Jovem Viking (2022)	dub=20:121109,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784635.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/53167.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791030.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/82668.mp4
-O Juiz (1995)	dub=18:9482,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780434.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/34360.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778985.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/29153.mp4
-O Juiz (2014)	dub=18:205587
+O Juiz (1995)	dub=18:9482,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780434.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/34360.mp4
+O Juiz (2014)	dub=18:205587,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778985.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/29153.mp4
 O Julgamento (2010)	dub=18:280,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779069.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/29163.mp4
 O Julgamento de Paris	dub=18:13996
 O Julgamento do Diabo	dub=18:33932,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776579.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/17763.mp4	leg=18:33932.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791096.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/82675.mp4
@@ -1530,8 +1537,9 @@ O Lamparina	dub=18:184419
 O Lance do Crime	dub=18:19092
 O Lar Sinistro (2025)	dub=18:1563506,20:283723
 O Lar das Crianças Peculiares (2016)	dub=20:73084,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780459.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/34364.mp4
+O Legado	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804304.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/5808.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791250.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/82698.mp4
 O Legado (2020)	dub=18:1098643,20:99716
-O Legado (2023)	dub=20:259981,18:696007,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804304.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/5808.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791250.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/82698.mp4
+O Legado (2023)	dub=20:259981
 O Legado Bourne (2012)	dub=18:49040,20:279340,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804371.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/5816.mp4
 O Legado de 11 de Setembro	dub=18:634439
 O Legado de Osiris Ficção Científica Volume 1	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799603.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/306362.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796935.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301182.mp4
@@ -1846,7 +1854,7 @@ O Monstro que vive em Mim (2023)	dub=18:1081662,20:159654,http://encontreaquix.o
 O Mordomo Trapaceiro	dub=18:33730
 O Mordomo da Casa Branca (2013)	dub=18:132363,20:297990,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779054.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/29355.mp4
 O Morro dos Ventos Uivantes (1992)	dub=18:25095
-O Morro dos Ventos Uivantes (2011)	dub=18:9364
+O Morro dos Ventos Uivantes (2011)	dub=18:9364,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795154.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/250916.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779196.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794910.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796141.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/29362.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/250513.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254862.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795321.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/250507.mp4
 O Motorista	dub=18:648043
 O Motorista de Aplicativo (2020)	dub=18:724901,20:159716,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784004.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/50703.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791115.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/83047.mp4
 O Mundo Assombrado de El Superbeasto	dub=18:23127,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795561.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254304.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795777.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254660.mp4
@@ -2574,6 +2582,7 @@ O Segredo do Meu Sucesso (1987)	dub=18:10021
 O Segredo do Ourives (2025)	dub=18:1310861,20:295291,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795515.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796084.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253672.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254800.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795392.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253686.mp4
 O Segredo do Papai Noel (2025)	dub=18:1441563,20:279919,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800578.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/310513.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795817.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/925.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791288.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/83860.mp4
 O Segredo do Poder Maldito	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799239.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/303381.mp4
+O Segredo do Porão (2023)	dub=20:310617
 O Segredo do Sucesso (2001)	dub=20:298713
 O Segredo do Vale da Lua	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780575.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/34426.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796719.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/290778.mp4
 O Segredo dos Animais (2006)	dub=18:9907,20:258560,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774499.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/10497.mp4
@@ -2722,8 +2731,9 @@ O Surfista (2025)	dub=20:304447	leg=18:1128655.mp4?lang=leg,20:262814,http://enc
 O Suspeito (2007)	dub=18:5125,20:152498.mkv,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782920.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/45434.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791515.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/84071.mp4
 O Suspeito (2024)	dub=20:248604
 O Suspeito da Rua Arlington	dub=18:1073,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777364.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/21741.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791613.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/84081.mp4
+O Sussurro	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782978.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797303.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/45444.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301395.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791277.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/84091.mp4
 O Sussurro (2022)	dub=18:786205,20:248609
-O Sussurro (2026)	dub=18:1534530,20:299007,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782978.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797303.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/45444.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301395.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791277.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/84091.mp4
+O Sussurro (2026)	dub=18:1534530,20:299007
 O Sussurro da Bruxa	leg=18:1100856.mp4?lang=leg
 O Susto de Shrek (2010)	dub=18:48466,20:272747
 O Sétimo Dia (2021)	dub=18:645856,20:42630,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784096.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/50921.mp4
@@ -2822,8 +2832,9 @@ O Tunel (2016)	dub=18:390497
 O Turista (2010)	dub=18:37710,20:268492,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804293.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/6093.mp4
 O Turista Acidental	dub=18:31052,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776272.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/18051.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791586.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/84220.mp4
 O Tutor (2023)	dub=18:995012,20:159114,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782952.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/45439.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791644.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/84230.mp4
+O Túmulo dos Vagalumes	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774853.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/10538.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791337.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/84241.mp4
 O Túmulo dos Vagalumes (1988)	dub=18:12477,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/10538.mp4,https://embedplayer2.xyz/cdn/hls/96a439bff616d6dd976a4f18f9a37cdc/master.txt	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/84241.mp4,18:12477.mp4?lang=leg
-O Túmulo dos Vagalumes (2005)	dub=20:298957,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774853.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/10538.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791337.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/84241.mp4
+O Túmulo dos Vagalumes (2005)	dub=20:298957
 O Túnel (2019)	dub=20:65173,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783009.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/45449.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794625.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/99078.mp4
 O Túnel [46221]	dub=18:46221
 O Túnel de Pombos	leg=18:1155770.mp4?lang=leg
@@ -3010,9 +3021,10 @@ O Último Passageiro	dub=18:104329
 O Último Pedido	dub=18:1655112,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085643.mp4
 O Último Portal	dub=18:622,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784223.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/51006.mp4
 O Último Pôr-Do-Sol	dub=18:46757
+O Último Refúgio	dub=18:1123278,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780739.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36276.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791477.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/84453.mp4
 O Último Refúgio (2018)	dub=18:472715,20:282395	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796954.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301198.mp4
 O Último Refúgio (2024)	dub=18:1319951,20:255350	leg=18:1319951.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796975.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301199.mp4
-O Último Refúgio (2025)	dub=20:293692,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780739.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/36276.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791477.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/84453.mp4
+O Último Refúgio (2025)	dub=20:293692
 O Último Rei da Escócia (2006)	dub=18:1523,20:279333,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779440.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/30040.mp4
 O Último Reino: Sete Reis Devem Morrer (2023)	dub=18:948713,20:151716,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785469.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/57777.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804071.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/6187.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791498.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/84458.mp4
 O Último Resgate	dub=18:683556,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804101.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/6191.mp4
@@ -3455,10 +3467,11 @@ Os Cinco Tesouros de Gervasio	leg=http://encontreaquix.org:80/movie/3llohwk4g9/k
 Os Colonos (2023)	dub=18:989589,20:258520,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780587.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35172.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791769.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/85108.mp4
 Os Condenados (2007)	dub=18:1654,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804032.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/6344.mp4
 Os Condenados 2 (2015)	dub=20:2045,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804092.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/6352.mp4
+Os Condenados [14636]	dub=18:14636
 Os Conflitos na Irlanda (2022)	dub=18:1081464,20:266956,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777546.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/21774.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791792.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/85111.mp4
 Os Corruptos	dub=18:14580
 Os Cosmonautas	dub=18:253371,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776591.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/18226.mp4
-Os Crentes	dub=18:1760714
+Os Crentes (2026)	dub=20:310629,18:1760714
 Os Crimes de Limehouse (2016)	dub=18:369300,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783997.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/51097.mp4
 Os Croods (2013)	dub=18:49519,20:304681,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774752.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/10633.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800080.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/308379.mp4
 Os Croods 2: Uma Nova Era (2020)	dub=18:529203,20:41868,20:19273.mkv,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785600.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/57858.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804003.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/6339.mp4
@@ -3471,6 +3484,7 @@ Os Delírios de Consumo de Becky Bloom (2009)	dub=18:20048,20:286774,http://enco
 Os Dementes	dub=18:205891
 Os Demônios da Noite	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784041.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/51106.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791472.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/85127.mp4
 Os Desajustados (2018)	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780614.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35176.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797206.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301208.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791544.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/85139.mp4
+Os Desajustados [11536]	leg=18:11536.mp4?lang=leg
 Os Desaparecidos	dub=18:52227,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784016.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/51102.mp4
 Os Desaparecidos (2016)	dub=18:406112,20:970
 Os Descartados	dub=18:321621
@@ -3739,7 +3753,7 @@ Os Renegados (1985)	dub=18:581644	leg=20:158230
 Os Renegados (2012)	dub=20:63970,20:153427
 Os Renegados (2021)	dub=20:49639.mkv,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804390.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/6429.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791838.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/85427.mp4
 Os Rifles da Desforra	dub=18:38680,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780788.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35198.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791809.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/85422.mp4
-Os Rivais de Amziah King	dub=18:1124142
+Os Rivais de Amziah King (2026)	dub=20:310616,18:1124142
 Os Roses: Até Que a Morte Os Separe (2025)	dub=18:1267905,20:278854,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795869.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/977.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791928.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/85437.mp4
 Os Rugrats e os Thornberrys Vão Aprontar	dub=18:20694
 Os Ruminantes	dub=18:1449034,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084946.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084981.mp4
@@ -3797,8 +3811,8 @@ Os Suburbanos: O Filme (2022)	dub=18:1029042,20:146039,http://encontreaquix.org:
 Os Super Zeróis (2019)	dub=18:551762,20:286779,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776637.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/18411.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791738.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/85483.mp4
 Os Supremos - O Filme (2006)	dub=20:2849,18:14609
 Os Supremos 2: Descubra o Poder da Pantera	dub=18:14611
-Os Suspeitos (1995)	dub=18:629,20:273274
-Os Suspeitos (2013)	dub=18:146233,20:294986,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779583.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/30338.mp4
+Os Suspeitos (1995)	dub=18:629,20:273274,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779583.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/30338.mp4
+Os Suspeitos (2013)	dub=18:146233,20:294986
 Os Tomates Assassinos Atacam a França	dub=18:36896
 Os Trapaceiros (2018)	dub=18:467864,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776666.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/18416.mp4	leg=20:158233,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791759.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/85478.mp4
 Os Trapalhões e a Árvore da Juventude (1991)	dub=18:133012,20:62657,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781384.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/39005.mp4
@@ -3898,6 +3912,7 @@ Outra Mamãe (2026)	dub=20:309376,http://encontreaquix.org:80/movie/3llohwk4g9/k
 Outras Versões do Amor	dub=18:514975,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782121.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/42548.mp4
 Outro Amor Fora do Tempo (2025)	dub=18:1429520,20:280193,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800839.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801356.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/313324.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/313327.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795899.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/989.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791946.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/85569.mp4
 Outro Conto da Nova Cinderela (2008)	dub=18:15157,20:286777,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776400.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/18448.mp4
+Outro Fiasco de Férias (2026)	dub=20:310627
 Outro Mundo	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800677.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/311961.mp4
 Outro Pequeno Favor (2025)	dub=18:974573,20:259452,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785721.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/57942.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782872.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/45550.mp4	leg=20:261421,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791974.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/85574.mp4
 Outsiders	dub=18:1578416
@@ -3924,7 +3939,7 @@ o Cupido Trapalhão	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/
 o Curioso 3 De Volta para a Selva	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802287.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802064.mp4
 o Curioso Aventuras no Mar	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774495.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/10289.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790879.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/81625.mp4
 o Cyborg do Futuro	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780402.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/34300.mp4
-o Destruidor (1984)	dub=20:91338,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804291.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2807023.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/5544.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2807015.mp4
+o Destruidor (1984)	dub=20:91338
 o Dilúvio (2024)	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795238.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/251502.mp4
 o Estranho (2008)	dub=18:1074731,20:153404,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777305.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801865.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/21658.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/314667.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790779.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/82049.mp4
 o Exterminador de Aço	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804740.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254245.mp4
@@ -3963,4 +3978,4 @@ ou a Vã Glória de Mandar	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf0
 Öldürdüğün Şeyler (2025)	dub=18:1001270
 Öngörü	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801182.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/313963.mp4
 ‎Operação Panda: Missão Resgate (2024)	dub=18:1160956,20:265564
-“O Morro dos Ventos Uivantes” (2026)	dub=18:1316092,20:292834,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795154.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/250916.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779196.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794910.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796141.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/29362.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/250513.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254862.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795321.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/250507.mp4
+“O Morro dos Ventos Uivantes” (2026)	dub=18:1316092,20:292834
