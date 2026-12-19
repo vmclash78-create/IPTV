@@ -82,7 +82,7 @@ https://live.lixe.net/hls/g3/BAND%20PORTO%20ALEGRE%20TV/index.m3u8
 #EXTINF:-1 tvg-name="Band SP" tvg-logo="https://img.faz-o-eli.online/band.png" group-title="TV Aberta",Band SP
 https://live.lixe.net/hls/g3/BAND%20HDTV%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-name="Band Sports" tvg-logo="https://img.faz-o-eli.online/bandsports.png" group-title="Esportes",Band Sports
-https://video41.mais.uol.com.br/live/290.mpd
+https://live.lixe.net/hls/g3/BAND%20Sports%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-name="Band Tribuna Recife" tvg-logo="https://pixcdn.cfd/stella/img/2KXavb/logo.png" group-title="TV Aberta",Band Tribuna Recife
 https://live.lixe.net/hls/g3/BAND%20TV%20TRIBUNA%20RECIFE%20TV/index.m3u8
 #EXTINF:-1 tvg-name="BBC World News" tvg-logo="https://pixcdn.cfd/stella/img/4m88JH/logo.png" group-title="Notícias",BBC World News
@@ -168,7 +168,7 @@ https://live.lixe.net/hls/g3/Dreamworks%20TV/index.m3u8
 #EXTINF:-1 tvg-name="DumDum" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c0/DumDum_logo.svg" group-title="Infantil",DumDum
 https://live.lixe.net/hls/g3/Dum%20dum%20TV/index.m3u8
 #EXTINF:-1 tvg-name="E!" tvg-logo="https://mondrian.claro.com.br/channels/inverse/e!.png" group-title="Variedades",E!
-https://video49.mais.uol.com.br/live/4503.mpd
+https://live.lixe.net/hls/g3/E!%20TV/index.m3u8
 #EXTINF:-1 tvg-name="ESPN" tvg-logo="https://img.faz-o-eli.online/espn.png" group-title="Esportes",ESPN
 https://grupoa.satlabscloud.com.br/ESPN1/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 #EXTINF:-1 tvg-name="ESPN 2" tvg-logo="https://img.faz-o-eli.online/espn2.png" group-title="Esportes",ESPN 2
@@ -570,7 +570,7 @@ https://live.lixe.net/hls/g3/Tv%20Clube%20Web%20TV/index.m3u8
 #EXTINF:-1 tvg-name="TV Cultura" tvg-logo="https://img.faz-o-eli.online/cultura.png" group-title="TV Aberta",TV Cultura
 https://5b33b873179a2.streamlock.net:1443/live/livestream/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Câmara" tvg-logo="https://pixcdn.cfd/stella/img/7RJcwu/logo.png" group-title="TV Aberta",TV Câmara
-https://live.lixe.net/hls/g3/TV%20CAMARA%20TV/index.m3u8
+https://stream3.camara.gov.br/tv1/manifest.m3u8
 #EXTINF:-1 tvg-name="TV Diário Fortaleza" tvg-logo="https://pixcdn.cfd/stella/img/Qtyeb2/logo.png" group-title="TV Aberta",TV Diário Fortaleza
 https://live.lixe.net/hls/g3/TV%20Diario%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-name="TV Evangelizar" tvg-logo="https://i.imgur.com/IrYR7Kp.png" group-title="Variedades",TV Evangelizar
@@ -703,12 +703,6 @@ http://186.219.52.187/zoomoo/index.m3u8
 https://stmv1.samcast.com.br/ricardo2194/ricardo2194/playlist.m3u8
 #EXTINF:-1 tvg-name="ElyTV (360p)" tvg-logo="" group-title="TV Aberta",ElyTV (360p)
 https://stmv1.srvsite.com/ely/ely/playlist.m3u8
-#EXTINF:-1 tvg-name="ESPN (1080p)" tvg-logo="" group-title="TV Aberta",ESPN (1080p)
-http://181.78.197.59:8000/play/a07z/index.m3u8
-#EXTINF:-1 tvg-name="ESPN 3 (720p)" tvg-logo="" group-title="TV Aberta",ESPN 3 (720p)
-http://181.78.197.59:8000/play/a081/index.m3u8
-#EXTINF:-1 tvg-name="ESPN 4 (1080p)" tvg-logo="" group-title="TV Aberta",ESPN 4 (1080p)
-http://181.78.197.59:8000/play/a07n/index.m3u8
 #EXTINF:-1 tvg-name="EUTV (720p)" tvg-logo="" group-title="TV Aberta",EUTV (720p)
 https://cdn.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8
 #EXTINF:-1 tvg-name="EUTV" tvg-logo="" group-title="TV Aberta",EUTV
@@ -775,6 +769,8 @@ https://strv.painelvox.top/plenitude/plenitude/playlist.m3u8
 http://200.194.238.229:8383/live/primer/playlist.m3u8
 #EXTINF:-1 tvg-name="RBATV (720p)" tvg-logo="" group-title="TV Aberta",RBATV (720p)
 https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
+#EXTINF:-1 tvg-name="Record News (720p)" tvg-logo="" group-title="TV Aberta",Record News (720p)
+http://170.83.16.50/RECORD_NEWS/index.m3u8
 #EXTINF:-1 tvg-name="RecordTV" tvg-logo="" group-title="TV Aberta",RecordTV
 https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8
 #EXTINF:-1 tvg-name="RecordTV Interior SP" tvg-logo="" group-title="TV Aberta",RecordTV Interior SP
@@ -833,6 +829,8 @@ http://170.83.16.50/SONY_MOVIES/index.m3u8
 https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8
 #EXTINF:-1 tvg-name="STZ TV (1080p)" tvg-logo="" group-title="TV Aberta",STZ TV (1080p)
 https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8
+#EXTINF:-1 tvg-name="TCM 10 HD (1080p)" tvg-logo="" group-title="TV Aberta",TCM 10 HD (1080p)
+https://live.tcm10.com.br/tcm10hd/stream.m3u8
 #EXTINF:-1 tvg-name="Telecine Action (1080p)" tvg-logo="" group-title="TV Aberta",Telecine Action (1080p)
 http://46.151.196.223:14326
 #EXTINF:-1 tvg-name="Terra Viva (720p)" tvg-logo="" group-title="TV Aberta",Terra Viva (720p)
@@ -853,10 +851,14 @@ https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8
 http://170.83.16.50/TV_APARECIDA/index.m3u8
 #EXTINF:-1 tvg-name="TV Aparecida (1080p) [Not 24/7]" tvg-logo="" group-title="TV Aberta",TV Aparecida (1080p) [Not 24/7]
 https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8
-#EXTINF:-1 tvg-name="TV Arapuan (720p)" tvg-logo="" group-title="TV Aberta",TV Arapuan (720p)
-https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Brasil Oeste (720p)" tvg-logo="" group-title="TV Aberta",TV Brasil Oeste (720p)
+https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Brusque (720p)" tvg-logo="" group-title="TV Aberta",TV Brusque (720p)
+https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Camara (720p)" tvg-logo="" group-title="TV Aberta",TV Camara (720p)
 http://186.219.52.187/tv_camara/index.m3u8
+#EXTINF:-1 tvg-name="TV Câmara (1080p)" tvg-logo="" group-title="TV Aberta",TV Câmara (1080p)
+https://stream3.camara.gov.br/tv1/manifest.m3u8
 #EXTINF:-1 tvg-name="TV Cancao Nova (720p)" tvg-logo="" group-title="TV Aberta",TV Cancao Nova (720p)
 http://170.83.16.50/CANCAO_NOVA/index.m3u8
 #EXTINF:-1 tvg-name="TV Clube (720p)" tvg-logo="" group-title="TV Aberta",TV Clube (720p)
@@ -887,6 +889,8 @@ https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8
 https://5cf4a2c2512a2.streamlock.net/tvmaismarica/tvmaismarica/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Marajoara (720p)" tvg-logo="" group-title="TV Aberta",TV Marajoara (720p)
 https://tv02.zas.media:1936/tvmarajoara/tvmarajoara/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Metropole (720p) [Not 24/7]" tvg-logo="" group-title="TV Aberta",TV Metropole (720p) [Not 24/7]
+https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Padre Cicero (720p)" tvg-logo="" group-title="TV Aberta",TV Padre Cicero (720p)
 https://video01.logicahost.com.br/tvpadrecicero/tvpadrecicero/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Pai Eterno (720p)" tvg-logo="" group-title="TV Aberta",TV Pai Eterno (720p)
@@ -1015,6 +1019,8 @@ https://sbt.cdnsimba.com.br/bpk-tv/SBTrj/default/index.m3u8
 https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8
 #EXTINF:-1 tvg-name="SOU TV" tvg-logo="https://i.ibb.co/8cKmCNm/ezgif-com-gif-maker.png" group-title="Brazil",SOU TV
 https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8
+#EXTINF:-1 tvg-name="TCM 10 HD" tvg-logo="https://i.imgur.com/aMuMVvB.png" group-title="Brazil",TCM 10 HD
+https://live.tcm10.com.br/tcm10hd/stream.m3u8
 #EXTINF:-1 tvg-name="Times Brasil" tvg-logo="https://i.ibb.co/yTZgcyQ/timesbr.jpg" group-title="Brazil",Times Brasil
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Aldeia" tvg-logo="https://i.imgur.com/rsfnv4Z.png" group-title="Brazil",TV Aldeia
@@ -1023,8 +1029,10 @@ https://stmv1.samcast.com.br/giovane7843/giovane7843/playlist.m3u8
 https://video01.logicahost.com.br/tvalianca/tvalianca/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Alternativa" tvg-logo="https://i.imgur.com/wM9xXhc.png" group-title="Brazil",TV Alternativa
 https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8
-#EXTINF:-1 tvg-name="TV Arapuan" tvg-logo="https://i.imgur.com/3395A2h.png" group-title="Brazil",TV Arapuan
-https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Brasil Oeste" tvg-logo="https://i.imgur.com/noqGfuy.png" group-title="Brazil",TV Brasil Oeste
+https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Brusque" tvg-logo="https://i.imgur.com/J2EAZPS.png" group-title="Brazil",TV Brusque
+https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Caravelas" tvg-logo="https://i.imgur.com/naVyW1Z.png" group-title="Brazil",TV Caravelas
 https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Clube" tvg-logo="https://i.imgur.com/CpXjcyE.png" group-title="Brazil",TV Clube
@@ -1083,10 +1091,6 @@ https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
 http://tvgrandenatalhd.duckdns.org:8080/hls/live.m3u8
 #EXTINF:-1 tvg-name="TV Zoom" tvg-logo="https://i.imgur.com/jCGrjf5.png" group-title="Entretenimento",TV Zoom
 https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8
-#EXTINF:-1 tvg-name="ESPN 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" group-title="Esportes",ESPN 3
-http://181.78.197.59:8000/play/a081/index.m3u8
-#EXTINF:-1 tvg-name="ESPN 4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" group-title="Esportes",ESPN 4
-http://181.78.197.59:8000/play/a07n/index.m3u8
 #EXTINF:-1 tvg-name="+MaisUm" tvg-logo="https://i.ibb.co/ZRDvqJcf/Logo-Mais-Um-original-sem-fundo.png" group-title="TV Aberta",+MaisUm
 https://stream.ichibansys.com:3230/hybrid/play.m3u8
 #EXTINF:-1 tvg-name="Adesso TV" tvg-logo="https://i.imgur.com/KgetM8j.png" group-title="TV Aberta",Adesso TV
@@ -1131,6 +1135,8 @@ https://televisaocidadeverde.brasilstream.com.br/hls/televisaocidadeverde/index.
 https://video.welltecnologia.com.br/tvguarapari/tvguarapari/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Marajoara" tvg-logo="https://i.imgur.com/9d9vBN7.png" group-title="TV Aberta",TV Marajoara
 https://tv02.zas.media:1936/tvmarajoara/tvmarajoara/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Metropole" tvg-logo="https://i.imgur.com/bJyjLpg.png" group-title="TV Aberta",TV Metropole
+https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Vila Real" tvg-logo="https://i.imgur.com/Z1uWe7g.png" group-title="TV Aberta",TV Vila Real
 https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8
 #EXTINF:-1 tvg-name="TVNBN" tvg-logo="https://i.imgur.com/zoHBxn1.png" group-title="TV Aberta",TVNBN
@@ -1193,6 +1199,8 @@ http://tvgrandenatalhd.duckdns.org:8080/hls/live.m3u8
 https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Maanaim (720p)" tvg-logo="" group-title="TV Aberta",TV Maanaim (720p)
 https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8
+#EXTINF:-1 tvg-name="TV Metropole (720p)" tvg-logo="" group-title="TV Aberta",TV Metropole (720p)
+https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Paraná Turismo (720p)" tvg-logo="" group-title="TV Aberta",TV Paraná Turismo (720p)
 http://200.189.113.201/hls/tve.m3u8
 #EXTINF:-1 tvg-name="TV Series 1 As Panteras" tvg-logo="" group-title="TV Aberta",TV Series 1 As Panteras
@@ -1201,12 +1209,12 @@ https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
 https://5b7f3c45ab7c2.streamlock.net/8008/smil:8008.smil/playlist.m3u8?DVR=
 #EXTINF:-1 tvg-name="TVídeoNews (720p)" tvg-logo="" group-title="TV Aberta",TVídeoNews (720p)
 https://video01.logicahost.com.br/tvideonews/tvideonews/playlist.m3u8
-#EXTINF:-1 tvg-name="ESPN (Brazil)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Esportes",ESPN (Brazil)
-http://181.78.197.59:8000/play/a07z/index.m3u8
 #EXTINF:-1 tvg-name="TV CAJUI WEB" tvg-logo="https://github.com/user-attachments/assets/e7af691d-0d31-4576-a1eb-bcf85507c891" group-title="Brazil",TV CAJUI WEB
 https://stmv2.srvif.com/tvcajui/tvcajui/playlist.m3u8
 #EXTINF:-1 tvg-name="Rede TV! Mais" tvg-logo="https://i.ibb.co/F0Tm2WP/2103f4c07b851d64b4c96955765a9a95.png" group-title="TV Aberta",Rede TV! Mais
 https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Globo Sao Paulo" tvg-logo="https://i.imgur.com/OoSUg78.png" group-title="TV Aberta",TV Globo Sao Paulo
+https://cdn-6.nxplay.com.br/GLOBO_SP_TK/index.m3u8
 #EXTINF:-1 tvg-name="RecordTV Sao Paulo" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/thumb/1/10/Logotipo_da_Record.png/960px-Logotipo_da_Record.png" group-title="Brazil",RecordTV Sao Paulo
 https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8
 #EXTINF:-1 tvg-name="Canal Educação" tvg-logo="" group-title="Documentários",Canal Educação

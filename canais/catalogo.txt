@@ -1,5 +1,5 @@
 # PRISMA TV — LISTA DE CANAIS
-# Atualizado em: 2026-12-18 11:34:05 UTC
+# Atualizado em: 2026-12-19 10:56:48 UTC
 # Auditoria completa: sem /error.txt, sem links mortos, failover ordenado
 # ──────────────────────────────────────────────────────────
 
@@ -4939,6 +4939,8 @@ logo: https://i.imgur.com/OoSUg78.png
 categoria: TV Aberta
 fonte: https://streaming.sattvgo.com.br/GLOBO_HD/playlist.m3u8
 qualidade: Fonte pública · CatTV Brasil (abertos testados)
+fonte: https://cdn-6.nxplay.com.br/GLOBO_SP_TK/index.m3u8
+qualidade: Backup (CatTV Brasil (abertos testados))
 
 canal: ESPN 3 HD
 categoria: TV Aberta
