@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-19T10:58:29.942010+00:00",
+  "ultima_atualizacao": "2026-12-19T13:58:49.133895+00:00",
   "total_dominios_desativados": 67,
   "desativados": [
     "146.0.32.89",
@@ -72,6 +72,14 @@
   ],
   "historico": [
     {
+      "canal": "Premiere 5",
+      "url": "https://live.lixe.net/hls/g7/PREMIERE%205%20HD%20TV/index.m3u8",
+      "motivo": "HTTP 504",
+      "status_http": 504,
+      "data_verificacao": "2026-12-19",
+      "origem": "catalogo/manuais"
+    },
+    {
       "canal": "Record News",
       "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=2116",
       "motivo": "HTTP 400",
@@ -104,16 +112,16 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "BR8 TV",
-      "url": "https://cdn.live.br1.jmvstream.com/w/LVW-11668/ngrp:LVW11668_wiJpjbMrks_all/playlist.m3u8",
+      "canal": "Boas Novas (1080p)",
+      "url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-19",
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Boas Novas (1080p)",
-      "url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8",
+      "canal": "BR8 TV",
+      "url": "https://cdn.live.br1.jmvstream.com/w/LVW-11668/ngrp:LVW11668_wiJpjbMrks_all/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-19",
@@ -184,18 +192,18 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "SBT Nacional (576p)",
-      "url": "https://media.cdntvms.com.br/sbt_sat/index.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
-      "data_verificacao": "2026-12-19",
-      "origem": "catalogo/manuais"
-    },
-    {
       "canal": "Show do Milhao (1080p) [Geo-blocked]",
       "url": "https://d38s7rrdbnh4oy.cloudfront.net/v1/master/215c0da80606fed29372070168106400a6ca7e1a/SSAI-Saudades/index.m3u8",
       "motivo": "HTTP 504",
       "status_http": 504,
+      "data_verificacao": "2026-12-19",
+      "origem": "catalogo/manuais"
+    },
+    {
+      "canal": "SBT Nacional (576p)",
+      "url": "https://media.cdntvms.com.br/sbt_sat/index.m3u8",
+      "motivo": "HTTP 404 (Não encontrado)",
+      "status_http": 404,
       "data_verificacao": "2026-12-19",
       "origem": "catalogo/manuais"
     },
@@ -242,6 +250,14 @@
     {
       "canal": "TV Difusora Leste (1080p)",
       "url": "https://stream.amsolution.net.br:8443/live/60d0a8ea6b884/index.m3u8",
+      "motivo": "HTTP 404 (Não encontrado)",
+      "status_http": 404,
+      "data_verificacao": "2026-12-19",
+      "origem": "catalogo/manuais"
+    },
+    {
+      "canal": "TV Diário Macapá (1080p) [Not 24/7]",
+      "url": "https://5ad482a77183d.streamlock.net/marliomelohotmail.com/marliomelohotmail.com/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-19",
@@ -314,6 +330,14 @@
     {
       "canal": "TV UFG (720p) [Not 24/7]",
       "url": "http://flash.softhost.com.br:1935/ufg/tvufgweb/playlist.m3u8",
+      "motivo": "HTTP 404 (Não encontrado)",
+      "status_http": 404,
+      "data_verificacao": "2026-12-19",
+      "origem": "catalogo/manuais"
+    },
+    {
+      "canal": "TV Sul Bahia (320p)",
+      "url": "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-19",
@@ -584,14 +608,6 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Rede Vida (576p)",
-      "url": "https://cdn-5.nxplay.com.br/REDE_VIDA/index.m3u8",
-      "motivo": "HTTP 403 (Autenticação/Proibido)",
-      "status_http": 403,
-      "data_verificacao": "2026-12-19",
-      "origem": "catalogo/manuais"
-    },
-    {
       "canal": "RIT TV (720p)",
       "url": "http://170.84.165.204/RIT_TV/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
@@ -616,14 +632,6 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Sony Channel (720p)",
-      "url": "https://cdn-5.nxplay.com.br/SONY_CHANNEL/index.m3u8",
-      "motivo": "HTTP 403 (Autenticação/Proibido)",
-      "status_http": 403,
-      "data_verificacao": "2026-12-19",
-      "origem": "catalogo/manuais"
-    },
-    {
       "canal": "SporTV 2 (1080p)",
       "url": "http://195.178.110.110/sportv2/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
@@ -642,6 +650,22 @@
     {
       "canal": "TV 3 Curitiba (720p)",
       "url": "https://stmv.webtvninjas.com.br/tv3/tv3/playlist.m3u8",
+      "motivo": "HTTP 403 (Autenticação/Proibido)",
+      "status_http": 403,
+      "data_verificacao": "2026-12-19",
+      "origem": "catalogo/manuais"
+    },
+    {
+      "canal": "Rede Vida (576p)",
+      "url": "https://cdn-5.nxplay.com.br/REDE_VIDA/index.m3u8",
+      "motivo": "HTTP 403 (Autenticação/Proibido)",
+      "status_http": 403,
+      "data_verificacao": "2026-12-19",
+      "origem": "catalogo/manuais"
+    },
+    {
+      "canal": "Sony Channel (720p)",
+      "url": "https://cdn-5.nxplay.com.br/SONY_CHANNEL/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-19",
@@ -674,14 +698,6 @@
     {
       "canal": "TV Cultura (480p)",
       "url": "https://cdn-5.nxplay.com.br/TV_CULTURA/index.m3u8",
-      "motivo": "HTTP 403 (Autenticação/Proibido)",
-      "status_http": 403,
-      "data_verificacao": "2026-12-19",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "TV Diário Macapá (1080p) [Not 24/7]",
-      "url": "https://5ad482a77183d.streamlock.net/marliomelohotmail.com/marliomelohotmail.com/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-19",
