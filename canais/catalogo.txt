@@ -1,5 +1,5 @@
 # PRISMA TV — LISTA DE CANAIS
-# Atualizado em: 2026-12-19 10:56:48 UTC
+# Atualizado em: 2026-12-20 11:02:09 UTC
 # Auditoria completa: sem /error.txt, sem links mortos, failover ordenado
 # ──────────────────────────────────────────────────────────
 
@@ -2375,6 +2375,8 @@ fonte: https://stream3.camara.gov.br/tv1/manifest.m3u8
 qualidade: FHD · Stream Direto Oficial
 fonte: https://live.lixe.net/hls/g3/TV%20CAMARA%20TV/index.m3u8
 qualidade: HD
+fonte: http://186.219.52.187/tv_camara/index.m3u8
+qualidade: Backup (IPTV-BR Updater (estáveis e blocklist))
 
 canal: TV Diário Fortaleza
 logo: https://pixcdn.cfd/stella/img/Qtyeb2/logo.png

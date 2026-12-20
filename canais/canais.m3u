@@ -1225,6 +1225,8 @@ http://170.83.16.50/CULTURA/index.m3u8
 https://stream3.camara.gov.br/tv1/manifest.m3u8
 #EXTINF:-1 tvg-id="TV Câmara" tvg-name="TV Câmara (Fonte 2)" tvg-logo="https://pixcdn.cfd/stella/img/7RJcwu/logo.png" group-title="TV Aberta",TV Câmara (Fonte 2)
 https://live.lixe.net/hls/g3/TV%20CAMARA%20TV/index.m3u8
+#EXTINF:-1 tvg-id="TV Câmara" tvg-name="TV Câmara (Fonte 3)" tvg-logo="https://pixcdn.cfd/stella/img/7RJcwu/logo.png" group-title="TV Aberta",TV Câmara (Fonte 3)
+http://186.219.52.187/tv_camara/index.m3u8
 #EXTINF:-1 tvg-id="TV Diário Fortaleza" tvg-name="TV Diário Fortaleza" tvg-logo="https://pixcdn.cfd/stella/img/Qtyeb2/logo.png" group-title="TV Aberta",TV Diário Fortaleza
 https://live.lixe.net/hls/g3/TV%20Diario%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-id="TV Diário Fortaleza" tvg-name="TV Diário Fortaleza (Fonte 2)" tvg-logo="https://pixcdn.cfd/stella/img/Qtyeb2/logo.png" group-title="TV Aberta",TV Diário Fortaleza (Fonte 2)
@@ -1717,8 +1719,6 @@ https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8
 https://cdn.live.br1.jmvstream.com/webtv/tvcajui/playlist/playlist.m3u8
 #EXTINF:-1 tvg-id="TV Camara (720p)" tvg-name="TV Camara (720p)" tvg-logo="" group-title="TV Aberta",TV Camara (720p)
 http://170.83.49.66:8083/TVCAMARAHD/index.m3u8
-#EXTINF:-1 tvg-id="TV Camara (720p)" tvg-name="TV Camara (720p) (Fonte 2)" tvg-logo="" group-title="TV Aberta",TV Camara (720p) (Fonte 2)
-http://186.219.52.187/tv_camara/index.m3u8
 #EXTINF:-1 tvg-id="TV Câmara 2 (1080p) [Not 24/7]" tvg-name="TV Câmara 2 (1080p) [Not 24/7]" tvg-logo="" group-title="TV Aberta",TV Câmara 2 (1080p) [Not 24/7]
 https://stream3.camara.gov.br/tv2/manifest.m3u8
 #EXTINF:-1 tvg-id="TV Câmara Salvador (288p) [Not 24/7]" tvg-name="TV Câmara Salvador (288p) [Not 24/7]" tvg-logo="" group-title="TV Aberta",TV Câmara Salvador (288p) [Not 24/7]
