@@ -4467,3 +4467,16 @@
 1	6	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/303870.mp4,21:300900
 1	7	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/306522.mp4,21:301604
 1	8	leg	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/307470.mp4
+@Juliet no Internato
+1	1	dub	https://saimo-tv.pages.dev/api/stream?tipo=series&id=82823&s=1&e=1&versao=dub
+1	2	dub	https://saimo-tv.pages.dev/api/stream?tipo=series&id=82823&s=1&e=2&versao=dub
+1	3	dub	https://saimo-tv.pages.dev/api/stream?tipo=series&id=82823&s=1&e=3&versao=dub
+1	4	dub	https://saimo-tv.pages.dev/api/stream?tipo=series&id=82823&s=1&e=4&versao=dub
+1	5	dub	https://saimo-tv.pages.dev/api/stream?tipo=series&id=82823&s=1&e=5&versao=dub
+1	6	dub	https://saimo-tv.pages.dev/api/stream?tipo=series&id=82823&s=1&e=6&versao=dub
+1	7	dub	https://saimo-tv.pages.dev/api/stream?tipo=series&id=82823&s=1&e=7&versao=dub
+1	8	dub	https://saimo-tv.pages.dev/api/stream?tipo=series&id=82823&s=1&e=8&versao=dub
+1	9	dub	https://saimo-tv.pages.dev/api/stream?tipo=series&id=82823&s=1&e=9&versao=dub
+1	10	dub	https://saimo-tv.pages.dev/api/stream?tipo=series&id=82823&s=1&e=10&versao=dub
+1	11	dub	https://saimo-tv.pages.dev/api/stream?tipo=series&id=82823&s=1&e=11&versao=dub
+1	12	dub	https://saimo-tv.pages.dev/api/stream?tipo=series&id=82823&s=1&e=12&versao=dub

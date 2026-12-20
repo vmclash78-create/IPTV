@@ -118,7 +118,9 @@ Sandokan - O Tigre da Malasia		0	16
 Sandy & Junior		0	150
 Sandy & Junior- A História		0	7
 Sandy e Junior		0	174
+Sanrio Boys		0	12
 Say \"I love you.\"		0	13
+Senpai is an Otokonoko		0	11
 Soukyuu no Fafner: Dead Aggressor		0	26
 Sangue & Realeza		1	3
 Sangue Azul	2010	1	293
@@ -127,7 +129,6 @@ Sangue Novo		1	7
 Sangue e Tesouro		1	22
 Sangue e Água	2020	1	25
 Sankarea		1	12
-Sanrio Boys		1	12
 Sansão e Dalila	2011	1	18
 Santa Cecilia & Padre Lawrence		1	24
 Santa Clarita Diet		1	39
@@ -325,7 +326,6 @@ Senjuushi		2	12
 Senki Zesshou Symphogear		2	50
 Senna	2024	2	6
 Senna por Ayrton	2024	2	3
-Senpai is an Otokonoko		2	11
 Senran Kagura		2	22
 Senryuu Shoujo		2	12
 Sense 8		2	25
@@ -462,7 +462,7 @@ Silent Truth		3	9
 Silicon Valley		3	53
 Silly Sundays	2023	3	78
 Silo	2023	3	30
-Silver Spoon		3	17
+Silver Spoon		3	21
 SilverHawks	1986	3	63
 Silvio Santos Vale Mais Que Dinheiro		3	8
 Silvio Santos: Vale Mais do que Dinheiro!	2024	3	8
@@ -747,7 +747,6 @@ Steve	2017	6	2
 Steven Universo		6	180
 Steven Universo: Futuro	2019	6	20
 Stick	2025	6	17
-Stop!! Hibari-kun!		6	21
 Stories da Mansão	2024	6	16
 StoryBots: Hora da Resposta		6	22
 Strange Angel		6	10
@@ -760,7 +759,6 @@ Street Food- Ásia		6	9
 Street Food: América Latina		6	9
 Strike		6	23
 Strike Back		6	80
-Strike Witches		6	32
 Strike the Blood		6	47
 Strip Law	2026	6	10
 Strobe Edge		6	12
@@ -875,7 +873,6 @@ Sutura	2024	7	8
 Sutura A Vida por um Fio		7	8
 Suzhal: Vórtice		7	8
 Suzuka		7	24
-Suzumiya Haruhi-chan no Yuuutsu		7	15
 Swagger	2021	7	18
 Swat Kats: O Esquadrão Radical	1993	7	26
 Sweet Home	2020	7	26
