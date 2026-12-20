@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-20T11:03:41.382703+00:00",
+  "ultima_atualizacao": "2026-12-20T14:13:23.351091+00:00",
   "total_dominios_desativados": 67,
   "desativados": [
     "146.0.32.89",
@@ -72,18 +72,18 @@
   ],
   "historico": [
     {
-      "canal": "Record News",
-      "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=2116",
-      "motivo": "HTTP 400",
-      "status_http": 400,
+      "canal": "Premiere 7",
+      "url": "https://live.lixe.net/hls/g7/PREMIERE%207%20TV/index.m3u8",
+      "motivo": "HTTP 504",
+      "status_http": 504,
       "data_verificacao": "2026-12-20",
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Rede Gospel",
-      "url": "https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
+      "canal": "Record News",
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=2116",
+      "motivo": "HTTP 400",
+      "status_http": 400,
       "data_verificacao": "2026-12-20",
       "origem": "catalogo/manuais"
     },
@@ -160,16 +160,16 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Record (576p)",
-      "url": "https://media.cdntvms.com.br/record_nacional_sat/index.m3u8",
+      "canal": "Rede Brasil (720p)",
+      "url": "http://170.84.165.204/REDEBRASIL/index.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-20",
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Rede Brasil (720p)",
-      "url": "http://170.84.165.204/REDEBRASIL/index.m3u8",
+      "canal": "Record (576p)",
+      "url": "https://media.cdntvms.com.br/record_nacional_sat/index.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-20",
@@ -352,14 +352,6 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "TVNBN (720p)",
-      "url": "https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
-      "data_verificacao": "2026-12-20",
-      "origem": "catalogo/manuais"
-    },
-    {
       "canal": "Animal Planet",
       "url": "https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
@@ -396,22 +388,6 @@
       "url": "https://stmv1.transmissaodigital.com/blitstv/blitstv/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-20",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "CazeTV",
-      "url": "https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/240p-cc/index.m3u8",
-      "motivo": "HTTP 403 (Autenticação/Proibido)",
-      "status_http": 403,
-      "data_verificacao": "2026-12-20",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "CNN Brasil",
-      "url": "https://amg01391-sbtinfast-amg01391c4-lg-br-4597.playouts.now.amagi.tv/playlist/amg01391-addigital-cnnbrasil-lgbr/playlist.m3u8",
-      "motivo": "HTTP 401 (Autenticação/Proibido)",
-      "status_http": 401,
       "data_verificacao": "2026-12-20",
       "origem": "catalogo/manuais"
     },
@@ -512,22 +488,6 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Jovem Pan News",
-      "url": "https://amg01391-amg01391c3-tcl-spain-5038.playouts.now.amagi.tv/playlist1080-p.m3u8",
-      "motivo": "HTTP 403 (Autenticação/Proibido)",
-      "status_http": 403,
-      "data_verificacao": "2026-12-20",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "MasterChef",
-      "url": "https://amg00627-amg00627c9-runtime-latam-2613.playouts.now.amagi.tv/ts-us-w2-n1/playlist/amg00627-banijayfast-masterchefbrazil-runtimelatam/cb543d167c6c618784cb3760cef342a0f94b1fde1d6988693eb5518975d1073edce2a59caa08ff16388f1ede7f0a66413a3e951fda77118fd87eb141453c5728cfffe729a2c05616b7db083429b56a062a866a68ac39437ed0e21f48a238b6720a5aa82a66443d80b846ac7352db80148b61299bce8c37683f03409a5e5afba358b38ab50a5ad969a1af1c56953145f59647c0dd4ebdd4d20883448e7fa7099c93a68ace42d381c77efc02b036510f7a2fc98528cbfbb5d7b0eb01b321c2493c7c77d4e1f5dc5c3d9c4e4f2e8095a98c448fdd4a1447fb0d04b4158c47c411876eb800a4e034d1c52c03f0204bcef7f8a228e0d5a19ff73a71c90e6a7e5bbc011eaac66e1174c86298122a2d9cf28173eea645c7e673d5e62e7559b158362bb90a43b810f4f8fc9ba8aec6bf9d083f4209079454a19b22e828d24798cf062d5377e3ccf048e989c3573c6e4ec9d5108453538ed28587d019288a4e2f1ab930970b5e2cfb3d622ab176b9826a38c0662b952531fe6f308269f5ac63a0f48cab556df596ec6acb42c3f94adeff09ac2d1b5c01b8fd651f66446fdfe36342612c930bb49d9aaf274933edf1ccecc91c6d546e59015acbc7e377d4df957953468f03683006657dfc33df67db0f5e136e984ea1cb2740c5577163b6dd703733419fcba38e94d9cc50c716fec6fe2b20285665a9496b036ad4b3cd14bd0f42707e52971c262499024949fe9ad9effad13a9b7c05109ca8a6054b0f3f8d3f8d662d6d5d57dc5c82626e/145/1920x1080_6046040/index.m3u8",
-      "motivo": "HTTP 403 (Autenticação/Proibido)",
-      "status_http": 403,
-      "data_verificacao": "2026-12-20",
-      "origem": "catalogo/manuais"
-    },
-    {
       "canal": "Record",
       "url": "https://streaming.sattvgo.com.br/RECORD/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
@@ -538,30 +498,6 @@
     {
       "canal": "RedeTV!",
       "url": "https://streaming.sattvgo.com.br/REDE_TV_HD/playlist.m3u8",
-      "motivo": "HTTP 403 (Autenticação/Proibido)",
-      "status_http": 403,
-      "data_verificacao": "2026-12-20",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "SBT",
-      "url": "https://aovivo.maissbt.com/indexMobile.m3u8",
-      "motivo": "HTTP 403 (Autenticação/Proibido)",
-      "status_http": 403,
-      "data_verificacao": "2026-12-20",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "SBT News",
-      "url": "https://sbtnews.maissbt.com/3.m3u8",
-      "motivo": "HTTP 403 (Autenticação/Proibido)",
-      "status_http": 403,
-      "data_verificacao": "2026-12-20",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "SBT News",
-      "url": "https://sbtnews.maissbt.com/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-20",
@@ -584,16 +520,16 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Band Sports (1080p)",
-      "url": "https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8",
+      "canal": "BandNews (1080p)",
+      "url": "https://cdn-5.nxplay.com.br/BAND_NEWS/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-20",
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "BandNews (1080p)",
-      "url": "https://cdn-5.nxplay.com.br/BAND_NEWS/index.m3u8",
+      "canal": "Band Sports (1080p)",
+      "url": "https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-20",
@@ -704,14 +640,6 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Sony Channel (720p)",
-      "url": "https://cdn-5.nxplay.com.br/SONY_CHANNEL/index.m3u8",
-      "motivo": "HTTP 403 (Autenticação/Proibido)",
-      "status_http": 403,
-      "data_verificacao": "2026-12-20",
-      "origem": "catalogo/manuais"
-    },
-    {
       "canal": "SporTV 2 (1080p)",
       "url": "http://195.178.110.110/sportv2/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
@@ -722,6 +650,14 @@
     {
       "canal": "SporTV 3 (1080p)",
       "url": "http://195.178.110.110/sportv3/index.m3u8",
+      "motivo": "HTTP 403 (Autenticação/Proibido)",
+      "status_http": 403,
+      "data_verificacao": "2026-12-20",
+      "origem": "catalogo/manuais"
+    },
+    {
+      "canal": "Sony Channel (720p)",
+      "url": "https://cdn-5.nxplay.com.br/SONY_CHANNEL/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-20",
@@ -746,14 +682,6 @@
     {
       "canal": "TV CAJUI WEB (720p)",
       "url": "https://cdn.live.br1.jmvstream.com/webtv/tvcajui/playlist/playlist.m3u8",
-      "motivo": "HTTP 403 (Autenticação/Proibido)",
-      "status_http": 403,
-      "data_verificacao": "2026-12-20",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "TV Brasil Oeste (720p)",
-      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-20",
