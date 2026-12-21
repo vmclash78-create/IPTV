@@ -1,5 +1,23 @@
 # Gênero de cada título, do TMDB. Gerado por gerar_generos.py — não editar à mão.
 # tipo	título	gêneros separados por vírgula
+f	#Alive (2020)	Ação,Terror,Ficção científica
+f	#Alto Realidade (2017)	Comédia
+f	#AMFAD All My Friends Are Dead	Terror,Comédia,Suspense
+f	#Captured (2017)	Terror,Suspense
+f	#Comvocê: Volume 2 (2022)	Drama,Comédia
+f	#ComVocê: Volume: 1 (2021)	Comédia,Drama
+f	#eagoraoque	Documentário
+f	#Horror	Crime,Terror,Suspense
+f	#Like	Suspense
+f	#Manhole - Desvio Fatal	Drama,Suspense
+f	#NUDES	Romance
+f	#PartiuFama: Cancelado no Amor (2022)	Comédia
+f	#REALITYHIGH	Comédia
+f	#SalveRosa (2025)	Suspense,Drama,Crime
+f	#SeAcabó: Diário das Campeãs (2024)	Documentário
+f	#Sem_Filtro - Noite Sangrenta	Terror,Suspense,Fantasia,TV
+f	#SemSaída (2020)	Terror,Suspense
+f	#SKYKING	Documentário
 f	(2007)	Drama,História,Guerra
 f	(2024)	Drama,História,Guerra
 f	(Des)encontro Perfeito (2015)	Romance,Comédia
@@ -37,6 +55,7 @@ f	007: Um Novo Dia para Morrer (2002)	Aventura,Ação,Suspense
 f	1 - Harry Potter E A Pedra Filosofal	Aventura,Fantasia
 f	1 Contra Todos - O Filme	Drama
 f	1 Milhão de Seguidores (2024)	Suspense
+f	10	Ação,Crime,Suspense
 f	10 000 A C (2008)	Aventura,Ação,Drama,Fantasia
 f	10 Anos de Pura Amizade	Comédia,Drama
 f	10 Coisas Que Deveríamos Fazer Antes de Nos Separar (2020)	Drama,Romance
@@ -1060,6 +1079,7 @@ f	A Garota no Trem (2013)	Crime,Mistério,Suspense
 f	A Garota Perdida (2025)	Terror,Suspense,Mistério
 f	A Garota Perfeita (2017)	Comédia
 f	A Garota que Conquistou o Tempo	Fantasia,Animação,Drama,Ficção científica
+f	A Gente	Drama
 f	A Gente Se Vê Ontem (2019)	Ficção científica,Drama,Aventura,Crime,Ação
 f	A Geração do Mal (2022)	Drama,Suspense
 f	A Gestora (2022)	Drama
@@ -1897,6 +1917,7 @@ f	A Prometida (1985)	Drama,Terror,Romance,Ficção científica
 f	A Proposta (2005)	Comédia,Romance,Drama
 f	A Proposta (2009)	Comédia,Romance,Drama
 f	A Prova de Morte (2007)	Ação,Suspense
+f	A Prova Final	Suspense
 f	A Própria Carne (2025)	Terror,Mistério
 f	A Próxima	Terror,Suspense,Crime
 f	A Próxima Vítima (2021)	Terror,Suspense
@@ -3935,7 +3956,7 @@ f	Atentado em Oklahoma: Terror nos EUA (2025)	Documentário,Crime
 f	Atentado em Paris (2016)	Ação
 f	Atentados em Londres (2021)	Crime,Documentário,História
 f	Aterro Maldito (2019)	Terror
-f	Aterrorizados	Terror
+f	Aterrorizados (2018)	Terror
 f	Aterrorizante (2016)	Terror
 f	Aterrorizante (2018)	Terror
 f	Aterrorizante 2 (2022)	Terror
@@ -4177,6 +4198,7 @@ f	Bad Therapy	Comédia,Drama
 f	Bad Trip (2021)	Comédia
 f	BADBOYS O Filme (2025)	Aventura
 f	Badh	Ação,Suspense
+f	Badi	Terror
 f	Badla (2019)	Crime,Suspense,Mistério,Drama
 f	Bagagem de Risco (2024)	Suspense,Ação
 f	Bagdad	Aventura
@@ -4386,6 +4408,7 @@ f	Batman: O Cavaleiro das Trevas (2008)	Ação,Suspense,Crime
 f	Batman: O Cavaleiro das Trevas Ressurge (2012)	Ação,Crime,Drama,Suspense
 f	Batman: O Misterio da Mulher Morcego (2003)	Fantasia,Animação,Aventura,Crime,Ação,Drama
 f	Batman: O Retorno (1992)	Ação,Fantasia
+f	Batman: O Retorno do Cavaleiro das Trevas	Ficção científica,Ação,Animação,Mistério
 f	Batman: Sangue Ruim (2016)	Ficção científica,Ação,Animação,Aventura,Crime
 f	Battle Star Wars (2020)	Ficção científica,Ação,TV
 f	Battlecreek	Drama
@@ -5610,6 +5633,7 @@ f	Cholo Zombies Monstro (2023)	Comédia,Terror
 f	Chopin, Uma Sonata em Paris (2025)	Drama,História,Música
 f	Choque e Pavor: A Verdade Importa (2018)	História,Drama,Suspense
 f	Choque Mortal	Terror,Ficção científica
+f	CHORUS	Drama,Música
 f	Chorus Line - Em Busca da Fama	Drama,Música
 f	Chorão: Marginal Alado (2021)	Documentário
 f	Chris and Martina The Final Set (2026)	Documentário
@@ -6277,6 +6301,7 @@ f	Correndo Contra o Vento (2023)	Drama
 f	Correndo Por Um Sonho (2019)	Drama
 f	Corrente da Morte	Suspense
 f	Corrente do Mal (2014)	Terror,Mistério
+f	Correntes	Documentário
 f	Correr Atirando (2022)	Ação,Suspense
 f	Correspondentes Especiais	Comédia
 f	Corrida Contra o Destino	Ação,Crime,Drama,Suspense
@@ -7828,6 +7853,7 @@ f	Eldorado	Comédia,Terror,Faroeste
 f	Eldorado - Mengele Vivo ou Morto?	Documentário
 f	Ele Acredita em Papai Noel! (2022)	Romance,Comédia
 f	Ele Disse	Comédia,Romance
+f	Ele Disse, Ela Disse	Comédia,Romance
 f	Ele disse, ela disse: Blake Lively contra Justin Baldoni (2025)	Documentário
 f	Ele e as Três Noviças	Crime,Drama,Música,Romance
 f	Ele Está de Volta	Comédia
@@ -8449,6 +8475,7 @@ f	Estrelas de Cinema Nunca Morrem	Romance,Drama
 f	Estritamente Confidencial (2024)	Mistério,Suspense
 f	Estrondo na Escuridão (2023)	Suspense,Ação
 f	Estudante Exemplar (2023)	Suspense
+f	Está Chegando	Faroeste,Ação
 f	Está Tudo Bem	Comédia,Drama
 f	Está Tudo Bem Comigo (2024)	Comédia,Romance,Drama
 f	Estão Todos Bem	Drama
@@ -11675,6 +11702,7 @@ f	Limbo (2020)	Comédia,Terror
 f	Limbo (2021)	Crime,Drama,Mistério,Suspense
 f	Limbo - Entre o Céu e o Inferno (2019)	Comédia,Terror
 f	Limerence	Comédia,Romance
+f	Limiar	Drama,Ficção científica,Ação
 f	Limite da Honra (2017)	Crime,Ação
 f	Limite Tóxico	Documentário
 f	Limite Vertical (2000)	Aventura,Ação,Suspense
@@ -16328,6 +16356,7 @@ f	O Salário do Medo (2024)	Drama,Suspense,Aventura
 f	O Sangue de Romeu	Crime,Drama,Romance
 f	O Santo	Suspense,Ação,Romance,Ficção científica,Aventura
 f	O Santo de Todos - Claret	História
+f	O Segredo	Ação,Aventura,Fantasia,Mistério
 f	O Segredo da Borboleta	Terror,Suspense
 f	O Segredo da Cabana (2012)	Terror,Mistério,Comédia
 f	O Segredo da Chef (2025)	Drama,Comédia,Música
@@ -16839,6 +16868,7 @@ f	Olhar Alheio (2023)	Terror,Suspense
 f	Olhar de Anjo	Drama,Romance,Suspense
 f	Olhar de Nise	Documentário
 f	Olhar Instigado (2017)	Documentário
+f	Olho por Olho	Terror
 f	Olho por Olho (1996)	Terror
 f	Olho por Olho (2025)	Terror
 f	Olhos Assassinos	Terror,Suspense
@@ -17693,6 +17723,7 @@ f	Parte 2	Ação,Mistério,Suspense,Ficção científica
 f	Partes Ignoradas	Comédia,Drama,Romance
 f	Parthenope: Os Amores de Nápoles (2024)	Drama
 f	Partida Fria	Drama,Suspense
+f	Partido	Romance
 f	Partido Alto	Documentário,Música
 f	Partiu América (2024)	Comédia
 f	Parto Forcado (2020)	Terror,Suspense,TV
@@ -18751,6 +18782,7 @@ f	Quarentão (2022)	Comédia
 f	Quarta Série (2021)	Drama,Comédia
 f	Quarteto Amigo (2018)	Comédia
 f	Quarteto Fantastico 2	Ficção científica,Aventura,Ação
+f	Quarteto Fantástico	Ficção científica,Aventura,Ação
 f	Quarteto Fantástico (2005)	Ação,Aventura,Ficção científica
 f	Quarteto Fantástico (2015)	Ação,Aventura,Ficção científica
 f	Quarteto Fantástico e o Surfista Prateado (2007)	Ficção científica,Aventura,Ação
@@ -19073,6 +19105,7 @@ f	Rebento	Drama,Mistério
 f	Rebirth (2016)	Ficção científica,Aventura,Ação
 f	Reboot Camp	Comédia
 f	Reboot Seleção	Documentário,História
+f	REC	Terror,Mistério
 f	Receba! (2024)	Crime
 f	Receita para Amar (2022)	Romance,Drama,TV
 f	Receita Secreta (2020)	Comédia
@@ -19219,6 +19252,7 @@ f	Rendel: Cycle of Revenge (2024)	Ação
 f	Render-se Jamais	Ação,Comédia,Crime,Drama
 f	Renegades	Suspense,Ação,Guerra
 f	Renegado Imortal: Descida Divina (2025)	Animação,Ação,Aventura,Fantasia
+f	Renegados	Drama
 f	Renegados (2012)	Drama
 f	Renegados (2022)	Ação,Suspense
 f	Renfield: Dando Sangue pelo Chefe (2023)	Comédia,Fantasia,Terror
@@ -19862,6 +19896,7 @@ f	Search And Destroy	Ação,Comédia,Drama,Suspense
 f	Seaspiracy	Documentário,Crime
 f	Seaspiracy Mar Vermelho	Documentário,Crime
 f	Sebastian	Drama
+f	Sebastiana	Animação,Fantasia
 f	Sebastiana: La maldición	Terror
 f	Seberg Contra Todos (2019)	Suspense,Drama
 f	Secret A Hidden Score	Romance,Fantasia,Drama
@@ -19913,6 +19948,7 @@ f	Segredos Oficiais (2019)	Suspense,História,Drama
 f	Segredos Proibidos	Terror,Suspense
 f	Seguindo as Pistas	Família,Comédia,Mistério
 f	Seguindo em Frente	Comédia,Drama
+f	Segunda Chance	Romance,Drama
 f	Segunda Chance para o Primeiro Amor (2020)	Romance,TV,Drama
 f	Segunda Guerra: O Tuskegee Airmen (2024)	Documentário
 f	Segunda-Feira (2020)	Drama,Romance
@@ -20418,6 +20454,7 @@ f	Sob a Lua Cheia (2024)	Fantasia,Suspense
 f	Sob a Lua de Outono	Romance,TV
 f	Sob a Luz da Fama: O Poder da Paixão (2008)	Drama,Música,Romance
 f	Sob A Luz das Estrelas	Drama
+f	Sob a Pele	Suspense,Ficção científica,Drama
 f	Sob a Sombra	Drama,Terror,Guerra
 f	Sob a Torre Eiffel	Romance,Comédia
 f	Sob as Escadas de Paris	Drama,Comédia
@@ -25707,6 +25744,7 @@ s	Baki Hanma	Animação,Ação e aventura,Ficção e fantasia
 s	Baki the Grappler	Animação,Ação e aventura,Drama
 s	BAKI-DOU: O Samurai Invencível	Animação,Ação e aventura
 s	Bakuman	Animação,Comédia,Drama
+s	Bakumatsu	Animação,Ação e aventura
 s	Bakumatsu Kikansetsu Irohanihoheto	Animação,Drama,Ficção e fantasia,Mistério
 s	Bakuretsu Hunters	Animação,Ficção e fantasia,Comédia,Ação e aventura
 s	Balacobaco	Novela,Drama,Comédia
@@ -26466,6 +26504,7 @@ s	Cilada	Comédia
 s	Cinco Dias	Crime,Drama
 s	Cinco Dias no Hospital Memorial	Drama
 s	Cinco Quartos	Drama,Comédia
+s	Cinderella Chef	Comédia,Novela,Ficção e fantasia
 s	Cinderella Closet	Drama
 s	Cinderella e os Quatro Cavaleiros	Comédia,Drama
 s	Cinderella Game	Drama
@@ -26947,6 +26986,7 @@ s	DEMON LORD	Animação,Ficção e fantasia,Ação e aventura
 s	Demon Lord, Retry!	Animação,Ação e aventura,Comédia,Ficção e fantasia
 s	Demon Slayer: Kimetsu no Yaiba	Animação,Ação e aventura,Ficção e fantasia
 s	Denki Gai no Honya san	Animação,Comédia
+s	Dennis, o Pimentinha	Comédia,Família
 s	Dente-de-Leão	Animação,Ficção e fantasia,Drama,Comédia
 s	Dentro do Círculo	Mistério,Crime
 s	Departamento de Conspirações	Comédia,Animação
@@ -27974,6 +28014,7 @@ s	Ginny e Georgia	Comédia,Drama
 s	Gintama	Animação,Ação e aventura,Ficção e fantasia
 s	Ginyuu Mokushiroku Meine Liebe	Animação
 s	GiriHaji	Crime,Drama
+s	Girl Friend Beta	Animação
 s	Girl Rules	Drama
 s	Girlboss	Comédia
 s	Girlfriend Girlfriend	Animação,Comédia
@@ -29968,6 +30009,7 @@ s	Narcoworld: Histórias do Tráfico	Documentário,Crime
 s	Narrativas Negras Não Contadas	Documentário
 s	Narue No Sekai	Animação,Comédia,Ficção e fantasia
 s	Naruto	Animação,Ação e aventura,Ficção e fantasia
+s	Naruto Clássico	Animação,Ação e aventura,Ficção e fantasia
 s	Naruto Shippuden	Animação,Ação e aventura,Ficção e fantasia
 s	Nas Brechas da Lei	Comédia,Drama
 s	Nas Montanhas da Coruja	Crime,Mistério
@@ -33887,6 +33929,7 @@ s	Yellowstone Selvagem	Documentário
 s	Yin Yang Yo!	Animação,Família,Ação e aventura,Ficção e fantasia,Comédia,Infantil
 s	Yo Gabba Gabbalândia!	Infantil,Família
 s	Yo Kai Watch	Animação,Comédia,Infantil,Mistério,Ficção e fantasia,Ação e aventura
+s	YOHANE THE PARHELION -SUNSHINE in the MIRROR	Animação,Ficção e fantasia
 s	Yolanthe	Reality
 s	YOLO	Comédia,Animação
 s	Yonder	Animação,Família,Comédia,Ficção e fantasia
@@ -34009,6 +34052,7 @@ s	兰香如故·花胜秋宴	Crime,Mistério
 s	坂本ですが？	Crime,Mistério
 s	無敵超人ザンボット3	Comédia,Documentário
 s	百日成王	Crime,Mistério
+s	絶愛	Crime,Mistério
 s	隐身的名字	Crime,Mistério
 s	隠の王	Crime,Mistério
 s	颜不由心	Crime,Mistério

@@ -7,7 +7,7 @@ PHOENIX: EDEN17	2023	0	4
 PJ Masks: Heróis de Pijama		0	58
 PLUTO	2023	0	20
 PONIES		0	8
-PSYREN		0	6
+PSYREN		0	8
 PaJaMa		0	78
 Pablo Escobar O Senhor do Trafico		0	74
 Pablo e Luisão	2025	0	26
@@ -64,7 +64,7 @@ Para - We Are King	2021	0	12
 Para Além de Você		0	8
 Para Amar Sem Lei - Por Amar Sin Ley		0	178
 Para Sempre	2021	0	8
-Para Sempre no Meu Coração	2017	0	188
+Para Sempre no Meu Coração	2017	0	424
 Paradise	2025	0	16
 Paradise Kiss		0	12
 Paradise O Podcast Oficial		0	9
@@ -79,7 +79,7 @@ Paranormal	2005	0	6
 Paranormal 911		0	6
 Parasyte -the maxim-	2014	0	48
 Parasyte: The Grey	2024	0	6
-Paraíso	2009	0	181
+Paraíso	2009	0	246
 Paraíso Tropical	2007	0	258
 Parceira suspeita		0	40
 Parceiras no Crime	2026	0	8
@@ -100,7 +100,7 @@ Passarela de Sonhos		0	16
 Passaro do Amor - Çalıkuşu		0	30
 Passaros Feridos - Yarali Kuslar		0	165
 Passaros de Fogo - Ates Kuslari		0	54
-Passeio na Primavera Azul		0	10
+Passeio na Primavera Azul		0	14
 Passione		0	318
 Patagônia Extraordinária		0	6
 Patinando no Amor	2026	0	8
@@ -121,7 +121,6 @@ Payback		0	2
 Peach Girl		0	25
 Peaky Blinders		0	36
 Photo Kano		0	13
-Pilotos de Dragão - Hisone to Masotan		0	12
 Private Tutor to the Duke's Daughter		0	12
 Puniru is a Kawaii Slime		0	23
 Peaky Blinders: Sangue, Apostas e Navalhas		1	36
@@ -213,7 +212,7 @@ Person of Interest		1	102
 Personagens Aprisionados	2024	1	16
 Personalidade - Sahsiyet		1	12
 Personas	2026	1	6
-Perícia Lab	2022	1	19
+Perícia Lab	2022	1	28
 Pesadelo Americano		1	6
 Pesadelo na Cozinha		1	48
 Pesadelo na Cozinha Brasil	2017	1	47
@@ -246,6 +245,7 @@ Phantom: Requiem for the Phantom		1	26
 Phi Brain: Kami no Puzzle		1	25
 Phineas e Ferb	2007	2	156
 Phoenix Rising: Renascendo das Cinzas		2	2
+Phone Sexxers S2		2	24
 Photographer	2024	2	6
 Physical		2	30
 Piano		2	10
@@ -256,6 +256,7 @@ Pictoline: A Vida Secreta da sua Mente		2	5
 Pierre (2026)		2	1
 Pig Royalty		2	8
 Pijama Party		2	26
+Pilotos de Dragão - Hisone to Masotan		2	12
 Pindorama	2024	2	5
 Ping Pong: The Animation		2	11
 Pingu	1986	2	39
@@ -306,7 +307,7 @@ Play Park		2	7
 Playback Juntas somos uma		2	20
 Playboy: Fama e Morte		2	19
 Players		2	10
-Please Excuse My Younger Brothers	2026	2	26
+Please Excuse My Younger Brothers	2026	2	28
 Plein		2	6
 Plumas & Paetês		2	184
 Plumas e Paetes		2	185
@@ -321,7 +322,7 @@ Poder Feminino	2017	2	52
 Poder de Princesa	2023	2	45
 PoderM		2	4
 Poderosas Magiespadas		2	29
-Poderosas do Cerrado	2025	2	10
+Poderosas do Cerrado	2025	2	11
 Poderosos Chefões: As Cinco Famílias da Máfia		2	3
 Poeira em Alto Mar		2	5
 Poesia que Transforma		2	5
@@ -361,8 +362,8 @@ Por Ela Sou Eva	2012	2	164
 Por Ela Sou Eva - Por Ella Soy Eva		2	165
 Por Que Matei Minha Familia?		2	4
 Por Que Voce		2	8
-Por Que Você É Assim?		2	6
-Por Que as Mulheres Matam		2	20
+Por Que Você É Assim?		3	6
+Por Que as Mulheres Matam		3	20
 Por Tras das Cameras		3	10
 Por Trás da Diversão		3	10
 Por Trás da Névoa		3	12
@@ -440,7 +441,7 @@ PriPara		3	145
 Pride and Prejudice		3	21
 Primal	2019	3	40
 Primavera Antecipada		3	24
-Primavera Azul	2026	3	11
+Primavera Azul	2026	3	14
 Primeira Morte		3	8
 Primeira Vez Amor		3	16
 Primeiro Homem		3	131
@@ -481,8 +482,8 @@ Procurados - EUA: Osama Bin Laden	2025	3	3
 Procurados EUA OJ Simpson		3	4
 Produção de Sonhos	2024	3	4
 Profecia do Inferno		3	12
-Professor T	2021	3	6
-Professor de Pesadelos	2016	3	12
+Professor T	2021	4	6
+Professor de Pesadelos	2016	4	12
 Professora Sem Querer		4	10
 Profundamente Apaixonado -Tasacak Bu Deniz - Deep in Love		4	29
 Profundezas	2026	4	6

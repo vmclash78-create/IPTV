@@ -7,12 +7,13 @@ EDENS ZERO	2021	0	25
 EF - A Tale of Memories		0	24
 ELES	2021	0	28
 ER: Plantão Médico	1994	0	332
-ERASED		0	10
+ERASED		0	14
 ESPN Jeopardy!		0	10
 EUA: A Luta pela Liberdade		0	6
 East New York: Uma Nova Lei	2022	0	21
 Easy		0	25
 Easygoing Territory Defense by the Optimistic Lord		0	22
+Eat-Man		0	24
 Echo 3	2022	0	10
 Echoes		0	7
 Echoes of a Thousand Moons	2026	0	24
@@ -30,12 +31,13 @@ Ed Stafford Rumo ao Desconhecido		0	6
 Ed Stafford: O Sobrevivente	2014	0	23
 Ed Stafford: Vida de Cigano		0	2
 Eden		0	8
+Eden [92584]		0	8
 Eden of the East		0	11
 Edição de Amanhã		0	90
 Educando Através da Música		0	6
 Efeitos Colaterais	2025	0	10
 Ego		0	13
-Ei Arnold!	1996	0	100
+Ei Arnold!	1996	0	104
 Eikyuu Shounen: Eternal Boys		0	11
 Einstein	2017	0	33
 Eizouken ni wa Te wo Dasu na		0	12
@@ -104,6 +106,7 @@ Emergência - Berlim	2025	0	8
 Emergência Animal	2018	0	6
 Emergência: Nova York		0	8
 Emily em Paris	2020	0	50
+Emma – Um Romance Vitoriano		0	4
 Empire: Fama e Poder	2015	0	103
 Empregadas Domesticas - Hizmetçiler		0	3
 En of Love		0	11
@@ -115,10 +118,10 @@ Encontros Extraterrestres	2023	0	4
 Encontros com Extraterrestres: Fato ou Ficção?	2024	0	7
 Endride		0	23
 Endro~!		0	9
-Enemies With Benefits	2026	0	10
-Enfermeira	2023	0	4
-Enfermeira Exorcista	2020	0	6
 Even Given the Worthless		0	1
+Enemies With Benefits	2026	1	10
+Enfermeira	2023	1	4
+Enfermeira Exorcista	2020	1	6
 Engage Kiss		1	13
 Engana-me Se Puder	2009	1	48
 Enganos e Mentiras		1	16
@@ -197,7 +200,7 @@ Escândalo na Realeza	2024	1	3
 Escândalo no Parlamento Inglês		1	3
 Escândalos e Assassinatos na Família Murdaugh		1	3
 Esgotado por Voce		1	12
-Esmeralda	1997	1	231
+Esmeralda	1997	1	288
 Esmeralda - Zumruduanka		1	26
 Espada e Amores		1	42
 Espada e Silêncio		1	18
@@ -223,7 +226,7 @@ Esquemas da FIFA	2022	1	4
 Esqueça-me se Puder	2021	1	115
 Esquiando para o Amor		1	23
 Esquilo Sem Grilo		1	26
-Esref Ruya		1	45
+Esref Ruya	2025	1	87
 Esse Amor e Para Voce		1	12
 Esta É para Você	2022	1	99
 Estab Life: Great Escape		1	12
@@ -236,9 +239,9 @@ Estado de Fúria	2025	1	15
 Estados Unidos do Al		1	35
 Estação 19	2018	1	105
 Estação Onze	2021	1	10
-Estação Temple		1	8
-Este Mundo Não Vai me Derrubar	2023	1	6
-Este Tonto	2022	1	10
+Estação Temple		2	8
+Este Mundo Não Vai me Derrubar	2023	2	6
+Este Tonto	2022	2	10
 Estilhaços	2026	2	9
 Estilo à Beira da Estrada		2	6
 Estrada de Sangue	2014	2	12
@@ -304,9 +307,11 @@ Eu, a Vó e a Boi		2	6
 Eu, meu Pai e um Bebê		2	6
 Euphoria	2019	2	26
 Eureka		2	64
+Eureka Seven		2	100
 Eva Longoria: Em Busca da Espanha		2	8
 Eva, a Coruja		2	9
 Even a Replica Can Fall in Love		2	23
+Even the Student Council Has Its Holes!		2	8
 Everlasting Longing		2	30
 Everwood: Uma Segunda Chance	2002	2	89
 Every Witch Way		2	80
@@ -354,18 +359,18 @@ Eyeshield 21		2	290
 Ezel		2	212
 e o Bebê!		2	8
 elDLIVE		2	1
-encanto		2	50
-exception	2022	2	8
-É Amor ou Falsidade		2	8
-É Minha Luz	2025	2	72
-É Ouro! O Brilho do Brasil em Tóquio		2	8
+encanto		3	50
+exception	2022	3	8
+É Amor ou Falsidade		3	8
+É Minha Luz	2025	3	72
+É Ouro! O Brilho do Brasil em Tóquio		3	8
 É Sério Que Eu Sou o Mais Forte?		3	12
 É Tudo Meu	2021	3	16
 É o Amor: Família Camargo		3	5
 É o Bruno!		3	8
 Élite Historias Breves- Samuel Omar		3	3
 Élite Historias Breves: Patrick		3	3
-Éramos Seis		3	162
+Éramos Seis		3	216
 Étoile: a Dança das Estrelas		3	8
 Êta Mundo Bom!	2016	3	187
-Êta Mundo Melhor!	2025	3	220
+Êta Mundo Melhor!	2025	3	221

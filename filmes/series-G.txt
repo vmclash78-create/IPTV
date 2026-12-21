@@ -1,5 +1,6 @@
 GANBARE DOUKICHAN		0	12
 GARO: HONOO NO KOKUIN		0	48
+GATE S2		0	48
 GET JIRO		0	10
 GHOST CONCERT Missing Songs		0	24
 GIRLS BAND CRY		0	12
@@ -13,7 +14,7 @@ GUlizar		0	10
 Gabriel Monteiro – Herói Fake		0	4
 Gabriela		0	77
 Gachiakuta	2025	0	48
-Gaddar: Sem Piedade	2024	0	20
+Gaddar: Sem Piedade	2024	0	62
 Gaikotsu Shotenin Honda san		0	17
 Gakuen Basara: Samurai High School		0	12
 Gakuen Handsome		0	12
@@ -26,6 +27,7 @@ Galileo		0	21
 Galinha Pintadinha Mini	2017	0	52
 Galvao Olha o Que Ele Fez		0	5
 Galáxia Criativa	2013	0	26
+Gamba no Bouken S2		0	26
 Game Shakers		0	63
 Game dos 100	2025	0	10
 Game dos Clones		0	10
@@ -38,7 +40,7 @@ Ganbare Douki-chan	2021	0	12
 Gangnam Beauty		0	16
 Gangs Of London		0	17
 Gangsta.		0	12
-Gangues da Galícia	2024	0	7
+Gangues da Galícia	2024	0	10
 Gangues de Londres	2020	0	34
 Gangues de Oslo		0	6
 Ganhar ou Perder	2025	0	8
@@ -113,9 +115,9 @@ Ghost in the Shell: Stand Alone Complex		0	26
 Gigablaster		0	119
 Gigantes da Indústria		0	8
 Gigantes da Indústria: Uma Geração de Titãs	2021	0	3
-Gigantes dos Alimentos	2019	0	12
-Gigantes dos Motores		0	3
 Ginga Nagareboshi		0	21
+Gigantes dos Alimentos	2019	1	12
+Gigantes dos Motores		1	3
 Gigantossauro		1	78
 Gigolos		1	16
 Gigolô Americano		1	8
@@ -128,6 +130,7 @@ Gintama		1	366
 Gintama: Mr. Ginpachi's Zany Class		1	10
 Ginyuu Mokushiroku Meine Liebe		1	13
 GiriHaji		1	8
+Girl Friend Beta		1	24
 Girl Rules		1	12
 Girlboss	2017	1	13
 Girlfriend Girlfriend		1	48
@@ -143,6 +146,7 @@ Girly Air Force		1	1
 Given		1	16
 Gladiadores da Natureza		1	4
 Glamorous		1	10
+Glass no Kamen		1	100
 Glasslip		1	13
 Glee: Em Busca da Fama	2009	1	116
 Glee: O Preço da Fama	2023	1	3
@@ -151,7 +155,7 @@ Glitch	2015	1	18
 Glitter e Ganância: A História de Lisa Frank	2024	1	8
 Global Citizen Festival		1	8
 GloboNews- 25 Anos Em 25 Entrevistas		1	26
-Gloria	2025	1	14
+Gloria	2025	1	40
 Glow Up: Quem Vai Brilhar Mais?	2019	1	40
 Go Buster!	2018	1	3
 Go Diego Go		1	75
@@ -166,10 +170,10 @@ God Eater		1	12
 Godfather of Harlem	2019	1	40
 Godless	2017	1	7
 Gods' Game We Play		1	13
-Godzilla Ponto Singular	2021	1	13
+Godzilla Ponto Singular	2021	1	26
 Godzilla Singular Point		1	26
 Goedam		1	8
-Gokushufudou: Tatsu Imortal	2021	1	15
+Gokushufudou: Tatsu Imortal	2021	1	25
 Gol Contra		1	6
 Golden Axe	2026	1	10
 Golden Boy		1	5
@@ -232,10 +236,10 @@ Graos de Perola - İnci Taneleri		1	43
 Gravida por Acidente - Hayat Mucizelere Gebe		1	7
 Gravity Falls: Um Verão de Mistérios	2012	1	61
 Gray	2023	1	8
-Grease- Rise of the Pink Ladies		1	10
-Great News		1	23
-Great Pretender	2020	1	49
-Great Teacher Onizuka		1	43
+Grease- Rise of the Pink Ladies		2	10
+Great News		2	23
+Great Pretender	2020	2	49
+Great Teacher Onizuka		2	55
 Greatness Code	2020	2	13
 Green Green		2	12
 Greenhouse Academy		2	40
@@ -247,6 +251,7 @@ Gretel e o Hamster		2	30
 Grey's Anatomy		2	471
 Greys Anatomy		2	468
 Grid	2022	2	10
+Grimgar, Ashes and Illusions		2	24
 Grimm		2	123
 Grimm: Contos de Terror		2	123
 Grisaia Phantom Trigger		2	13

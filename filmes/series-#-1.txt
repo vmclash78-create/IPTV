@@ -1,7 +1,7 @@
 @900 Dias Sem Anabel	2024
-1	1	dub	21:258857,21:259994,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2995816.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/248030.mp4
-1	2	dub	21:258858,21:259995,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2995817.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/248031.mp4
-1	3	dub	21:258859,21:259996,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2995818.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/248032.mp4
+1	1	dub	21:258857,21:259994,21:270318,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2995816.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/248030.mp4
+1	2	dub	21:258858,21:259995,21:270319,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2995817.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/248031.mp4
+1	3	dub	21:258859,21:259996,21:270320,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2995818.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/248032.mp4
 @91 Days
 1	1	leg	19:67043/1/1.mp4?lang=leg
 1	2	leg	19:67043/1/2.mp4?lang=leg
@@ -357,6 +357,11 @@
 1	23	dub	19:326844/1/23
 1	24	dub	19:326844/1/24
 1	25	dub	19:326844/1/25
+@絶愛	1989
+1	1	dub	19:209219/1/1
+1	1	leg	19:209219/1/1.mp4?lang=leg
+1	2	dub	19:209219/1/2
+1	2	leg	19:209219/1/2.mp4?lang=leg
 @隐身的名字
 1	1	dub	19:270857/1/1
 1	2	dub	19:270857/1/2

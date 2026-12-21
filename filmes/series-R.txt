@@ -26,7 +26,7 @@ Rah-E-Junoon		0	28
 Rain Dogs	2023	0	8
 Rainbow High	2020	0	1
 Rainbow: Nisha Rokubou No Shichinin		0	26
-Rainha - Kraliçe		0	7
+Rainha - Kraliçe		0	11
 Rainha Charlotte: Uma História Bridgerton	2023	0	6
 Rainha Cleópatra		0	4
 Rainha Perigosa	2025	0	8
@@ -43,7 +43,7 @@ Rainhas da Bolsa		0	12
 Rainhas da Grana	2026	0	8
 Rainhas do Reino Animal	2024	0	7
 Raio Negro	2018	0	58
-Raio-X: Guerra do Irã	2026	0	1
+Raio-X: Guerra do Irã	2026	0	2
 Raised by Demons Panda Li		0	36
 Raised by Wolves		0	28
 Raising Hope		0	88
@@ -85,12 +85,12 @@ Realeza	2025	0	8
 Reality Z		0	10
 Rearrange		0	10
 Reação Nuclear		0	4
-Rebelde	2022	0	440
+Rebelde	2022	0	699
 Rebelde Brasil		0	405
 Rebelião	2026	0	6
 Reboot	2022	0	8
 Reborn		0	252
-Reborn as a Cat		0	12
+Reborn as a Cat		0	30
 Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!		0	17
 Reborn to Master the Blade: From Hero-King to Extraordinary Squire		0	12
 Receita da Boa		0	6
@@ -104,7 +104,7 @@ Record of Ragnarok	2021	0	84
 Recovery of an MMO Junkie		0	20
 Recruta	2022	0	14
 Recursos Humanos	2022	0	20
-Red Alert	2025	0	4
+Red Alert	2025	0	8
 Red Election		0	10
 Red Eye	2024	0	6
 Red Light		0	10
@@ -150,6 +150,7 @@ Reign		1	78
 Reign Supreme		1	6
 Reinado		1	78
 Reincarnated as a Dragon Hatchling		1	12
+Reincarnated as a Sword		1	46
 Reino	2025	1	12
 Reino Animal	2016	1	75
 Reino Selvagem		1	3
@@ -157,7 +158,7 @@ Reino da Conquista		1	16
 Reinos Ocultos da África		1	6
 Reinos de Fogo		1	14
 Reinício		1	3
-Reis	2022	1	382
+Reis	2022	1	400
 Reis de Joanesburgo		1	21
 Reis do Crime		1	4
 Relatos do Front A Outra Face do Cartao Postal		1	4
@@ -172,7 +173,7 @@ Ren e Stimpy	1991	1	16
 Renai Flops		1	12
 Renascendo Como Novato		1	12
 Renascendo Rico		1	16
-Renascer	2024	1	216
+Renascer	2024	1	333
 Renascido para o Asfalto		1	8
 Renascimento	2026	1	29
 Renegade Immortal	2023	1	24
@@ -235,7 +236,7 @@ Rick e Morty	2013	1	91
 Rick e Morty/Rick and Morty	2013	1	91
 Ricos	2022	1	6
 Ricos e Pobres - Zengin ve Yoksul		1	8
-Ridley Jones		1	11
+Ridley Jones		2	11
 Ridley Jones: A Guardiã do Museu	2021	2	16
 Rigo		2	12
 Rikei ga Koi ni Ochita no de Shoumei shitemita		2	12
@@ -354,7 +355,7 @@ Rubble e Sua Turma		2	39
 Rubiales vs Hermoso The World Cup Kiss		2	2
 Ruby e Jodi Uma Seita de Pecado e Poder		2	4
 Rubí	2004	2	115
-Rubí - Rubi		2	115
+Rubí - Rubi		3	115
 Rugido	2022	3	8
 Rugrats		3	21
 Rugrats: Os Anjinhos	1991	3	169
