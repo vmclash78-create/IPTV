@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-21T13:28:32.882812+00:00",
+  "ultima_atualizacao": "2026-12-21T17:45:19.760254+00:00",
   "total_dominios_desativados": 67,
   "desativados": [
     "146.0.32.89",
@@ -104,18 +104,18 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "BR8 TV",
-      "url": "https://cdn.live.br1.jmvstream.com/w/LVW-11668/ngrp:LVW11668_wiJpjbMrks_all/playlist.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
-      "data_verificacao": "2026-12-21",
-      "origem": "catalogo/manuais"
-    },
-    {
       "canal": "Canal Libras (720p)",
       "url": "https://canallibras-stream.ebc.com.br/mux_video_ts/index-1.m3u8",
       "motivo": "HTTP 400",
       "status_http": 400,
+      "data_verificacao": "2026-12-21",
+      "origem": "catalogo/manuais"
+    },
+    {
+      "canal": "BR8 TV",
+      "url": "https://cdn.live.br1.jmvstream.com/w/LVW-11668/ngrp:LVW11668_wiJpjbMrks_all/playlist.m3u8",
+      "motivo": "HTTP 404 (Não encontrado)",
+      "status_http": 404,
       "data_verificacao": "2026-12-21",
       "origem": "catalogo/manuais"
     },
@@ -168,18 +168,18 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "SESC TV (1080p)",
-      "url": "https://slbps-ml-sambatech.akamaized.net/samba-live/2472/7424/8a00fe7cc36ac263b2c3e9324497d5ff/video/93a9920d-1b24-4c5e-a7d2-63d5489f59b5_index.m3u8",
-      "motivo": "HTTP 400",
-      "status_http": 400,
-      "data_verificacao": "2026-12-21",
-      "origem": "catalogo/manuais"
-    },
-    {
       "canal": "SBT Nacional (576p)",
       "url": "https://media.cdntvms.com.br/sbt_sat/index.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
+      "data_verificacao": "2026-12-21",
+      "origem": "catalogo/manuais"
+    },
+    {
+      "canal": "SESC TV (1080p)",
+      "url": "https://slbps-ml-sambatech.akamaized.net/samba-live/2472/7424/8a00fe7cc36ac263b2c3e9324497d5ff/video/93a9920d-1b24-4c5e-a7d2-63d5489f59b5_index.m3u8",
+      "motivo": "HTTP 400",
+      "status_http": 400,
       "data_verificacao": "2026-12-21",
       "origem": "catalogo/manuais"
     },
@@ -196,14 +196,6 @@
       "url": "https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992529",
       "motivo": "HTTP 400",
       "status_http": 400,
-      "data_verificacao": "2026-12-21",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "TV Arapuan (720p)",
-      "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
       "data_verificacao": "2026-12-21",
       "origem": "catalogo/manuais"
     },
@@ -496,16 +488,16 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "BandNews (1080p)",
-      "url": "https://cdn-5.nxplay.com.br/BAND_NEWS/index.m3u8",
+      "canal": "Band Sports (1080p)",
+      "url": "https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-21",
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Band Sports (1080p)",
-      "url": "https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8",
+      "canal": "BandNews (1080p)",
+      "url": "https://cdn-5.nxplay.com.br/BAND_NEWS/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-21",
@@ -624,16 +616,16 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "SporTV 3 (1080p)",
-      "url": "http://195.178.110.110/sportv3/index.m3u8",
+      "canal": "Sony Channel (720p)",
+      "url": "https://cdn-5.nxplay.com.br/SONY_CHANNEL/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-21",
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Sony Channel (720p)",
-      "url": "https://cdn-5.nxplay.com.br/SONY_CHANNEL/index.m3u8",
+      "canal": "SporTV 3 (1080p)",
+      "url": "http://195.178.110.110/sportv3/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-21",
@@ -658,6 +650,14 @@
     {
       "canal": "TV CAJUI WEB (720p)",
       "url": "https://cdn.live.br1.jmvstream.com/webtv/tvcajui/playlist/playlist.m3u8",
+      "motivo": "HTTP 403 (Autenticação/Proibido)",
+      "status_http": 403,
+      "data_verificacao": "2026-12-21",
+      "origem": "catalogo/manuais"
+    },
+    {
+      "canal": "TV Brasil Oeste (720p)",
+      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-21",
@@ -752,16 +752,16 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "TV Globo Sao Paulo",
-      "url": "https://streaming.sattvgo.com.br/GLOBO_HD/playlist.m3u8",
+      "canal": "Investigation Discovery",
+      "url": "https://streaming.sattvgo.com.br/ID_HD/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-21",
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Investigation Discovery",
-      "url": "https://streaming.sattvgo.com.br/ID_HD/playlist.m3u8",
+      "canal": "TV Globo Sao Paulo",
+      "url": "https://streaming.sattvgo.com.br/GLOBO_HD/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-21",
