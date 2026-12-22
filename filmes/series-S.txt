@@ -17,7 +17,7 @@ SHIBOYUGI: Jogos Mortais para Colocar Comida na Mesa	2026	0	15
 SHIMONETA A Boring World Where the Concept of Dirty Jokes Doesnt Exist		0	11
 SHIMONETA: A Boring World Where the Concept of Dirty Jokes Doesn’t Exist		0	11
 SHIROHIYO - Reincarnated as a Neglected Noble: Raising My Baby Brother With Memories From My Past Life		0	10
-SHOSHIMIN: How to Become Ordinary		0	20
+SHOSHIMIN: How to Become Ordinary		0	22
 SHY	2023	0	48
 SI VIS The Sound of Heroes		0	19
 SING \"YESTERDAY\" FOR ME		0	12
@@ -34,6 +34,7 @@ SPY x FAMILY	2022	0	100
 SPY×FAMILY		0	37
 SS GB		0	6
 SS-GB: Remontando a Segunda Guerra		0	6
+SSSS.Dynazenon		0	24
 STEEL BALL RUN JoJos Bizarre Adventure		0	1
 STM: Seja Você Mesma		0	15
 SU da Vida Selvagem		0	6
@@ -117,9 +118,11 @@ Sandokan	2025	0	8
 Sandokan - O Tigre da Malasia		0	16
 Sandy & Junior		0	150
 Sandy & Junior- A História		0	7
-Sandy e Junior		0	174
+Sanrio Boys		0	12
 Say \"I love you.\"		0	13
+Senpai is an Otokonoko		0	11
 Soukyuu no Fafner: Dead Aggressor		0	26
+Sandy e Junior		1	174
 Sangue & Realeza		1	3
 Sangue Azul	2010	1	293
 Sangue Bom	2013	1	221
@@ -127,7 +130,6 @@ Sangue Novo		1	7
 Sangue e Tesouro		1	22
 Sangue e Água	2020	1	25
 Sankarea		1	12
-Sanrio Boys		1	12
 Sansão e Dalila	2011	1	18
 Santa Cecilia & Padre Lawrence		1	24
 Santa Clarita Diet		1	39
@@ -239,7 +241,7 @@ Segredos dos Polvos		1	3
 Segredos e Crimes de Fred e Rose West		1	3
 Segredos e Crimes de Jimmy Savile		1	2
 Segredos em Sulphur Springs	2021	1	27
-Segredos que Mudaram o Mundo	2022	1	4
+Segredos que Mudaram o Mundo	2022	2	4
 Seguidores		2	9
 Segunda Chamada		2	16
 Segunda Chance no Amor		2	12
@@ -254,7 +256,7 @@ Segurança em Jogo	2018	2	6
 Segure meu Coração - Dayan Yuregim		2	13
 Seguro para Divorciados		2	12
 Seijo no Maryoku wa Bannou Desu		2	48
-Seiken Gakuin no Makentsukai		2	11
+Seiken Gakuin no Makentsukai		2	12
 Seikimatsu Occult Gakuin		2	13
 Seikon no Qwaser		2	24
 Seinfeld		2	177
@@ -327,7 +329,6 @@ Senjuushi		2	12
 Senki Zesshou Symphogear		2	50
 Senna	2024	2	6
 Senna por Ayrton	2024	2	3
-Senpai is an Otokonoko		2	11
 Senran Kagura		2	22
 Senryuu Shoujo		2	12
 Sense 8		2	25
@@ -359,7 +360,7 @@ Sete Pecados		2	208
 Sete Segundos		2	10
 Sete Vidas	2015	2	106
 Seto no Hanayome		2	25
-Seton Academy: Join the Pack!		2	24
+Seton Academy: Join the Pack!		3	24
 Seu Amigão da Vizinhança: Homem-Aranha	2025	3	21
 Seu Homem		3	11
 Seus Amigos e Vizinhos	2025	3	26
@@ -479,7 +480,7 @@ Simplesmente Alicia		3	19
 Sin City Tow		3	10
 Sin Nanatsu no Taizai		3	96
 Sindrome do Amor		3	12
-Sinfonia Insana	2014	3	40
+Sinfonia Insana	2014	4	40
 Single Drunk Female		4	20
 Single Parents	2018	4	6
 Sinhá Moça		4	270
@@ -569,7 +570,7 @@ Softenni		4	11
 Sokushi Cheat ga Saikyou sugite, Isekai no Yatsura ga Marude Aite ni Naranai n desu ga.		4	12
 Sol Nascente	2016	4	175
 Sol Yanım - Meu Lado Esquerdo		4	40
-Sol da Minha Vida		4	117
+Sol da Minha Vida	2022	4	117
 Sol de Inverno		4	17
 Sol de Verao		4	8
 Sol do Mestre		4	17
@@ -599,7 +600,7 @@ Somos de Ouro	2024	4	7
 Somos os Que Tiveram Sorte	2024	4	8
 Son of Zorn		4	13
 Son of a Donkey		4	6
-Sonata de Inverno		4	20
+Sonata de Inverno		5	20
 Song of the Bandits		5	9
 Sonhadores		5	8
 Sonhando Com Um Maldito Conto De Fadas		5	10
@@ -635,6 +636,7 @@ Sou um Assassino: Em Liberdade		5	3
 Soul Eater	2008	5	102
 Soul Eater Not!		5	12
 Soulmates		5	6
+Sound! Euphonium		5	26
 Soundtrack #1		5	4
 Soundtrack #2		5	6
 Soushin Shoujo Matoi		5	12
@@ -644,6 +646,7 @@ Southland: Cidade do Crime	2009	5	43
 Sovrevivendo Em Grande Estilo		5	8
 Soy Georgina		5	18
 Sozinhos: Habilidades de Sobrevivência	2022	5	12
+Space Battleship Tiramisu		5	26
 Space Brothers		5	19
 Space Dandy		5	13
 Space Force		5	17
@@ -668,7 +671,7 @@ Speed Racer: Nova Geração		5	26
 Speed Racer: The Next Generation		5	22
 Speed and Love		5	10
 Spice and Wolf		5	41
-Spice and Wolf: MERCHANT MEETS THE WISE WOLF		5	24
+Spice and Wolf: MERCHANT MEETS THE WISE WOLF		5	26
 Spider-Noir	2026	5	8
 Spider-Noir (Versão Preto e Branco)		5	8
 Spidey e Seus Amigos Espetaculares	2021	5	103
@@ -717,9 +720,9 @@ Star Wars: Aventuras dos Jovens Jedi	2023	5	43
 Star Wars: Droids		5	13
 Star Wars: Ewoks	1985	5	26
 Star Wars: Histórias do Império		5	6
-Star Wars: Histórias do Submundo	2025	5	6
-Star Wars: Histórias dos Jedi	2022	5	6
-Star Wars: Lendas do Império	2024	5	6
+Star Wars: Histórias do Submundo	2025	6	6
+Star Wars: Histórias dos Jedi	2022	6	6
+Star Wars: Lendas do Império	2024	6	6
 Star Wars: Maul - Lorde das Sombras	2026	6	20
 Star Wars: Rebels	2014	6	73
 Star Wars: Skeleton Crew	2024	6	8
@@ -835,9 +838,9 @@ Super Mega Cakes		6	6
 Super Mouse		6	52
 Super Natural		6	6
 Super Onze	2008	6	237
-Super Onze: Ares no Tenbin	2018	6	88
-Super Patrulhas		6	40
-Super Pumped: A Guerra Pela Uber		6	7
+Super Onze: Ares no Tenbin	2018	7	88
+Super Patrulhas		7	40
+Super Pumped: A Guerra Pela Uber		7	7
 Super Street Garage		7	13
 Super Subbu	2026	7	7
 Super Wings	2014	7	160

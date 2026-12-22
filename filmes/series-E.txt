@@ -218,7 +218,7 @@ Esquadrão Científico Dynaman		1	35
 Esquadrão Classe A	1983	1	13
 Esquadrão Especial Winspector	1990	1	49
 Esquadrão Relâmpago Changeman	1985	1	55
-Esquadrão Suicida: Isekai	2024	1	10
+Esquadrão Suicida: Isekai	2024	1	20
 Esquadrão Super Feras Liveman		1	63
 Esquadrão de Confeiteiros		1	16
 Esquadrão de Heróis	2009	1	52
@@ -364,7 +364,7 @@ exception	2022	3	8
 É Amor ou Falsidade		3	8
 É Minha Luz	2025	3	72
 É Ouro! O Brilho do Brasil em Tóquio		3	8
-É Sério Que Eu Sou o Mais Forte?		3	12
+É Sério Que Eu Sou o Mais Forte?		3	23
 É Tudo Meu	2021	3	16
 É o Amor: Família Camargo		3	5
 É o Bruno!		3	8

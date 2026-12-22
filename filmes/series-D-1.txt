@@ -546,26 +546,6 @@
 1	36	leg	https://nsrv.classotaku.app/file/classgg/1943/36.mp4
 1	37	dub	https://nsrv.classotaku.app/file/classgg/1944/37.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/208373.mp4,21:132041,21:260995,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2934676.mp4
 1	37	leg	https://nsrv.classotaku.app/file/classgg/1943/37.mp4
-@Death Note Dublado
-1	1	dub	19:13916/1/1
-1	2	dub	19:13916/1/2
-1	4	dub	19:13916/1/4
-1	5	dub	19:13916/1/5
-1	6	dub	19:13916/1/6
-1	7	dub	19:13916/1/7
-1	8	dub	19:13916/1/8
-1	9	dub	19:13916/1/9
-1	10	dub	19:13916/1/10
-1	11	dub	19:13916/1/11
-1	12	dub	19:13916/1/12
-1	13	dub	19:13916/1/13
-1	14	dub	19:13916/1/14
-1	15	dub	19:13916/1/15
-1	16	dub	19:13916/1/16
-1	17	dub	19:13916/1/17
-1	18	dub	19:13916/1/18
-1	19	dub	19:13916/1/19
-1	20	dub	19:13916/1/20
 @Death Parade
 1	1	leg	19:61901/1/1.mp4?lang=leg
 1	2	leg	19:61901/1/2.mp4?lang=leg
@@ -2376,3 +2356,5 @@
 1	4	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/235955.mp4
 1	5	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/235956.mp4
 1	6	dub	http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/235957.mp4
+@Desenhos Biblicos
+1	1	dub	19:280801/1/1

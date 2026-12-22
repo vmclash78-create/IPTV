@@ -115,6 +115,7 @@
 119 Ataque ao Pentágono	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59584.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785962.mp4
 12	dub=18:20714
 12 Anos de Escravidão (2013)	dub=18:76203,20:275840,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777495.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777519.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/22034.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785992.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59589.mp4
+12 Dias de Presentes (2017)	dub=https://megaembed.com/includes/hls.php?url=v2.c30AY9Zq8qgdtVVIIhC8rRVlWKIrjVEXcbZezuWWHxobwHh8rGNgaLuFEdoLg7kozCkTxIRD0MDW_VigjqThRA1pj_eyUMfgRjixQFpCbGjGf7U6n74b-Cs9ex1rUkGJT5TLpaMDhVXfvgQnW0NOlfV7Xu9mqTaohHG_74If9qDGHHX5uKn0PDuUJDOlVglXEBxaKjQj8Etdnkm6POOuQpYAp9ymZ9IkMhl3ULhVOi7d8ouCguAfToSf5jacuW2Q6Wa4ROZWfi2lY7KDXd_1dCznwpjErazgIe1UQS7gxvymRVMIPfNiNVjsw-ZswdLuYXSbuZJ6BAOL6zoxbU2WYnUnS-Q0nAFz26YOc-8PZtpq20No3N87CmalPJ8EJiyq5x5Pl2yqah4AzhFw7P2DCw&file=master.m3u8&referer=https%3A%2F%2Faudinifer.com%2F
 12 Encontros Antes do Natal	dub=18:1600653
 12 Encontros de Natal (2020)	dub=18:737778
 12 Feet Deep (2017)	dub=20:152625	leg=18:459928.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786025.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59594.mp4
@@ -315,8 +316,7 @@
 36 Horas de Guerra	dub=18:646071,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777326.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/22137.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785978.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59801.mp4
 36 Horas de Guerra (2021) (2021)	leg=20:153751
 365 Dias (2020)	dub=18:664413,20:261115,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781680.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/41078.mp4
-365 Dias Finais (2022)	dub=18:829560,20:128843,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782017.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/41073.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785944.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59796.mp4
-365 Dias Finais LEG (2022)	leg=20:153754
+365 Dias Finais (2022)	dub=18:829560,20:128843,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782017.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/41073.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785944.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59796.mp4,20:153754
 365 Dias: Hoje (2022)	dub=20:239695,20:121138,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784682.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/53840.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781721.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/41087.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786008.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59805.mp4
 365 dni	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786069.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59815.mp4
 3: Gênesis (2012)	dub=18:80280,20:254539,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782963.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/46561.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796726.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/290748.mp4
@@ -397,6 +397,7 @@
 7 Prisioneiros (2021)	dub=18:785538,20:74558,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785031.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/53896.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777552.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/22174.mp4
 7 Segundos	dub=18:9721,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803079.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/1500.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796799.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/300970.mp4
 7 Verões	dub=18:671084,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775189.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/12236.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786105.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59897.mp4
+7 كلاب (2026)	dub=https://cdn--xn.s13-st1001604.lat/includes/hls.php?url=v2.yDkeUCmd84-HgFCxs9j0GGChGv95biXn9qs9GFykLsHGi-lE_wmmkmYZk4oMe5ffzt1MZJQb3KSjTAPxz0zj8emPGr_TPi0K0GgGgxR6FF8HYVJdMkN_-SqtAxjexY_O6zCN3yiwfzkddoGew3YGirZzurpy51ipnJMDUUz8QSdDH1C97HAF4JsqharZcaZ2&file=master.m3u8&referer=https%3A%2F%2Fembedplayer2.xyz%2F
 70 é Apenas um Número (2021)	dub=18:758213,20:262793,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775221.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/12240.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786162.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59906.mp4
 71: No Meio do Fogo	leg=18:51200.mp4?lang=leg
 72 Horas (2010)	dub=18:43539,18:1309915,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777526.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/22169.mp4
@@ -463,6 +464,7 @@
 మాస్ జాతర	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794577.mp4
 ഭ്രമയുഗം (2024)	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799736.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797110.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301289.mp4
 വുൾഫ്	dub=18:819910
+ของแขก 2 (2026)	dub=https://megaembed.com/includes/hls.php?url=v2.xoR9d7b74HR3EhmcRcRCDDGOfspMNbJ1G6RLOPwo3_wM09FlIpAlOR6dTuEpkrog6bu0iqxMOji4jG3xBgkTAtJgWd8cja5qR7ueP4GIjkO0CoWTwXZFGAtk9sRX1Xpwlqzf41Me6f_bkhWR5SRDjb24oXk3jMA3ZWvL9hqKzObcTu7kH3j84tnth-WUu-oZ26MkwqIslVAbdj6OKMBedKP8QV1Px2vtVVj4yEpJzuVGOcoj21KsYSGSwmNloQjVBotEB9ApaKuUsYyQhp09GsdSDFY1fIBOB15yt3vQRauz7rLkpwIiPbLg_rRBmgYfNqT621YKn2bweksmZXamMbCCgqsjjG5CsR9f9rX8u1R1TVegsw2DkVioEDTgZuAKkH9u7yyH2sg1RoMNzeSZ2g&file=master.m3u8&referer=https%3A%2F%2Faudinifer.com%2F
 ท่าแร่	dub=18:1410193
 シャンティ デイズ 365日、幸せな呼吸	leg=18:428219.mp4?lang=leg
 スパイダーマン	dub=18:438561

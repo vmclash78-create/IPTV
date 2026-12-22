@@ -4,6 +4,7 @@ G.I. Joe Origens: Snake Eyes (2021)	dub=18:568620,20:63984.mkv,http://encontreaq
 G.I. Joe: A Origem de Cobra (2009)	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803465.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3841.mp4	leg=20:155049,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788972.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73318.mp4
 G.I. Joe: Retaliação (2013)	dub=20:259999,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803595.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3857.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789167.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73348.mp4
 G20 (2025)	dub=18:1045938,20:258593,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785468.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56013.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803694.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3865.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789035.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73328.mp4
+GAME (2025)	dub=https://cdn--xn.s13-st1001604.lat/includes/hls.php?url=v2.mBWKjo5Ku3MyxF5S1VX6QpBioRLuGaxX_KNXkGDRlDU76ItTHijhR_QOo33CQXETTaiXkc9x_PO9kBGldfc3l1eeTwD-dhlQ1Zr_ig8yVyB7WXgxadBqYfszR5eoTmJE-JFzyezTIqxiGb3L8ICeeM5zsqPVNvk8gdt_gWBToLlof9_GeCq0uTHJN7LU-4pK&file=master.m3u8&referer=https%3A%2F%2Fembedplayer2.xyz%2F
 GANTZ:O (2016)	dub=18:396263,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33907.mp4,20:259132,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780278.mp4,https://embedplayer2.xyz/cdn/hls/b1e8602562f43f9c1137f2d8060ced5a/master.txt
 GARCOM COM QUEM ME CASEI ERA UM FIGURAO	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798423.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/302466.mp4
 GAROTA BILIONARIA DISFARCADA	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797416.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/301671.mp4
@@ -59,8 +60,7 @@ Galveston: Destinos Cruzados (2018)	dub=18:283601
 Galáxia do Terror	dub=18:28893
 Gamal, O Delírio do Sexo	dub=18:330456
 Game Mortal (2024)	dub=20:274553,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780517.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35858.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789105.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73338.mp4
-Game Over (2012)	leg=20:155052
-Game Over Legendado	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788860.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73369.mp4
+Game Over (2012)	leg=20:155052,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788860.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73369.mp4
 Game Star: A Jogada Final (2020)	dub=20:274164,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781087.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35853.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788881.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73364.mp4
 Game of Deceit (2023)	dub=18:1104284
 Game of Thrones The Last Watch	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789194.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73353.mp4
@@ -71,6 +71,8 @@ Gandhari (2026)	dub=18:1355228,20:305855,http://encontreaquix.org:80/movie/3lloh
 Gandhi	dub=18:783
 Gangs of Godavari	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788932.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73380.mp4
 Gangster Sem Nome	dub=18:89501
+Gangster’s Daughter 4 (2026)	dub=https://cdn--xn.s13-st1001604.lat/includes/hls.php?url=v2.XKPR9ZbSiVHKSz2ElwY1eAncRw1RAa0Z6gDIPTMDCWvxisIuH-hS9ZQvtZoDTlwkdjuOFUQRuljmYI6Axud-CrYBv1PQiXUmhziYYxnfFtf0dGVSREXzf69dJ3OEWR9TuJcGgURnDQyZaTKN_f_RsQOZH1XOFHQUi_cCvefUgPO566VBSxzogAEcpaNNCuPn&file=master.m3u8&referer=https%3A%2F%2Fembedplayer2.xyz%2F
+Gangster’s Daughter 5 (2026)	dub=https://cdn--xn.s13-st1001604.lat/includes/hls.php?url=v2.odEPaUvyxb3DhuMTs-Eh-132_0dbqD4JE8gFUSqMLMPJNYs3Jp_vqSYeqlE1VWxB_YUj72gcJu8izA0zXlAA7uwIPBepbVxqQKM7jYsLig1R3LdXjSGpQW1WIejS_Q1Zh-eKTdwIv_altUqY06HQyVJEV5loDbsFaBbceo-FrZgrMu0MlC4umhdJfomM3LoU&file=master.m3u8&referer=https%3A%2F%2Fembedplayer2.xyz%2F
 Gangues de Lagos (2023)	leg=18:1104040.mp4?lang=leg,20:155055
 Gangues de Londres (2019)	dub=18:621191,20:42075,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778587.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26358.mp4
 Gangues de Los Angeles (2020)	dub=18:1156347,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804788.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/251424.mp4,20:283719
@@ -170,9 +172,8 @@ Geleira Sangrenta	dub=18:210913
 Gelo em Chamas (2019)	dub=18:599379,20:40672,20:42753
 Gemidos de Prazer	dub=18:88174
 Gemini Man Legendado	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789127.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73469.mp4
-Gemini: O Planeta Sombrio (2022)	dub=18:575322,20:152973	leg=20:155059
+Gemini: O Planeta Sombrio (2022)	dub=18:575322,20:152973	leg=20:155059,20:146021
 Gemini: O Planeta Sombrio (2023)	dub=20:148628,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780611.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35872.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789210.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73477.mp4
-Gemini: O Planeta Sombrio LEG (2022)	leg=20:146021
 Genealogia da Esperança (2021)	leg=20:155061
 General Hadik (2023)	dub=18:925615,20:247328,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778463.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26400.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789157.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73475.mp4
 Generation Ikea (2023)	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806316.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806501.mp4
@@ -180,8 +181,7 @@ Genesis (2018)	dub=20:6061,18:463325,http://encontreaquix.org:80/movie/3llohwk4g
 Genesis | In Concert (1977)	dub=18:60714
 Gengis Khan (1965)	dub=18:4868,20:91353
 Genie - A Magia do Natal (2023)	dub=18:1189198,20:217753,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780309.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33911.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789186.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73481.mp4
-Genro Não Ele é Guardião dos Três Mundos Dublado	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802627.mp4
-Genro Não! Ele é Guardião dos Três Mundos	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794472.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/98122.mp4
+Genro Não! Ele é Guardião dos Três Mundos	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794472.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/98122.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802627.mp4
 Gente Como a Gente	dub=18:16619,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778527.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26409.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789234.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73486.mp4
 Gente Fina é Outra Coisa	dub=18:265821
 Gente Grande (2010)	dub=18:38365,20:2601
@@ -201,6 +201,7 @@ George, o Curioso 3: De Volta para a Selva	dub=18:338103
 George, o Curioso: Aventuras no Mar (2021)	dub=18:918832,20:217507
 George,o Curioso - Uma Aventura na Primavera	dub=18:270029
 Geração Alpha	dub=18:1097791
+Geração Marte (2017)	dub=https://megaembed.com/includes/hls.php?url=v2.EkYUti5gJtjyNOI_SGoIYqAUfmo8DQ3Bj2LSozLFAuIFR-37TCBkaX48VvStkaisZqYIP7U_ogiqUu6deMoLX9Z89x_yrFrv8eYTovat-8m2gn8ZOfuiuCZkIxySO-N6j9amnCbMK8h2T6eM9zpeIUed2NKkSY4H-6X9L_AZ2tDC55Woc-KhQm5uDzUa0_FSBkZKDdmSR6iGn-cffQ__scrb6ykZNShoLSisJ9Lsru9qL54Elyc5AUgWUGFcYGrQn7e5g7wGJoQ8Ir3hFNXkjP8LWIIYJsR6ObVVhvMFaO6jkEojACvwHI4bBQTbyVubwRzM5R9Rs2WjeaJ7dQ281a0BTjBrYGzfA-2A-M4OG3vI_BhnE7IKViCVskFVUhsbUd0JF9mKbHDLJ1i9J5Md9A&file=master.m3u8&referer=https%3A%2F%2Faudinifer.com%2F
 Geração do Futuro (2023)	dub=18:889675,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780701.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35884.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788991.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73517.mp4
 Gerda	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778573.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26419.mp4,18:656097	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788899.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73501.mp4
 Gerônimo: Uma Lenda Americana (1993)	dub=20:153385,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795595.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254255.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795833.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/254263.mp4
@@ -256,6 +257,7 @@ Girl In The Basement (2015)	dub=18:801335	leg=20:155070,http://encontreaquix.org
 Girl Lost - A Garota de Programa (2018)	dub=18:525102,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778577.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26456.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788984.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73610.mp4
 Girl Lost 2 - Uma História de Hollywood (2020)	dub=18:771185,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778365.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26451.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789017.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73589.mp4
 Girl On The Third Floor	dub=18:580630	leg=18:580630.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789049.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73590.mp4
+Girl in the Coffin (2026)	dub=https://cdn--xn.s13-st1001604.lat/includes/hls.php?url=v2.E4cUTAeFUjvn4OCYN7ayGc6qrOii8rpxiZaXEe9KvAbirCCkBW1OFdItJ-bUbxBXhRTkf51e4bJuY3mE9I6i2uKT2ZpfUjR8NViH6cnkOnWHYynbU3D4RFe9DMYMu_f-03O0_HVPTz4QDpNfLztWIm6Zput4RaBb0ScF_P_eGUUmOQfP2gQLsv0hCvXRfiTk&file=master.m3u8&referer=https%3A%2F%2Fembedplayer2.xyz%2F
 Girls (2014)	dub=18:1397485	leg=18:1397485.mp4?lang=leg,20:155072,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789149.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73605.mp4
 Girls Like Girls	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800894.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/311922.mp4
 Girls Like Girls: Uma História de Amor Entre Garotas (2026)	dub=20:308461,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802540.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802417.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802452.mp4
@@ -273,10 +275,10 @@ Gladiador 2 (2024)	dub=18:558449,20:254300,20:252800,20:254917,http://encontreaq
 Gladiadores (2025)	dub=18:1499984,20:288766,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804662.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/98575.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794516.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/98652.mp4
 Gladiator: O Desafio (1992)	dub=18:16219,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803513.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3905.mp4
 Glamour Girls (2022)	dub=18:982981,20:126371,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778334.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26446.mp4	leg=20:155074,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788907.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73642.mp4
-Glass (2015)	leg=20:155075
-Glass Legendado	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788933.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73647.mp4
+Glass (2015)	leg=20:155075,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788933.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73647.mp4
 Glass Onion: Um Mistério Knives Out (2022)	dub=20:146979,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785359.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56062.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782667.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/44640.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788990.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73667.mp4
 Glaube Hoffnung Liebe (2017)	leg=20:155076
+Glenrothan (2026)	dub=https://cdn--xn.s13-st1001604.lat/includes/hls.php?url=v2.nP8GDEceU2ojNFF-hZJr1u1cTSce8bo_tB0e29n2E6q95fPjexJVSLl8qMKrPr9_DbDhAG7oxuQhIsLap9kd-2gpLClPI46lz_w3lXDJJdafC_radLtW8QrlXJvYhyEKPdieH_3Pif3AXi9QicbKoDo9dzMTqu9xhYuMJO8UFKs4gh0iO9E9k__AgaTVBMh3&file=master.m3u8&referer=https%3A%2F%2Fembedplayer2.xyz%2F
 Glimmer Man: O Homem das Sombras	dub=18:9625
 Glitter O Brilho de uma Estrela	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802568.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802437.mp4
 Globo de Neve	dub=18:68591,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780366.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33917.mp4
@@ -299,13 +301,12 @@ Godzilla (1998)	dub=18:929
 Godzilla (2014)	dub=18:124905,20:1933,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803580.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3913.mp4
 Godzilla 2 Rei dos Monstros (2019)	dub=18:373571
 Godzilla II: Rei dos Monstros (2019)	dub=20:41792,20:2978,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785424.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56071.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803614.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3917.mp4
-Godzilla King of the Monsters Legendado	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789211.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73688.mp4
 Godzilla Minus One (2023)	dub=18:940721,20:239739,20:238632,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802081.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783886.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783921.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49000.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49003.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789273.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789304.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73698.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73702.mp4
 Godzilla Minus Zero (2026)	dub=18:1381071,20:309041
 Godzilla Ressurge	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780670.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35881.mp4
 Godzilla e Kong: O Novo Império (2024)	dub=18:823464,20:239699,20:237713,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785389.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56067.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780638.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35877.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789236.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73692.mp4
 Godzilla vs. Kong (2021)	dub=18:399566,20:41793,20:239284,20:21470,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785454.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56075.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780731.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35887.mp4	leg=20:155080,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788919.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73709.mp4
-Godzilla, King of the Monsters (1998)	leg=20:155079
+Godzilla, King of the Monsters (1998)	leg=20:155079,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789211.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73688.mp4
 Godzilla: Cidade no Limiar da Batalha (2018)	dub=18:492719,https://embedplayer2.xyz/cdn/hls/937a65037b90acf598770d3e9a8a6760/master.txt
 Godzilla: O Devorador de Planetas	dub=18:536115
 Godzilla: O Devorador de Planetas (2018)	dub=18:536115,20:2976.mkv
@@ -325,6 +326,7 @@ Golda - A Mulher de uma Nação (2023)	dub=20:160157,http://encontreaquix.org:80
 Golden Arm	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776015.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15388.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788947.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73714.mp4
 Golden Kamuy (2024)	dub=18:1171462,20:239707,20:238368,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774055.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9579.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788975.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73717.mp4
 Golden Kamuy 3 - Invasão a Prisão Abashiri (2026)	dub=18:1397201,20:302883,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799958.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805135.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/308806.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/308807.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799937.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/308805.mp4
+Goldmine (2026)	dub=https://cdn--xn.s13-st1001604.lat/includes/hls.php?url=v2.F02eC71VfOg8EpQi0Iw-Hwt6MfOvpT3KtJQKuOURp8IQIMy5-x0nMqr8j64qhxFwOBwKGKASPJR2b3yDaBEia5BF91wO4yfAuphsD8DBKMJaoebURff0OXJOJmZESdefXpqAxSF0EZCfkJZk6vIVjVSq0eVJ_1UZWei50Uymg-P95mUH5lPQsN3Nf-hNsgIH&file=master.m3u8&referer=https%3A%2F%2Fembedplayer2.xyz%2F
 Golfinhos de Perto com Bertie Gregory	dub=18:1541827	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789007.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73721.mp4
 Golpe Baixo (1974)	dub=18:9291,20:21055
 Golpe Baixo (2005)	dub=20:2606,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776027.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15392.mp4
@@ -354,6 +356,7 @@ Goodbye Butterfly	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/27
 Goodbye Fairyland	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800987.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/313366.mp4
 Goodbye Horses As Várias Vidas de Q Lazzarus	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801243.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/314120.mp4
 Goodbye Stranger	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795573.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253822.mp4
+Goodluck Charm (2026)	dub=https://cdn--xn.s13-st1001604.lat/includes/hls.php?url=v2.aC9actI1VSuee4a7DP5eXagcFBjELqtm9w-6o-WqfJZMOTTE4v4hgdZu-MKwauCXWE7dKu3DSz1eo-Da4hw0SxEzsBb_xvTXIKdLn1KuAZ2-PWuwE-ru915kck3pSryQtdsXW9HmWSUbwwKVMjh0_x_5S2nBvJuprFhypAnxY2SMqYMkHJDl_Dbo1_AM1Vyx&file=master.m3u8&referer=https%3A%2F%2Fembedplayer2.xyz%2F
 Goodnight Moon & Other Sleepytime Tales	dub=18:96899
 Goosebumps 2: Halloween Assombrado (2018)	dub=20:2979,20:260335,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776084.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15401.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788926.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73768.mp4
 Goosebumps: Monstros e Arrepios (2015)	dub=20:3160,20:260334,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785486.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56080.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783977.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49013.mp4
@@ -434,9 +437,8 @@ Gremlins 2: A Nova Geracao (1990)	dub=18:928,http://encontreaquix.org:80/movie/3
 Grenal: O Maior Clássico das Américas (2026)	dub=18:1770768,20:307699,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802283.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802327.mp4
 Greta (2009)	dub=18:26035
 Greta (2019)	dub=18:471506,18:570744,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778437.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26522.mp4	leg=20:155546
-Greta Legendado	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789112.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73868.mp4
+Greta Legendado	dub=18:816654	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789112.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73868.mp4
 Greta Thunberg: O Futuro e Hoje (2020)	dub=18:676831
-Greta [816654]	dub=18:816654
 Gretchen	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799507.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/306418.mp4
 Grey Gardens Do Luxo à Decadência	dub=18:19851,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778490.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26529.mp4
 Greyhound	leg=18:1376543.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789144.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73873.mp4
@@ -462,6 +464,7 @@ Grito de Pânico (2015)	dub=18:309013,20:152976
 Gritos Mortais (2007)	dub=18:14001,20:152980,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783468.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49020.mp4
 Gritos de Horror: O Renascimento (2011)	dub=18:75623,20:152979
 Gritos do Além	dub=18:60950
+Grizzly Attack (2026)	dub=https://cdn--xn.s13-st1001604.lat/includes/hls.php?url=v2.rewr4snU9sYk3b1aYRWN5PLVjbvQoIIw08s39gAdkNsXKSeESDSzq-HQvRjIsoV8-C4p-cP-VfDZRfBozhHuJLswgcE9uh0BgU2wT_MUm6DffPHYpnf67gnXAWl2eoFKEFRWCCsJi2boz1IAKQ-aI4Cvnq2877zgf0HjyOLpdq0Ygw7yNdw3DX7xm19qPUUk&file=master.m3u8&referer=https%3A%2F%2Fembedplayer2.xyz%2F
 Grizzly Night (2026)	dub=18:1249508,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796651.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/289524.mp4
 Groenlândia O Eldorado do Gelo	leg=18:1608797.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794575.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/99997.mp4
 Groomed: Uma História de Abusos	dub=18:800329
@@ -473,8 +476,7 @@ Guardiões	dub=18:822264,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o
 Guardiões (2021)	dub=18:81188	leg=20:155547
 Guardiões da Galáxia (2014)	dub=18:118340,20:41796,20:63911,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785191.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56100.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803909.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3945.mp4
 Guardiões da Galáxia Vol. 2 (2017)	dub=18:283995,20:63912,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780759.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803814.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3935.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35892.mp4
-Guardiões da Galáxia: Especial de Festas (2022)	dub=18:774752,20:145875,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775907.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15442.mp4	leg=18:774752.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789362.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73904.mp4
-Guardiões da Galáxia: Especial de Festas LEG (2022)	leg=20:145988
+Guardiões da Galáxia: Especial de Festas (2022)	dub=18:774752,20:145875,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775907.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15442.mp4	leg=18:774752.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789362.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73904.mp4,20:145988
 Guardiões da Galáxia: Vol. 3 (2023)	dub=18:447365,20:154681,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785222.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799947.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/56105.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/308267.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780783.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35896.mp4	leg=18:447365.mp4?lang=leg,20:153459,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789333.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73898.mp4
 Guardiões da Galáxia: Volume 3 (2023)	dub=20:152096
 Guardiões da Noite (2004)	dub=20:152981
@@ -512,8 +514,11 @@ Guerra de Canudos	dub=18:50370,http://encontreaquix.org:80/movie/3llohwk4g9/kwf0
 Guerra de Cocaína - A Luta Pelo Fim	dub=18:731894
 Guerra de Likes (2021)	dub=18:709629,20:42337,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775976.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15456.mp4	leg=20:155540
 Guerra dos Monstros (2015)	dub=18:218784,20:285433,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775985.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15460.mp4
+Guerra dos Mundos (1953)	dub=https://strm1.uqload.vc/taunt/promo/master.m3u8
 Guerra dos Mundos (2005)	dub=18:74,18:8974,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780266.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/33940.mp4
 Guerra dos Sexos (2010)	dub=18:338227,20:2608
+Guerra e Humanidade I: Não Há Amor Maior (1959)	dub=https://megaembed.com/includes/hls.php?url=v2.3AbGcKcCcw68YVMfssBtPDfP3eJKZcLcUILpxA4p358tXbf79UIt91xUrZVxP5LX6v9v5LaDoclItxc_IExh4pCMowu4Z3y2yN6WS_e4dK_Vg0AmLjI67xX0jygdcJ-rIaNCsz0bJiMRuz4D0LVgSgvx-wvxjU7ruOLtn9Nt1ZnwDdghDRCNpXA7UKTkHF1bnoPF-aK86K6u7JGa-HFTDdi8h6q8q4SD6Jo1UXlqt7fvMA8lbLuWfAr-7e8DL1Pe3-YAGYB4UvaCgBWabcep1WfZfLxYPu7s5ZJBPyKi1hd8E8LYxqgAnfGkoJAJ2c2FmMpqU7Xtm4D00jzp44ZUjXPJvjtl15AoTx78KvsW1lob9c_Ljl_W4mMet9QJvSZDpkb350GCsbCOYU37xX0Dkw&file=master.m3u8&referer=https%3A%2F%2Faudinifer.com%2F
+Guerra e Humanidade II: Estrada Para a Eternidade (1959)	dub=https://megaembed.com/includes/hls.php?url=v2.qe0CDffGIDgnOjOgeWkwqCpDNQdhwA4fxGqUXZo_rDNIspIcwbQhod0nYYYMxPpVY5ZOpl1FA2KWbY2xZx-tJyh2Y6womxfYRJQ26otFoabbFDZwy_LCZWZcIa_F6SFs-5zsvj37v3jG98IfM8NrjBUzkraJKSyUcRumrjfuZzYvPn3T_rAiPcd3INDKztWTYkA3v0rbVDLezb6LFriLbpAJ7oA-OjKRvvCr4xnoV2e2q0eH4Z_wwL6T9DlJFSNT7QwEhnHLKozZ74BPlXykQr099co9163ndmq8K789diilbpcVN0xSB2cwB2KShpYBd5RYR1zsjt-vvglrVmnnY_uxLxBiU2n4FE_wdOTDFzmK0lBjZfIFKrUi-LM-usJI1zZ5e9pHwQUTKJa41xMeMA&file=master.m3u8&referer=https%3A%2F%2Faudinifer.com%2F
 Guerra e Revolta	dub=18:1075676,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803582.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3965.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789296.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73961.mp4
 Guerra nas Estrelas (1977)	dub=18:11,20:282359,20:2159,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780842.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35906.mp4
 Guerra nas Estrelas O Império Contra-Ataca	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780870.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35910.mp4
@@ -524,6 +529,7 @@ Guerra é Guerra! (2012)	dub=18:59962,20:2609,http://encontreaquix.org:80/movie/
 Guerras de Drones	dub=18:429524
 Guerras de Verão	dub=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253289.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795262.mp4,18:28874	leg=http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/253583.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795083.mp4
 Guerreira De Sangue	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803684.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3976.mp4
+Guerreiras Da Yoga (2016)	dub=https://megaembed.com/includes/hls.php?url=v2.Yl6dyLK78mJjox_G9uW36ruJXUpRiXnRAZSbifK11u8NmFMkiiCfqZOuqLO1qyxOLLC5oT636pnM6a76eZXchTF7aiOySJmlkPUDf2MdIfjaBqUUs0-4EsbRai0XgtM5F08uIAdJCVqSHuk4y4Ywgl7HDBHOB8mL29mwXks6bqOwdOuYoYog7vEy3r_uiYti8lje5l0qKCjVHrmWirSovTM8PyTikwOOpIxI3HvxbAOAqsDQGKVNTEadgy9iPCpJEEldRc1q1pzZAoTjyU1Dibkq2QiqVLJxwfyDtWfxwNkduWKncYzV07CCKydw09eHuXls_aaejUo3owrERjGSh7vPRDup_xbzra_bqAhsF4n6m9QvpR_hQRsG7i3y0pKq_DXL0pruYBAs6UNW3RIyDg&file=master.m3u8&referer=https%3A%2F%2Faudinifer.com%2F
 Guerreiras do Ar (2024)	dub=18:598997,20:280039,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795870.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/547.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789357.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73971.mp4
 Guerreiras do K-Pop (2025)	dub=18:803796,20:264124,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774089.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/9583.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789011.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/73985.mp4
 Guerreiro	dub=18:59440,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778618.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26550.mp4
@@ -559,11 +565,9 @@ Guru Guru Gokil	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789
 Guru do Amor	dub=18:12177,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775996.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15465.mp4
 Gusttavo Lima - 50/50 (2016)	dub=20:64805,18:421753
 Guy (2018)	dub=18:518668,20:285428,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775629.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/15469.mp4
-Gwen (2018)	dub=18:543768	leg=18:543768.mp4?lang=leg,20:155554
-Gwen Legendado	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788958.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74048.mp4
+Gwen (2018)	dub=18:543768	leg=18:543768.mp4?lang=leg,20:155554,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788958.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74048.mp4
 Gêmea Assassina (2020)	dub=18:705054,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803819.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3992.mp4	leg=20:155552,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788988.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74043.mp4
-Gêmeo Maligno (2022)	dub=18:477462,20:145426,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783556.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49034.mp4	leg=20:155553,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789021.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74054.mp4
-Gêmeo Maligno LEG (2022)	leg=20:145928
+Gêmeo Maligno (2022)	dub=18:477462,20:145426,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783556.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/49034.mp4	leg=20:155553,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789021.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74054.mp4,20:145928
 Gênesis (1994)	dub=18:2703
 Gênio Desafiando a Gravidade e o Amor	dub=18:73527
 Gênio Indomável (1997)	dub=18:489,20:180436,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778376.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26573.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789053.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/74059.mp4

@@ -1,3 +1,12 @@
+@Caça aos Famosos com Bear Grylls	2025
+1	1	dub	19:279231/1/1,21:254753,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2842308.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/135687.mp4
+1	2	dub	19:279231/1/2,21:254754,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2842309.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/135688.mp4
+1	3	dub	19:279231/1/3,21:254751,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2842310.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/135689.mp4
+1	4	dub	19:279231/1/4,21:254756,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2842311.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/135690.mp4
+1	5	dub	19:279231/1/5,21:254748,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2842312.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/135691.mp4
+1	6	dub	19:279231/1/6,21:254749,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2842313.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/135692.mp4
+1	7	dub	19:279231/1/7,21:254750,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2842314.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/135693.mp4
+1	8	dub	19:279231/1/8,21:254752,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2842315.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/135694.mp4
 @Caça às Nozes com Tico e Teco	2017
 1	1	dub	21:220995
 1	2	dub	21:221002
@@ -3877,6 +3886,8 @@
 1	7	leg	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2891789.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/80661.mp4
 1	8	leg	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2891790.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/80662.mp4
 @Cherry Magic! Thirty Years of Virginity Can Make You a Wizard?!
+1	1	dub	19:237045/1/1
+1	1	leg	19:237045/1/1.mp4?lang=leg
 1	2	leg	19:237045/1/2.mp4?lang=leg
 1	3	leg	19:237045/1/3.mp4?lang=leg
 1	4	leg	19:237045/1/4.mp4?lang=leg
@@ -4978,10 +4989,3 @@
 1	3	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2983957.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/99464.mp4
 1	4	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2983958.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/99465.mp4
 1	5	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2983959.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/99466.mp4
-@Chico Xavier- A Série
-1	1	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2953562.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/235839.mp4
-1	2	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2953563.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/235840.mp4
-1	3	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2953564.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/235841.mp4
-1	4	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2953565.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/235842.mp4
-1	5	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2953566.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/235843.mp4
-1	6	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2953567.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/235844.mp4

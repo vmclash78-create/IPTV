@@ -1,3 +1,12 @@
+@Berlim	1945
+1	1	dub	19:146176/1/1,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/48645.mp4
+1	2	dub	19:146176/1/2,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/48646.mp4
+1	3	dub	19:146176/1/3,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/48647.mp4
+1	4	dub	19:146176/1/4
+1	5	dub	19:146176/1/5
+1	6	dub	19:146176/1/6
+1	7	dub	19:146176/1/7
+1	8	dub	19:146176/1/8
 @Berlim e a Dama com Arminho	2026
 1	1	dub	19:308014/1/1,21:297278,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3029973.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/255325.mp4
 1	2	dub	19:308014/1/2,21:297279,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3029974.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/255326.mp4
@@ -4416,19 +4425,6 @@
 1	11	dub	19:4619/1/11,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2868344.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/4077.mp4
 1	12	dub	19:4619/1/12,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2868345.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/4078.mp4
 1	13	dub	http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2868346.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/4079.mp4
-@Bladedance of Elementalers
-1	1	dub	https://saimo-tv.pages.dev/api/stream?tipo=series&id=61287&s=1&e=1&versao=dub
-1	2	dub	https://saimo-tv.pages.dev/api/stream?tipo=series&id=61287&s=1&e=2&versao=dub
-1	3	dub	https://saimo-tv.pages.dev/api/stream?tipo=series&id=61287&s=1&e=3&versao=dub
-1	4	dub	https://saimo-tv.pages.dev/api/stream?tipo=series&id=61287&s=1&e=4&versao=dub
-1	5	dub	https://saimo-tv.pages.dev/api/stream?tipo=series&id=61287&s=1&e=5&versao=dub
-1	6	dub	https://saimo-tv.pages.dev/api/stream?tipo=series&id=61287&s=1&e=6&versao=dub
-1	7	dub	https://saimo-tv.pages.dev/api/stream?tipo=series&id=61287&s=1&e=7&versao=dub
-1	8	dub	https://saimo-tv.pages.dev/api/stream?tipo=series&id=61287&s=1&e=8&versao=dub
-1	9	dub	https://saimo-tv.pages.dev/api/stream?tipo=series&id=61287&s=1&e=9&versao=dub
-1	10	dub	https://saimo-tv.pages.dev/api/stream?tipo=series&id=61287&s=1&e=10&versao=dub
-1	11	dub	https://saimo-tv.pages.dev/api/stream?tipo=series&id=61287&s=1&e=11&versao=dub
-1	12	dub	https://saimo-tv.pages.dev/api/stream?tipo=series&id=61287&s=1&e=12&versao=dub
 @Blanca
 1	1	dub	19:139309/1/1,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2816616.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/96762.mp4
 1	2	dub	19:139309/1/2,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2816617.mp4,http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/96763.mp4
@@ -6233,7 +6229,3 @@
 1	8	leg	https://nsrv.classotaku.app/file/classgg/2392/8.mp4
 1	9	leg	https://nsrv.classotaku.app/file/classgg/2392/9.mp4
 1	10	leg	https://nsrv.classotaku.app/file/classgg/2392/10.mp4
-@Blood Machines
-1	1	dub	19:104361/1/1
-1	2	dub	19:104361/1/2
-1	3	dub	19:104361/1/3

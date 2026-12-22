@@ -118,12 +118,16 @@ A Corrida Maluca		0	78
 A Corrida das Vacinas		0	5
 A Costa do Mosquito		0	17
 A Couple of Cuckoos		0	72
+A Nobody's Way Up to an Exploration Hero		0	12
 A Princesa Oferenda e o Rei das Feras		0	24
 AQUARION Myth of Emotions		0	12
 After War Gundam X		0	39
+Akebi's Sailor Uniform		0	12
 Akuma no Riddle		0	25
 Ame-iro Cocoa		0	12
 Ameku M.D.: Doctor Detective		0	12
+And you thought there is never a girl online?		0	12
+As Novas Super Gatinhas		0	12
 Asobi ni Iku yo!		0	12
 A Cozinha de Eduardo Garcia		1	6
 A Cozinha de Fermat		1	10
@@ -245,7 +249,6 @@ A Gaiola Dourada - Altın Kafes		1	4
 A Gangue da Luva Verde		1	16
 A Gangue de Bogotá	2023	1	8
 A Garota Desaparecida do Vaticano	2022	1	4
-Apaixonados por Comida		10	6
 Apaixonando-me Por Ramon		10	117
 Apaixone-se Intensamente		10	24
 Apaixone-se novamente		10	21
@@ -365,7 +368,7 @@ As Aventuras de Kid Danger		10	10
 As Aventuras de Merlin	2008	10	65
 As Aventuras de Minuano Kid		10	4
 As Aventuras de Paddington		10	27
-As Aventuras de Poliana	2018	11	1028
+As Aventuras de Poliana	2018	10	1028
 As Aventuras de Sunny Bunnies		11	52
 As Aventuras de Tintim	1991	11	38
 As Aventuras de Tom e Jerry	2006	11	26
@@ -431,7 +434,6 @@ As Novas Aventuras do Batman	1997	11	42
 As Novas Aventuras do Macaco		11	20
 As Novas Aventuras do Superman		11	34
 As Novas Aventuras do Ursinho Puff	1988	11	50
-As Novas Super Gatinhas		11	12
 As Nove Vidas de Chloe King		11	9
 As Panteras		11	99
 As Pequenas Coisas da Vida	2023	11	8
@@ -455,7 +457,7 @@ As Vidas Secretas da Família Uysal	2022	11	8
 As Visões da Raven		11	99
 As Viúvas das Quintas-Feiras		11	6
 As Vozes dos Mortos		11	4
-As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World		11	36
+As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World		11	48
 As aventuras de Zhan Zhao		11	74
 As Épicas Aventuras do Capitão Cueca	2018	11	39
 As Últimas Horas do Titanic	2025	11	4
@@ -485,7 +487,7 @@ Assassinato na Cidade da Bola de Espelhos		11	2
 Assassinato no Campus	2023	11	12
 Assassinato no Fim do Mundo	2023	11	7
 Assassinatos na Rua Elm	2024	11	12
-Assassino Sem Passado		12	10
+Assassino Sem Passado		11	10
 Assassino Zen	2024	12	16
 Assassino do Zodíaco		12	5
 Assassinos Indianos: Assassinato na Corte		12	3
@@ -522,7 +524,7 @@ Atras do Veu Sobrevivendo a Igreja a Luz do Mundo		12	3
 Atração Fatal		12	8
 Atrevo-me a Amar-te - Ouse Amar - Me atrevo a Amarte		12	83
 Attack on Titan	2013	12	86
-Attack on Titan / Ataque dos Titãs	2013	12	173
+Attack on Titan / Ataque dos Titãs	2013	12	178
 Atypical	2017	12	38
 Até Eu Destruir a Outra Família do Meu Marido	2024	12	24
 Até Onde Ela Vai	2024	12	10
@@ -655,7 +657,7 @@ A Hora do Pesadelo: O Terror de Freddy Krueger		2	6
 A Horda Dourada		2	16
 A Hundred Scenes of AWAJIMA		2	11
 A Hóspede	2025	2	20
-A Idade Dourada	2022	2	30
+A Idade Dourada	2022	2	31
 A Igreja Oculta	2017	2	8
 A Ilha		2	24
 A Ilha da Caveira	2023	2	8
@@ -785,8 +787,7 @@ A Namorada Genial	2026	3	56
 A Namorada Ideal	2025	3	6
 A Negociadora		3	12
 A Neta Escolhida	2021	3	81
-A Ninja and an Assassin Under One Roof		3	12
-A Nobody's Way Up to an Exploration Hero		3	12
+A Ninja and an Assassin Under One Roof		3	13
 A Nobreza do Amor	2026	3	193
 A Noite Chegou		3	12
 A Noiva - Gelin		3	477
@@ -825,7 +826,7 @@ A Peste		3	12
 A Pior Vizinhança	2026	3	4
 A Pior das Bruxas	2017	3	51
 A Place Further Than the Universe		3	12
-A Playthrough of a Certain Dude's VRMMO Life		3	12
+A Playthrough of a Certain Dude's VRMMO Life		3	13
 A Ponte		3	38
 A Ponte: The Bridge Brasil	2022	3	8
 A Pousada Bizarra do Kian84		3	9
@@ -880,7 +881,7 @@ A Rocha Encantada: De Volta à Caverna	2022	4	96
 A Roda do Tempo	2021	4	24
 A Sacerdotisa de Outubro		4	12
 A Saga Wingfeather	2022	4	19
-A Salad Bowl of Eccentrics		4	12
+A Salad Bowl of Eccentrics		4	14
 A Salsa de Salcedo		4	12
 A Saída	2021	4	6
 A Segunda Guerra em Cores		4	10
@@ -921,7 +922,7 @@ A Terra Prometida		4	258
 A Terra dos Meninos Pelados		4	4
 A Terra à Noite		4	6
 A Terra à Noite Visão Noturna		4	6
-A Terrified Teacher at Ghoul School!		4	12
+A Terrified Teacher at Ghoul School!		4	36
 A Testemunha	2026	4	3
 A Thin Line		4	6
 A Tia é Top	2021	4	16
@@ -947,7 +948,7 @@ A Verdade Sobre o Caso Harry Quebert		4	10
 A Verdade da Mentira Uma Nova Missão		4	13
 A Verdade por Trás das Minhas Mentiras	2026	4	5
 A Very English Scandal		4	3
-A Veterana Pitica da Firma		4	12
+A Veterana Pitica da Firma		4	24
 A Viagem		4	234
 A Viagem de Gurzi		4	7
 A Vida Da Gente		4	174
@@ -1026,7 +1027,7 @@ ARA San Juan: O Submarino que Desapareceu	2024	5	8
 ARJEN – Caminho da Perdicao - Arjen Azap Yolu		5	6
 ARP Backstage Pass		5	6
 ATRI -My Dear Moments-		5	13
-AYAKA		5	12
+AYAKA		5	24
 AZUR LANE		5	24
 Aaahh!!! Monstros		5	53
 Aaron Rodgers: Enigma	2024	5	3
@@ -1138,7 +1139,7 @@ Agents of Mystery		6	6
 Agents of the Four Seasons Dance of Spring		6	28
 Aggretsuko	2018	6	40
 Aglama Anne		6	13
-Agora Exploro a Masmorra		6	60
+Agora Exploro a Masmorra		6	62
 Agora Morra O Caso de Michelle Carter		6	2
 Agora Muppets	2020	6	6
 Agora Terminamos		6	16
@@ -1166,7 +1167,6 @@ Akame ga Kill!	2014	6	48
 Akane-banashi	2026	6	24
 Akanesasu Shoujo		6	12
 Akashic Records of Bastard Magic Instructor	2017	6	24
-Akebi's Sailor Uniform		6	12
 Akiba Maid War		6	12
 Akibas Trip The Animation		6	13
 Akif		6	13
@@ -1244,7 +1244,6 @@ Almas Perdidas	2016	7	70
 Almost Paradise	2020	7	20
 Alp Arslan Grande Seljucida - Alparslan Büyük Selçuklu		7	61
 Alphonse	2023	7	6
-Alquimia Das Almas Dublado		7	30
 Alquimia das Almas	2022	7	30
 Alta Fidelidade	2020	7	10
 Alta Frequência		7	13
@@ -1314,7 +1313,7 @@ American Sports Story: Aaron Hernandez	2024	7	10
 American Vandal	2017	7	16
 Amigas & Rivais	2007	7	185
 Amigas Unidas Contra o Peso		7	26
-Amigas e Rivais		8	185
+Amigas e Rivais		7	185
 Amigas para Sempre		8	26
 Amigos Sexo e Jogos	2026	8	8
 Amigos Sexo e Jogos (2026)	2026	8	8
@@ -1434,7 +1433,7 @@ Amor: Verdade ou Consequência		8	7
 Amor: Verdade ou Consequência – Polônia		8	7
 Amor: Verdade ou Consequência – Sardenha		8	8
 Amor: Verdade ou Consequência – África do Sul		8	8
-Amora Negra - Amora Preta - Karadut		9	6
+Amora Negra - Amora Preta - Karadut		8	6
 Amores Bandidos	2025	9	30
 Amores Inacabados - Yarim Kalan Asklar		9	7
 Amores Mortais		9	6
@@ -1456,7 +1455,7 @@ América Inexplorada	2021	9	6
 América do Norte		9	6
 América do Sul: Animais Extraordinários		9	3
 An Adventurer s Daily Grind at Age 29		9	22
-An Archdemon's Dilemma: How to Love Your Elf Bride		9	12
+An Archdemon's Dilemma: How to Love Your Elf Bride		9	14
 An Observation Log of My Fiancee Who Calls Herself a Villainess		9	20
 Ana		9	22
 Ana Bolena: A Rainha		9	3
@@ -1465,7 +1464,6 @@ Anatomia de um Escândalo		9	6
 Anatomia do Caos - Kaosun Anatomisi		9	8
 Anatomia do Crime		9	30
 And Just Like That... Um Novo Capítulo de Sex and the City	2021	9	33
-And you thought there is never a girl online?		9	12
 Andar na Pedra: A História do Raimundos	2026	9	5
 Anderson Spider Silva	2023	9	5
 Andes Extremo		9	6
@@ -1554,3 +1552,4 @@ Apaixonado por Amar Voce	2026	9	24
 Apaixonados Outra Vez		9	8
 Apaixonados na Cidade	2020	9	17
 Apaixonados por Carros com Swizz Beatz		9	6
+Apaixonados por Comida		9	6

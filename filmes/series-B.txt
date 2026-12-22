@@ -31,7 +31,7 @@ BULLBUSTER		0	12
 BULLET/BULLET	2025	0	24
 BURN THE WITCH		0	6
 Ba Da Bean	2021	0	52
-Babanba Banban Vampire		0	12
+Babanba Banban Vampire		0	23
 Babilônia	2015	0	186
 Baby		0	18
 Baby Bandito	2024	0	8
@@ -119,6 +119,7 @@ Barra Bravas		0	8
 Barrabrava		0	8
 Battle Girl High School: Battle Girl Project		0	12
 Bem-vindo ao consultório de Irabu		0	11
+Bladedance of Elementalers		0	12
 Bogus Skill Fruitmaster		0	12
 Boku to Roboko		0	28
 Barracuda Queens	2023	1	12
@@ -210,6 +211,7 @@ Beleza Plástica		1	8
 Beleza Pura	2008	1	258
 Beleza Sombrias		1	13
 Beleza Verdadeira	2020	1	16
+Beleza Verdadeira [239779]		1	26
 Belgravia	2020	1	6
 Bella e os Bulldogs		1	40
 Belo: Perto Demais da Luz	2024	1	4
@@ -240,7 +242,7 @@ Bento e Totó		1	13
 Beorne Show	2026	1	7
 Berco de Ouro - Enfes Bir Aksam		1	16
 Bergerac		1	8
-Berlim	1945	1	8
+Berlim	1945	2	8
 Berlim e a Dama com Arminho	2026	2	8
 Berlim: 1945	1945	2	3
 Bernard-jou Iwaku.		2	12
@@ -342,7 +344,6 @@ Blade Runner 2099	2099	2	8
 Blade of the Immortal		2	13
 Blade – A Lâmina do Imortal		2	48
 Blade: A Série		2	13
-Bladedance of Elementalers		2	12
 Blanca		2	12
 BlazBlue Alter Memory		2	8
 Blaze and the Monster Machines		2	20
@@ -360,7 +361,7 @@ Blogueirinha Entrevista	2026	2	10
 Blood		2	40
 Blood Blockade Battlefront		2	48
 Blood Lad		2	10
-Blood Machines		2	3
+Blood Machines		3	3
 Blood-C		3	11
 Bloom Life	2026	3	8
 Blossom	1990	3	113
@@ -397,6 +398,7 @@ Boca do Lixo		3	8
 Bodkin		3	7
 Body By Beth	2024	3	10
 Bodycam - Registros Criminosos		3	50
+Bogus Skill «Fruitmaster» ~About that time I became able to eat unlimited numbers of Skill Fruits (that kill you)~		3	16
 Bogus Skill «Fruitmaster» ~About that time I became able to eat unlimited numbers of Skill Fruits ~		3	12
 Boinas Pretas - Siyah Bere		3	10
 Boku no Hero Academia		3	170
@@ -479,8 +481,8 @@ Bright Girls Success		3	16
 Bright Minds		3	17
 Brilhante Victória	2010	3	60
 Brilho Perfeito		3	10
-Brincando com Fogo	2020	3	49
-Brincando com Fogo: Alemanha		3	18
+Brincando com Fogo	2020	4	49
+Brincando com Fogo: Alemanha		4	18
 Brincando com Fogo: América Latina	2021	4	8
 Brincando com Fogo: Brasil	2021	4	16
 Brincando com Fogo: Espanha	2025	4	8

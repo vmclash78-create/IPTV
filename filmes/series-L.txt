@@ -2,6 +2,7 @@ L Pop		0	6
 L'Opéra: Nos Bastidores do Balé		0	6
 L.A.s Finest		0	26
 LALIGA: Além do Campo	2024	0	8
+LAST HOPE		0	50
 LEGO Elves: Segredos de Elvendale	2017	0	8
 LEGO Friends: O Próximo Capítulo	2023	0	23
 LEGO Jurassic World: A Lenda da Ilha Nublar		0	13
@@ -116,7 +117,9 @@ Legião	2017	0	27
 Legião dos Super Heróis		0	26
 Lei & Ordem	1990	0	532
 Lei & Ordem: Crimes Premeditados	2001	0	193
-Lei & Ordem: Reino Unido		0	24
+Lord Marksman and Vanadis		0	13
+Love is Like a Cocktail		0	13
+Lei & Ordem: Reino Unido		1	24
 Lei & Ordem: Unidade de Vítimas Especiais	1999	1	597
 Lei da Selva - A História do Jogo do Bicho		1	4
 Lei e Ordem		1	433
@@ -224,6 +227,7 @@ Lois & Clark: As Novas Aventuras do Superman		1	87
 Loki	2021	1	12
 LoliRock		1	51
 Lolla: A História do Lollapalooza	2024	1	3
+Loner Life in Another World		1	24
 Long Bright River	2025	1	8
 Long Riders		1	12
 Long Story Short	2025	1	10
@@ -235,9 +239,8 @@ Lontras Citadinas		1	6
 Looking		1	18
 Lookism		1	8
 Looney Tunes Cartoons		1	81
-Loopy de Loop		1	48
-Lord El-Melloi II's Case Files {Rail Zeppelin} Grace note		1	12
-Lord Marksman and Vanadis		2	13
+Loopy de Loop		2	48
+Lord El-Melloi II's Case Files {Rail Zeppelin} Grace note		2	12
 Lord of Mysteries	2025	2	26
 Lord of Vermilion: The Crimson King		2	6
 Los Espookys		2	3
@@ -284,7 +287,6 @@ Love e Translation		2	7
 Love in the Moonlight		2	18
 Love in the Time of Corona	2020	2	4
 Love is Like a Cat	2024	2	16
-Love is Like a Cocktail		2	13
 Love of Kill		2	12
 Love to Hate You		2	10
 Love, Death & Robots	2019	2	45

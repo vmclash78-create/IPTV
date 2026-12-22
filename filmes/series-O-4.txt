@@ -616,7 +616,8 @@
 1	12	leg	19:153337/1/12.mp4?lang=leg,https://saimo-tv.pages.dev/api/stream?tipo=series&id=153337&s=1&e=12&versao=leg
 1	13	leg	19:153337/1/13.mp4?lang=leg,https://saimo-tv.pages.dev/api/stream?tipo=series&id=153337&s=1&e=13&versao=leg
 1	14	leg	19:153337/1/14.mp4?lang=leg,https://saimo-tv.pages.dev/api/stream?tipo=series&id=153337&s=1&e=14&versao=leg
-1	15	leg	https://saimo-tv.pages.dev/api/stream?tipo=series&id=153337&s=1&e=15&versao=leg
+1	15	dub	19:153337/1/15
+1	15	leg	19:153337/1/15.mp4?lang=leg,https://saimo-tv.pages.dev/api/stream?tipo=series&id=153337&s=1&e=15&versao=leg
 @O Reino do Lobo-Branco	2019
 1	1	dub	21:264150
 1	2	dub	21:264151

@@ -59,7 +59,7 @@ O Beijo do Destino	2022	0	12
 O Beijo do Duende		0	12
 O Beijo do Vampiro	2002	0	330
 O Bem-Amado		0	254
-O Berserker da Gula		0	12
+O Berserker da Gula		0	13
 O Bicho Vai Pegar: O Chamado da Natureza	2023	0	26
 O Blefe de 1 Milhão!		0	10
 O Bom Doutor		0	20
@@ -118,8 +118,8 @@ O Colapso		0	1
 O Conde de Monte Cristo		0	8
 O Consultor		0	8
 O Continental: Do Mundo de John Wick	2023	0	3
-OKITSURA: Fell in Love with an Okinawan Girl, but I Just Wish I Know What She's Saying		0	11
-Once Upon a Witch's Death		0	11
+O Príncipe Pervertido e o Gato Inexpressivo		0	12
+Onii-chan Dakedo Ai sae Areba Kankei nai yo ne		0	12
 Ore wa Subete o		0	1
 Ore,Twin Tail Ni Narimasu.		0	12
 Outbreak Company		0	5
@@ -457,7 +457,6 @@ O Programa: 90 Dias Longe das Drogas		3	6
 O Programa: A Indústria dos Internatos Abusivos	2024	3	3
 O Promotor Militar Dobermann		3	16
 O Príncipe Dragão	2018	3	63
-O Príncipe Pervertido e o Gato Inexpressivo		3	12
 O Próximo Empreendedor com Gordon Ramsay	2023	3	20
 O Próximo Grande Chef	2022	3	6
 O Próximo Príncipe		3	21
@@ -495,7 +494,7 @@ O Rei do Inverno		4	10
 O Rei dos Pneus	2024	4	6
 O Reinado do Kansas City Chiefs		4	6
 O Reino Perdido dos Piratas		4	6
-O Reino das Sete Magilâminas		4	15
+O Reino das Sete Magilâminas		4	16
 O Reino do Lobo-Branco	2019	4	3
 O Relogio da Aventura		4	5
 O Renovador	2022	4	8
@@ -632,6 +631,7 @@ O... Coitado		5	39
 O.C.: Um Estranho no Paraíso		5	92
 O.J. Simpson: Verdades Nunca Vistas	2026	5	4
 O11ZE	2017	5	220
+OKITSURA: Fell in Love with an Okinawan Girl, but I Just Wish I Know What She's Saying		5	19
 ONE PIECE: A Série	2023	5	16
 ONE PIECE: A Série – Conteúdo Extra	2026	5	5
 ONE: 하이스쿨 히어로즈		5	8
@@ -648,7 +648,7 @@ Obi-Wan Kenobi		5	6
 Objecao - Sakincali		5	5
 Objetos Amaldiçoados	2017	5	8
 Objetos Cortantes		5	14
-Oblivion Battery		5	12
+Oblivion Battery		5	13
 Obras do Nazismo: A Guerra na Rússia		5	3
 Obsess	2026	5	4
 Ocean Likes Me		5	8
@@ -713,6 +713,7 @@ On My Block	2018	5	38
 On the Edge: World Cup Ski Racing		5	9
 Once Again		5	8
 Once Upon a Time		5	156
+Once Upon a Witch's Death		5	24
 Onda - Donence		5	14
 Onda Boa com Ivete		5	5
 Onda de 100 Pés		5	12
@@ -721,8 +722,8 @@ Onde Está Marta del Castillo?		5	3
 Onde Está Meu Coração		5	10
 Onde Está Tim Lopes		5	4
 Onde Está a Wanda?	2024	5	15
-Onde Nascem os Fortes		5	53
-Onde Seus Olhos se Prolongam		5	9
+Onde Nascem os Fortes		6	53
+Onde Seus Olhos se Prolongam		6	9
 Onde quer que voce esteja - Her Yerde Sen		6	23
 One Dollar	2018	6	10
 One Piece	1999	6	5296
@@ -735,7 +736,6 @@ Onee-chan ga Kita		6	12
 Onegai Teacher		6	10
 Onegai Twins		6	12
 Onigiri		6	5
-Onii-chan Dakedo Ai sae Areba Kankei nai yo ne		6	12
 Onimusha		6	8
 Onipan!		6	12
 Onisciente		6	9
@@ -841,8 +841,8 @@ Os Caras de Pau	2010	6	54
 Os Casagrandes		6	60
 Os Casos de Harry Hole	2026	6	9
 Os Cavaleiros de Castelcorvo		6	15
-Os Cavaleiros do Zodiaco	1986	6	228
-Os Cavaleiros do Zodiaco Alma de Ouro	2015	6	13
+Os Cavaleiros do Zodiaco	1986	7	228
+Os Cavaleiros do Zodiaco Alma de Ouro	2015	7	13
 Os Cavaleiros do Zodiaco Omega	2012	7	194
 Os Cavaleiros do Zodíaco - Saga do Santuário		7	114
 Os Cavaleiros do Zodíaco: A Saga de Hades	2002	7	59
@@ -952,7 +952,7 @@ Os Quatro da Candelária	2024	7	4
 Os Quebradores da Banca	2024	7	6
 Os Queridinhos de Byron Bay		7	8
 Os Refens do Professor Hiiragi	2019	7	20
-Os Reinos da Ruina		7	12
+Os Reinos da Ruina		7	13
 Os Reis da Selva	2018	7	5
 Os Reis da Sucata		7	50
 Os Reis de Tupelo Crime e Conspiração nos Estados Unidos	2024	7	3
@@ -961,8 +961,8 @@ Os Reis do Esgoto		7	6
 Os Ricos Também Choram	2022	7	60
 Os Roni		7	68
 Os Runarounds: Música e Sonhos	2025	7	8
-Os SUPERtontos	2026	7	8
-Os Segredos da Bíblia		7	6
+Os SUPERtontos	2026	8	8
+Os Segredos da Bíblia		8	6
 Os Segredos das Piramides		8	12
 Os Segredos de Anna		8	12
 Os Segredos de Manscheid		8	24
@@ -997,6 +997,7 @@ Os Winchesters		8	18
 Os anos novos	2024	8	10
 Os Últimos Dias de Ptolemy Grey		8	6
 Os Últimos Lenhadores	2024	8	9
+Osamake: Romcom Where the Childhood Friend Won’t Lose		8	18
 Oshiete! Galko-chan		8	12
 Osmar, a Primeira Fatia do Pão de Forma - A Série	2013	8	39
 Osmosis		8	8

@@ -2,7 +2,7 @@ C. B. Strike		0	21
 C.H.U.E.C.O		0	25
 CIA	2026	0	18
 CITY THE ANIMATION	2025	0	26
-CODE GEASS: Rozé da Reconquista		0	10
+CODE GEASS: Rozé da Reconquista		0	12
 CONMEBOL Libertadores 2026: A Glória Eterna	2026	0	4
 CROSS ANGE Rondo of Angel and Dragon		0	50
 CSI Miami: Casos Reais		0	10
@@ -60,7 +60,7 @@ Campfire Cooking in Another World with My Absurd Skill		0	72
 Campione! Matsurowanu Kamigami to Kamigoroshi no Maou		0	15
 Campus Drivers	2026	0	6
 Can You Hear My Heart		0	16
-Can a Boy-Girl Friendship Survive?	2025	0	12
+Can a Boy-Girl Friendship Survive?	2025	0	23
 Canaan		0	13
 Canadá Shore	2026	0	10
 Canavial de Paixões	1996	0	116
@@ -77,6 +77,7 @@ Canevim		0	14
 Cangaço Novo	2023	0	15
 Canibal	2022	0	15
 Canis familiaris		0	30
+Cannabis: What’s the Harm?		0	4
 Cannon Busters		0	24
 Cantando com Ping e Pong	2018	0	65
 Canto Para Não Chorar - Arelys Henao		0	60
@@ -117,11 +118,11 @@ Cardfight Vanguard overDress		0	98
 Cardinal		0	24
 Careta e Mutreta	1977	0	7
 Carga Explosiva: A Série	2013	0	24
-Carga Pesada	2003	0	64
+Chivalry of a Failed Knight		0	24
 Chuuzenji-sensei Mononoke Kougiroku: Sensei ga Nazo wo Hodoite Shimau kara.		0	11
-Com Pocoes Eu Me Garanto		0	12
 Cronicas da Deusa Gato		0	13
 Cutie Honey		0	9
+Carga Pesada	2003	1	64
 Carinha de Anjo	2016	1	705
 Carlinhos Brown em Meia Lua Inteira		1	4
 Carlo		1	13
@@ -241,7 +242,7 @@ Cavaleiro da Lua		1	6
 Cavalos e Carrascos		1	4
 Caverna do Dragão	1983	1	53
 Cazalbe O Herdeiro da Graca		1	5
-Caça aos Famosos com Bear Grylls	2025	1	8
+Caça aos Famosos com Bear Grylls	2025	2	8
 Caça às Nozes com Tico e Teco	2017	2	18
 Caça-Tempestades	2025	2	4
 Caçador de Demônios	2025	2	8
@@ -347,7 +348,7 @@ Chegou a Hora da Verdade!		2	50
 Cheias de Charme	2012	2	186
 Chernobyl	2019	2	5
 Cherry Blossoms After Winter		2	8
-Cherry Magic! Thirty Years of Virginity Can Make You a Wizard?!		2	11
+Cherry Magic! Thirty Years of Virginity Can Make You a Wizard?!		2	13
 Chesapeake Shores		2	56
 Chespirito: Sem Querer Querendo	2025	2	8
 Cheyenne		2	19
@@ -361,11 +362,12 @@ Chicago Med: Atendimento de Emergência	2015	2	225
 Chicago P.D.: Distrito 21	2014	2	271
 Chicken Nugget	2024	2	10
 Chico Anysio Um Homem a Procura de Um Personagem		2	5
-Chico Xavier- A Série		2	6
+Chico Xavier- A Série		3	6
 Chihayafuru		3	71
 Chihayafuru: Ciclo Completo		3	3
 Chilean Mine Rescue: Race Against Time		3	3
 Chillin in Another World with Level 2 Super Cheat Powers		3	24
+Chillin&#039; in Another World with Level 2 Super Cheat Powers		3	12
 Chillin' in My 30s after Getting Fired from the Demon King's Army		3	11
 Chimp Crazy		3	4
 Chip & Joanna: No Caminho do Sucesso		3	13
@@ -375,7 +377,6 @@ Chiquititas	2013	3	1181
 Chiruran Shinsengumi Requiem		3	1
 Chitaozinho e Xororo Uma Historia de Sucesso		3	5
 Chitose Is in the Ramune Bottle		3	13
-Chivalry of a Failed Knight		3	24
 Chloe		3	6
 Chobits		3	25
 Chocolate com Pimenta	2003	3	318
@@ -478,8 +479,8 @@ Click BBB		3	320
 Clickbait		3	8
 Clima do Amor		3	16
 Clique		3	12
-Club 57		3	120
-Clube Spelunca	2025	3	10
+Club 57		4	120
+Clube Spelunca	2025	4	10
 Clube Winx: A Magia está de volta		4	19
 Clube da Aventura	2022	4	6
 Clube das Mães		4	16
@@ -528,6 +529,7 @@ Com Amor	2021	4	11
 Com Amor, Meghan	2025	4	8
 Com Amor, Victor		4	1
 Com Carinho, Kitty	2023	4	26
+Com Pocoes Eu Me Garanto		4	24
 Com a Permissão do Tribunal		4	12
 Com Água até o Pescoço		4	149
 Comando Estelar Flashman		4	50
@@ -597,9 +599,9 @@ Confinada	2026	4	6
 Confissões Diabólicas		4	12
 Confissões de Assassinos: Verdades Perturbadoras	2026	4	8
 Confissões de Mulheres de 50		4	10
-Confissões de um Crime	2024	4	12
-Confissões de um Serial Killer	2022	4	4
-Confissões do Assassino da Times Square		4	2
+Confissões de um Crime	2024	5	12
+Confissões de um Serial Killer	2022	5	4
+Confissões do Assassino da Times Square		5	2
 Confrontando um Serial Killer		5	5
 Confronto Entre Potências		5	7
 Confronto dos Deuses	2009	5	10
@@ -717,9 +719,9 @@ Corvo - Kuzgun		5	21
 Cosme & Damião: Quase Santos	2024	5	10
 Cosme e Damiao Quase Santos		5	10
 Cosmic Baton Girl コメットさん☆		5	10
-Cosmo O Cosmonauta		5	13
-Cosmos		5	13
-Cosmos Mundos Possiveis		5	13
+Cosmo O Cosmonauta		6	13
+Cosmos		6	13
+Cosmos Mundos Possiveis		6	13
 Costume Quest	2019	6	14
 Council of Dads: Lembranças do Meu Pai		6	1
 Counterpart: Mundo Paralelo		6	20
