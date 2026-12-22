@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-22T12:56:58.359197+00:00",
+  "ultima_atualizacao": "2026-12-22T15:43:17.300353+00:00",
   "total_dominios_desativados": 67,
   "desativados": [
     "146.0.32.89",
@@ -200,6 +200,14 @@
       "origem": "catalogo/manuais"
     },
     {
+      "canal": "TV A Folha (720p)",
+      "url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8",
+      "motivo": "HTTP 404 (Não encontrado)",
+      "status_http": 404,
+      "data_verificacao": "2026-12-22",
+      "origem": "catalogo/manuais"
+    },
+    {
       "canal": "TV Assembléia Ceará (720p)",
       "url": "https://jjn5dkk9bd.zoeweb.tv/z404-live/stream/playlist.m3u8",
       "motivo": "HTTP 503",
@@ -288,16 +296,16 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "TV UFG (720p) [Not 24/7]",
-      "url": "http://flash.softhost.com.br:1935/ufg/tvufgweb/playlist.m3u8",
+      "canal": "TV Sol Comunidade (480p) [Not 24/7]",
+      "url": "http://streaming03.zas.media:1935/tvsol/tvsol/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-22",
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "TV Sol Comunidade (480p) [Not 24/7]",
-      "url": "http://streaming03.zas.media:1935/tvsol/tvsol/playlist.m3u8",
+      "canal": "TV UFG (720p) [Not 24/7]",
+      "url": "http://flash.softhost.com.br:1935/ufg/tvufgweb/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-22",
@@ -488,16 +496,16 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "BandNews (1080p)",
-      "url": "https://cdn-5.nxplay.com.br/BAND_NEWS/index.m3u8",
+      "canal": "Band Sports (1080p)",
+      "url": "https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-22",
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Band Sports (1080p)",
-      "url": "https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8",
+      "canal": "BandNews (1080p)",
+      "url": "https://cdn-5.nxplay.com.br/BAND_NEWS/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-22",
