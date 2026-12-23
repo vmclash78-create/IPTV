@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-22T15:43:17.300353+00:00",
+  "ultima_atualizacao": "2026-12-23T12:37:30.085352+00:00",
   "total_dominios_desativados": 67,
   "desativados": [
     "146.0.32.89",
@@ -72,11 +72,35 @@
   ],
   "historico": [
     {
+      "canal": "Premiere 5",
+      "url": "https://live.lixe.net/hls/g7/PREMIERE%205%20HD%20TV/index.m3u8",
+      "motivo": "HTTP 504",
+      "status_http": 504,
+      "data_verificacao": "2026-12-23",
+      "origem": "catalogo/manuais"
+    },
+    {
       "canal": "Record News",
       "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=2116",
       "motivo": "HTTP 400",
       "status_http": 400,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
+      "origem": "catalogo/manuais"
+    },
+    {
+      "canal": "Sport TV 1",
+      "url": "https://live.lixe.net/hls/g3/Sport%20TV%201%20TV/index.m3u8",
+      "motivo": "HTTP 404 (Não encontrado)",
+      "status_http": 404,
+      "data_verificacao": "2026-12-23",
+      "origem": "catalogo/manuais"
+    },
+    {
+      "canal": "TV Gazeta",
+      "url": "https://video08.logicahost.com.br/tvc21/tvc21/chunklist_w930922724.m3u8",
+      "motivo": "HTTP 404 (Não encontrado)",
+      "status_http": 404,
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -84,7 +108,7 @@
       "url": "https://cdn.jmvstream.com/w/LVW-8155/ngrp:LVW8155_41E1ciuCvO_all/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -92,7 +116,7 @@
       "url": "https://aovivo.equipea.com.br:5443/aovivort/streams/pshRLrnv6isXq7RG4747567774043229.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -100,7 +124,7 @@
       "url": "https://media.cdntvms.com.br/band_sat/index.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -108,7 +132,15 @@
       "url": "https://cdn.live.br1.jmvstream.com/w/LVW-11668/ngrp:LVW11668_wiJpjbMrks_all/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
+      "origem": "catalogo/manuais"
+    },
+    {
+      "canal": "Boas Novas (1080p)",
+      "url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8",
+      "motivo": "HTTP 404 (Não encontrado)",
+      "status_http": 404,
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -116,7 +148,7 @@
       "url": "https://canallibras-stream.ebc.com.br/mux_video_ts/index-1.m3u8",
       "motivo": "HTTP 400",
       "status_http": 400,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -124,7 +156,15 @@
       "url": "https://arkyvbre1g.zoeweb.tv/fiocruz/fiocruz.stream/playlist.m3u8",
       "motivo": "HTTP 503",
       "status_http": 503,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
+      "origem": "catalogo/manuais"
+    },
+    {
+      "canal": "ConecTV Brasil (720p)",
+      "url": "https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8",
+      "motivo": "HTTP 404 (Não encontrado)",
+      "status_http": 404,
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -132,7 +172,15 @@
       "url": "http://190.128.214.97:64333/play/a006/index.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
+      "origem": "catalogo/manuais"
+    },
+    {
+      "canal": "EUTV (720p)",
+      "url": "https://cdn.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8",
+      "motivo": "HTTP 404 (Não encontrado)",
+      "status_http": 404,
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -140,15 +188,7 @@
       "url": "https://vs20.live.opencaster.com/globiosat_73a904af/index.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
-      "data_verificacao": "2026-12-22",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Rede Brasil (720p)",
-      "url": "http://170.84.165.204/REDEBRASIL/index.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -156,7 +196,15 @@
       "url": "https://media.cdntvms.com.br/record_nacional_sat/index.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
+      "origem": "catalogo/manuais"
+    },
+    {
+      "canal": "Rede Brasil (720p)",
+      "url": "http://170.84.165.204/REDEBRASIL/index.m3u8",
+      "motivo": "HTTP 404 (Não encontrado)",
+      "status_http": 404,
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -164,7 +212,7 @@
       "url": "https://8994803e454548319ffc0775bc04e0c1.mediatailor.us-east-1.amazonaws.com/v1/master/215c0da80606fed29372070168106400a6ca7e1a/SSAI-TVZyn/index.m3u8",
       "motivo": "HTTP 504",
       "status_http": 504,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -172,7 +220,7 @@
       "url": "https://slbps-ml-sambatech.akamaized.net/samba-live/2472/7424/8a00fe7cc36ac263b2c3e9324497d5ff/video/93a9920d-1b24-4c5e-a7d2-63d5489f59b5_index.m3u8",
       "motivo": "HTTP 400",
       "status_http": 400,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -180,7 +228,7 @@
       "url": "https://media.cdntvms.com.br/sbt_sat/index.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -188,7 +236,7 @@
       "url": "https://d38s7rrdbnh4oy.cloudfront.net/v1/master/215c0da80606fed29372070168106400a6ca7e1a/SSAI-Saudades/index.m3u8",
       "motivo": "HTTP 504",
       "status_http": 504,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -196,15 +244,7 @@
       "url": "https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992529",
       "motivo": "HTTP 400",
       "status_http": 400,
-      "data_verificacao": "2026-12-22",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "TV A Folha (720p)",
-      "url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -212,7 +252,7 @@
       "url": "https://jjn5dkk9bd.zoeweb.tv/z404-live/stream/playlist.m3u8",
       "motivo": "HTTP 503",
       "status_http": 503,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -220,7 +260,7 @@
       "url": "http://170.84.165.204/TVBRASIL/index.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -228,7 +268,7 @@
       "url": "https://stream3.camara.gov.br/tv2/manifest.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -236,7 +276,7 @@
       "url": "https://stream.amsolution.net.br:8443/live/60d0a8ea6b884/index.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -244,7 +284,7 @@
       "url": "https://tv02.zas.media:1936/tvfuturo/tvfuturo/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -252,7 +292,7 @@
       "url": "https://5ad482a77183d.streamlock.net/tvnordesteegmail.com/tvnordesteegmail.com/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -260,7 +300,7 @@
       "url": "https://5a2b083e9f360.streamlock.net/tvpantanal/tvpantanal.sdp/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -268,7 +308,7 @@
       "url": "https://video09.logicahost.com.br/tvparaense/tvparaense/playlist.m3u",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -276,7 +316,7 @@
       "url": "https://5cf4a2c2512a2.streamlock.net/8104/8104/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -284,15 +324,7 @@
       "url": "https://5cf4a2c2512a2.streamlock.net/8236/8236/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
-      "data_verificacao": "2026-12-22",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "TV Sul de Minas (720p)",
-      "url": "https://5cf4a2c2512a2.streamlock.net/tvsuldeminas/tvsuldeminas/playlist.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -300,7 +332,23 @@
       "url": "http://streaming03.zas.media:1935/tvsol/tvsol/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
+      "origem": "catalogo/manuais"
+    },
+    {
+      "canal": "TV Viçosa (480p)",
+      "url": "http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8",
+      "motivo": "HTTP 404 (Não encontrado)",
+      "status_http": 404,
+      "data_verificacao": "2026-12-23",
+      "origem": "catalogo/manuais"
+    },
+    {
+      "canal": "TV Sul de Minas (720p)",
+      "url": "https://5cf4a2c2512a2.streamlock.net/tvsuldeminas/tvsuldeminas/playlist.m3u8",
+      "motivo": "HTTP 404 (Não encontrado)",
+      "status_http": 404,
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -308,7 +356,7 @@
       "url": "http://flash.softhost.com.br:1935/ufg/tvufgweb/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -316,15 +364,15 @@
       "url": "https://video05.logicahost.com.br/comunitariario/comunitariario/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Conexao TV",
-      "url": "https://5ffab78b24f94.streamlock.net/conexaotv/conexaotv/playlist.m3u8",
+      "canal": "TVNBN (720p)",
+      "url": "https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -332,7 +380,7 @@
       "url": "https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -340,7 +388,7 @@
       "url": "https://streaming.sattvgo.com.br/AXN_HD/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -348,7 +396,7 @@
       "url": "https://streaming.sattvgo.com.br/BAND_HD/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -356,7 +404,7 @@
       "url": "https://streaming.sattvgo.com.br/BAND_RS_HD/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -364,7 +412,7 @@
       "url": "https://stmv1.transmissaodigital.com/blitstv/blitstv/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -372,7 +420,7 @@
       "url": "https://streaming.sattvgo.com.br/CINEMAX/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -380,7 +428,7 @@
       "url": "https://streaming.sattvgo.com.br/DISCOVERY_THEATER_HD/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -388,7 +436,7 @@
       "url": "https://streaming.sattvgo.com.br/FASHION_TV_HD/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -396,7 +444,7 @@
       "url": "https://streaming.sattvgo.com.br/FISH_TV_HD/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -404,7 +452,7 @@
       "url": "https://streaming.sattvgo.com.br/HBO/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -412,7 +460,7 @@
       "url": "https://streaming.sattvgo.com.br/HBO_PLUS/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -420,7 +468,7 @@
       "url": "https://streaming.sattvgo.com.br/HBO_FAMILY/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -428,7 +476,7 @@
       "url": "https://streaming.sattvgo.com.br/HBO_MUNDI_HD/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -436,7 +484,7 @@
       "url": "https://streaming.sattvgo.com.br/HBO_POP_HD/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -444,7 +492,7 @@
       "url": "https://streaming.sattvgo.com.br/HBO_SIGNATURE/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -452,7 +500,7 @@
       "url": "https://streaming.sattvgo.com.br/HBO2/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -460,7 +508,7 @@
       "url": "https://streaming.sattvgo.com.br/HISTORY_HD/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -468,7 +516,7 @@
       "url": "https://streaming.sattvgo.com.br/RECORD/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -476,7 +524,7 @@
       "url": "https://streaming.sattvgo.com.br/REDE_TV_HD/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -484,7 +532,7 @@
       "url": "https://streaming.sattvgo.com.br/RATIMBUM/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -492,7 +540,7 @@
       "url": "http://170.84.165.204/BAND_HD/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -500,7 +548,7 @@
       "url": "https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -508,7 +556,7 @@
       "url": "https://cdn-5.nxplay.com.br/BAND_NEWS/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -516,7 +564,7 @@
       "url": "https://eitv7.cdn.broadpeak.io/account351-i1495/event/canalsaude/format720p.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -524,7 +572,7 @@
       "url": "http://170.84.165.204/CANAL_21_HD/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -532,7 +580,7 @@
       "url": "https://video01.logicahost.com.br/ypetv/ypetv/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -540,7 +588,7 @@
       "url": "https://video01.logicahost.com.br/mkkwebtv/mkkwebtv/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -548,7 +596,7 @@
       "url": "https://stmv.webtvninjas.com.br/rctv/rctv/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -556,7 +604,7 @@
       "url": "http://170.84.165.204/Record_HD/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -564,7 +612,7 @@
       "url": "http://170.84.165.204/CNT_HD/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -572,7 +620,7 @@
       "url": "https://cdn-sp2.satlabscloud.com.br/RBS_HD/index.m3u8?token=Mw3YKkujzIi9hYQJ6kAQjQvly2VdBNuGPjHOq",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -580,15 +628,7 @@
       "url": "http://170.84.165.204/REDEVIDA_HD/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Rede Vida (576p)",
-      "url": "https://cdn-5.nxplay.com.br/REDE_VIDA/index.m3u8",
-      "motivo": "HTTP 403 (Autenticação/Proibido)",
-      "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -596,7 +636,7 @@
       "url": "http://170.84.165.204/RIT_TV/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -604,7 +644,7 @@
       "url": "https://video09.logicahost.com.br/sbtcuiaba/sbtcuiaba/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -612,7 +652,7 @@
       "url": "https://video09.logicahost.com.br/sbtroo/sbtroo/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -620,7 +660,7 @@
       "url": "https://cdn-5.nxplay.com.br/SONY_CHANNEL/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -628,7 +668,7 @@
       "url": "http://195.178.110.110/sportv2/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -636,7 +676,7 @@
       "url": "http://195.178.110.110/sportv3/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -644,7 +684,7 @@
       "url": "https://stmv.webtvninjas.com.br/tv3/tv3/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -652,7 +692,7 @@
       "url": "https://stmv1.srvstm.com/piaui8071/piaui8071/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -660,15 +700,15 @@
       "url": "https://cdn.live.br1.jmvstream.com/webtv/tvcajui/playlist/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "TV Brasil Oeste (720p)",
-      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
+      "canal": "Rede Vida (576p)",
+      "url": "https://cdn-5.nxplay.com.br/REDE_VIDA/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -676,7 +716,7 @@
       "url": "http://170.84.165.204/CULTURA_HD/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -684,7 +724,7 @@
       "url": "https://cdn-5.nxplay.com.br/TV_CULTURA/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -692,7 +732,7 @@
       "url": "https://5ad482a77183d.streamlock.net/marliomelohotmail.com/marliomelohotmail.com/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -700,7 +740,7 @@
       "url": "https://stmv7.samcast.com.br/sistemaencontrodasaguas/sistemaencontrodasaguas/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -708,7 +748,7 @@
       "url": "http://170.84.165.204/Globo_HD/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -716,7 +756,7 @@
       "url": "https://cdn-5.nxplay.com.br/GLOBO_SP_TK/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -724,7 +764,7 @@
       "url": "https://stmv.webtvninjas.com.br/tvprofissao/tvprofissao/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -732,7 +772,7 @@
       "url": "https://stmv7.voxtvhd.com.br/fabio4925/fabio4925/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -740,7 +780,7 @@
       "url": "https://streaming.sattvgo.com.br/ESPN3_HD/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -748,7 +788,7 @@
       "url": "https://streaming.sattvgo.com.br/CANCAO_NOVA_HD/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -756,7 +796,7 @@
       "url": "https://streaming.sattvgo.com.br/ID_HD/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -764,7 +804,7 @@
       "url": "https://streaming.sattvgo.com.br/GLOBO_HD/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -772,7 +812,7 @@
       "url": "https://streaming.sattvgo.com.br/ESPN4_HD/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -780,7 +820,7 @@
       "url": "https://streaming.sattvgo.com.br/ESPN_HD/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -788,7 +828,7 @@
       "url": "https://streaming.sattvgo.com.br/URBAN_DOCS/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -796,7 +836,7 @@
       "url": "https://streaming.sattvgo.com.br/TV_ESCOLA/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
@@ -804,7 +844,7 @@
       "url": "https://streaming.sattvgo.com.br/URBAN_KIDS/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
-      "data_verificacao": "2026-12-22",
+      "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     }
   ]
