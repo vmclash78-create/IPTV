@@ -1,4 +1,3 @@
-X (2011)	dub=https://megaembed.com/includes/hls.php?url=v2.urJsh0i5jrp4edejDJn-K5EwGR54FczcCIpkhwnXGGErBoCijWpuoBo1BZHKO2lhrRe2k-5M9BqpOYL8WAlu9n8qA4whtwGyVNqhJO7J3qxdWTvyQ6xUokEqGW_kVlaJFzN2sPY7sHvDIrsMGxEAEVUlH_aZbzyum6H-f9Z_JcKM23IoGGtH7yjOS16QFAf1t0C0rSiWkTfLHhJOEesWwR2jl8-l8CYetcSnvZyTCUsLSB_RDeLZUrQyNFM3Au7DS5CJ5_veAO-WAYgIrkm4SvKxSKB0mryXYqHN2LlFKh1xrow01DHRVX8dU_daII1nhW5G3XU0Hv2VHaiS8hu1DsfIF-RW3Pu5Ss_uhajH7h6DG1XOSWu3qPzKslnnG7P9&file=master.m3u8&referer=https%3A%2F%2Faudinifer.com%2F
 X-Men 2 (2003)	dub=18:36658,20:41920,20:2231,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785846.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59344.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804581.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8201.mp4
 X-Men Origens Wolverine	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804778.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8222.mp4
 X-Men Origens: Wolverine (2009)	dub=18:2080,20:63938
@@ -16,8 +15,9 @@ Xamã: O Exorcista Pagão (2025)	dub=18:1339166,20:280461,http://encontreaquix.o
 Xanadu	dub=18:15668
 Xenophobia	dub=18:620014
 Xeque Mate (2024)	dub=18:1217409,20:239563,20:222647
-Xeque-Mate (2006)	dub=18:186,18:711819,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786140.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59379.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804893.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8235.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794171.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96214.mp4
-Xeque-Mate (2020)	dub=https://megaembed.com/includes/hls.php?url=v2._8kldRDXn001F6QqUOUKaijXeU7Rxtu1qccgwFxFgiNo586SbhkMmHo6PBFa542W87d8gYJ8LmrzXR8LnqGoa17gBOlOPxcFujFbUbT-23xSprmj6ow_NkhMNNM2ePP8U9AO-F1x7xYsPhv9vr_VU91_bwk2tQybxyGE4SijDIufql8EkeCdT9cJLZRVIfnNB6O3B2JnoXee1yQZHygQTZAh2G2Tx35O5u60_a9f5l5Oc1MH4-88qOKvCVjpt3jHKxAeaudh5vcVw5IKH0QFqXc0ObDwFjzWXew6TL-7XIpuYSEQqoYV5yIQAhR2MHCUIM_etRBMBhLfJYPqDdAX75u_Rx4s50v_70aX4MQyrGmFYMLAMVJ_wrKHRjUTIUhFK6Gi5ksOuFVR8YH68hB_hQ&file=master.m3u8&referer=https%3A%2F%2Faudinifer.com%2F
+Xeque-Mate	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786140.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/59379.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804893.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/8235.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794171.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/96214.mp4
+Xeque-Mate (2006)	dub=18:186
+Xeque-Mate (2020)	dub=18:711819
 Xerife do Oeste	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780790.mp4,http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/35356.mp4
 Xica da Silva	dub=18:238334,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802533.mp4
 Xico, O Cachorro Mágico (2020)	dub=18:749618,20:42580

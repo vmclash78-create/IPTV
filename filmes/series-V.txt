@@ -15,7 +15,8 @@ Vai Que Cola	2013	0	524
 Vai na Fé	2023	0	258
 Vai!		0	12
 Val x Love		0	9
-Vale Tudo	2025	0	307
+Vale Tudo	2025	0	173
+Vale Tudo [46161]		0	204
 Vale Tudo com Tim Maia	2022	0	3
 Vale dos Esquecidos		0	10
 Vale dos Reis: Tesouros do Egito	2019	0	30
@@ -68,14 +69,12 @@ Vem kan slå Filip och Fredrik?		0	22
 Vencer na Vida		0	26
 Vencer o Desamor	2020	0	96
 Vencer o Medo		0	47
-Vencer o Passado		0	85
 Vendemos e Trocamos		0	12
 Veneno		0	8
 Venha E Me Abrace		0	32
 Venha o que vier - Kendi Düşen Ağlamaz		0	27
 Venus em Marte		0	6
 Vera e o Reino do Arco-Iris		0	19
-Verao Passado		0	12
 Verdade Oculta	2025	0	17
 Verdades Não Ditas		0	33
 Verdades Ocultas - Yaz'in Oykusu - Story of Summer		0	31
@@ -91,7 +90,7 @@ Veronica com K	2026	0	8
 Veronika		0	14
 Vertex Force		0	13
 Verão 90	2019	0	208
-Verão Sem Fim	2026	0	58
+Verão Sem Fim	2026	0	29
 Verônica		0	17
 Vestidas de Amor	2023	0	6
 Vestigios do Brasil		0	12
@@ -118,7 +117,7 @@ Vida Hoje - Hayat Bugün		0	8
 Vida Imoral		0	11
 Vida Interrompida: O Caso Natalee Holloway		0	3
 Vida Perfeita		0	8
-Vida Remota	2016	1	136
+Vida Remota	2016	0	136
 Vida Remota: O Refúgio de Marty		1	12
 Vida Rural da Geracao Z		1	8
 Vida de Casal	2022	1	6
@@ -127,9 +126,8 @@ Vida de Madeireiro		1	18
 Vida de Rodeio	2025	1	8
 Vida dos Suricatos		1	6
 Vida no Paraíso - Bahamas	2018	1	56
-Vidas Alheias - Mare - Medcezir		1	60
+Vidas Alheias - Mare - Medcezir		1	31
 Vidas Bandidas	2024	1	4
-Vidas Cruzadas - Intersection - Kordugum		1	31
 Vidas Cruzadas - Kordugum		1	13
 Vidas Ocultas	2021	1	85
 Vidas Ocultas - Kaderimin Oyunu		1	26
@@ -158,7 +156,6 @@ Vingança: Dinheiro e Poder	2023	1	12
 Vintage Voltage		1	10
 Vinte e Cinco, Vinte e Um		1	16
 Vinte e Poucos Anos: Em Austin		1	12
-Vinte e Um		1	16
 Vinyl		1	10
 Violet Evergarden		1	23
 Violeta como O Mar		1	12
@@ -174,17 +171,16 @@ Virgin River	2019	1	74
 Vis a Vis	2015	1	40
 Vis a Vis: El Oasis		1	8
 Vis a Vis: Oásis		1	16
-Visage and Soul	2026	1	24
 VisionQuest	2026	1	8
 Visitors		1	8
 Visual Prison		1	11
 Vitimas Digitais		1	7
 Vitoria - Gulperi		1	93
-Viva a Sua Juventude	2026	1	32
+Viva a Sua Juventude	2026	1	20
 Viva a Sua Propria Vida		1	51
 Viva o Cinema Uma Historia da Mostra de Sao Paulo		1	4
 Vivant		1	10
-Vivendo com o Inimigo		1	167
+Vivendo com o Inimigo		1	162
 Vivendo com o Inimigo: Criando um Assassino		1	4
 Vivendo com o Inimigo: De Frente com o Assassino	2023	1	16
 Vivendo com o Inimigo: Sombras da Morte		1	38
@@ -217,9 +213,8 @@ Voepass 2283: A Queda	2026	1	3
 Voices of Fire: Novas Vozes do Gospel	2020	1	6
 Volta Priscila	2024	1	4
 Volta para Casa - Retorno ao Lar - Eve Donus - Torn Apart		1	22
-Volta para Mim - Vuelve a Mi		1	95
 Volta por Cima	2024	1	180
-Voltando Pro Meu Corpo	2026	1	8
+Voltando Pro Meu Corpo	2026	1	5
 Voltando por Voce		1	8
 Volte Sempre	2025	1	15
 Voltron: O Defensor Lendario	2016	1	75
@@ -235,6 +230,6 @@ Vozes do Rio Pinheiros		1	3
 Vozes em Ascensão: A Música de Wakanda Para Sempre		1	3
 Vuslat - O Jogo da Vida		1	148
 Várzea: Onde Nasce o Futebol		1	3
-Véspera		1	32
+Véspera		1	16
 Véu de Sombras		1	58
 Vídeos Paranormais		1	42

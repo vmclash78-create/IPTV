@@ -1,8 +1,10 @@
 UFO		0	4
 UFO Princess Valkyrie		0	12
 UNDER NINJA		0	12
+UQ Holder!		0	24
 Uchi no Maid ga Uzasugiru!		0	12
 Uchi no Shishou wa Shippo ga Nai		0	8
+Uchitama! Have you seen my Tama?		0	22
 Udon no Kuni no Kiniro Kemari		0	11
 Ueno san wa Bukiyou		0	12
 Uga-Uga	2000	0	271
@@ -35,8 +37,7 @@ Um Artista Polêmico		0	6
 Um Assassino Entre Amigos		0	6
 Um Assunto Privado	2022	0	8
 Um Beijo do Gordo		0	4
-Um Belo Dia		0	16
-Um Belo Dia para morrer		0	32
+Um Belo Dia para morrer		0	16
 Um Bom Dia para Ser um Cachorro		0	14
 Um Bom Divórcio	2024	0	10
 Um Bom Garoto	2025	0	16
@@ -77,7 +78,7 @@ Um Lugar ao Sol	2021	0	138
 Um Maluco na TV		0	138
 Um Maluco no Pedaço	1990	0	296
 Um Menino Muito Maluquinho		0	26
-Um Milagre	2019	0	261
+Um Milagre	2019	0	197
 Um Milhao de Vezes Amor		0	10
 Um Milhão de Coisas	2018	0	87
 Um Monstro Como Nunca se Viu	2019	0	6
@@ -87,7 +88,7 @@ Um Novo Corpo, Uma Nova Vida		0	3
 Um Ombro Para Chorar		0	7
 Um Passo de Cada Vez	2022	0	10
 Um Pedaco da Sua Mente	2020	0	12
-Um Pesadelo Americano	2024	0	6
+Um Pesadelo Americano	2024	0	3
 Um Pesadelo de Casamento	2022	0	12
 Um Planeta Perfeito	2021	0	5
 Um Pouco Grande Demais	2018	0	13
@@ -111,14 +112,12 @@ Um dos Garotos		0	4
 Um novo começo	2025	0	33
 Uma Advogada Extraordinária		0	16
 Uma Armadilha Chamada Desejo		0	138
-Uma Bela Impostora		0	100
 Uma Casa na Pradaria	2026	0	8
 Uma Conspiração Sueca		0	6
 Uma Dose Diária de Sol	2023	0	12
 Uma Equipe Muito Especial		0	8
 Uma Escolha do Coração		0	76
 Uma Esposa em Miniatura	2026	0	10
-Ushio e Tora		0	26
 Uma Estrela Mais Radiante Que o Sol	2025	1	12
 Uma Família Exemplar		1	10
 Uma Família Inusitada	2024	1	12
@@ -158,6 +157,7 @@ Uma Vizinha de Outro Mundo		1	22
 Uma semana para Amélia	2021	1	10
 Umamusume: Cinderella Gray	2025	1	46
 Umamusume: Pretty Derby		1	42
+Umineko: When They Cry		1	52
 Umthetho		1	7
 Un Extraño Enemigo		1	14
 Un buen divorcio		1	10
@@ -194,7 +194,7 @@ Universo Ashley Garcia		1	8
 Universos Paralelos		1	6
 União de Sangue		1	4
 Unknown		1	12
-Unlucky Bae	2026	1	6
+Unlucky Bae	2026	1	4
 Unmasked		1	3
 Unnamed Memory		1	24
 Unsolved		1	10
@@ -203,6 +203,7 @@ Untold: Entre o Campo e o Crime		1	4
 Upload		1	29
 Upload: Realidade Virtual	2020	1	25
 Upright		1	16
+Uramichi Oniisan		1	26
 Urara Meirochou		1	12
 Urasekai Picnic		1	24
 Urgente		1	49
@@ -215,10 +216,12 @@ Usagi Drop		1	11
 Usakame		1	12
 Use Sua Voz		1	3
 Ushinawareta Mirai Wo Motomete		1	12
+Ushio e Tora		1	26
+Uta No Prince-Sama		1	13
 Utawarerumono		1	47
 Utopia		1	8
-Uzak Sehir		1	61
-Uzaki-chan Wants to Hang Out!		1	18
+Uzak Sehir		1	57
+Uzaki-chan Wants to Hang Out!		1	36
 Uzaki-chan wa Asobitai!		1	50
 Uzumaki		1	5
 um Cara Comum		1	14
