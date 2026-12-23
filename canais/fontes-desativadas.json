@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-23T12:37:30.085352+00:00",
+  "ultima_atualizacao": "2026-12-23T15:40:21.712422+00:00",
   "total_dominios_desativados": 67,
   "desativados": [
     "146.0.32.89",
@@ -72,14 +72,6 @@
   ],
   "historico": [
     {
-      "canal": "Premiere 5",
-      "url": "https://live.lixe.net/hls/g7/PREMIERE%205%20HD%20TV/index.m3u8",
-      "motivo": "HTTP 504",
-      "status_http": 504,
-      "data_verificacao": "2026-12-23",
-      "origem": "catalogo/manuais"
-    },
-    {
       "canal": "Record News",
       "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=2116",
       "motivo": "HTTP 400",
@@ -90,14 +82,6 @@
     {
       "canal": "Sport TV 1",
       "url": "https://live.lixe.net/hls/g3/Sport%20TV%201%20TV/index.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
-      "data_verificacao": "2026-12-23",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "TV Gazeta",
-      "url": "https://video08.logicahost.com.br/tvc21/tvc21/chunklist_w930922724.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-23",
@@ -136,14 +120,6 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Boas Novas (1080p)",
-      "url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
-      "data_verificacao": "2026-12-23",
-      "origem": "catalogo/manuais"
-    },
-    {
       "canal": "Canal Libras (720p)",
       "url": "https://canallibras-stream.ebc.com.br/mux_video_ts/index-1.m3u8",
       "motivo": "HTTP 400",
@@ -160,24 +136,8 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "ConecTV Brasil (720p)",
-      "url": "https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
-      "data_verificacao": "2026-12-23",
-      "origem": "catalogo/manuais"
-    },
-    {
       "canal": "Fish TV (1080p)",
       "url": "http://190.128.214.97:64333/play/a006/index.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
-      "data_verificacao": "2026-12-23",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "EUTV (720p)",
-      "url": "https://cdn.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-23",
@@ -192,16 +152,16 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Record (576p)",
-      "url": "https://media.cdntvms.com.br/record_nacional_sat/index.m3u8",
+      "canal": "Rede Brasil (720p)",
+      "url": "http://170.84.165.204/REDEBRASIL/index.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Rede Brasil (720p)",
-      "url": "http://170.84.165.204/REDEBRASIL/index.m3u8",
+      "canal": "Record (576p)",
+      "url": "https://media.cdntvms.com.br/record_nacional_sat/index.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-23",
@@ -336,14 +296,6 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "TV Viçosa (480p)",
-      "url": "http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
-      "data_verificacao": "2026-12-23",
-      "origem": "catalogo/manuais"
-    },
-    {
       "canal": "TV Sul de Minas (720p)",
       "url": "https://5cf4a2c2512a2.streamlock.net/tvsuldeminas/tvsuldeminas/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
@@ -360,16 +312,16 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "TVC-Rio",
-      "url": "https://video05.logicahost.com.br/comunitariario/comunitariario/playlist.m3u8",
+      "canal": "TV Viçosa (480p)",
+      "url": "http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "TVNBN (720p)",
-      "url": "https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8",
+      "canal": "TVC-Rio",
+      "url": "https://video05.logicahost.com.br/comunitariario/comunitariario/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-23",
@@ -449,7 +401,7 @@
     },
     {
       "canal": "HBO",
-      "url": "https://streaming.sattvgo.com.br/HBO/playlist.m3u8",
+      "url": "https://streaming.sattvgo.com.br/HBO_PLUS/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-23",
@@ -457,7 +409,7 @@
     },
     {
       "canal": "HBO",
-      "url": "https://streaming.sattvgo.com.br/HBO_PLUS/playlist.m3u8",
+      "url": "https://streaming.sattvgo.com.br/HBO/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-23",
@@ -544,16 +496,16 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Band Sports (1080p)",
-      "url": "https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8",
+      "canal": "BandNews (1080p)",
+      "url": "https://cdn-5.nxplay.com.br/BAND_NEWS/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-23",
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "BandNews (1080p)",
-      "url": "https://cdn-5.nxplay.com.br/BAND_NEWS/index.m3u8",
+      "canal": "Band Sports (1080p)",
+      "url": "https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-23",
@@ -640,6 +592,14 @@
       "origem": "catalogo/manuais"
     },
     {
+      "canal": "Rede Vida (576p)",
+      "url": "https://cdn-5.nxplay.com.br/REDE_VIDA/index.m3u8",
+      "motivo": "HTTP 403 (Autenticação/Proibido)",
+      "status_http": 403,
+      "data_verificacao": "2026-12-23",
+      "origem": "catalogo/manuais"
+    },
+    {
       "canal": "SBT Cuiaba (818p)",
       "url": "https://video09.logicahost.com.br/sbtcuiaba/sbtcuiaba/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
@@ -650,14 +610,6 @@
     {
       "canal": "SBT Rondonopolis (720p)",
       "url": "https://video09.logicahost.com.br/sbtroo/sbtroo/playlist.m3u8",
-      "motivo": "HTTP 403 (Autenticação/Proibido)",
-      "status_http": 403,
-      "data_verificacao": "2026-12-23",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Sony Channel (720p)",
-      "url": "https://cdn-5.nxplay.com.br/SONY_CHANNEL/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-23",
@@ -688,6 +640,14 @@
       "origem": "catalogo/manuais"
     },
     {
+      "canal": "Sony Channel (720p)",
+      "url": "https://cdn-5.nxplay.com.br/SONY_CHANNEL/index.m3u8",
+      "motivo": "HTTP 403 (Autenticação/Proibido)",
+      "status_http": 403,
+      "data_verificacao": "2026-12-23",
+      "origem": "catalogo/manuais"
+    },
+    {
       "canal": "TV Assembleia Piaui",
       "url": "https://stmv1.srvstm.com/piaui8071/piaui8071/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
@@ -704,8 +664,8 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Rede Vida (576p)",
-      "url": "https://cdn-5.nxplay.com.br/REDE_VIDA/index.m3u8",
+      "canal": "TV Brasil Oeste (720p)",
+      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-23",
@@ -714,14 +674,6 @@
     {
       "canal": "TV Cultura (720p)",
       "url": "http://170.84.165.204/CULTURA_HD/index.m3u8",
-      "motivo": "HTTP 403 (Autenticação/Proibido)",
-      "status_http": 403,
-      "data_verificacao": "2026-12-23",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "TV Cultura (480p)",
-      "url": "https://cdn-5.nxplay.com.br/TV_CULTURA/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-23",
@@ -752,8 +704,8 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "TV Globo Sao Paulo (720p)",
-      "url": "https://cdn-5.nxplay.com.br/GLOBO_SP_TK/index.m3u8",
+      "canal": "TV Cultura (480p)",
+      "url": "https://cdn-5.nxplay.com.br/TV_CULTURA/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-23",
@@ -762,6 +714,14 @@
     {
       "canal": "TV Profissao",
       "url": "https://stmv.webtvninjas.com.br/tvprofissao/tvprofissao/playlist.m3u8",
+      "motivo": "HTTP 403 (Autenticação/Proibido)",
+      "status_http": 403,
+      "data_verificacao": "2026-12-23",
+      "origem": "catalogo/manuais"
+    },
+    {
+      "canal": "TV Globo Sao Paulo (720p)",
+      "url": "https://cdn-5.nxplay.com.br/GLOBO_SP_TK/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-23",
