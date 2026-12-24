@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-24T12:46:02.760438+00:00",
+  "ultima_atualizacao": "2026-12-24T15:35:06.068271+00:00",
   "total_dominios_desativados": 67,
   "desativados": [
     "146.0.32.89",
@@ -72,18 +72,10 @@
   ],
   "historico": [
     {
-      "canal": "CNN Brasil",
-      "url": "https://cdn-aovivo-atualplay.nxtv.com.br/CNN_BRASIL/index.m3u8",
-      "motivo": "HTTP 502",
-      "status_http": 502,
-      "data_verificacao": "2026-12-24",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "PlayTV",
-      "url": "https://isaocorp.cloudecast.com/playtv/index.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
+      "canal": "Premiere 5",
+      "url": "https://live.lixe.net/hls/g7/PREMIERE%205%20HD%20TV/index.m3u8",
+      "motivo": "HTTP 504",
+      "status_http": 504,
       "data_verificacao": "2026-12-24",
       "origem": "catalogo/manuais"
     },
@@ -114,6 +106,14 @@
     {
       "canal": "Band (576p)",
       "url": "https://media.cdntvms.com.br/band_sat/index.m3u8",
+      "motivo": "HTTP 404 (Não encontrado)",
+      "status_http": 404,
+      "data_verificacao": "2026-12-24",
+      "origem": "catalogo/manuais"
+    },
+    {
+      "canal": "Canal 25 Jundiaí (404p) [Not 24/7]",
+      "url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-24",
@@ -192,18 +192,18 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "SESC TV (1080p)",
-      "url": "https://slbps-ml-sambatech.akamaized.net/samba-live/2472/7424/8a00fe7cc36ac263b2c3e9324497d5ff/video/93a9920d-1b24-4c5e-a7d2-63d5489f59b5_index.m3u8",
-      "motivo": "HTTP 400",
-      "status_http": 400,
-      "data_verificacao": "2026-12-24",
-      "origem": "catalogo/manuais"
-    },
-    {
       "canal": "SBT Nacional (576p)",
       "url": "https://media.cdntvms.com.br/sbt_sat/index.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
+      "data_verificacao": "2026-12-24",
+      "origem": "catalogo/manuais"
+    },
+    {
+      "canal": "SESC TV (1080p)",
+      "url": "https://slbps-ml-sambatech.akamaized.net/samba-live/2472/7424/8a00fe7cc36ac263b2c3e9324497d5ff/video/93a9920d-1b24-4c5e-a7d2-63d5489f59b5_index.m3u8",
+      "motivo": "HTTP 400",
+      "status_http": 400,
       "data_verificacao": "2026-12-24",
       "origem": "catalogo/manuais"
     },
@@ -224,18 +224,18 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "TV Brasil (720p)",
-      "url": "http://170.84.165.204/TVBRASIL/index.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
-      "data_verificacao": "2026-12-24",
-      "origem": "catalogo/manuais"
-    },
-    {
       "canal": "TV Assembléia Ceará (720p)",
       "url": "https://jjn5dkk9bd.zoeweb.tv/z404-live/stream/playlist.m3u8",
       "motivo": "HTTP 503",
       "status_http": 503,
+      "data_verificacao": "2026-12-24",
+      "origem": "catalogo/manuais"
+    },
+    {
+      "canal": "TV Brasil (720p)",
+      "url": "http://170.84.165.204/TVBRASIL/index.m3u8",
+      "motivo": "HTTP 404 (Não encontrado)",
+      "status_http": 404,
       "data_verificacao": "2026-12-24",
       "origem": "catalogo/manuais"
     },
@@ -568,16 +568,16 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "RCTV Brasil",
-      "url": "https://stmv.webtvninjas.com.br/rctv/rctv/playlist.m3u8",
+      "canal": "Record (720p)",
+      "url": "http://170.84.165.204/Record_HD/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-24",
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Record (720p)",
-      "url": "http://170.84.165.204/Record_HD/index.m3u8",
+      "canal": "RCTV Brasil",
+      "url": "https://stmv.webtvninjas.com.br/rctv/rctv/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-24",
@@ -640,16 +640,16 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "SporTV 2 (1080p)",
-      "url": "http://195.178.110.110/sportv2/index.m3u8",
+      "canal": "Sony Channel (720p)",
+      "url": "https://cdn-5.nxplay.com.br/SONY_CHANNEL/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-24",
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Sony Channel (720p)",
-      "url": "https://cdn-5.nxplay.com.br/SONY_CHANNEL/index.m3u8",
+      "canal": "SporTV 2 (1080p)",
+      "url": "http://195.178.110.110/sportv2/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-24",
