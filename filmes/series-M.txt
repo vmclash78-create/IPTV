@@ -1,4 +1,4 @@
-M - À Caça de um Assassino		0	6
+M - A Caca de um Assassino		0	6
 M.I.A.	2026	0	9
 MAD	2007	0	103
 MAKE MY DAY		0	8
@@ -6,28 +6,29 @@ MAO	2026	0	48
 MARIA OLHA POR NOS		0	13
 MARINES	2025	0	4
 MARRIAGETOXIN		0	24
-MASHLE: MAGIA E MÚSCULOS	2023	0	59
+MASHLE: MAGIA E MÚSCULOS	2023	0	60
 MAYONAKA PUNCH		0	11
 MC Daleste: Mataram o Pobre Loco	2023	0	4
 ME & ROBOCO		0	28
 MERGULHO!!		0	2
 MF GHOST		0	48
 MOURINHO		0	3
-MS Estonia: Tragédia em Alto Mar		0	7
+MS Estonia Tragédia em Alto Mar		0	7
 MTV's Family Legacy	2023	0	5
 MUSHI-SHI		0	89
 MYSTERIA Friends		0	10
-MYTIKAH O Livro dos Heróis		0	13
+MYTIKAH O Livro dos Herois		0	13
 Maburaho		0	24
 MacGruber		0	8
 MacGyver		0	94
 MacGyver - Profissão: Perigo	1985	0	139
+Maca e Cebolinha		0	40
 Machikado Mazoku		0	17
 Machine-Doll wa Kizutsukanai		0	10
 Macho Man		0	14
 Machos Alfa	2022	0	42
 Mad Dog		0	16
-Mad Men: Inventando Verdades		0	92
+Mad Men Inventando Verdades		0	92
 Madagascar: Pequenos Selvagens	2020	0	65
 Madame Aema	2025	0	6
 Made for Love		0	16
@@ -36,6 +37,7 @@ Made in Korea	2025	0	18
 Madiba	2017	0	5
 Madison	2026	0	6
 Maebashi Witches		0	12
+Maes Meninas e Estudantes		0	5
 Maes do Funk		0	5
 Mafia Spies		0	6
 Magatsu Wahrheit: Zuerst		0	9
@@ -43,9 +45,8 @@ Maggie e Bianca		0	24
 Maggie: A Vidente	2022	0	13
 Magi		0	70
 Magi: As Aventuras de Sinbad		0	26
-Magi: As Aventuras de Sinbad [67340]		0	4
-Magia Record Mahou Shoujo Madoka☆Magica Gaiden		0	13
 Magia Record: Puella Magi Madoka Magica Side Story	2020	0	49
+Magia Record_ Mahou Shoujo Madoka_Magica Gaiden		0	13
 Magias & Miados		0	9
 Magic Kaito 1412		0	11
 Magic Knight Rayearth (2026)	2026	0	9
@@ -58,7 +59,7 @@ Magical Sempai		0	12
 Magimoji Rurumo		0	12
 Magnatas do Crime	2024	0	16
 Magnolia Table: Receitas com Joanna Gaines	2021	0	43
-Magnum	2026	0	8
+Magnum	2026	0	18
 Magnum P.I.	2018	0	96
 Magos: Contos da Arcadia	2020	0	10
 Magpie Murders		0	6
@@ -74,15 +75,15 @@ Mahou no Shimai Lulutto Lilly		0	3
 Mahoutsukai Reimeiki		0	24
 Mai Otome		0	15
 Maid		0	10
-Maigret	2025	0	2
+Maigret		0	2
 Maintenant ou Jamais : FC Montfermeil		0	5
 Maior a Luta		0	4
 Maior de Idade		0	16
-Mais Um Final Feliz		0	1
 Major		0	26
 Majutsushi Kunon wa Mieteiru		0	10
 Makai Ouji: Devils and Realist		0	10
-Makanai: Cozinhando para A Casa Maiko		0	9
+Makanai Cozinhando para A Casa Maiko		0	9
+Make Me Tingle	2026	0	10
 Makeine: Too Many Losing Heroines!		0	12
 Maken-ki!		0	17
 Mako Mermaids		0	68
@@ -92,83 +93,81 @@ MalaYerba	2021	0	10
 Malcolm	2000	0	199
 Malcolm: A Vida Continua Injusta	2026	0	4
 Maldade		0	6
+Maldicoes da Historia		0	6
 Maldito Dia De Sorte	2023	0	10
 Maldito Rap		0	16
 Maldito Sonho de Conto de Fadas		0	10
 Maldivas		0	7
 Maldição de Sangue		0	10
-Maldições da História		0	6
 Malevolent Spirits: Mononogatari		0	24
-Malhação	1995	0	179
-Malhação	1999	0	231
+Malhação	2002	0	336
+Malhação	1995	0	199
 Malhação	2000	0	277
-Malhação	2002	0	263
 Malhação	2008	0	231
 Malhação	2010	0	264
 Malhação Casa Cheia	2013	0	278
 Malhação Conectados	2011	0	292
-Malhação Intensa Como A Vida	2012	0	228
+Malhação Intensa Como A Vida		0	228
 Malhação Intensa Como Vida	2012	0	228
 Malhação Pro Dia Nascer Feliz	2016	0	180
-Malhação Seu Lugar No Mundo	2015	0	249
+Malhação Seu Lugar no Mundo		0	249
 Malhação Sonhos	2014	0	356
 Malhação Toda Forma de Amar	2019	0	247
 Malhação de Verão	1996	0	25
-Malory Towers: Escola Para Meninas		0	26
+Malory Towers Escola Para Meninas		0	26
 Malu Mulher		0	18
 Mamonas Assassinas: A Série	2025	0	5
 Man Of Honor		0	24
 Maria Holic		0	12
 Masou Gakuen HxH		0	17
 Mewkledreamy		0	1
-Miss Caretaker of Sunohara-sou		0	12
 Mnemosyne		0	6
-Man to Man		1	1
 Manancial	2001	1	95
 Manayek		1	20
 Manda-Chuva	1961	1	30
 Mandacaru		1	215
 Mandamentos de um Serial Killer		1	10
-Mandou Bem: Desafio dos Confeiteiros		1	10
+Mandou Bem Desafio dos Confeiteiros		1	10
 Mangaka-san to Assistant-san to		1	12
 Mangirl!		1	13
 Manhunt Unabomber		1	18
 Manhãs de Setembro	2021	1	11
 Mania de Você	2024	1	173
 Maniac		1	10
+Maniaco do Parque A Historia Nao Contada		1	4
 Manifest		1	62
 Manifest: O Mistério do Voo 828	2018	1	62
-Maníaco do Parque: A História Não Contada		1	4
+Mansoes em Frente ao Lago		1	8
 Mansão Hype		1	8
 Mansão das MILFs	2023	1	21
-Mansões em Frente ao Lago		1	8
-Mantendo a Esperança		1	85
+Mantendo a Esperanca		1	85
 Manto e Adaga	2018	1	20
 Manual de Assassinato para Boas Garotas	2024	1	12
 Manual do Presidiário		1	32
 Manyu Scroll		1	12
-Mao Mao: Heróis de Coração Puro		1	40
+Mao Mao Heróis de Coração Puro		1	40
 Maos na Terra		1	6
 Mar Branco	2023	1	19
+Mar de Amor		1	164
 Mar do Sertão		1	256
-Maradona: Conquista de um Sonho		1	10
+Maradona Conquista de um Sonho		1	10
 Marasli: O Protetor	2021	1	74
 Maratón Candice Renoir		1	63
-Maravilhas Ocultas da África		1	3
+Maravilhas Ocultas da Africa		1	3
 Maravilhas Sagradas com Dennis Quaid		1	8
 Maravilhas Sombrias	2023	1	8
 Maravilhosa Sra. Maisel		1	43
 Marbella		1	12
 Marcada	2025	1	6
+Marcas do Amor	2025	1	30
 Marcella		1	24
 March comes in like a lion		1	88
 Marcha para Vitória - A Caminho de Berlim		1	13
 Marco Polo		1	20
 Mare of Easttown		1	7
-Margarita		1	75
+Margarita		1	79
 Margarita: Faça Sua História Valer a Pena	2024	1	80
 Margô Está em Apuros	2026	1	8
-MariMar		1	198
 Maria - Meryem		1	4
 Maria Esperança	2007	1	97
 Maria Mercedes	1992	1	98
@@ -177,7 +176,9 @@ Maria e o Cangaço	2025	1	6
 Maria, a Caprichosa	2026	1	64
 Mariachis		1	8
 Marianne		1	8
-Marielle: O Documentário		1	6
+Marie e Seus Tres Pais		1	95
+Marielle O Documentario		1	6
+Marimar		1	198
 Marinheiro de Guerra		1	3
 Mario Fofoca		1	17
 Marisol		1	117
@@ -188,7 +189,7 @@ Marron Glacé	1979	1	98
 Mars Red		1	9
 Marselha em Perigo		1	6
 Marshals: Uma História de Yellowstone	2026	1	22
-Marte		1	12
+Marte		1	16
 Martelo		1	13
 Marvel - Agente Carter		1	18
 Marvel - Demolidor		1	39
@@ -209,12 +210,12 @@ Marvel's Cloak & Dagger		1	20
 Marvel's M.O.D.O.K.	2021	1	10
 Marvel: Homem-Aranha	2017	1	61
 Mary & George	2024	1	7
-Mary & Mike		1	6
+Mary _ Mike		1	6
 Mary de Morte		1	18
 Mary e George		1	7
 María Madalena		1	60
-María Marta: O Assassinato no Country Clube		1	8
-Marília Mendonça- Todos os Cantos		1	4
+María Marta O Assassinato no Country Clube		1	8
+Marília Mendonça Todos os Cantos		1	4
 Marília Mendonça: Sentimento Louco	2026	1	4
 Marília Mendonça: Sentimento Louco (2026)	2026	1	4
 Masamune-kun no Revenge		1	48
@@ -228,21 +229,21 @@ Massacre of the Mormons		1	2
 Master Keaton		1	24
 Master of None		1	25
 MasterChef	2014	1	205
-MasterChef Brasil		1	271
+MasterChef Brasil		1	274
 MasterChef Brasil Confeitaria		1	20
 MasterChef Celebridades	2025	1	10
 MasterChef Confeitaria	2024	1	20
 MasterChef Creators	2025	1	3
 MasterChef Junior		1	13
-MasterChef: Profissionais		1	67
+MasterChef Profissionais		1	71
 Masterchef Brasil: A Revanche		1	10
 Masterchef EUA		1	39
 Masters of Sex		1	12
 Matador		1	13
 Matando Para Amar		1	4
 Matantei Loki Ragnarok		1	26
-Match Perfeito		1	40
-Match Point	2026	1	17
+Match Perfeito		2	40
+Match Point	2026	2	19
 Match VIP	2022	2	8
 Match nas Estrelas		2	12
 Matchbox Adventures	2021	2	19
@@ -252,16 +253,17 @@ Mate-me, Ame-me	2024	2	42
 Matices	2025	2	6
 Mating Season	2026	2	10
 Matlock		2	65
-Matlock: Uma Advogada Improvável	2024	2	19
+Matlock: Uma Advogada Improvável	2024	2	35
 Mato Seihei no Slave		2	12
-Matori e Kyoken Homens do Submundo		2	2
+Matori e Kyoken: Homens do Submundo		2	2
 Matéria Escura	2024	2	19
 Mau Comportamento		2	4
-Mau Ladrão, Bom Ladrão		2	31
+Mau Ladrao Bom Ladrao		2	31
 Mauá: O Primeiro Gigante		2	2
 MaveriX		2	10
 Mawaru Penguindrum		2	24
 Max Verstappen: Anatomia de um Campeão		2	3
+Maxima		2	12
 Maxton Hall - O mundo entre nós	2024	2	17
 May I Ask for One Final Thing		2	26
 Maya e os 3 Guerreiros	2021	2	9
@@ -269,56 +271,56 @@ Mayans M.C.	2018	2	50
 Mayoi Neko Overrun		2	13
 Mayonaka no Occult Koumuin		2	12
 Maysa: Quando Fala o Coração		2	9
-Mazatlán Shore		2	12
+Mazatlan Shore		2	12
 Maçonaria - Segredos Revelados		2	5
-Maçã e Cebolinha		2	40
 McCartney 3,2,1		2	6
-McMillion$		2	6
+McMillion		2	6
 Me Apaixonei pela Vilã!	2023	2	23
 Me Chama de Bruna	2016	2	32
 Me Conte Mentiras	2022	2	26
 Me Conte Uma História		2	20
 Me Encontra em Paris	2018	2	78
 Me Encontre Depois da Escola	2018	2	22
-Me Salva Dessa!		2	4
+Me Salva Dessa		2	4
 Me Tira Daqui	2021	2	12
 Mebius Dust	2026	2	5
 Mecha-Ude: Mechanical Arms		2	24
 Mechanical Marie		2	12
 Mecânica em Família		2	8
-Med Cezir Vidas Alheias		2	144
+Med Cezir Vidas Alheias		2	145
 MedCezir	2013	2	85
 Medabots	1999	2	181
-Medaka Box		2	23
 Medaka Kuroiwa is Impervious to My Charms		2	24
 Medalha de Honra		2	8
 Medalist	2025	2	44
 Medcezir: Vidas Alheias		2	30
-Medici: Mestres de Florença		2	16
+Medici Mestres de Florenca		2	16
 Medicina do Amanhã	2017	2	3
+Medico Legista Dr. Qin		2	20
 Medidas Radicais		2	9
 Medium		2	130
 Medo Real	2025	2	5
-Medusa		2	12
+Medusa		2	24
 Medíocres	2021	2	47
 Meekah		2	57
 Meet You at the Blossom		2	3
 Meet Yourself		2	40
 Mega Man - Potência Máxima		2	10
-Mega Man- Fully Charged		2	10
+Mega Man Fully Charged		2	10
 Mega Med		2	48
 Megalo Box	2018	2	52
 Megaman		2	27
-Megamente Domina!		2	8
+Megamente Domina		2	8
 Megami Kouhosei		2	12
 Meganebu!		2	12
 Megas XLR		2	26
 Meherposh		2	1
+Mehmed Fetihler Sultanı	2024	2	29
 Meia-Noite no Hotel Pera Palace	2022	2	16
 Meiji Gekken: 1874		2	6
 Meikyuu Black Company		2	24
+Meio irmaos Meio herois		2	52
 Meio-heróis		2	13
-Meio-irmãos, Meio-heróis		2	52
 Meka Builders		2	21
 Mekakucity Actors		2	12
 Mel Brooks: The 99 Year Old Man!		2	2
@@ -337,10 +339,10 @@ Memórias de Idhún		2	5
 Memórias de Um Carcereiro	2025	2	7
 Memórias de uma Prisão	2023	2	8
 Memórias do 11 de Setembro		2	6
-Men in Kilts- A Roadtrip with Sam and Graham		2	8
+Men in Kilts A Roadtrip with Sam and Graham		2	8
 Menaces		2	26
 Menendez & Menudo: Boys Betrayed	2023	2	3
-Menendez e Menudo: Boys Betrayed		2	3
+Menendez e Menudo Boys Betrayed		2	3
 Meninas do Benfica		2	8
 Meninos Antes de Flores		2	25
 Meninos de Aluguel	2023	2	6
@@ -351,18 +353,18 @@ Mentiras		2	6
 Mentiras de Docura	2026	2	24
 Mentirosos	2025	2	8
 Menu Selvagem		2	6
-Meow: Orelhas para Cima!		2	8
+Meow Orelhas para Cima		2	8
 Merc StoriA: The Apathetic Boy and the Girl in a Bottle		2	11
 Mercado Ilegal com Mariana van Zeller	2020	2	38
 Mercato	2024	2	8
 Mergulhando Em Seu Sorriso		2	31
-Meritíssimo	2024	2	10
+Meritissimo	2024	2	32
 Merlí. Sapere Aude	2019	2	8
 Merteuil Jogos de Seducao		2	6
-Mesacast BBB		2	9
-Mesmo assim - As Formas do Amor	2024	2	15
-Messi nos Estados Unidos		2	6
-Messiah		2	10
+Mesacast BBB		3	9
+Mesmo assim - As Formas do Amor	2024	3	15
+Messi nos Estados Unidos		3	6
+Messiah		3	10
 Mestre do Sabor		3	37
 Mestre em Tempo Integral		3	72
 Mestres da Air Fryer		3	8
@@ -374,12 +376,12 @@ Mestres da Sobrevivência		3	6
 Mestres das Lembranças		3	10
 Mestres de Ferro		3	6
 Mestres do Ar	2024	3	9
-Mestres do Terror (2005)		3	12
+Mestres do Terror (2005)		3	13
+Mestres do Universo Histórias de Eternia		3	10
 Mestres do Universo: A Revolução	2024	3	10
-Mestres do Universo: Histórias de Eternia		3	10
 Mestres do Universo: Salvando Eternia	2021	3	10
 Mestres do Universo: Salvando Eternia - Aftershow		3	10
-Metalder, o Homem Máquina		3	40
+Metalder - O Homem Máquina		3	40
 Metallic Rouge		3	26
 Metegol: Underdogs United	2022	3	51
 Meu Adorável Mentiroso		3	16
@@ -395,52 +397,58 @@ Meu Bem, Meu Mal	1990	3	173
 Meu Casamento Feliz	2023	3	163
 Meu Chefe		3	36
 Meu Chefe Malvado		3	12
+Meu Colega de Quarto e Um Gumiho		3	16
+Meu Companheiro	2018	3	16
 Meu Coração é Teu	2014	3	177
 Meu Demônio Favorito	2023	3	16
-Meu Dente, Seu Amor	2022	3	12
+Meu Dente, Seu Amor	2022	3	24
 Meu Diário para a Liberdade		3	16
-Meu Dublê		3	26
-Meu Empregado Doméstico Nagisa		3	10
+Meu Doce Mafioso		3	16
+Meu Duble		3	26
+Meu Empregado Domestico Nagisa		3	10
 Meu Encontro com o Mal	2022	3	4
 Meu Estranho Perfeito		3	16
 Meu Gato Endiabrado		3	52
-Meu Homem é um Cupido		3	16
+Meu Homem e um Cupido		3	16
 Meu Idol é Meu Chefe		3	9
+Meu Idolo		3	12
 Meu Lar, Meu Destino	2019	3	138
 Meu Mafioso Predileto		3	16
+Meu Mal		3	173
 Meu Marido	1991	3	8
 Meu Meteorologista Pessoal		3	8
 Meu Namorado Astronauta		3	6
 Meu Namorado Coreano	2026	3	8
 Meu Nome é		3	3
 Meu Nome é Earl		3	3
-Meu Nome é Farah	2023	3	89
+Meu Nome é Farah	2023	3	130
 Meu Nome é Liberdade	2015	3	6
 Meu Nome é Preta	2026	3	4
+Meu Pai e Inventor		3	16
 Meu Pai e Outros Vexames	2021	3	8
-Meu Pai é Inventor		3	16
 Meu Papai Ainda é Noel		3	12
 Meu Papai é Noel		3	12
 Meu País: A Nova Era		3	16
 Meu Pecado	2009	3	110
 Meu Pedacinho de Chão	2014	3	96
+Meu Porto Seguro		3	15
 Meu Primeiro Amigo é um Tapado		3	13
-Meu Querido Guardião		3	40
-Meu Querido Nêmesis		3	12
+Meu Querido Guardiao		3	40
+Meu Querido Nemesis		3	12
 Meu Querido Zelador	2022	3	32
 Meu Romance Secreto	2017	3	14
 Meu Sangue Ferve por Você: A Série		3	4
-Meu Secretario Perfeito		3	12
+Meu Secretário Perfeito		3	24
 Meu Segredinho		3	33
 Meu Tio		3	6
-Meu Trabalho no Café Yuri		3	1
+Meu Trabalho no Café Yuri		3	24
 Meu caminho é te amar		3	93
-Meu colega de quarto é um Gumiho		3	16
 Meu irmão, o Minotauro	2026	3	10
 Meu pai, o Assassino do Zodíaco	2020	3	4
+Meus 15 anos - Miss XV		3	120
 Meus Clientes Fantasmas	2025	3	19
 Meus Mortos Tristes	2026	3	4
-Meus Pés Estão Me Matando - Reino Unido		3	8
+Meus Pes Estao Me Matando Reino Unido		3	8
 Meus Pés Estão me Matando	2020	3	41
 Mexicanicos		3	79
 Mexicanicos Celebridades		3	10
@@ -448,10 +456,11 @@ Mexico Selvagem		3	3
 Mexicânicos: Sem Fronteiras	2022	3	4
 Miami Guns		3	13
 Miami Vice		3	111
-Michael Jackson: A História	2026	3	6
+Michael Jackson: A História	2026	3	7
 Michael Jackson: An American Tragedy		3	3
 Michael Jackson: O Veredito	2026	3	3
 Michiko & Hatchin		3	22
+Mickey Mouse		3	94
 Mickey Mouse Clubhouse+: Mickey's Country Farm Songs		3	10
 Mickey: Aventuras sobre Rodas	2017	3	61
 Midas		3	21
@@ -459,70 +468,77 @@ Midas do Ferro-Velho	2018	3	48
 Midnight Family		3	10
 Midnight Sun		3	8
 Midnight, Texas		3	19
+Midori no Hibi S3		3	98
 Mieruko-chan	2021	3	24
 Migi to Dali		3	26
 Migi&Dali		3	26
 Mikakunin De Shinkoukei		3	12
 Mike & Molly		3	127
 Mike & Molly Um Casal de Peso		3	127
+Mike Além de Tyson		3	8
 Mike Judge's Beavis and Butt-Head		3	36
-Mike: Além de Tyson		3	8
 Mil Colmilhos		3	7
 Mil Golpes	2025	3	12
 Mil e Uma Noites	2006	3	164
 Mila no Multiverso		3	8
-Milagres da Sala de Emergência		3	8
-Mildred Pierce		3	5
-Miles do Amanhã	2015	3	55
-Miliki Family		3	52
-Millie Black		3	5
-Million Doll		3	10
-Million Dollar Nannies		3	8
-Milo		3	26
-Milton e o Clube da Esquina	2020	3	6
-Minami Uma Advogada Extraordinária	2026	3	9
-Minami-ke		3	13
-Mindhunter		3	19
+Milagres da Sala de Emergência	2026	4	8
+Mildred Pierce		4	5
+Miles do Amanhã	2015	4	55
+Miliki Family		4	52
+Millie Black		4	5
+Million Doll		4	10
+Million Dollar Nannies		4	8
+Milo		4	26
+Milton e o Clube da Esquina	2020	4	6
+Minami Uma Advogada Extraordinária	2026	4	9
+Minami-ke		4	13
+Mindhunter		4	19
 Minha Amada: A Essência do Desejo	2026	4	6
 Minha Amiga Nokotan é um Cervo	2024	4	24
 Minha Babá é Uma Vampira		4	26
 Minha Carreira Brilhante		4	12
 Minha Casa Frankenstein		4	6
 Minha Casa Repaginada		4	8
-Minha Crush Esqueceu os Óculos		4	12
+Minha Confusao de Amor	2021	4	10
+Minha Crush Esqueceu os Óculos		4	14
 Minha Esposa é Uma Estudante		4	24
+Minha Estranha Obsessao Como Eles Estao Agora		4	6
 Minha Estranha Obsessão		4	16
-Minha Estranha Obsessão: Como Eles Estão Agora?		4	6
-Minha Estrela Problemática		4	8
+Minha Estrela Problematica		4	12
 Minha Família em Jogo	2022	4	10
 Minha Filha Saiu de Casa e Voltou como uma Aventureira Rank-S		4	13
+Minha Garota Unicórnio	2020	4	24
 Minha Habilidade Única Me Deixa Invencível no Nível 1		4	12
 Minha História de Amor com Yamada-kun Nível 999	2023	4	26
+Minha Juventude		4	12
 Minha Lady Jane	2024	4	8
-Minha Mana Apelona		4	12
+Minha Mana Apelona		4	24
 Minha Menina	2018	4	142
 Minha Mãe Cozinha Melhor Que a Sua		4	10
 Minha Mãe com seu Pai	2025	4	20
 Minha Nada Mole Vida		4	23
-Minha Namorada é o Cara!		4	12
+Minha Namorada e o Cara		4	12
 Minha Página nos Anos 90		4	18
+Minha Querida Jornada		4	1
 Minha Receita		4	20
 Minha Vez de Amar		4	8
 Minha Vida Animal		4	6
 Minha Vida Nada Ortodoxa		4	18
 Minha Vida com a Família Walter	2023	4	30
 Minha Vênus		4	16
+Minha vida - O Hayat Benim		4	1
 Minhas Aventuras com o Superman	2023	4	30
 Mini Caminhões	2016	4	47
-Ministério da Verdade		4	12
+Ministerio da Verdade		4	12
 Minnie Toons	2011	4	20
 Minta Comigo		4	4
-Minx: Uma Para Elas		4	10
-Mira, a Detetive do Reino		4	25
+Minx Uma Para Elas		4	10
+Mira A Detetive do Reino		4	25
 Mira: A Vida Depois do Divórcio		4	8
 Miraculous Brothers		4	3
-Miraculous: As Aventuras de Ladybug	2015	4	155
+Miraculous: As Aventuras de Ladybug	2015	4	162
 Mirage		4	6
+Miss Caretaker of Sunohara-sou		4	12
 Miss Hammurabi		4	16
 Miss KUROITSU from the Monster Development Department		4	12
 Miss Kobayashi's Dragon Maid		4	22
@@ -532,14 +548,19 @@ Miss Shachiku and the Little Baby Ghost		4	12
 Miss XV: BFF		4	20
 Missa da Meia-Noite		4	7
 Missao 347		4	15
+Missao Aviao		4	10
+Missao Faxina com Ellen Milgrau		4	4
+Missao Silenciosa		4	8
 Missing Crown Prince		4	20
 Missing Nine	2017	4	16
-Missão Aviao		4	10
-Missão Faxina com Ellen Milgrau		4	4
-Missão Silenciosa		4	8
+Missoes Secretas de Hitler		4	6
 Missão Sobrevivência		4	24
-Missões Secretas de Hitler		4	6
 Mister Brau		4	53
+Misterios Revelados Edicao Alienigena		4	6
+Misterios Revelados Enigmas Militares		4	6
+Misterios da Arquitetura		4	6
+Misterios da Fe		4	4
+Misterios no Alasca		4	8
 Mistletoe Murders		4	6
 Mistress Kanan is Devilishly Easy		4	12
 Misty Hearts	2026	4	4
@@ -551,30 +572,27 @@ Mistério no Mar	2023	4	12
 Mistérios Animais		4	59
 Mistérios Bíblicos	2021	4	6
 Mistérios Inexplorados com Danny Trejo	2024	4	8
-Mistérios Revelados: Edição Alienígena		4	6
-Mistérios Revelados: Enigmas Militares		4	6
 Mistérios Subterrâneos	2020	4	3
 Mistérios da Antiguidade com Albert Lin	2019	4	6
-Mistérios da Arquitetura		4	6
 Mistérios da Barbie	2024	4	16
-Mistérios da Fé		4	4
 Mistérios da Humanidade com Megan Fox	2018	4	4
 Mistérios da natureza	2012	4	26
+Mistérios de um Dentista		4	8
 Mistérios do Detetive Murdoch		4	216
 Mistérios do Pântano	2018	4	6
 Mistérios e Lendas da História	2021	4	8
-Mistérios no Alasca		4	8
-Mistérios sem Solução	2020	4	26
-Mistérios sem Solução [105177]		4	22
-Mito e Magnata: John Delorean		4	3
+Mistérios sem Solução	2020	4	32
+Mito e Magnata John Delorean		4	3
 Mo		4	8
 Mob Psycho 100	2016	4	74
 Mobile Suit Gundam		4	86
+Mobile Suit Gundam 0083: Stardust Memory		4	16
 Mobile Suit Gundam GQuuuuuuX	2025	4	12
 Mobile Suit Gundam SEED		4	8
-Mobile Suit Gundam- The Witch from Mercury		4	36
+Mobile Suit Gundam The Witch from Mercury		4	36
 Mobile Suit Gundam: Iron-Blooded Orphans		4	18
 Mobile Suit Gundam: Requiem for Vengeance	2024	4	6
+Mobius		4	16
 Modernos de Meia Idade		4	10
 Molang		4	130
 Molly McGee e o Fantasma		4	40
@@ -583,44 +601,46 @@ Momentos de calma		4	6
 Momma Named Me Sheriff		4	18
 Momonstros		4	52
 Monarca		4	10
-Monarch - Legado de Monstros	2023	4	20
-Monarch: O Legado do Country		4	11
-Money Flower		4	24
-Money ID - A Identidade do Dinheiro		4	4
-Money e Violence		4	37
-Monk: Um Detetive Diferente		4	125
-Monkey Typhoon		4	52
-Monkey Wrench	2022	4	5
-Monogatari		4	12
-Mononoke		4	12
-Monster	2004	4	74
-Monster High	2022	4	46
-Monster Musume no Iru Nichijou		4	14
-Monster Musume: Everyday Life with Monster Girls		4	14
-Monsterland		4	8
-Monstro do Amor		4	54
-Monstro do Pântano	2019	4	20
-Monstro: A História de Ed Gein	2025	4	8
-Monstro: A História de Lizzie Borden	2026	4	8
-Monstros Invisíveis	2021	4	6
+Monarch - Legado de Monstros	2023	5	20
+Monarch O Legado do Country		5	11
+Money Flower		5	24
+Money ID A Identidade do Dinheiro		5	4
+Money e Violence		5	37
+Monk Um Detetive Diferente		5	125
+Monkey Typhoon		5	52
+Monkey Wrench	2022	5	5
+Monogatari		5	12
+Mononoke		5	12
+Monster	2004	5	74
+Monster High	2022	5	46
+Monster Musume no Iru Nichijou		5	14
+Monster Musume: Everyday Life with Monster Girls		5	14
+Monsterland		5	8
+Monstro do Amor		5	54
+Monstro do Pântano	2019	5	20
+Monstro: A História de Ed Gein	2025	5	8
+Monstro: A História de Lizzie Borden	2026	5	8
+Monstros Invisíveis	2021	5	6
 Monstros da Cracóvia		5	8
 Monstros da Montanha	2013	5	27
-Monstros da Montanha: Em Volta da Fogueira		5	8
+Monstros da Montanha Em Volta da Fogueira		5	8
 Monstros de Deus		5	3
 Monstros do Rio	2009	5	19
 Monstros no Trabalho	2021	5	20
 Monstros: Irmãos Menendez: Assassinos dos Pais	2024	5	9
 Montando a Banda	2025	5	10
-Montanha da Morte: O Incidente na Passagem Dyatlov		5	8
+Montanha da Morte O Incidente na Passagem Dyatlov		5	8
 Montecristo		5	6
+Monteverde		5	35
 Moon River		5	14
 Moonhaven		5	6
 Moonlight		5	53
+Moonshadow	2026	5	1
 Moonshine		5	16
-Moorim School: Saga of the Brave		5	14
+Moorim School Saga of the Brave		5	14
 Morador Indesejado		5	5
 Morando na Estrada		5	39
-Morangos com Açúcar		5	30
+Morangos com Acucar		5	30
 Moranguinho na Cidade Grande	2021	5	40
 Moranguinho: Aventuras em Tutti-Frutti		5	39
 Morde & Assopra	2011	5	258
@@ -630,9 +650,9 @@ Moria		5	8
 Moriarty the Patriot		5	73
 Moribito: O Guardião do Espírito		5	31
 Morko e Mali		5	52
-Morphle	2019	5	68
+Morphle	2019	5	84
 Morphle e os Bichinhos Mágicos	2024	5	52
-Morra, Meu Amor		5	12
+Morra Meu Amor		5	12
 Morrendo por Sexo	2025	5	8
 Mortal Kombat: Legacy		5	19
 Morte e Mentiras		5	6
@@ -654,10 +674,10 @@ Motos Sagradas		5	6
 Mou Ippon!		5	13
 Mouse		5	12
 Movidos a Diesel	2016	5	75
-Moyashimon		5	19
 Mr Heart		5	9
 Mr Inbetween		5	26
 Mr McMahon		5	6
+Mr Mikamis Classroom		5	10
 Mr Unlucky Has No Choice but to Kiss		5	8
 Mr. Bean		5	14
 Mr. Bean A Série		5	14
@@ -672,14 +692,16 @@ Mr. Pickles	2014	5	35
 Mr. Plankton	2024	5	10
 Mr. Robot	2015	5	57
 Mr. Sunshine - Um Raio de Sol		5	24
-Mr. Villain's Day Off		5	12
+Mr. Villain's Day Off		5	13
 Mrs Cop		5	16
 Mrs. America	2020	5	9
+Mrs. Fletcher		5	7
+Ms Incognito		5	12
 Ms Ma Nemesis		5	32
 Ms. Koizumi Loves Ramen Noodles		5	24
 Ms. Marvel		5	6
 Mucha Lucha	2002	5	51
-Mudanças do Coração		5	10
+Mudancas do Coracao		5	10
 Mugen No Ryvius		5	26
 Muhammad Ali: O Maior	2026	5	8
 Muhyo & Roji's Bureau of Supernatural Investigation		5	24
@@ -689,7 +711,7 @@ Muito Velho Para Morrer Jovem		5	10
 Mulher		5	62
 Mulher Arte		5	10
 Mulher Forte,Do Bong-soon		5	16
-Mulher-Hulk: Defensora de Heróis		5	9
+Mulher-Hulk Defensora de Heróis		5	9
 Mulheres Apaixonadas	2003	5	306
 Mulheres Asiáticas		5	6
 Mulheres Imperfeitas	2026	5	8
@@ -697,32 +719,33 @@ Mulheres com Ombreiras	2025	5	8
 Mulheres da Noite		5	10
 Mulheres de Areia		5	307
 Mulheres de Azul	2024	5	18
-Mulheres do Movimento		5	6
-Mulheres que Mudaram o Mundo	2013	5	6
-Mulligan		5	20
-Mundo Bita		5	17
-Mundo CurioZoo		5	23
-Mundo Maravilhoso	2024	5	14
-Mundo Mistério		5	8
-Mundo Ripilica: As Aventuras de Lilica, a Coala	2017	5	26
-Mundo da Lua	2025	5	11
-Mundo em Chamas		5	13
-Munich Games	2022	5	6
-Muppet Babies: Dia de Brincadeiras		5	12
-Muppet Show		5	118
-Muppets e o Caos Elétrico	2023	5	10
-Muquiranas	2012	5	24
-Muquiranas Brasil	2024	5	8
-Murabito A ni Tensei Suru		5	12
-Murai in Love	2024	5	20
-Murder Drones		5	8
-Murder in a Small Town	2024	5	9
-Murderville		5	6
-Musafir Cafe		5	8
-Musashino		5	15
-Mushibugyo		5	26
-Mushikago no Cagaster		5	7
-Mushoku Tensei: Jobless Reincarnation	2021	5	124
+Mulheres de Negro - Mujeres de Negro - Vestidas Para o Luto		5	52
+Mulheres do Movimento		6	6
+Mulheres que Mudaram o Mundo	2013	6	6
+Mulligan		6	20
+Mundo Bita		6	17
+Mundo CurioZoo		6	23
+Mundo Maravilhoso	2024	6	14
+Mundo Mistério		6	8
+Mundo Ripilica: As Aventuras de Lilica, a Coala	2017	6	26
+Mundo da Lua	2025	6	11
+Mundo em Chamas		6	13
+Munich Games	2022	6	6
+Muppet Babies: Dia de Brincadeiras		6	12
+Muppet Show		6	118
+Muppets e o Caos Elétrico	2023	6	10
+Muquiranas	2012	6	24
+Muquiranas Brasil	2024	6	8
+Murabito A ni Tensei Suru		6	12
+Murai in Love	2024	6	20
+Murder Drones		6	8
+Murder in a Small Town	2024	6	18
+Murderville		6	6
+Musafir Cafe		6	8
+Musashino		6	15
+Mushibugyo		6	26
+Mushikago no Cagaster		6	7
+Mushoku Tensei: Jobless Reincarnation	2021	6	124
 Music Box		6	1
 Music Girls		6	24
 Mutante Rex	2010	6	59
@@ -730,19 +753,24 @@ Muteking the Dancing Hero	2021	6	12
 Mutiny: O Hotel da Cocaína	2024	6	8
 Muv Luv Alternative Total Eclipse		6	23
 Muv-Luv Alternative		6	24
+My 20th Twenty		6	12
 My Awkward Senpai		6	12
 My Beautiful Man		6	10
-My Boss	2026	6	4
+My Boss	2026	6	12
 My Brilliant Friend		6	34
 My Daemon		6	13
+My Dear Donavan		6	16
 My Dress-Up Darling	2022	6	72
 My Ex&#039;s Wedding		6	10
+My Ex's Wedding	2026	6	6
 My First Girlfriend is a Gal		6	10
 My Gift Lvl 9999 Unlimited Gacha		6	2
 My Gift Lvl 9999 Unlimited Gacha: Backstabbed in a Backwater Dungeon, I&#039;m Out for Revenge!		6	2
+My Happy End		6	2
 My Hero Academia	2016	6	330
-My Hero Academia: Vigilantes	2025	6	65
+My Hero Academia: Vigilantes	2025	6	209
 My Home Hero		6	24
+My Isekai Life: I Gained a Second Character Class and Became the Strongest Sage in the World		6	24
 My Lawyer Mr Jo		6	60
 My Lethal Man		6	24
 My Little Monster		6	13
@@ -757,16 +785,18 @@ My Name		6	8
 My Name is Kim Sam Soon		6	16
 My New Boss is Goofy		6	12
 My Next Life as a Villainess: All Routes Lead to Doom!		6	19
-My Only Sunshine		6	6
+My Only Sunshine		6	16
 My Ribdiculous Reincarnation		6	1
-My Rival and Me		6	13
+My Rival and Me	2026	6	15
 My Royal Nemesis	2026	6	14
 My Runway		6	6
+My Safe Zone		6	8
 My Secret, Terrius		6	16
+My Senpai Is Annoying		6	24
 My Sister, My Writer		6	24
 My Son Jeffrey The Dahmer Family Tapes		6	4
 My Stepmom's Daughter Is My Ex		6	12
-My Storm	2026	6	2
+My Storm	2026	6	10
 My Sweet Dear		6	8
 My Teen Romantic Comedy SNAFU		6	65
 My Wife Has No Emotion		6	12
@@ -776,6 +806,7 @@ Myriad Colors Phantom World		6	14
 Mysterious Disappearances		6	13
 Mysterious Girlfriend X		6	26
 Mystery Road: Origin		6	12
+Mystic Nine	2026	6	23
 Mystic Pop Up Bar		6	24
 Mythic Quest	2020	6	37
 Mythic Quest Raven's Banquet		6	37
@@ -787,19 +818,16 @@ Mágica para a Humanidade		6	19
 Mágicas e Pegadinhas com Justin Willman	2024	6	6
 Máquina Mortífera	2016	6	56
 Máscaras de Oxigênio Não Cairão Automaticamente	2025	6	5
-Máxima		6	12
 Mãe	2016	6	85
 Mãe Só Tem Duas	2021	6	27
 Mães A madas		6	13
 Mães A(r)madas		6	13
 Mães da Máfia		6	6
 Mães e Filhos: Assassinato em Família	2023	6	7
-Mães, Meninas e Estudantes		6	5
-Mães: Amor e Vida		6	26
+Mães_ Amor e Vida		6	26
 Mão de Deus	2014	6	20
 Mão de Ferro	2024	6	8
 Médico Fantasma		6	16
-Médico Legista: Dr. Qin		6	20
 Médicos em Colapso	2024	6	16
 mar		6	15
 mono		6	13

@@ -1,12 +1,11 @@
-D.B. Cooper: Desaparecimento no Ar		0	4
+D.B. Cooper Desaparecimento no Ar		0	4
 D.C. Reino e Império		0	12
 D.P Dog Day		0	12
-D.P.A. - Detetives do Prédio Azul		0	476
-D1ÁR10S		0	29
+D1AR10S		0	29
 D4DJ		0	24
 DAKAICHI -I’m being harassed by the sexiest man of the year		0	26
 DAN DA DAN	2024	0	72
-DARK MACHINE THE ANIMATION		0	4
+DARK MACHINE THE ANIMATION		0	6
 DARK MOON: THE BLOOD ALTAR	2026	0	24
 DARLING in the FRANXX	2018	0	48
 DAVE		0	20
@@ -27,13 +26,14 @@ DOTA: Dragon's Blood	2021	0	32
 DREAM STAG		0	9
 DREAM STAGE		0	5
 DTF St. Louis	2026	0	7
-Da Cor Do Pecado		0	120
+D_P_A_ - Detetives do Prédio Azul		0	476
+Da Cor do Pecado		0	120
 Da Ponte pra Lá	2024	0	7
-Da Terra à Lua		0	12
-Da Vinci's Demons		0	27
-Da África aos EUA: Uma Jornada Gastronômica		0	4
+Da Terra A Lua		0	12
+Da Vinci_s Demons		0	27
+Da África aos EUA Uma Jornada Gastronômica		0	4
 Dadivas de Campanella		0	13
-Daemons do Reino das Sombras	2026	0	41
+Daemons do Reino das Sombras	2026	0	45
 Dagashi Kashi		0	22
 Dahab Ghali		0	13
 Dahlia in Bloom Crafting a Fresh Start with Magical Tools		0	12
@@ -42,7 +42,7 @@ Dai-Shogun – Great Revolution		0	24
 Daily Lives of High School Boys		0	12
 Daisy Jones & The Six		0	10
 Dali and the Cocky Prince		0	16
-Dallas		0	131
+Dallas		0	158
 Damages	2007	0	59
 Damas da TV	2013	0	23
 Damnation		0	10
@@ -80,21 +80,20 @@ Dash & Lily		0	8
 Date A Live		0	114
 Dated and Related	2022	0	10
 Dating Naked UK	2024	0	20
-David Blaine: Magia Inesperada		0	6
+David Blaine Magia Inesperada		0	6
 Dawson's Creek		0	128
 Day One	2026	0	6
 Day of the Dead	2021	0	10
 Daybreak		0	10
 Days		0	20
-Days with My Stepsister		0	12
 De Ator a Cantor		0	8
 De Belfast ao Paraíso	2026	0	8
 De Bilionário a Presidiário	2025	0	3
 De Brutas, Nada	2020	0	30
-De Caipira a Mestre Espadachim	2025	0	23
+De Caipira a Mestre Espadachim	2025	0	24
 De Casa Nova	2016	0	75
-De Casa Nova: Cidade Renovada		0	6
-De Casa Nova: Oficina do Ben		0	9
+De Casa Nova Cidade Renovada		0	6
+De Casa Nova Oficina do Ben		0	9
 De Criança Para Criança		0	34
 De Ferias com Travis Japan		0	9
 De Ferias com o Ex Brasil - A Treta nao Tira Ferias		0	21
@@ -106,6 +105,7 @@ De Férias com o Ex: América Latina	2021	0	62
 De Férias com o Ex: EUA	2018	0	77
 De Férias com o Ex: UK		0	27
 De Férias com o Ex: VIPS	2020	0	27
+De Geracao Em Geracao		0	37
 De La Calle	2023	0	8
 De Mal a Pior	2026	0	6
 De Memphis as Montanhas	2025	0	3
@@ -114,19 +114,18 @@ De Quem Estamos Fugindo?	2023	0	7
 De Repente Humana	2026	0	12
 De Repente Pais		0	104
 De Um Jeito ou de Outro		0	10
+De Volta Aos Anos 70		0	200
+De Volta a Grande Festa		0	4
 De Volta ao Mundo Amish	2014	0	54
 De Volta aos 15	2022	0	18
-De Volta aos Anos 70		0	200
-De Volta aos Rafters		0	6
-De Volta para o Jogo		0	8
 Delicious Party Pretty Cure		0	45
 Digimon Adventure: 20 Shuunen Memorial Story		0	1
-Doce Reencarnação		0	12
+De Volta aos Rafters		1	6
+De Volta para o Jogo		1	8
 De Volta pra Pista		1	13
-De Volta à Grande Festa		1	4
 De Volta à Terra		1	8
 De Volta às Raízes	2023	1	16
-De volta para você		1	12
+De volta para você	2026	1	24
 Dead Account		1	24
 Dead Mount Death Play		1	35
 Dead like me: a morte lhe cai bem	2003	1	29
@@ -159,36 +158,38 @@ Deception		1	12
 Decifrando seu Sorriso		1	34
 Decodificando Desastres		1	2
 Decoração Vintage com Lara Spencer		1	12
-Deep In	2026	1	12
-Deep Insanity THE LOST CHILD		1	12
+Deep In	2026	1	23
+Deep Revenge		1	10
 Deep Water		1	6
 Deepa e Anoop		1	18
 Deer Squad		1	39
 Defiance		1	38
 Degrassi: Next Class		1	32
 Deha	2024	1	7
+Deha Entre o Bem e o Mal		1	97
 Deixa Ela Entrar		1	10
 Deixa Rolar		1	41
 Deixando Neverland	2019	1	2
-Deixe-me Apresentá-la		1	40
+Deixe me Apresenta la		1	40
 Dele & Dela	2026	1	6
 Dele e Dela		1	6
 Delegacia de Mulheres		1	17
 Delegado	2026	1	7
 Delete		1	8
 Deli Boys		1	16
+Delicias da Miss Brown		1	58
 Delico's Nursery		1	11
 Delightfully Deceitful		1	16
 Delikanlı		1	7
 Deltora Quest		1	65
 Delusional Monthly Magazine		1	12
-Delícias da Miss Brown		1	58
 Delírio	2025	1	8
 Demolidor	2015	1	39
 Demolidor: Renascido	2025	1	17
 Demon Lord, Retry!		1	12
 Demon Slayer: Kimetsu no Yaiba	2019	1	126
 Denki Gai no Honya san		1	12
+Dennis, o Pimentinha		1	11
 Dennis, o Pimentinha [3518]		1	76
 Dente-de-Leão	2026	1	7
 Dentro do Círculo	2026	1	8
@@ -202,24 +203,25 @@ Depois de Chernobyl	2016	1	4
 Depois do Acidente	2024	1	20
 Depois do Adeus		1	8
 Depois do Julgamento		1	6
+Depois do Terremoto	2025	1	4
 Dept. Q	2025	1	9
-Deputy: O Novo Xerife		1	13
+Deputy_ O Novo Xerife		1	13
 Der Pass		1	16
 Der Scheich		1	8
 Derretendo Pouco a Pouco		1	32
-Desafio Selvagem: 100 Dias no Alasca		1	7
-Desafio Sob Fogo: America Latina		1	16
+Desafio Selvagem 100 Dias no Alasca		1	7
+Desafio Sob Fogo America Latina		1	16
 Desafio dos Cookies de Escoteiras		1	2
 Desafio dos Corretores	2022	1	6
 Desafio em Dose Dupla Brasil		1	6
 Desafio em Dose Dupla Brasil: Leo e Leite	2012	1	6
+Desafio em Dose Dupla Mexico		1	6
 Desafio em Dose Dupla: Colômbia		1	12
-Desafio em Dose Dupla: México		1	6
-Desafios Culinários Julia Child		1	6
+Desafios Culinarios Julia Child		1	6
 Desalma		1	20
-Desaparecida	2026	1	4
-Desaparecidas: Caça ao Assassino de Long Island		1	3
-Desaparecido Para Sempre		1	5
+Desaparecida	2026	1	6
+Desaparecidas Caca ao Assassino de Long Island		1	3
+Desaparecido para Sempre		1	5
 Desaparecidos	2002	1	46
 Desaparecimento na Noruega		1	5
 Desapegue Se For Capaz		1	20
@@ -228,7 +230,7 @@ Descendentes do Sol	2016	1	38
 Descobrindo a Europa		1	25
 Descobrindo o Egito		1	2
 Desculpas Pelo Incômodo		1	12
-Desejo Ardente		1	11
+Desejo Ardente		1	16
 Desejo Fatal	2023	1	14
 Desejo Obsessivo		1	4
 Desejo Proibido		1	155
@@ -237,41 +239,43 @@ Desejo de Vingança		1	8
 Desejos S.A.	2024	1	6
 Desejos SA		1	6
 Desenhos Biblicos		1	1
-Desert Punk		1	24
-Deserto Selvagem	2023	1	8
-Desgraça ao seu Dispor	2021	1	16
-Design Fora da Curva com Lil' Jon	2022	1	11
-Designated Survivor		1	53
+Desert Punk		2	24
+Deserto Selvagem	2023	2	8
+Desgraça ao seu Dispor	2021	2	16
+Design Fora da Curva com Lil' Jon	2022	2	11
+Designated Survivor		2	53
+Designers So Que Nao		2	15
 Designers do Brasil		2	20
-Designers, Só Que Não!		2	15
+Designing Women		2	21
 Desjuntados		2	7
-Deslocados: A Série		2	8
+Deslocados A Série		2	8
 Deslumbrada	2024	2	4
 Deslumbrante	2026	2	59
 Desmascarado	2025	2	12
 Desmascarando um Monstro: Aileen Wuornos	2026	2	3
+Desnatural	2018	2	10
 Desobedientes	2025	2	8
 Desordem Pública	2025	2	6
 Despachos de Outro Lugar	2020	2	10
-Despedaçado		2	6
+Despedacado		2	6
 Despedida de Solteiro	1992	2	312
 Desperate Housewives		2	180
 Despercebida	2023	2	12
 Despertar Mortal		2	2
 Desplugados		2	15
 Desprazer em Te Conhecer	2025	2	16
-Desserviço ao Consumidor		2	4
+Desservico Ao Consumidor		2	4
 Destiladores		2	199
-Destiladores: Clássicos Americanos		2	5
+Destiladores Clássicos Americanos		2	5
 Destiladores: Mestre Destilador	2020	2	47
 Destilando Amor		2	1
 Destino Deporte		2	5
-Destino Final: Palm Glade		2	49
+Destino Final Palm Glade		2	49
 Destino Maior		2	40
 Destino Paranormal	2008	2	80
 Destino Paranormal: Chamados do Lar	2022	2	8
 Destino Paranormal: Top 10	2021	2	8
-Destino e Salvação		2	40
+Destino e Salvacao		2	40
 Destino: La Templanza	2021	2	10
 Destinos Inesperados		2	6
 Destinos dos Amaldiçoados com Zak Bagans	2024	2	8
@@ -295,13 +299,12 @@ Detetive Meena	2023	2	8
 Detetive da Mesa de Jantar		2	14
 Detox		2	6
 Deu a Louca no Tempo		2	5
+Deus Me Adicionou		2	42
 Deus Nos Acuda		2	74
 Deus Salve o Rei	2018	2	248
-Deus me Adicionou		2	42
 Deuses Americanos		2	26
-Deuses Egípcios		2	3
-Devil May Cry	2025	2	28
-Devil May Cry [12577]		2	13
+Deuses Egipcios		2	3
+Devil May Cry	2025	2	29
 Devil Survivor 2 The Animation		2	13
 Devil in Disguise: John Wayne Gacy	2025	2	8
 Devilman Crybaby		2	7
@@ -309,18 +312,21 @@ Devilman Lady		2	28
 Devils	2020	2	18
 Devils Line		2	9
 Devils&#039; Crest		2	4
-Devolva-me a Vida		2	60
+Devils' Crest		2	8
+Devolva me a Vida		2	60
 Devs	2020	2	8
 Dexter	2006	2	96
+Dexter Sangue Novo		2	10
 Dexter: New Blood		2	20
 Dexter: Pecado Original	2024	2	10
 Dexter: Ressurreição	2025	2	18
-Dexter: Sangue Novo		2	10
+Dez Anos Amando em Silencio		2	24
 Dia Zero	2025	2	6
 Diablero		2	14
 Diabolik Lovers		2	45
 Diamantes Brutos		2	8
 Diamond no Ace	2013	2	197
+Diario de Um Confinado		2	6
 Diarra de Detroit	2024	2	16
 Dias Melhores	2022	2	10
 Dias Perfeitos	2025	2	8
@@ -343,34 +349,34 @@ Digimon Savers		2	48
 Digimon Tamers	2001	2	102
 Digimon Xros Wars	2010	2	85
 Digimon Zero Two		2	50
-Digman!		2	8
+Digman		2	8
 Dignidade		2	8
 Dilema	2019	2	20
 Dimension W		2	9
-Dinamite, o Bionicão		2	16
+Dinamite o Bionicao		2	16
 Dinastia		2	108
 Dinastia: A Família Murdoch	2026	2	4
 Dinastias	2018	2	5
-Dinheiro Fácil: A Série		2	12
+Dinheiro Fácil A Série		2	12
 Dinheiro Sujo	2019	2	4
-Dinheiro Sujo e Amor		2	54
-Dinheiro à Mesa		2	6
-Dino Boy	1966	2	18
-Dino Girl Gauko		2	39
-Dino Ranch		2	78
-Dino the Dinosaur		2	19
-Dinoarmaduras	2025	2	13
-Dinosaur		2	6
-Dinossauro Rei		2	82
+Dinheiro Sujo e Amor		3	54
+Dinheiro à Mesa		3	6
+Dino Boy	1966	3	18
+Dino Girl Gauko		3	39
+Dino Ranch		3	78
+Dino the Dinosaur		3	19
+Dinoarmaduras	2025	3	13
+Dinosaur		3	6
+Dinossauro Rei		3	82
 Dinossauros Atrapalhados	2024	3	8
-Dinoster: Os Heróis Quânticos		3	26
+Dinoster Os Herois Quanticos		3	26
 Dinotopia: A Terra dos Dinossauros	2002	3	3
 Dinotrux		3	52
-Diogo na Cozinha		3	18
-Direito De Amar		3	173
+Diogo Na Cozinha		3	18
+Direito de Amar		3	173
 Direto pro Inferno		3	9
 Dirk Gently's Holistic Detective Agency		3	18
-Dirty John: O Golpe do Amor		3	16
+Dirty John O Golpe do Amor		3	16
 Dirty Talk A Era Dourada Dos Talk Shows		3	2
 Disclaimer	2024	3	7
 Disjointed		3	20
@@ -379,27 +385,27 @@ Disney Jovens Construtores		3	8
 Disney Junior Ariel		3	30
 Disney Junior Ariel, A Pequena Sereia: As Canções da Caverna de Cristal	2025	3	10
 Disney Twisted Wonderland A Serie		3	8
+Disney Twisted-Wonderland: A Série - O Episódio de Savanaclaw		3	1
 Disque Amiga para Matar		3	20
 Disque Prazer		3	6
-Dissociação		3	8
+Dissociacao		3	8
 Distanciamento Social		3	8
 Distrito Selvagem		3	20
 Diva à Deriva	2023	3	12
 Dive Club		3	12
-Diversão Animal		3	2
+Diversao Animal		3	2
 Divina Christina		3	4
 Divisão Criminal		3	109
 Divisão Palermo	2023	3	14
 Divorce		3	24
 Divorciados		3	50
-Dix pour cent		3	18
-Diz-Me Quem Sou		3	9
+Dix Pour Cent		3	18
+Diz me Quem Sou		3	9
 Diário das Fadas	2023	3	28
 Diário de Horrores		3	22
 Diário de Pilar		3	26
-Diário de Uma Futura Presidente		3	20
-Diário de um Confinado		3	6
 Diário de um Gigolô		3	10
+Diário de uma Futura Presidente		3	20
 Diário de uma Garota que Coleciona Foras	2025	3	7
 Diário do Futuro		3	141
 Diários de Andy Warhol		3	6
@@ -409,28 +415,28 @@ Diários de Guerra		3	5
 Diários de Quarto: Lentes Que Revelam	2022	3	6
 Diários de um Robô-Assassino	2025	3	10
 Diários de um Vampiro	2009	3	344
-Diários de uma Apotecária	2023	3	59
+Diários de uma Apotecária	2023	3	63
 Do Alto Do Seu Conhecimento		3	8
+Do Amor e de Luta		3	4
 Do Caos ao Sonho com a Família Holmes	2021	3	21
 Do Dia Para a Noite	2024	3	32
 Do Esboço à Realidade		3	6
-Do Escândalo a Paixão		3	12
+Do Escandalo a Paixao		3	12
 Do It Yourself!!		3	12
 Do Jeito Delas		3	10
-Do Nada, Grávida		3	12
+Do Nada Gravida		3	12
 Do Pelo ao Cabelo - Autoestima por um Fio	2022	3	6
 Do Que Riem?	2023	3	7
 Do Velho Ao Novo	2013	3	75
 Do Velho ao Novo: O Hotel	2023	3	6
-Do You Love Your Mom and Her Two-Hit Multi-Target Attacks?		3	12
-Do You Love Your Mom and Her TwoHit MultiTarget Attacks		3	12
-Do amor e de luta		3	4
-Doc	2021	3	51
+Do reparo ao par	2022	3	22
+Doc	2021	3	62
 Doc Investigacao		3	19
 Doce Engano	2023	3	32
-Doce Mistério		3	8
-Doce Veneno	2022	3	26
-Doce Vingança	2026	3	6
+Doce Misterio		3	8
+Doce Reencarnação		3	24
+Doce Veneno	2022	3	81
+Doce Vingança	2026	3	25
 Doces Magnólias	2020	3	50
 Docinho		3	12
 Doctor Elise: The Royal Lady with the Lamp		3	12
@@ -442,6 +448,7 @@ Doctor Who	2005	3	162
 Doctor Who [121]		3	155
 Doctor Who [57243]		3	160
 Doctor Who: Especiais	2023	3	2
+Doctor X Mafia in White		3	12
 Doctor X: A Máfia do Jaleco Branco	2026	3	12
 Doenças Misteriosas		3	8
 Dog Days		3	23
@@ -461,42 +468,44 @@ Domina	2021	3	16
 Dominando Manhattan	2024	3	8
 Dominion		3	29
 Dominion and Devotion		3	24
-Domênica Montero	2025	3	50
+Domênica Montero	2025	3	73
 Don Drácula	1982	3	8
 Don't Hurt Me, My Healer!		3	12
 Dona Beija	1986	3	78
 Dona Beja	2026	3	40
+Dona Lurdes de Amor de Mãe		3	50
 Dona de Mim	2025	3	218
 Donas de Casa Desesperadas		3	180
-Dongjae: entre o bem e o mal		3	10
-Donzelas Intankaveis		3	12
-Doogie Kamealoha: Doutora Precoce	2021	3	20
-Doom at Your Service	2021	3	16
-Doona		3	9
-Dopamin	2022	3	8
-Dopamina		3	8
-Dope		3	4
-Dope Girls	2025	3	6
-Dopesick		3	8
-Dor		3	4
-Dora e Seus Amigos: Na Cidade!		3	20
-Dora, a Aventureira		3	175
-Doraemon S2		3	50
+Dongjae Entre o Bem e o Mal		3	10
+Donzelas Intankaveis		4	12
+Doogie Kamealoha: Doutora Precoce	2021	4	20
+Doom at Your Service	2021	4	16
+Doona		4	9
+Dopamin	2022	4	8
+Dopamina		4	8
+Dope		4	4
+Dope Girls	2025	4	6
+Dopesick		4	8
+Dor		4	4
+Dora a Aventureira		4	175
+Dora e Seus Amigos Na Cidade		4	20
+Doraemon S2		4	50
 Dorei-ku The Animation		4	12
 Dorohedoro	2020	4	47
 Dororo	2019	4	24
-Dossiê Chapecó- O Jogo por Trás da Tragédia		4	4
+Dossiê Chapecó O Jogo por Trás da Tragédia		4	4
 Dot		4	52
-Double Helix	2026	4	20
+Double Helix	2026	4	24
 Doubt		4	13
 Doug	1991	4	90
-Doug - O Robô Curioso		4	26
-Dough: O Ganha-Pão		4	8
+Doug O Robo Curioso		4	26
+Dough_ O Ganha-Pão		4	8
+Douluo Continent		4	40
 Doutor Advogado	2022	4	16
 Doutor Castor		4	4
 Doutor Clímax	2024	4	8
 Doutor Shin		4	13
-Doutor a Beira do Amor	2026	4	12
+Doutor a Beira do Amor	2026	4	24
 Doutora Brinquedos	2012	4	136
 Down for Love	2022	4	5
 Downton Abbey		4	57
@@ -518,9 +527,9 @@ Dra. Cathy Davies		4	8
 Dra. Cha	2023	4	16
 Dra. Colón: A Rainha dos Estalos	2023	4	3
 Dra. Emma: Uma Questão de Pele	2019	4	73
-Dra. Joya: Dermatologista Animal		4	8
+Dra. Joya Dermatologista Animal		4	8
 Dra. Mercy: Além da Pele	2021	4	6
-Dra. Sandra Lee: A Rainha dos Cravos		4	78
+Dra. Sandra Lee A Rainha dos Cravos		4	78
 Dracula		4	10
 Drag Race Brasil		4	12
 Drag Race Espanha	2021	4	20
@@ -532,9 +541,9 @@ Dragon Ball DAIMA	2024	4	40
 Dragon Ball GT	1996	4	128
 Dragon Ball Heroes		4	20
 Dragon Ball Super	2015	4	262
-Dragon Ball Super: Beerus	2026	4	15
+Dragon Ball Super: Beerus	2026	4	16
 Dragon Ball Z	1989	4	558
-Dragon Ball Z Kai	2009	4	378
+Dragon Ball Z Kai	2009	4	381
 Dragon Drive		4	38
 Dragon Girl		4	10
 Dragon Goes House-Hunting		4	8
@@ -542,7 +551,7 @@ Dragon Quest: A Aventura de Dai		4	55
 Dragon Raja		4	37
 Dragon Striker	2026	4	11
 Dragon's Dogma		4	7
-Dragonar Academy		4	11
+Dragonar Academy		4	12
 Dragons of Wonderhatch	2023	4	16
 Dragões de Wonderhatch	2023	4	8
 Dragões: A Série	2012	4	40
@@ -553,48 +562,49 @@ Dragões: Os Nove Reinos	2021	4	52
 Drake & Josh		4	60
 Drake e Josh		4	60
 Draw This, Then Die!	2026	4	23
-Dreamland (2026)		4	15
+Dreamland (2026)		4	17
 Drifting Dragons		4	8
 Drink Masters		4	10
 Drinques Pelo Mundo	2014	4	47
-Drogas: Oferta e Demanda		4	6
+Drogas Oferta e Demanda		4	6
 Droopy, Master Detective	1993	4	20
-Drop Dead Diva- Sob Medida		4	78
+Drop Dead Diva Sob Medida		4	78
 Drug Store in Another World The Slow Life of a Cheat Pharmacist		4	12
 Drunk History: A Historia Bebada	2017	4	8
 Du, Dudu e Edu	1999	4	119
+Duang com Você	2026	4	12
 Duas Caras	2007	4	278
 Duas Covas	2025	4	3
 Duas Garotas Em Apuros Dublado		4	138
 Duas Mulheres Duas Vidas		4	255
 Duas Semanas		4	16
-Duas Sonatas		4	5
+Duas Sonatas		4	12
 Dubai Ostentação	2022	4	25
 Dubai Ostentação: Milionários Indianos	2026	4	7
 Dublin Murders	2019	4	8
 Duck Dodgers	2003	4	55
-DuckTales: Os Caçadores de Aventuras	1987	4	79
-DuckTales: Os Caçadores de Aventuras	2017	4	81
-DuckTales: Os Caçadores de Aventuras [720]		4	99
-Dude, o Cãopanheiro		4	8
+DuckTales Os Caçadores de Aventuras		4	72
+DuckTales: Os Caçadores de Aventuras	2017	4	127
+DuckTales: Os Caçadores de Aventuras	1987	4	127
+Dude O Caopanheiro		4	8
 Duelo Xiaolin	2003	4	49
 Duelo com Bobby Flay		4	91
-Duelo de Restaurantes: Irvine vs. Taffer		4	3
+Duelo de Restaurantes Irvine vs. Taffer		4	3
 Duna: A Profecia	2024	4	6
 Duncanville	2020	4	40
 Dungeon Meshi	2024	4	48
 Dungeon People		4	12
 Dupla Identidade		4	13
-Dupla do Barulho		4	160
+Dupla do Barulho		4	172
 Dupla do Barulho ao Resgate		4	20
-Durarara!!		4	25
-Durians Affair		4	16
-Duster	2025	4	8
-Dynamic Chord		4	10
-Dystopia		4	5
-Dá Cá		4	91
-Dúvida	2024	4	10
-Dúvida Razoável: Uma História de Dois Sequestros		4	4
-da Marvel		4	33
-de Ricky Gervais		4	6
-dr4g0n	2024	4	8
+Durarara!!		5	25
+Durians Affair		5	16
+Duster	2025	5	8
+Dynamic Chord		5	10
+Dystopia		5	5
+Dá Cá		5	91
+Dúvida	2024	5	10
+Dúvida Razoável Uma História de Dois Sequestros		5	4
+da Marvel		5	33
+de Ricky Gervais		5	6
+dr4g0n	2024	5	8

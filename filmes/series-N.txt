@@ -5,28 +5,28 @@ NCIS Havaí: Investigações Criminais	2021	0	54
 NCIS Tony e Ziva		0	10
 NCIS: Investigação Naval	2003	0	508
 NCIS: Los Angeles	2009	0	322
-NCIS: New York	2026	0	3
+NCIS: New York	2026	0	4
 NCIS: Nova Orleans	2014	0	155
-NCIS: Origins	2024	0	28
+NCIS: Origins	2024	0	38
 NCIS: Sydney	2023	0	50
 NCIS: Tony & Ziva	2025	0	10
 NEEDY GIRL OVERDOSE	2026	0	26
 NIPPON SANGOKU: A Guerra das Três Nações	2026	0	12
 NOS4A2		0	20
-NOUR	2026	0	8
+NOUR	2026	0	10
 NY Ink		0	19
 Na Cama com Pitanda		0	10
 Na Cola dos Assassinos		0	8
 Na Corda Bamba	2019	0	189
 Na Direção do Amor		0	16
-Na Estrada com o Ex		0	6
+Na Estrada Com O Ex		0	6
 Na Fazenda com Jeremy Clarkson		0	32
 Na Lama	2025	0	8
 Na Linha de Frente		0	13
 Na Luta		0	10
 Na Luta pelo Paraíso: Alemanha		0	8
 Na Mira do Fogo		0	10
-Na Mira do Júri		0	16
+Na Mira do Juri		0	16
 Na Mira do Júri: Retiro Corporativo	2026	0	8
 Na Mira dos Sequestradores	2023	0	8
 Na Piscina Com Fe Paes Leme		0	19
@@ -43,6 +43,7 @@ Nada Será Como Antes	2016	0	12
 Nada Suspeitos		0	9
 Nada Vai Acontecer Conosco - Nada nos acontecera - Bize Bisey Olmaz		0	8
 Nada de Bandeja		0	6
+Nada descoberto		0	16
 Nada para Ver Aqui		0	16
 Nada é o que Parece Ser	2022	0	6
 Nadia e Os Mistérios do Mar		0	2
@@ -64,22 +65,25 @@ Nanana's Buried Treasure		0	11
 Nanatsu no Taizai	2014	0	192
 Nancy Drew	2019	0	62
 Nani ka		0	24
-Nao Atenda o Telefone		0	6
+Nao Consigo Te Alcancar		0	8
 Nao Diga Nao	2024	0	24
 Nao E Bem Assim	2026	0	8
+Nao Me Abandone Jamais		0	12
+Nao Me Chame de Senhora		0	12
 Naomi		0	13
 Naquela Noite	2026	0	6
 Narco Circus		0	4
 Narco-Santos		0	6
-Narcoamérica		0	4
+Narcoamerica		0	4
 Narcos	2015	0	30
 Narcos: México	2018	0	30
 Narcosatânica	2023	0	3
-Narcoworld: Histórias do Tráfico		0	4
+Narcoworld Histórias do Tráfico		0	4
 Narenare -Cheer for you!		0	15
-Narrativas Negras Não Contadas	2024	0	9
+Narrativas Negras Não Contadas	2024	0	11
 Narue No Sekai		0	12
 Naruto	2002	0	1018
+Naruto Clássico		0	295
 Naruto Shippuden	2007	0	1992
 Nas Brechas da Lei		0	16
 Nas Montanhas da Coruja		0	16
@@ -88,7 +92,7 @@ Nasce Uma Rainha	2020	0	6
 Nascidos de Novo		0	32
 Nascidos para Viralizar A Vida Real dos Influencers Mirins		0	6
 Nasdrovia	2020	0	12
-Nashville: No Ritmo da Fama		0	124
+Nashville No Ritmo da Fama		0	124
 National Geographic: As Várias Faces da Terra	2021	0	5
 Natsu No Arashi		0	13
 Natsuiro Kiseki		0	12
@@ -100,13 +104,14 @@ Neagley: Detetive Particular	2026	0	8
 Neanderthal Apocalypse		0	2
 Necaxa		0	10
 Necronomico and the Cosmic Horror Show		0	11
+Necrópolis		0	8
 Needless		0	24
 Neemias	2024	0	7
 Negative Positive Angler		0	12
 Negociador	2023	0	8
 Nekopara		0	12
 Nell, a Renegada	2024	0	8
-Nem Tão Perfeitos Assim		0	26
+Nem Tao Perfeitos Assim		0	26
 Neo Yokio		0	6
 Neon		0	8
 Neon Genesis Evangelion	1995	0	52
@@ -114,28 +119,27 @@ Neon Genesis Evangelion: Platinum Edition (Renewal of Evangelion		0	20
 Nerd of the Dead		0	4
 Nero	2025	0	8
 Nesha e Jaz Contra o Peso	2025	0	6
-Nevasca de Natal		0	6
-New Girl	2011	0	146
-New Kids in the Wild	2021	0	5
-New Looney Tunes		0	12
-New Mexico		0	52
 Noble Reincarnation Born Blessed So I ll Obtain Ultimate Power		0	7
 Nobunaga Teachers Young Bride		0	12
+Nevasca de Natal		1	6
+New Girl	2011	1	146
+New Kids in the Wild	2021	1	5
+New Looney Tunes		1	12
+New Mexico		1	52
 New PANTY & STOCKING with GARTERBELT	2025	1	24
 New Saga	2025	1	24
 News Anchor		1	10
 Newtopia	2025	1	8
 Next Door Witch J		1	12
 Next in Fashion		1	14
-Neymar: O Caos Perfeito		1	3
-Nian Wushuang		1	14
+Neymar O Caos Perfeito		1	3
 Nichijou - My Ordinary Life		1	26
 Nick Cannon: Pai de 12		1	16
 Nicky, Ricky, Dicky e Dawn		1	81
 NieR:Automata Ver1.1a	2023	1	37
 Night Head 2041	2041	1	12
-Night Stalker: Tortura e Terror		1	4
-Night Warriors: Darkstalkers Revenge		1	3
+Night Stalker Tortura e Terror		1	4
+Night Tales	2026	1	24
 Nightflyers		1	10
 Nightsleeper	2024	1	6
 Nijiyon Animation		1	24
@@ -146,14 +150,14 @@ Nilba e os Desastronautas		1	39
 Nina		1	9
 Nina e os Guardiões		1	26
 Nina the Starry Bride		1	24
-Ningen Fushin- Adventurers Who Don't Believe in Humanity Will Save the World		1	22
+Ningen Fushin Adventurers Who Don't Believe in Humanity Will Save the World		1	22
+Ninguem Como Tu		1	20
 Ninguém Além de Você		1	30
-Ninguém Como Tu		1	20
 Ninguém Mandou		1	10
 Ninguém Mandou Se Meter com a Gente		1	8
 Ninguém Pode Ouvir Seu Grito		1	6
 Ninguém Pode Saber		1	8
-Ninguém Quer	2024	1	20
+Ninguém Quer	2024	1	30
 Ninguém Tá Olhando		1	8
 Ninguém Vai Sentir Nossa Falta		1	16
 Ninguém nos Viu Partir	2025	1	5
@@ -174,17 +178,17 @@ No Caminho	2024	1	8
 No Caminho com Irina Rimes	2022	1	7
 No Corre Partiu Entrega		1	35
 No Escuro	2019	1	52
-No Fogo Com Bronze	2026	1	6
+No Fogo Com Bronze	2026	1	10
 No Game, No Life		1	24
 No Limite		1	52
 No Limite da Lei	2026	1	8
 No Longer Allowed in Another World		1	14
 No Man's Land		1	8
 No Mans Land		1	8
+No Mundo Novamente		1	40
 No Mundo da Luna		1	10
-No Mundo, Novamente		1	40
 No Olho da Tempestade	2024	1	16
-No Olho da Tempestade: Caçadores de Tornados	2026	1	2
+No Olho da Tempestade: Caçadores de Tornados	2026	1	6
 No Rancho Fundo	2024	1	171
 No Ritmo		1	77
 No Secrets	2019	1	18
@@ -203,19 +207,23 @@ Nogizaka Haruka No Himitsu S2		1	48
 Nois na Firma		1	18
 Noite Adentro		1	12
 Noite de Paz		1	1
-Noite de Verão		1	5
+Noite de Verao		1	5
 Noite na Terra em Cores		1	12
 Noites de Corrida em Bowman Gray		1	8
 Noiva por Vingança		1	16
+Noivado Real	2026	1	25
 Nomade 7		1	9
 Non Non Biyori		1	12
 NooBees		1	120
+Noona O Amor Nao Tem Idade	2025	1	15
 Noragami		1	54
 Normal		1	8
 Normal People		1	12
 Norn9: Norn+Nonet		1	24
 Noruega: O Retorno Que Promete	2026	1	2
 Nos Campos Do Holocausto		1	11
+Nos Eramos Reis		1	6
+Nos Os Filhos da Estacao Zoo		1	8
 Nos Seus Sonhos	2023	1	6
 Nos Tempos do Imperador	2021	1	208
 Nossa Bandeira é a Morte		1	18
@@ -223,24 +231,26 @@ Nossa Cidade	2025	1	8
 Nossa Geração	2025	1	10
 Nosso Destino	2023	1	16
 Nosso Eterno Verão		1	16
-Nosso Hakone Ekiden		1	2
-Nosso Intérprete		1	36
+Nosso Hakone Ekiden	2026	1	6
+Nosso Interprete		1	36
 Nosso Jeito de Ser		1	8
 Nosso Planeta	2019	1	12
 Nosso Primeiro Amor		1	10
 Nosso Segredo	2005	1	4
-Nosso Universo		1	24
-Nossos Dias Deslumbrantes	2026	1	30
+Nosso Universo	2026	1	24
+Nossos Dias Deslumbrantes	2026	1	66
 Nossos Dias Dourados		1	50
-Nossos Oceanos		1	5
-Nostradamus: Fim dos Dias		1	8
-Not Others		1	12
-Not Yours		1	8
-Notas da Última Fila	2026	1	6
-Notre-Dame: Catedral em Chamas		1	6
-Noturno	2026	1	9
-Noturnos		1	6
-Nourin		1	12
+Nossos Momentos de Chocolate		2	2
+Nossos Oceanos		2	5
+Nossos dias Felizes	2026	2	122
+Nostradamus Fim dos Dias		2	8
+Not Others		2	12
+Not Yours	2026	2	18
+Notas da Última Fila	2026	2	6
+Notre-Dame Catedral em Chamas		2	6
+Noturno	2026	2	10
+Noturnos		2	6
+Nourin		2	12
 Nova Cena		2	6
 Nova York Contra John Gotti		2	3
 Nova York Contra a Máfia		2	3
@@ -250,16 +260,17 @@ Novamente Apaixonados		2	170
 Nove Corpos em um Necrotério Mexicano	2025	2	6
 Nove Desconhecidos	2021	2	24
 Nove Peças	2025	2	11
-Nove às Seis	2026	2	4
+Nove às Seis	2026	2	8
 Novela	2023	2	8
 Novo Mundo	2017	2	220
-Novo Rico, Novo Pobre		2	62
+Novo Rico Novo Pobre		2	62
 Now Apocalypse		2	10
-Now and Then: O Segredo que Nos Une		2	8
+Now and Then O Segredo que Nos Une		2	8
 Now with Alex Wagner		2	26
+Nua Na Rede A Verdade Sobre Rose Leonel		2	5
 Nua e Crua		2	8
-Nua na Rede: A Verdade Sobre Rose Leonel		2	5
 Null & Peta		2	24
+Numb3rs		2	13
 Numero 309		2	201
 Nunca		2	4
 Nunca Diga Jamais com Jeff Jenkins		2	8
@@ -271,14 +282,13 @@ Nurses: Plantão Enfermagem	2020	2	20
 Nutri Ventures - Em Busca dos 7 Reinos	2012	2	40
 Nyaight of the Living Cat		2	22
 Nyanko Days		2	9
-Não Consigo Te Alcançar		2	8
+Não Atenda o Telefone!		2	6
 Não Conte a Ninguém		2	5
 Não Diga Nada	2024	2	9
 Não Estou Morta!	2023	2	23
 Não Fale com Estranhos		2	8
+Não Foi Minha Culpa México		2	10
 Não Foi Minha Culpa: Brasil	2022	2	10
-Não Foi Minha Culpa: México		2	10
-Não Me Abandone Jamais		2	12
 Não Provoque		2	10
 Não Sou um Robô		2	16
 Não Tem Dinheiro que Pague	2026	2	8
@@ -289,5 +299,3 @@ Não é uma Caixa	2025	2	8
 Nêmesis	2026	2	8
 Nível Secreto	2024	2	15
 Nós Somos a Onda	2019	2	6
-Nós Éramos Reis		2	6
-Nós, Os Filhos da Estação Zoo		2	8

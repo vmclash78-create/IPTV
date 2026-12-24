@@ -1,7 +1,9 @@
 GANBARE DOUKICHAN		0	12
 GARO: HONOO NO KOKUIN		0	48
 GATE S2		0	48
+GATE24 The Border	2026	0	1
 GET JIRO		0	10
+GHOST CONCERT : missing Songs		0	24
 GHOST CONCERT Missing Songs		0	24
 GIRLS BAND CRY		0	12
 GJ-bu		0	12
@@ -10,17 +12,15 @@ GNOSIA	2025	0	42
 GRANBELM		0	11
 GREG NEWS com Gregório Duvivier	2017	0	69
 GTO		0	8
-Ga-Rei Zero		0	11
-GaReiZero		0	11
+Gabby's Dollhouse Makers and Bakers Holiday		0	3
 Gabriel Monteiro – Herói Fake		0	4
 Gabriela		0	77
 Gachiakuta	2025	0	48
-Gaddar: Sem Piedade	2024	0	20
+Gaddar: Sem Piedade	2024	0	62
 Gaikotsu Shotenin Honda san		0	17
 Gakuen Basara: Samurai High School		0	12
 Gakuen Handsome		0	12
 Gakuen Utopia Manabi Straight!		0	12
-Galaxy Angel		0	25
 Galera FC		0	8
 Galera do Barulho	1989	0	20
 Galera do Barulho [93825]		0	2
@@ -36,27 +36,27 @@ Game dos Clones		0	10
 Game of Thrones	2011	0	146
 GameStop Contra Wall Street	2022	0	3
 Gamebros	2018	0	6
-Gamera: O Renascimento		0	6
+Gamera O Renascimento		0	6
 Gamers!		0	11
 Ganbare Douki-chan	2021	0	12
 Gangnam Beauty		0	16
 Gangs Of London		0	17
 Gangsta.		0	12
-Gangues da Galícia	2024	0	7
+Gangues da Galícia	2024	0	10
 Gangues de Londres	2020	0	34
 Gangues de Oslo		0	6
 Ganhar ou Perder	2025	0	8
 Ganhei Um Amor de Natal		0	51
-Ganhei um Poder Apelão em Outro Mundo e Agora Sou Imbatível no Mundo Real		0	13
+Ganhei um Poder Apelão em Outro Mundo e Agora Sou Imbatível no Mundo Real		0	26
 Gankutsuou		0	23
 Gantz	2004	0	52
-Garavito: O Monstro Serial		0	4
+Garavito O Monstro Serial		0	4
 García!	2022	0	6
 Garfield		0	17
 Garfield e Seus Amigos	1988	0	57
 Gargantia on the Verdurous Planet		0	1
 Garota Conhece o Mundo	2014	0	72
-Garota Invencível		0	10
+Garota Invencivel		0	10
 Garota Mágica .Com		0	12
 Garota Sequestrada	2026	0	6
 Garota da Lua e o Dinossauro Demônio	2023	0	30
@@ -69,7 +69,7 @@ Garotas Marionetes J		0	22
 Garotas em Chamas	2023	0	6
 Garoto Devora Universo	2024	0	7
 Garotos Detetives Mortos	2024	0	8
-Gary e Seus Demônios		0	13
+Gary E Seus Demonios		0	13
 Gasaraki		0	25
 Gaslit	2022	0	8
 Gata Selvagem		0	16
@@ -99,26 +99,28 @@ Gentleman Jack		0	15
 Geordie Show	2019	0	32
 George & Tammy		0	6
 George Harrison: Living in the Material World		0	2
-George, O Curioso		0	63
-Georgie e Mandy Seu Primeiro Casamento	2024	0	51
+George O Curioso		0	63
+Georgie e Mandy Seu Primeiro Casamento	2024	0	52
 Geração 30 e Poucos		0	8
 Geração Brasil	2014	0	194
 Geração Z no Perrengue		0	8
-Germinal: A Revolução		0	6
+Germinal_ A Revolução		0	6
 Get Backers		0	79
 Get Millie Black		0	5
-Get Shorty: A Máfia do Cinema		0	27
+Get Shorty A Máfia do Cinema		0	27
+Getter Robo: Armageddon		0	14
 Ghost Doctor	2022	0	32
 Ghost Force		0	52
-Ghost Hound	2007	0	22
+Ghost Hound	2007	0	44
 Ghost Whisperer	2005	0	192
 Ghost in the Shell- SAC_	2045	0	24
 Ghost in the Shell: Stand Alone Complex		0	26
-Gigablaster		0	119
-Gigantes da Indústria		0	8
-Gigantes da Indústria: Uma Geração de Titãs	2021	0	3
-Gigantes dos Alimentos	2019	0	12
+Gift		0	4
 Ginga Nagareboshi		0	21
+Gigablaster		1	119
+Gigantes da Industria		1	8
+Gigantes da Indústria: Uma Geração de Titãs	2021	1	3
+Gigantes dos Alimentos	2019	1	12
 Gigantes dos Motores		1	3
 Gigantossauro		1	78
 Gigolos		1	16
@@ -156,8 +158,8 @@ Gleipnir		1	26
 Glitch	2015	1	18
 Glitter e Ganância: A História de Lisa Frank	2024	1	8
 Global Citizen Festival		1	8
-GloboNews- 25 Anos Em 25 Entrevistas		1	26
-Gloria	2025	1	4
+GloboNews 25 Anos Em 25 Entrevistas		1	26
+Gloria	2025	1	40
 Glow Up: Quem Vai Brilhar Mais?	2019	1	40
 Go Buster!	2018	1	3
 Go Diego Go		1	75
@@ -165,18 +167,19 @@ Go For It, Nakamura-kun!!	2026	1	26
 Go!	2025	1	6
 Go! Go! Cory Carson		1	63
 Go! Go! Loser Ranger!	2024	1	49
-Go! Viva do seu Jeito		1	31
+Go! Viva do seu jeito		1	31
 Goblin	2016	1	32
 Goblin Slayer	2018	1	48
 God Eater		1	12
 Godfather of Harlem	2019	1	40
 Godless	2017	1	7
-Gods' Game We Play		1	26
+Gods Game We Play		1	26
 Godzilla Ponto Singular	2021	1	26
 Godzilla Singular Point		1	26
 Goedam		1	8
 Gokushufudou: Tatsu Imortal	2021	1	25
 Gol Contra		1	6
+Gold Land	2026	1	2
 Golden Axe	2026	1	10
 Golden Boy		1	5
 Golden Kamuy		1	60
@@ -190,19 +193,20 @@ Gone		1	1
 Good Bye, Dragon Life		1	13
 Good Casting		1	16
 Good Cop, Bad Cop	2023	1	6
+Good CopBad Cop		1	8
 Good Girls	2018	1	50
 Good Sam		1	13
 Good Times		1	10
 Good Trouble		1	81
 Goodbye, Lara	2026	1	23
-Goop: Muito Além do Prazer		1	6
+Goop Muito Além do Prazer		1	6
 Goosebumps	2023	1	28
 Goosebumps: Histórias de Arrepiar		1	18
 Goosebumps: O Desaparecimento		1	8
 Gordom Ramsay: Serviço Secreto	2025	1	1
 Gordon	2026	1	7
+Gordon Ramsay Do Inferno ao Paraiso em 24h		1	21
 Gordon Ramsay Servico Secreto		1	14
-Gordon Ramsay: Do Inferno ao Paraíso em 24h		1	21
 Gosick		1	22
 Gossip Girl		1	21
 Gostinho de Amor	2025	1	10
@@ -220,12 +224,12 @@ Granblue Fantasy The Animation		1	13
 Grand Army		1	9
 Grand Blue Dreaming		1	64
 Grand Hotel		1	13
-Grande Dragão		1	8
+Grande Dragao		1	8
 Grandes Animais	2023	1	10
 Grandes Chefs: Torneio dos Campeões	2020	1	40
 Grandes Expectativas	2023	1	6
 Grandes Fugas com Morgan Freeman	2021	1	16
-Grandes Investigações: Detetives da Índia		1	4
+Grandes Investigações Detetives da Índia		1	4
 Grandes Jogadas com Shaquille O Neal		1	6
 Grandes Migrações		1	6
 Grandes Máquinas da História com Dolph Lundgren		1	4
@@ -233,22 +237,22 @@ Grandes Relíquias da História com Mike Wolfe		1	8
 Grandes Roubos da História com Pierce Brosnan	2023	1	8
 Grandes Sonhos		1	8
 Grandpa and Grandma Turn Young Again		1	11
-Grant		1	3
-Gravity Falls: Um Verão de Mistérios	2012	1	61
-Gray	2023	1	8
-Grease- Rise of the Pink Ladies		1	10
-Great News		1	23
-Great Pretender	2020	1	49
-Great Teacher Onizuka		2	43
+Grant		2	3
+Gravity Falls: Um Verão de Mistérios	2012	2	61
+Gray	2023	2	8
+Grease Rise of the Pink Ladies		2	10
+Great News		2	23
+Great Pretender	2020	2	49
+Great Teacher Onizuka		2	55
 Greatness Code	2020	2	13
 Green Green		2	12
 Greenhouse Academy		2	40
 Greenleaf		2	61
-Gremlins: Segredos dos Mogwai		2	20
+Gremlins Segredos dos Mogwai		2	20
 Grendizer U		2	13
 Greta Thunberg: Um Ano para Mudar O Mundo	2021	2	3
 Gretel e o Hamster		2	30
-Grey's Anatomy		2	471
+Grey's Anatomy		2	476
 Greys Anatomy		2	468
 Grid	2022	2	10
 Grimgar, Ashes and Illusions		2	24
@@ -280,7 +284,7 @@ Guerra de Gangues: Motoqueiros Bandidos		2	4
 Guerra de Vizinhos		2	16
 Guerra do Imaginário: A Jornada de Chesterton, Lewis e Tolkien	2022	2	3
 Guerra dos Sexos	2012	2	268
-Guerra dos Tronos: Uma História Real		2	10
+Guerra dos Tronos Uma Historia Real		2	10
 Guerra e Paz		2	18
 Guerra à Máfia: Filadélfia Contra o Crime	2025	2	3
 Guerra às Drogas	2020	2	22
@@ -290,13 +294,14 @@ Guerras do Brasil		2	5
 Guerras do Brasil.doc		2	5
 Guerreiras		2	8
 Guerreiras Mágicas de Rayearth		2	8
+Guerreiros Nascidos do Vento	2026	2	36
 Guerreiros do Sol	2025	2	45
 Guerrero		2	6
 Guga Guns		2	32
 Guga por Kuerten		2	5
 Gugu Toninho e Augusto		2	5
 Gugure! Kokkuri-san		2	9
-Guia Astrológico para Corações Partidos		2	12
+Guia astrológico para corações partidos		2	12
 Guia de um Gamer Para Quase Tudo		2	21
 Guillermo Pérez Roldán Confidencial		2	3
 Guilt		2	10
@@ -305,18 +310,18 @@ Guller ve Gunahlar		2	29
 Gundam Build Fighters		2	25
 Gungrave		2	26
 Gunpowder		2	3
-Gunther: O Cachorro Milionário		2	4
+Gunther O Cachorro Milionário		2	4
 Guraburu!		2	12
 Gurren Lagann		2	27
-Gus: O Pequeno Cavaleiro		2	26
+Gus O Pequeno Cavaleiro		2	26
 Gutiérrez Contra o Crime		2	8
 Guy's Chance of a Lifetime		2	6
 Gyakuten Sekai no Denchi Shoujo	2021	2	12
 Gyeongseong Creature		2	17
 Gypsy	2017	2	10
 Gárgulas	1994	2	78
-Gêmeas Trans: Uma Nova Vida		2	6
-Gêmeas: Mórbida Semelhança		2	6
+Gêmeas Mórbida Semelhança		2	6
+Gêmeas Trans Uma Nova Vida		2	6
 Gêmeos		2	8
 Gênesis		2	340
 Gênio Diabólico	2018	2	4
