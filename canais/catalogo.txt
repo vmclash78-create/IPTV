@@ -1,5 +1,5 @@
 # PRISMA TV — LISTA DE CANAIS
-# Atualizado em: 2026-12-23 12:36:03 UTC
+# Atualizado em: 2026-12-24 12:44:14 UTC
 # Auditoria completa: sem /error.txt, sem links mortos, failover ordenado
 # ──────────────────────────────────────────────────────────
 
@@ -1280,6 +1280,8 @@ fonte: http://170.83.16.50/HISTORY/index.m3u8
 qualidade: Backup (CatTV Brasil (abertos testados))
 fonte: https://streaming.sattvgo.com.br/HISTORY_HD/playlist.m3u8
 qualidade: Backup (IPTV-BR Updater (estáveis e blocklist))
+fonte: https://cdn-6.nxplay.com.br/HISTORY/index.m3u8
+qualidade: Backup (Nexonic Verified BR)
 
 canal: History 2
 logo: https://img.faz-o-eli.online/history2.png
@@ -1998,6 +2000,8 @@ fonte: https://live.lixe.net/hls/g3/SONY%20HD%2B%20TV/index.m3u8
 qualidade: HD · 1280x720
 fonte: http://170.83.16.50/SONY_CHANNEL/index.m3u8
 qualidade: Backup (CatTV Brasil (abertos testados))
+fonte: https://cdn-6.nxplay.com.br/SONY_CHANNEL/index.m3u8
+qualidade: Backup (Nexonic Verified BR)
 
 canal: Sony Movies
 logo: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlvVNvA9xkaJssacSJ4G9lPoD_iR7NQoR30kArHG_OYg&s=10
@@ -2569,6 +2573,8 @@ logo: https://img.faz-o-eli.online/xsports.png
 categoria: Esportes
 fonte: https://live.lixe.net/hls/g2/VIVO%209%20TV/index.m3u8
 qualidade: HD · 1280x720
+fonte: http://186.219.52.187/zoomoo/index.m3u8
+qualidade: Backup (CatTV Brasil (abertos testados))
 
 canal: Cultura Fast
 logo: https://mondrian.claro.com.br/channels/inverse/tv-cultura.png

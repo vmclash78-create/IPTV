@@ -653,6 +653,8 @@ https://live.lixe.net/hls/g3/History%20HD%2B%20TV/index.m3u8
 http://170.83.16.50/HISTORY/index.m3u8
 #EXTINF:-1 tvg-id="History" tvg-name="History (Fonte 6)" tvg-logo="https://img.faz-o-eli.online/history.png" group-title="Documentários",History (Fonte 6)
 https://streaming.sattvgo.com.br/HISTORY_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="History" tvg-name="History (Fonte 7)" tvg-logo="https://img.faz-o-eli.online/history.png" group-title="Documentários",History (Fonte 7)
+https://cdn-6.nxplay.com.br/HISTORY/index.m3u8
 #EXTINF:-1 tvg-id="History 2" tvg-name="History 2" tvg-logo="https://img.faz-o-eli.online/history2.png" group-title="Documentários",History 2
 https://live.lixe.net/hls/g3/H2%20UHD%20TV/index.m3u8
 #EXTINF:-1 tvg-id="History 2" tvg-name="History 2 (Fonte 2)" tvg-logo="https://img.faz-o-eli.online/history2.png" group-title="Documentários",History 2 (Fonte 2)
@@ -1017,6 +1019,8 @@ https://live.lixe.net/hls/g3/SONY%20HD%20TV/index.m3u8
 https://live.lixe.net/hls/g3/SONY%20HD%2B%20TV/index.m3u8
 #EXTINF:-1 tvg-id="Sony Channel" tvg-name="Sony Channel (Fonte 3)" tvg-logo="https://img.faz-o-eli.online/sonychannel.png" group-title="Filmes e Séries",Sony Channel (Fonte 3)
 http://170.83.16.50/SONY_CHANNEL/index.m3u8
+#EXTINF:-1 tvg-id="Sony Channel" tvg-name="Sony Channel (Fonte 4)" tvg-logo="https://img.faz-o-eli.online/sonychannel.png" group-title="Filmes e Séries",Sony Channel (Fonte 4)
+https://cdn-6.nxplay.com.br/SONY_CHANNEL/index.m3u8
 #EXTINF:-1 tvg-id="Sony Movies" tvg-name="Sony Movies" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlvVNvA9xkaJssacSJ4G9lPoD_iR7NQoR30kArHG_OYg&s=10" group-title="Filmes e Séries",Sony Movies
 https://grupoa.satlabscloud.com.br/SONY_MOVIES/index.m3u8?token=WdS7zWq3VkMZEiAMjl4J4FqMFjkNjpkV
 #EXTINF:-1 tvg-id="Sony Movies" tvg-name="Sony Movies (Fonte 2)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlvVNvA9xkaJssacSJ4G9lPoD_iR7NQoR30kArHG_OYg&s=10" group-title="Filmes e Séries",Sony Movies (Fonte 2)
