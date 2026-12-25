@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-25T12:32:40.332042+00:00",
+  "ultima_atualizacao": "2026-12-25T15:36:36.562258+00:00",
   "total_dominios_desativados": 67,
   "desativados": [
     "146.0.32.89",
@@ -176,18 +176,18 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "SBT Nacional (576p)",
-      "url": "https://media.cdntvms.com.br/sbt_sat/index.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
-      "data_verificacao": "2026-12-25",
-      "origem": "catalogo/manuais"
-    },
-    {
       "canal": "SESC TV (1080p)",
       "url": "https://slbps-ml-sambatech.akamaized.net/samba-live/2472/7424/8a00fe7cc36ac263b2c3e9324497d5ff/video/93a9920d-1b24-4c5e-a7d2-63d5489f59b5_index.m3u8",
       "motivo": "HTTP 400",
       "status_http": 400,
+      "data_verificacao": "2026-12-25",
+      "origem": "catalogo/manuais"
+    },
+    {
+      "canal": "SBT Nacional (576p)",
+      "url": "https://media.cdntvms.com.br/sbt_sat/index.m3u8",
+      "motivo": "HTTP 404 (Não encontrado)",
+      "status_http": 404,
       "data_verificacao": "2026-12-25",
       "origem": "catalogo/manuais"
     },
@@ -296,16 +296,16 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "TV Sol Comunidade (480p) [Not 24/7]",
-      "url": "http://streaming03.zas.media:1935/tvsol/tvsol/playlist.m3u8",
+      "canal": "TV Sul de Minas (720p)",
+      "url": "https://5cf4a2c2512a2.streamlock.net/tvsuldeminas/tvsuldeminas/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-25",
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "TV Sul de Minas (720p)",
-      "url": "https://5cf4a2c2512a2.streamlock.net/tvsuldeminas/tvsuldeminas/playlist.m3u8",
+      "canal": "TV Sol Comunidade (480p) [Not 24/7]",
+      "url": "http://streaming03.zas.media:1935/tvsol/tvsol/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-25",
@@ -600,6 +600,14 @@
       "origem": "catalogo/manuais"
     },
     {
+      "canal": "Rede Vida (576p)",
+      "url": "https://cdn-5.nxplay.com.br/REDE_VIDA/index.m3u8",
+      "motivo": "HTTP 403 (Autenticação/Proibido)",
+      "status_http": 403,
+      "data_verificacao": "2026-12-25",
+      "origem": "catalogo/manuais"
+    },
+    {
       "canal": "RIT TV (720p)",
       "url": "http://170.84.165.204/RIT_TV/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
@@ -610,14 +618,6 @@
     {
       "canal": "SBT Cuiaba (818p)",
       "url": "https://video09.logicahost.com.br/sbtcuiaba/sbtcuiaba/playlist.m3u8",
-      "motivo": "HTTP 403 (Autenticação/Proibido)",
-      "status_http": 403,
-      "data_verificacao": "2026-12-25",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Rede Vida (576p)",
-      "url": "https://cdn-5.nxplay.com.br/REDE_VIDA/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-25",
@@ -674,6 +674,14 @@
     {
       "canal": "TV CAJUI WEB (720p)",
       "url": "https://cdn.live.br1.jmvstream.com/webtv/tvcajui/playlist/playlist.m3u8",
+      "motivo": "HTTP 403 (Autenticação/Proibido)",
+      "status_http": 403,
+      "data_verificacao": "2026-12-25",
+      "origem": "catalogo/manuais"
+    },
+    {
+      "canal": "TV Brasil Oeste (720p)",
+      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-25",
@@ -800,16 +808,16 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "TV Escola",
-      "url": "https://streaming.sattvgo.com.br/TV_ESCOLA/playlist.m3u8",
+      "canal": "Urban Kids",
+      "url": "https://streaming.sattvgo.com.br/URBAN_KIDS/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-25",
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Urban Kids",
-      "url": "https://streaming.sattvgo.com.br/URBAN_KIDS/playlist.m3u8",
+      "canal": "TV Escola",
+      "url": "https://streaming.sattvgo.com.br/TV_ESCOLA/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-25",
