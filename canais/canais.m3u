@@ -1953,3 +1953,5 @@ https://streaming.sattvgo.com.br/TV_ESCOLA/playlist.m3u8
 https://streaming.sattvgo.com.br/URBAN_KIDS/playlist.m3u8
 #EXTINF:-1 tvg-id="RecordTV Sao Paulo" tvg-name="RecordTV Sao Paulo" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/thumb/1/10/Logotipo_da_Record.png/960px-Logotipo_da_Record.png" group-title="Brazil",RecordTV Sao Paulo
 https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8
+#EXTINF:-1 tvg-id="UFC" tvg-name="UFC" tvg-logo="" group-title="Brazil",UFC
+https://jmp2.uk/plu-69a20556814d27f4ae630a92.m3u8

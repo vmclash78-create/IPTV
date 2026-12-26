@@ -1,5 +1,5 @@
 # PRISMA TV — LISTA DE CANAIS
-# Atualizado em: 2026-12-25 12:31:15 UTC
+# Atualizado em: 2026-12-26 11:52:44 UTC
 # Auditoria completa: sem /error.txt, sem links mortos, failover ordenado
 # ──────────────────────────────────────────────────────────
 
@@ -4824,6 +4824,8 @@ canal: ge Fast
 categoria: Esportes
 fonte: https://amg00716-globo-amg00716c1-tcl-br-9495.playouts.now.amagi.tv/playlist.m3u8
 qualidade: Fonte pública · IPTV-BR Updater (estáveis e blocklist)
+fonte: https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Globo/GE_Fast_BR/GE_Fast.m3u8
+qualidade: Backup (Nexonic Verified BR)
 
 canal: ISTV (720p)
 categoria: TV Aberta
@@ -4992,4 +4994,9 @@ canal: RecordTV Sao Paulo
 logo: https://upload.wikimedia.org/wikipedia/pt/thumb/1/10/Logotipo_da_Record.png/960px-Logotipo_da_Record.png
 categoria: Brazil
 fonte: https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: UFC
+categoria: Brazil
+fonte: https://jmp2.uk/plu-69a20556814d27f4ae630a92.m3u8
 qualidade: Fonte pública · Nexonic Verified BR
