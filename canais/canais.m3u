@@ -1199,6 +1199,8 @@ https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8
 https://tvbrasil-stream.ebc.com.br/index.m3u8
 #EXTINF:-1 tvg-id="TV Brasil" tvg-name="TV Brasil (Fonte 2)" tvg-logo="https://moobitv.com.br/uploads/8f76d9d1c498a446f6aca2dd7471a117.webp" group-title="TV Aberta",TV Brasil (Fonte 2)
 http://186.219.52.187/tv_brasil/index.m3u8
+#EXTINF:-1 tvg-id="TV Brasil" tvg-name="TV Brasil (Fonte 3)" tvg-logo="https://moobitv.com.br/uploads/8f76d9d1c498a446f6aca2dd7471a117.webp" group-title="TV Aberta",TV Brasil (Fonte 3)
+https://cdn-6.nxplay.com.br/TV_BRASIL/index.m3u8
 #EXTINF:-1 tvg-id="TV Brasil 2" tvg-name="TV Brasil 2" tvg-logo="https://pixcdn.cfd/stella/img/pd56uZ/logo.png" group-title="TV Aberta",TV Brasil 2
 https://live.lixe.net/hls/g3/TV%20brasil%202%20TV/index.m3u8
 #EXTINF:-1 tvg-id="TV Carioca" tvg-name="TV Carioca" tvg-logo="https://moobitv.com.br/uploads/12b581d73b7c96f4e77ca714f542f17e.webp" group-title="TV Aberta",TV Carioca
@@ -1955,3 +1957,5 @@ https://streaming.sattvgo.com.br/URBAN_KIDS/playlist.m3u8
 https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8
 #EXTINF:-1 tvg-id="UFC" tvg-name="UFC" tvg-logo="" group-title="Brazil",UFC
 https://jmp2.uk/plu-69a20556814d27f4ae630a92.m3u8
+#EXTINF:-1 tvg-id="REDE SBC" tvg-name="REDE SBC" tvg-logo="https://i.ibb.co/wFN65L6s/IMG-20261221-WA0000.jpg" group-title="Brazil",REDE SBC
+https://video01.brascast.com/rede1250/rede1250/playlist.m3u8
