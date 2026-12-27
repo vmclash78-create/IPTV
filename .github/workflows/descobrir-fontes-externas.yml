@@ -1,6 +1,11 @@
 name: Descobrir novas fontes IPTV
 
 on:
+  push:
+    branches: [integracao-fontes-publicas]
+    paths:
+      - "descobrir_fontes_externas.py"
+      - ".github/workflows/descobrir-fontes-externas.yml"
   workflow_dispatch:
   schedule:
     - cron: "15 10 * * *"
