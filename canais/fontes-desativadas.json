@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-29T13:54:11.919990+00:00",
+  "ultima_atualizacao": "2026-12-29T16:22:32.983210+00:00",
   "total_dominios_desativados": 67,
   "desativados": [
     "146.0.32.89",
@@ -71,6 +71,14 @@
     "xn--l---------------------------_________________________-2w85c.null-null.shop"
   ],
   "historico": [
+    {
+      "canal": "Band Sports",
+      "url": "http://170.83.16.50/BAND_SPORTS/index.m3u8",
+      "motivo": "HTTP 404 (Não encontrado)",
+      "status_http": 404,
+      "data_verificacao": "2026-12-29",
+      "origem": "catalogo/manuais"
+    },
     {
       "canal": "Record News",
       "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=2116",
@@ -304,16 +312,16 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "TV UFG (720p) [Not 24/7]",
-      "url": "http://flash.softhost.com.br:1935/ufg/tvufgweb/playlist.m3u8",
+      "canal": "TV Sul de Minas (720p)",
+      "url": "https://5cf4a2c2512a2.streamlock.net/tvsuldeminas/tvsuldeminas/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-29",
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "TV Sul de Minas (720p)",
-      "url": "https://5cf4a2c2512a2.streamlock.net/tvsuldeminas/tvsuldeminas/playlist.m3u8",
+      "canal": "TV UFG (720p) [Not 24/7]",
+      "url": "http://flash.softhost.com.br:1935/ufg/tvufgweb/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-29",
@@ -584,14 +592,6 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Rede Vida (576p)",
-      "url": "https://cdn-5.nxplay.com.br/REDE_VIDA/index.m3u8",
-      "motivo": "HTTP 403 (Autenticação/Proibido)",
-      "status_http": 403,
-      "data_verificacao": "2026-12-29",
-      "origem": "catalogo/manuais"
-    },
-    {
       "canal": "RIT TV (720p)",
       "url": "http://170.84.165.204/RIT_TV/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
@@ -608,16 +608,16 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "SBT Rondonopolis (720p)",
-      "url": "https://video09.logicahost.com.br/sbtroo/sbtroo/playlist.m3u8",
+      "canal": "Rede Vida (576p)",
+      "url": "https://cdn-5.nxplay.com.br/REDE_VIDA/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-29",
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Sony Channel (720p)",
-      "url": "https://cdn-5.nxplay.com.br/SONY_CHANNEL/index.m3u8",
+      "canal": "SBT Rondonopolis (720p)",
+      "url": "https://video09.logicahost.com.br/sbtroo/sbtroo/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-29",
@@ -648,16 +648,16 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "TV Assembleia Piaui",
-      "url": "https://stmv1.srvstm.com/piaui8071/piaui8071/playlist.m3u8",
+      "canal": "Sony Channel (720p)",
+      "url": "https://cdn-5.nxplay.com.br/SONY_CHANNEL/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-29",
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "TV Brasil Oeste (720p)",
-      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
+      "canal": "TV Assembleia Piaui",
+      "url": "https://stmv1.srvstm.com/piaui8071/piaui8071/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-29",
