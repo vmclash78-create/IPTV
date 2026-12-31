@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-31T13:25:44.250528+00:00",
+  "ultima_atualizacao": "2026-12-31T16:11:36.346559+00:00",
   "total_dominios_desativados": 67,
   "desativados": [
     "146.0.32.89",
@@ -76,6 +76,14 @@
       "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=2116",
       "motivo": "HTTP 400",
       "status_http": 400,
+      "data_verificacao": "2026-12-31",
+      "origem": "catalogo/manuais"
+    },
+    {
+      "canal": "Rede Brasil",
+      "url": "https://redebrasil.nuvemplay.live/hls/stream.m3u8",
+      "motivo": "HTTP 500",
+      "status_http": 500,
       "data_verificacao": "2026-12-31",
       "origem": "catalogo/manuais"
     },
@@ -224,14 +232,6 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "TV A Folha (720p)",
-      "url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
-      "data_verificacao": "2026-12-31",
-      "origem": "catalogo/manuais"
-    },
-    {
       "canal": "TV Assembléia Ceará (720p)",
       "url": "https://jjn5dkk9bd.zoeweb.tv/z404-live/stream/playlist.m3u8",
       "motivo": "HTTP 503",
@@ -296,8 +296,8 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "TV Sim São Mateus (720p)",
-      "url": "https://5cf4a2c2512a2.streamlock.net/8236/8236/playlist.m3u8",
+      "canal": "TV Sol Comunidade (480p) [Not 24/7]",
+      "url": "http://streaming03.zas.media:1935/tvsol/tvsol/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-31",
@@ -312,6 +312,14 @@
       "origem": "catalogo/manuais"
     },
     {
+      "canal": "TV Sim São Mateus (720p)",
+      "url": "https://5cf4a2c2512a2.streamlock.net/8236/8236/playlist.m3u8",
+      "motivo": "HTTP 404 (Não encontrado)",
+      "status_http": 404,
+      "data_verificacao": "2026-12-31",
+      "origem": "catalogo/manuais"
+    },
+    {
       "canal": "TV Sul de Minas (720p)",
       "url": "https://5cf4a2c2512a2.streamlock.net/tvsuldeminas/tvsuldeminas/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
@@ -320,16 +328,16 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "TV Sol Comunidade (480p) [Not 24/7]",
-      "url": "http://streaming03.zas.media:1935/tvsol/tvsol/playlist.m3u8",
+      "canal": "TV UFG (720p) [Not 24/7]",
+      "url": "http://flash.softhost.com.br:1935/ufg/tvufgweb/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-31",
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "TV UFG (720p) [Not 24/7]",
-      "url": "http://flash.softhost.com.br:1935/ufg/tvufgweb/playlist.m3u8",
+      "canal": "TV Sul Bahia (320p)",
+      "url": "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2026-12-31",
@@ -417,7 +425,7 @@
     },
     {
       "canal": "HBO",
-      "url": "https://streaming.sattvgo.com.br/HBO/playlist.m3u8",
+      "url": "https://streaming.sattvgo.com.br/HBO_PLUS/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-31",
@@ -425,7 +433,7 @@
     },
     {
       "canal": "HBO",
-      "url": "https://streaming.sattvgo.com.br/HBO_PLUS/playlist.m3u8",
+      "url": "https://streaming.sattvgo.com.br/HBO/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-31",
@@ -760,16 +768,16 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Investigation Discovery",
-      "url": "https://streaming.sattvgo.com.br/ID_HD/playlist.m3u8",
+      "canal": "TV Globo Sao Paulo",
+      "url": "https://streaming.sattvgo.com.br/GLOBO_HD/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-31",
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "TV Globo Sao Paulo",
-      "url": "https://streaming.sattvgo.com.br/GLOBO_HD/playlist.m3u8",
+      "canal": "Investigation Discovery",
+      "url": "https://streaming.sattvgo.com.br/ID_HD/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2026-12-31",
