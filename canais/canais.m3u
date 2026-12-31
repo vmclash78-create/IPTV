@@ -1959,3 +1959,5 @@ https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8
 https://jmp2.uk/plu-69a20556814d27f4ae630a92.m3u8
 #EXTINF:-1 tvg-id="REDE SBC" tvg-name="REDE SBC" tvg-logo="https://i.ibb.co/wFN65L6s/IMG-20261221-WA0000.jpg" group-title="Brazil",REDE SBC
 https://video01.brascast.com/rede1250/rede1250/playlist.m3u8
+#EXTINF:-1 tvg-id="NERY TV" tvg-name="NERY TV" tvg-logo="https://nerytv.pages.dev/logo.png" group-title="Brazil",NERY TV
+https://stmv8.samcast.com.br/neryfm/neryfm/playlist.m3u8

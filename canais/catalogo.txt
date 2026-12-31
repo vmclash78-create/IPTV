@@ -1,5 +1,5 @@
 # PRISMA TV — LISTA DE CANAIS
-# Atualizado em: 2026-12-30 13:03:56 UTC
+# Atualizado em: 2026-12-31 13:24:03 UTC
 # Auditoria completa: sem /error.txt, sem links mortos, failover ordenado
 # ──────────────────────────────────────────────────────────
 
@@ -5007,4 +5007,10 @@ canal: REDE SBC
 logo: https://i.ibb.co/wFN65L6s/IMG-20261221-WA0000.jpg
 categoria: Brazil
 fonte: https://video01.brascast.com/rede1250/rede1250/playlist.m3u8
+qualidade: Fonte pública · Nexonic Verified BR
+
+canal: NERY TV
+logo: https://nerytv.pages.dev/logo.png
+categoria: Brazil
+fonte: https://stmv8.samcast.com.br/neryfm/neryfm/playlist.m3u8
 qualidade: Fonte pública · Nexonic Verified BR
