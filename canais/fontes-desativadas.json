@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2027-01-01T13:55:24.334807+00:00",
+  "ultima_atualizacao": "2027-01-01T16:31:19.712013+00:00",
   "total_dominios_desativados": 67,
   "desativados": [
     "146.0.32.89",
@@ -88,6 +88,14 @@
       "origem": "catalogo/manuais"
     },
     {
+      "canal": "TVI",
+      "url": "https://live.lixe.net/hls/g3/TVI%20PT%20TV/index.m3u8",
+      "motivo": "HTTP 404 (Não encontrado)",
+      "status_http": 404,
+      "data_verificacao": "2027-01-01",
+      "origem": "catalogo/manuais"
+    },
+    {
       "canal": "1001 Noites (720p) [Not 24/7]",
       "url": "https://cdn.jmvstream.com/w/LVW-8155/ngrp:LVW8155_41E1ciuCvO_all/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
@@ -160,16 +168,16 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Record (576p)",
-      "url": "https://media.cdntvms.com.br/record_nacional_sat/index.m3u8",
+      "canal": "Rede Brasil (720p)",
+      "url": "http://170.84.165.204/REDEBRASIL/index.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2027-01-01",
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Rede Brasil (720p)",
-      "url": "http://170.84.165.204/REDEBRASIL/index.m3u8",
+      "canal": "Record (576p)",
+      "url": "https://media.cdntvms.com.br/record_nacional_sat/index.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2027-01-01",
@@ -224,14 +232,6 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "TV A Folha (720p)",
-      "url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8",
-      "motivo": "HTTP 404 (Não encontrado)",
-      "status_http": 404,
-      "data_verificacao": "2027-01-01",
-      "origem": "catalogo/manuais"
-    },
-    {
       "canal": "TV Assembléia Ceará (720p)",
       "url": "https://jjn5dkk9bd.zoeweb.tv/z404-live/stream/playlist.m3u8",
       "motivo": "HTTP 503",
@@ -248,16 +248,16 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "TV Câmara 2 (1080p) [Not 24/7]",
-      "url": "https://stream3.camara.gov.br/tv2/manifest.m3u8",
+      "canal": "TV Brusque (720p)",
+      "url": "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2027-01-01",
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "TV Brusque (720p)",
-      "url": "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8",
+      "canal": "TV Câmara 2 (1080p) [Not 24/7]",
+      "url": "https://stream3.camara.gov.br/tv2/manifest.m3u8",
       "motivo": "HTTP 404 (Não encontrado)",
       "status_http": 404,
       "data_verificacao": "2027-01-01",
@@ -528,22 +528,6 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "BandNews (1080p)",
-      "url": "https://cdn-5.nxplay.com.br/BAND_NEWS/index.m3u8",
-      "motivo": "HTTP 403 (Autenticação/Proibido)",
-      "status_http": 403,
-      "data_verificacao": "2027-01-01",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Band Sports (1080p)",
-      "url": "https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8",
-      "motivo": "HTTP 403 (Autenticação/Proibido)",
-      "status_http": 403,
-      "data_verificacao": "2027-01-01",
-      "origem": "catalogo/manuais"
-    },
-    {
       "canal": "Canal Saude",
       "url": "https://eitv7.cdn.broadpeak.io/account351-i1495/event/canalsaude/format720p.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
@@ -554,14 +538,6 @@
     {
       "canal": "Cultura Para (720p)",
       "url": "http://170.84.165.204/CANAL_21_HD/index.m3u8",
-      "motivo": "HTTP 403 (Autenticação/Proibido)",
-      "status_http": 403,
-      "data_verificacao": "2027-01-01",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "Elemental Channel",
-      "url": "https://stmv1.samcast.com.br/ricardo2194/ricardo2194/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2027-01-01",
@@ -584,16 +560,16 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Record (720p)",
-      "url": "http://170.84.165.204/Record_HD/index.m3u8",
+      "canal": "RCTV Brasil",
+      "url": "https://stmv.webtvninjas.com.br/rctv/rctv/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2027-01-01",
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "RCTV Brasil",
-      "url": "https://stmv.webtvninjas.com.br/rctv/rctv/playlist.m3u8",
+      "canal": "Record (720p)",
+      "url": "http://170.84.165.204/Record_HD/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2027-01-01",
@@ -624,16 +600,16 @@
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "Rede Vida (576p)",
-      "url": "https://cdn-5.nxplay.com.br/REDE_VIDA/index.m3u8",
+      "canal": "RIT TV (720p)",
+      "url": "http://170.84.165.204/RIT_TV/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2027-01-01",
       "origem": "catalogo/manuais"
     },
     {
-      "canal": "RIT TV (720p)",
-      "url": "http://170.84.165.204/RIT_TV/index.m3u8",
+      "canal": "Rede Vida (576p)",
+      "url": "https://cdn-5.nxplay.com.br/REDE_VIDA/index.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2027-01-01",
@@ -690,14 +666,6 @@
     {
       "canal": "TV Assembleia Piaui",
       "url": "https://stmv1.srvstm.com/piaui8071/piaui8071/playlist.m3u8",
-      "motivo": "HTTP 403 (Autenticação/Proibido)",
-      "status_http": 403,
-      "data_verificacao": "2027-01-01",
-      "origem": "catalogo/manuais"
-    },
-    {
-      "canal": "TV Brasil Oeste (720p)",
-      "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
       "motivo": "HTTP 403 (Autenticação/Proibido)",
       "status_http": 403,
       "data_verificacao": "2027-01-01",
