@@ -1,0 +1,47 @@
+name: Descobrir novas fontes IPTV
+
+on:
+  push:
+    branches: [integracao-fontes-publicas]
+    paths:
+      - "descobrir_fontes_externas.py"
+      - ".github/workflows/descobrir-fontes-externas.yml"
+  workflow_dispatch:
+  schedule:
+    - cron: "15 10 * * *"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: prisma-source-discovery
+  cancel-in-progress: true
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validar sintaxe
+        run: python -m py_compile descobrir_fontes_externas.py
+
+      - name: Comparar fontes públicas com o catálogo
+        run: python descobrir_fontes_externas.py
+
+      - name: Publicar relatório para revisão
+        uses: actions/upload-artifact@v4
+        with:
+          name: prisma-fontes-externas
+          path: |
+            relatorio_fontes_externas.json
+            fontes_candidatas.m3u
+          if-no-files-found: error
+          retention-days: 14
